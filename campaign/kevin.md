@@ -35,7 +35,7 @@
 
 ## Stats
 
-**Body 4 / Mind 3 / Soul 2 — locked 2026-09-27, Drew's call.** HP 21, hand size 3, Initiative 1d6 + 2, deck of 9.
+**Body 5 / Mind 3 / Soul 2** *(stat increase, session six, 2026-11-28: Body 4 → 5)* — **HP 25, hand size 3, Initiative 1d6 + 2, deck of 10.** *Locked at Body 4 / Mind 3 / Soul 2 on 2026-09-27, Drew's call; HP 21 and a deck of 9 until session six.*
 
 *Locked rather than merely agreed, because more of this sheet hangs off these three numbers than off anything else on it.* **Every measured judgement below was made against them:** GRIND SHOT's d6 was set by comparing a signature to Blue Ranged's average with **Mind 3**; BREAK DOWN is a d8 because **Body 4** is his best stat and his close game; ON THE FLY is deliberately his weakest card because **Soul 2**; the draft shape is 4 Red / 3 Blue / 2 Green; and the 400-fight measurement that found 4.8 damage an attack, an 85% party win rate, and supply rather than the die as the lever — all of it ran on this line. **A stat moving by one would want every one of those re-checked**, which is the reason to close it before session one rather than during it.
 

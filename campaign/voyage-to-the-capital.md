@@ -11,7 +11,7 @@
 ## The order, roughly
 
 1. ~~**The Coil**~~ — **skipped** *(session 5: they saw it and noped out; it surfaces elsewhere next time)* (`campaign/session-4-plan.md`, Getting out in the bush; `places/the-coil.md`).
-2. **Barracuda, the first time — a chase they escape.**
+2. **Barracuda, the first time** — **played as a fog ambush, session six: boarders routed, Code took his ship, Barracuda left in the water** (`campaign/session-6-log.md`).
 3. **The water between** — weather, hazards and a beast, thinning the hired hands.
 4. **Barracuda, again**, later in the voyage, *where they thought they'd lost him.*
 

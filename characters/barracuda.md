@@ -12,6 +12,10 @@
 
 **Cards:** `cards/barracuda.md` (FLAY) · **his crew:** `bestiary/barracudas-crew.md` (JAGGED RAPIER, `cards/barracudas-crew.md`)
 
+## At the table
+
+**The fog ambush, session six** (`campaign/session-6-log.md`): **fire arrows, grappling hooks and a boarding party onto Fortune's Fancy — routed.** **Code climbed onto his ship, put him over the rail, took his face, and talked his own crew into leaving him in the water.** *He has lost two ships to these people now, and the second time someone wore his face to do it.*
+
 ## Stats *(Drew, 2026-11-15)*
 
 **Mind 4 / Body 4 / Soul 4 — HP: a custom pool, not yet set** *(the formula would give 24; he is a boss and gets more)*
