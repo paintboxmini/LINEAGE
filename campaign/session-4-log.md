@@ -87,10 +87,11 @@
 
 **Played by text, then at the table before session 6** *(Drew, 2026-11-27)*:
 
-- **Flint went to Dess's shop** (`places/vultures-nest.md`, Harwick Sundries — Counter Items) **and learned the best place to find robot people is Turnroot** (`quests/turnroot-weald-adventure.md`). *What that means is Drew's to set.*
+- **Flint went to Dess's shop** (`places/vultures-nest.md`, Harwick Sundries — Counter Items) **and learned the best place to find Blowback Beetles is the Turnroot Weald** (`bestiary/blowback-beetle.md`; `places/turnroot-weald.md`). *A beetle that swallows volatile vapour and blasts it forward is a natural interest for a man who makes produce explode — what he could make of one is Kevin and Drew's, at the table* (`campaign/kevin.md`, The Ingredients).
 - **Leaving, he was ambushed by four of Barracuda's men.** **One slid up beside him, hand on his arm, blade against his back: Barracuda has been looking for you for a long time. You need to come with us.**
 - **Flint pulled an incendiary orange with his free hand, lit it, and tossed it to the man — who caught it, confused, before it went off.** **Flint was too close and took damage too, but he expected it, so he kept the drop.**
-- **He drew his gun and put it in the face of the man on his other side. Paused there** — *the fight is played with cards before the full session, and Flint levels up after it.*
+- **He drew his gun and put it in the face of the man on his other side.**
+- **Played with cards before session 6** *(Drew, 2026-11-29)*: **he handled it cleanly — the burnrind grenade as a distraction, a shot to the face of one of them, and then he fled easily.** *No Wounds; Barracuda's men lost him in the street.*
 
 **They want him alive** — *to take to Barracuda.* **And continuity binds the result: Flint is aboard the Fancy in session 5** (`campaign/session-5-log.md`), **so whatever happens, he gets away and makes the sailing.**
 
