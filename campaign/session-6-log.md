@@ -37,10 +37,14 @@
 - **Hardwire was used twice** — **each use is a Soul Save, the count kept hidden** (`campaign/chris.md`, Hardwire's cost).
 - **Rusty's Anchor** is a friendly ship headed to the same port, *with Code's offer standing.*
 
+## Drew's calls *(2026-12-01)*
+
+- **Barracuda is picked up** — **and may be stranded on an island for a while first** (`characters/barracuda.md`).
+- **INTERRUPT went into Flint's deck by accident.** *It's a core card, so it stands.*
+- **Rusty is male** (`characters/rusty.md`).
+
 ## Open
 
-- **Where Barracuda ends up** — *drowned, picked up, or swimming*
 - **The two Hardwire Soul Saves** — *how they went*
 - **What Code does with Barracuda's ship**, and how long the face holds
 - **What Rusty's Anchor is hired for** in the capital
-- **INTERRUPT was listed in Code's advancement deck** (`campaign/session-1-cards.md`, Now — one deck per player again) — *Flint took it, so either it moved decks or there are two*
