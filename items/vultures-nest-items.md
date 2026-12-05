@@ -12,7 +12,7 @@ Items found at, traded through, or native to Vulture's Nest. Sources noted per i
 *Value: ~200 gold, found rather than bought (`rules/equipment.md`, Pricing Consumables — found gear is off the curve)*
 +1 attack damage.
 
-*It came off Lusk's counter, which is where stolen things go to become merchandise* (`places/vultures-nest.md`, The Strays, and Lusk). **Anyone who knows Lusk's stock may know it on sight** — *and it is proof of who paid for the hunt.* **Who in the party carries it is not set.**
+*It came off Lusk's counter, which is where stolen things go to become merchandise* (`places/vultures-nest.md`, The Strays, and Lusk). **Anyone who knows Lusk's stock may know it on sight** — *and it is proof of who paid for the hunt.* **Caine carries it, and doesn't use it** *(Drew, 2026-12-05)*.
 
 ---
 

@@ -66,6 +66,10 @@
 
 *The return is a chance to show what kind of town the Nest is, and the town doesn't have to wait for them to ask.*
 
+## Parked *(Drew, 2026-12-05)*
+
+**The Nest waits until the party is back.** *Focus is the last leg of the voyage and the capital.* **The jeweller hasn't come up at the table.** **How the Nest looks on their return depends on how long they are gone** — *Mercer, Lusk and the Vells have exactly that long to act on the people the party left behind.*
+
 ## Open
 
 - **Whether the Vells already know** what the party did to Mercer, and which side that puts them on

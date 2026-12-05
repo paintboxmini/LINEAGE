@@ -24,6 +24,25 @@
 
 **Wounds:** **JAGGED RAPIER shuffles one into the defender's deck when it deals damage**, and that is all a pirate can do. *The captain is worse* (`characters/barracuda.md`, Stats).
 
+## Now: the Red Fisher's crew *(session six; Drew, 2026-12-05)*
+
+**Code revealed who he was, and the crew joined him — reluctantly.** *Their captain went over the rail in a fog and his own men left him in the water, on the word of the thing wearing his face.* **The ship was the Black Death; the party renamed her the Red Fisher** (`campaign/session-6-log.md`).
+
+**What they are:** **Nest pirates, sailing under a Guild commission** (`characters/barracuda.md`; `factions-and-races/the-pirate-guild.md`) — *a mixed crew off the Nest's docks, and the boarding party the Fancy just routed was their own mates.* **They follow whoever holds the ship.** *Reluctance is the honest word: they lost the fight, their captain, and their friends in the same hour, and the new captain is not a man.*
+
+**The three officers**, now the people Code has to win or watch — *roles offered; names are Chris's, as with the four Muirn:*
+
+- **The quartermaster** — *keeps the shares and the ship's books, and speaks for the crew's vote. Knows exactly what the Guild commission says, and what Harlock is owed.*
+- **The boatswain** — *runs the deck, and led the hooks and fire arrows in the fog. The most bitter about the boarding party.*
+- **The sailing master** — *steers and navigates. Kept the Black Death on the Fancy's tail through the fog; good enough to be worth keeping.*
+
+### GM only
+
+- **Barracuda is alive and will be picked up** (`characters/barracuda.md`). **Some of this crew will want to know it** — *and some will not.*
+- **"Which of his men swapped the dice" is still open** (`characters/barracuda.md`, Not Yet Set). **One fits now: one of these three** — *the hand that switched Samuel's loaded dice at the Den. And Samuel is on the Water Wing, in the same fleet.* **Offered, not set.**
+- **They are Guild men under a captain who is not in the Guild.** *Harlock has been looking the other way about the Water Wing* (`characters/harlock.md`, Threads). **A whole Guild ship changing hands is harder to look away from.**
+- **The Muirn and these pirates are enemies by trade** (`factions-and-races/the-pirate-guild.md`, The Muirn). *The fleet now carries both.*
+
 ## Related Documents
 
 - `characters/barracuda.md`

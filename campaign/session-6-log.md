@@ -42,6 +42,8 @@
 - **Barracuda is picked up** — **and may be stranded on an island for a while first** (`characters/barracuda.md`).
 - **INTERRUPT went into Flint's deck by accident.** *It's a core card, so it stands.*
 - **Rusty is male** (`characters/rusty.md`).
+- **Code revealed who he was to Barracuda's crew, and they joined — reluctantly.** **Barracuda's ship was the Black Death; the party has renamed her the Red Fisher** (`bestiary/barracudas-crew.md`).
+- **Hardwire's Soul Saves:** *the two from this session are let go; from the next use, Drew asks Chris for a Soul Save and keeps the tally himself* (`campaign/chris.md`, Hardwire's cost).
 
 ## Open
 

@@ -70,18 +70,26 @@
 
 ---
 
+## How the FourthEye gets in *(Drew, 2026-12-05)*
+
+**Not through the gate** — *the gate is a search, and Harlock's crates can't survive one* (`places/capital/capital.md`, Arrival — The Gate). **Through a maintenance tunnel in the Waterworks** (`places/capital/the-waterworks.md`).
+
+*What the files already put down there, and why it fits* — **offered, not set:**
+
+- **The Underground Bazaar's entrance is a maintenance junction** — *"a service junction like a hundred others"* (`places/capital/the-waterworks.md`, The Hidden Pocket). **Open soul-economy trades are illegal topside and belong in the Bazaar** (`places/capital/capital.md`, The Marketplace).
+- **And the Bazaar has a FourthEye stall: Giblets**, *named for what it sells under the counter* (`places/capital/underground-bazaar.md`). **The obvious end of Harlock's run.**
+- **The Weavers' Grid shares those tunnels** (`places/capital/the-waterworks.md`; `factions-and-races/the-weavers.md`). *The smuggling route runs alongside the thing that powers the barriers* (The capital is not the Nest, below).
+
 ## The capital is not the Nest *(Drew, 2026-11-14)*
 
 **Nest tricks were built for Nest problems.** *Mercer was complacent and relied on his position; the Nest runs on politics, and people inside it know who not to touch.* **Eclipseria is the most advanced place in the world in technology and magic**, and the people guarding what matters there **don't care about Vulture's Nest politics** — *a name or a face that worked at the dock buys nothing.*
 
 - **Stealing a high-value target there is a different job.** *Not a thug's floor of children with one guard at the door.*
-- **The inner districts have barriers**, and **getting past them is nothing like breaking into a warehouse.** *What the barriers are is not written yet* (`places/capital/capital.md`, The Inner Precinct).
+- **The inner districts have barriers**, and **getting past them is nothing like breaking into a warehouse** — *a dome of Weaver threads that holds whoever touches it* (`places/capital/capital.md`, The Inner Precinct).
 - **Even the gate is a search** — bags opened on the stone, magic noted on a slate and *quietly reported upward* (`places/capital/capital.md`, Arrival — The Gate).
 
 ## Open
 
 - **The route** — *which islands, and how many days*
-- **Barracuda's HP**
 - **Whether the four Muirn turn** — and when
-- **How the FourthEye gets in.** *The capital's file only describes the road gate, and its search is exactly what Harlock's crates can't survive. Where a ship docks, who meets it, and who is paid not to look are not written*
-- **What the inner-district barriers are**
+- **Who meets the crates in the tunnel**, and who is paid not to look (How the FourthEye gets in, above)

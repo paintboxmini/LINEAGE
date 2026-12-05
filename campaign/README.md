@@ -13,6 +13,8 @@ The split against `experimental/`: experimental holds world lore that isn't sett
 
 *The ownership doesn't change — anything filled in for Pat or Kevin is still theirs to overrule. What changes is whether a blank is a space being kept for someone or just a gap nobody is coming to fill.*
 
+**No item cards** *(Drew, 2026-12-05)* — *the players agreed: items stay on the sheet, not in a pile beside the deck.*
+
 **Fiction is the player's, mechanics are the GM's** *(2026-09-26)*. Who the character is, what they want, what they want to be able to do: theirs, and the reason any of these files are worth reading. **The rule that makes it work at the table is Drew's**, because balance is only visible from the whole pool and because the game has to outlive any one character. A player's mechanical idea is input and it is wanted — it gets taken seriously and then designed. *Chris asked for a touch restriction on Mimicry; the three-rung ladder it became is `campaign/chris.md`, What it can't do.*
 
 **Weekly Friday games** from session one, 2026-10-16.

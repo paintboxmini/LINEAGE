@@ -31,7 +31,7 @@
 
 **Code had Flint help harvest the skin, the tusks, a hundred pounds of meat, and two venom sacks from the head.** **The tusks inflict Weak, so Drew ruled it a toxin** — *the venom sacks are where it comes from.*
 
-**The Fancy became a macabre scene.** **Half the meat was salted; the rest hung in strips off the rigging to dry.** **Code repainted the Fancy in another layer of red, in the Gowra's blood.**
+**The Fancy became a macabre scene.** **Half the meat was salted; the rest hung in strips off the rigging to dry** — *all of it salted or cured, none fresh* (Drew, 2026-12-05). **Code repainted the Fancy in another layer of red, in the Gowra's blood.**
 
 *The venom sacks and the meat are Kevin's kind of ingredient — what they do is decided with him at the table* (`campaign/kevin.md`, The Ingredients).
 

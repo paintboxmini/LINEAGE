@@ -14,11 +14,11 @@
 
 ## At the table
 
-**The fog ambush, session six** (`campaign/session-6-log.md`): **fire arrows, grappling hooks and a boarding party onto Fortune's Fancy — routed.** **Code climbed onto his ship, put him over the rail, took his face, and talked his own crew into leaving him in the water.** *He has lost two ships to these people now, and the second time someone wore his face to do it.* **He gets picked up — likely after some time stranded on an island** *(Drew, 2026-12-01)*.
+**The fog ambush, session six** (`campaign/session-6-log.md`): **fire arrows, grappling hooks and a boarding party onto Fortune's Fancy — routed.** **Code climbed onto his ship, put him over the rail, took his face, and talked his own crew into leaving him in the water.** *He has lost two ships to these people now, and the second time someone wore his face to do it.* **He gets picked up — likely after some time stranded on an island** *(Drew, 2026-12-01)*. **His crew joined Code, reluctantly, and his ship — the Black Death — is the Red Fisher now** *(Drew, 2026-12-05)*.
 
 ## Stats *(Drew, 2026-11-15)*
 
-**Mind 4 / Body 4 / Soul 4 — HP: a custom pool, not yet set** *(the formula would give 24; he is a boss and gets more)*
+**Mind 4 / Body 4 / Soul 4 — HP 44** *(a custom pool, Drew, 2026-12-05; the formula would give 24)*
 
 **Deck 12 — 4 Red / 4 Blue / 4 Green.** Hand size 4. Initiative 1d6 + 4.
 
@@ -76,8 +76,6 @@
 ## Not Yet Set
 
 - **Where the Water Wing lies**, and who, if anyone, watches her
-- **His HP** — *a custom pool; see How hard he is*
-- **His own ship**
 - **Which of his men swapped the dice**
 - **Appearance and voice**, beyond Barbossa
 
