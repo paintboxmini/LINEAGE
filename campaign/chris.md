@@ -311,6 +311,18 @@ What the kit delivers so far:
 
 **He cycles the least of the three, on purpose.** **He plays the weakest options in his hand and leans on his Passives**, so he can **hold on to a strong hand he has spent time sculpting, for when things get dire.** *Design for it: rewards for holding cards suit him far better than rewards for burning through the deck* (`rules/card-glossary.md`, Reshuffle).
 
+**First card for it: POISED** — *Ongoing: while your hand is full, your attacks deal +2 damage* (`campaign/session-1-cards.md`, For Chris's sandbag).
+
+### Full Hand — a keyword, sketched *(2026-12-06; not in use)*
+
+**Full Hand: X** — *if your hand is full when this resolves, X.* **Full means as many cards as your hand size.**
+
+- **Why a keyword:** *Flow* became Chris's signature word (`rules/card-glossary.md`, Flow); **Full Hand would name his other habit** — *the same shape of rule, a condition then a payoff, short enough to print.*
+- **What it rewards:** attacking and defending with Passives, and holding a sculpted hand. **Playing from hand switches it off until the next draw.**
+- **Where it could go:** his cards, his Passives' upgrades, and gear — *a Full Hand: +1 damage weapon is a Tier 1 shape.*
+- **The thing to watch:** *Full Hand and Flow pull in different directions — Flow wants a fresh colour every reveal, Full Hand wants him not to reveal from hand at all.* **A card that pays off both is the hardest test of whether he can play the tension.**
+- **When to make it real:** *if POISED plays well and Chris wants more of it.* **Until then it is a sketch, not a glossary entry.**
+
 ## Skills
 
 **One Skill and one ability** *(Drew, 2026-11-05)*: **Netrunner is replaced by Hardwire, which is an ability, not a Skill** (Chris's packet — Drew's rulings, above).

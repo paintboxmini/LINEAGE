@@ -408,6 +408,18 @@ Defense Effect: Draw a card.
 Range: Melee
 *"A little of everything. Trust me."*
 
+**For Chris's sandbag** *(Drew, 2026-12-06)* — *goes to Code's advancement deck in the next round:*
+
+**POISED**
+BLUE — MIND
+Attack: Mind + d4
+Effect: Ongoing — while your hand is full, your attacks deal +2 damage.
+Defense Effect: Same as Effect.
+Range: Both
+*"Everything I need is already in my hand. I'm just not using it yet."*
+
+*Why it works* (`campaign/chris.md`, How Chris plays — the sandbag): **a Passive attacks without spending a card from hand, so it is the usual way to swing with a full hand.** *Playing or defending from hand breaks it until the next draw.* **It is the one Ongoing Effect a character may set up before initiative** (`rules/combat.md`, Ongoing Effects), *then he draws back to full when initiative is rolled — so it opens the fight switched on.*
+
 **Cut from the brainstorm:** KNIFE HUM *(blanking and a fight-long ban — tracking; PRESSURE already does the one-reveal version)*, HOLD THE LINE and SPIRIT ANCHOR *(tangled, and mostly Protect, Rooted and turn delay)*, POUR BETWEEN *(the least new)*.
 
 ## Open
