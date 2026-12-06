@@ -418,7 +418,7 @@ Defense Effect: Same as Effect.
 Range: Both
 *"Everything I need is already in my hand. I'm just not using it yet."*
 
-*Why it works* (`campaign/chris.md`, How Chris plays — the sandbag): **a Passive attacks without spending a card from hand, so it is the usual way to swing with a full hand.** *Playing or defending from hand breaks it until the next draw.* **It is the one Ongoing Effect a character may set up before initiative** (`rules/combat.md`, Ongoing Effects), *then he draws back to full when initiative is rolled — so it opens the fight switched on.*
+*Why it works* (`campaign/chris.md`, How Chris plays — the sandbag): **a Passive attacks without spending a card from hand, so it is the usual way to swing with a full hand.** *Playing or defending from hand breaks it until the next draw* — **unless draws between his turns have put him over his hand size, which nothing prevents; then he can play a card and stay full** (`campaign/chris.md`, Full Hand). **It is the one Ongoing Effect a character may set up before initiative** (`rules/combat.md`, Ongoing Effects), *then he draws back to full when initiative is rolled — so it opens the fight switched on.*
 
 **Cut from the brainstorm:** KNIFE HUM *(blanking and a fight-long ban — tracking; PRESSURE already does the one-reveal version)*, HOLD THE LINE and SPIRIT ANCHOR *(tangled, and mostly Protect, Rooted and turn delay)*, POUR BETWEEN *(the least new)*.
 
