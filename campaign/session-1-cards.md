@@ -268,6 +268,110 @@ Range: Melee
 - **Diversify the mechanics.** *Drew is planning to give an outside AI a game summary with card examples, keywords left out, to see what shapes come back.*
 - **Reaching into an enemy's hand and deck belongs in it.** *That is barred from the starting Oracle only; "later Oracle additions" are named as where those cards go* (`rules/cards.md`, The Oracle Deck).
 
+### The second refill *(approved 2026-12-06)*
+
+**Brainstormed by an outside AI from a keyword-free briefing, then cut down to one idea per card** (Drew, 2026-12-06). *It hit every gap asked for — hand and deck reach, the colour contest, ties — and nearly every card did two or three things; these keep the best one.* **Code's spread across colours on purpose**, since his deck already leans Blue.
+
+**Not Oracle cards** — *several reach into an enemy's hand or deck, which only the starting Oracle bars* (`rules/cards.md`, The Oracle Deck).
+
+| | Cards |
+|---|---|
+| **Chris (Code)** | FALSE EDGE *(Blue)* · BLADE MEMORY *(Red)* · SLIP THROUGH *(Green)* · TURN THE MIRROR *(Green)* |
+| **Pat (Caine)** | CALL THE FALLEN *(Green)* · FATHER'S COUNT *(Red)* · BARBED REMINDER *(Red)* |
+| **Kevin (Flint)** | SEASONED SHOT *(Red)* · SCRAP POT *(Red)* · TABLE SCRAPS *(Blue)* · FRUIT FUSE *(Green)* |
+
+**FALSE EDGE**
+BLUE — MIND
+Attack: Mind + d4
+Effect: Name a colour. The defender's next card of that colour loses the contest.
+Defense Effect: The attacker reveals their hand.
+Range: Melee
+*"I already know which face you'll wear."*
+
+**BLADE MEMORY**
+RED — BODY
+Attack: Body + d6
+Effect: Deal +2 damage this attack.
+Defense Effect: The attacker's next attack is played face up.
+Range: Melee
+*"It remembers the cut better than you do."*
+
+**SLIP THROUGH**
+GREEN — SOUL
+Attack: Soul + d4
+Effect: Swap positions with the defender. Look at their hand; they discard a card of your choice.
+Defense Effect: You may change position.
+Range: Both
+*"The wall wasn't solid a moment ago."*
+
+**TURN THE MIRROR**
+GREEN — SOUL
+Attack: Soul + d6
+Effect: If this is a tie, swap a card from your hand with a random card from the defender's.
+Defense Effect: Swap a card from your hand with a random card from the attacker's.
+Range: Both
+*"I was already wearing your timing."*
+
+*Swapped cards go back to their owners when the fight ends.*
+
+**CALL THE FALLEN**
+GREEN — SOUL
+Attack: Soul + d4
+Effect: Summon a spirit to your position. At the start of your next turn, it uses the Effect of the defender's card for you.
+Defense Effect: Summon a spirit to your position. At the start of your next turn, it uses the Effect of the attacker's card for you.
+Range: Both
+*"They still know the drill."*
+
+**FATHER'S COUNT**
+RED — BODY
+Attack: Body + d6
+Effect: Deal +2 damage this attack. If this is a tie, apply Initiative Shift -2 to the defender.
+Defense Effect: Gain Resist. If this is a tie, apply Initiative Shift -2 to the attacker.
+Range: Melee
+*"One... two... still standing."*
+
+**BARBED REMINDER**
+RED — BODY
+Attack: Body + d6
+Effect: If this is a tie, the defender reveals their hand and discards a card of your choice.
+Defense Effect: If this is a tie, the attacker discards a random card.
+Range: Melee
+*"The spikes remember every grip."*
+
+**SEASONED SHOT**
+RED — BODY
+Attack: Body + d8
+Effect: Name a colour. The defender discards a card of that colour, or this attack deals +2 damage.
+Defense Effect: The attacker discards a random card.
+Range: Ranged
+*"A little heat changes everything."*
+
+**SCRAP POT**
+RED — BODY
+Attack: Body + d6
+Effect: You may discard a card. This attack deals that card's die as extra damage.
+Defense Effect: Discard a card. Deal its die in damage to the attacker.
+Range: Melee
+*"Nothing goes to waste."*
+
+**TABLE SCRAPS**
+BLUE — MIND
+Attack: Mind + d4
+Effect: Look at the top card of the defender's deck. Leave it, or put it on the bottom.
+Defense Effect: Look at the top card of the attacker's deck. Leave it, or put it on the bottom.
+Range: Both
+*"Even the peel has a use."*
+
+**FRUIT FUSE**
+GREEN — SOUL
+Attack: Soul + d4
+Effect: At the start of the defender's next turn, they change position or take 3 damage.
+Defense Effect: At the start of the attacker's next turn, they change position or take 3 damage.
+Range: Ranged
+*"Ripe enough to pop."*
+
+**Cut from the brainstorm:** KNIFE HUM *(blanking and a fight-long ban — tracking; PRESSURE already does the one-reveal version)*, HOLD THE LINE and SPIRIT ANCHOR *(tangled, and mostly Protect, Rooted and turn delay)*, POUR BETWEEN *(the least new)*.
+
 ## Open
 
 - Whether the spotlight cards Code earns (`experimental/code-concept-cards.md`) count against his nine, or sit outside the cap
