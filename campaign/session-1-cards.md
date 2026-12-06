@@ -316,7 +316,7 @@ Defense Effect: Swap a card from your hand with a random card from the attacker'
 Range: Both
 *"I was already wearing your timing."*
 
-*Swapped cards go back to their owners when the fight ends.*
+*Swapped cards go back to their owners when the fight ends — except a status card, which never comes back once it has left you* (`rules/card-glossary.md`, Status Cards).
 
 **CALL THE FALLEN**
 GREEN — SOUL

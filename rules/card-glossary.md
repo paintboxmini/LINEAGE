@@ -188,6 +188,8 @@ A stat change lasts for the combat unless a card says otherwise, then the stat â
 
 Status cards are placed into decks as consequences. They cannot be played. They must be managed.
 
+**Once a status card leaves you, it never comes back to you** *(Drew, 2026-12-06)*. **Removed is removed, even when the removal was meant to be temporary.** *Most cards come back â€” an Exiled card returns to its owner's discard when combat ends, and a card swapped to an opponent goes home at the end of the fight. A status card does neither.* **Exile already worked this way** (Exile, above: an exiled status card is destroyed), **and this extends it to every way a status card can leave**: *swapped, stolen, passed on.* **If it went to someone else, it is theirs now; if it went nowhere, it is gone.**
+
 ---
 
 ### WOUND
