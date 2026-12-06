@@ -602,3 +602,13 @@ Defense Effect: Move to the Backline. Gain Resist.
 Range: Ranged
 *"The higher you rise, the farther you see."*
 
+
+---
+
+**WORN IN**
+RED — BODY
+Attack: Body + d6
+Effect: Deal +1 damage for each time you have Reshuffled this combat.
+Defense Effect: Gain Resist.
+Range: Melee
+*"Second time through, it fits the hand."*

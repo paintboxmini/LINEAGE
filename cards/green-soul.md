@@ -531,3 +531,13 @@ Effect: Target ally in your position gains Deadly. If they also act next to you 
 Defense Effect: Target ally in your position gains Resist. If they also act next to you in the initiative order, you gain Resist too.
 Range: Both
 *"Same ground, same beat."*
+
+---
+
+**FULL CIRCLE**
+GREEN — SOUL
+Attack: Soul + d4
+Effect: Draw a card. If you have Reshuffled this combat, you and all allies heal 2.
+Defense Effect: Draw a card. If you have Reshuffled this combat, you and all allies heal 2.
+Range: Both
+*"We've been here before. We know the way."*

@@ -1,6 +1,6 @@
 # Beginner Tier
 
-The cards cleared for a first campaign. 84 are seated — the Oracle 63 and the expansion 21 — and 42 more are cleared and on the bench, 126 in all.
+The cards cleared for a first campaign. 84 are seated — the Oracle 63 and the expansion 21 — and 45 more are cleared and on the bench, 129 in all.
 
 Cleared means somebody read the card with new players in mind and nothing stopped it — it is not a promise that the card is balanced forever. The screen these were cleared against, and the four bars it applies, are in `rules/early-campaign-cards.md`. Cards that failed it are in `middle.md`, not deleted.
 
@@ -40,15 +40,15 @@ Each colour is 28 in the seated sets, at 16/4/8 in Red, 8/16/4 in Blue and 4/8/1
 
 ---
 
-## Eligible but unseated (42)
+## Eligible but unseated (45)
 
 Beginner-legal, on the bench, no seat in a printed set. This is where a later set draws from first — the bench-first rule in `rules/cards.md` says a card that already exists has already been priced against its neighbours.
 
-**Red (22).** ANCHOR · BLEED · BRACE · CLEAVE · CLIMB · DART · DIG IN · ENDURE · EXPEND · GORE · IRON GRIP · MAUL · OVERCOMMIT · OVERDRIVE · PLANT · REPAY · REPEL · RHYTHM BREAK · SHOULDER · SKEWER · STAUNCH · WARSONG
+**Red (23).** ANCHOR · BLEED · BRACE · CLEAVE · CLIMB · DART · DIG IN · ENDURE · EXPEND · GORE · IRON GRIP · MAUL · OVERCOMMIT · OVERDRIVE · PLANT · REPAY · REPEL · RHYTHM BREAK · SHOULDER · SKEWER · STAUNCH · WARSONG · WORN IN
 
-**Blue (5).** DECODE · DRAIN · REDIRECT · TRACE · UNMAKE
+**Blue (6).** DECODE · DRAIN · PARE DOWN · REDIRECT · TRACE · UNMAKE
 
-**Green (15).** ABIDE · ATTUNE · AWAKEN · BOLSTER · CONSUME · DELAY · ENTREAT · HASTEN · PATIENCE OF STONE · RESONATE · STEAL · SUPPORT · TWIN STRIKE · UNIFY · WITNESS
+**Green (16).** ABIDE · ATTUNE · AWAKEN · BOLSTER · CONSUME · DELAY · ENTREAT · FULL CIRCLE · HASTEN · PATIENCE OF STONE · RESONATE · STEAL · SUPPORT · TWIN STRIKE · UNIFY · WITNESS
 
 **CORNER is gone from this tier and from the pool** *(2026-09-26)*. Not failed — *relocated.* A card whose fiction needs a wall is not a starting card, because the party never picks the room; the creature that lives in the corridor does. It is the Minotaur's now (`bestiary/minotaur.md`), and `rules/cards.md`, A card that needs terrain belongs to whoever picks it, is the bar. **THINK TWICE** *(Blue, Melee, d8)* was written for the seat — the same die, and the nearest thing to CORNER that works anywhere: you may leave, it costs you 3.
 

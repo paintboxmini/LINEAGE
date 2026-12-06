@@ -307,6 +307,10 @@ What the kit delivers so far:
 
 ---
 
+## How Chris plays — the sandbag *(Drew, 2026-12-06)*
+
+**He cycles the least of the three, on purpose.** **He plays the weakest options in his hand and leans on his Passives**, so he can **hold on to a strong hand he has spent time sculpting, for when things get dire.** *Design for it: rewards for holding cards suit him far better than rewards for burning through the deck* (`rules/card-glossary.md`, Reshuffle).
+
 ## Skills
 
 **One Skill and one ability** *(Drew, 2026-11-05)*: **Netrunner is replaced by Hardwire, which is an ability, not a Skill** (Chris's packet — Drew's rulings, above).
