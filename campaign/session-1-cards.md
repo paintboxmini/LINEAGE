@@ -274,6 +274,8 @@ Range: Melee
 
 **Not Oracle cards** — *several reach into an enemy's hand or deck, which only the starting Oracle bars* (`rules/cards.md`, The Oracle Deck).
 
+**Middle tier: FALSE EDGE** *(Drew, 2026-12-06)* — **taking one colour out of the contest is powerful.** *The house precedent agrees: AXIOM, "name a colour; they cannot play it on their next reveal", is middle tier, while PRESSURE, which only takes the colour they just showed, is a beginner card* (`cards/tiers/middle.md`). **FALSE EDGE goes further than AXIOM** — *the named colour loses rather than just can't be played.* **It stays out of Code's advancement deck until the table is ready for it.** *SEASONED SHOT names a colour too, but only to price a discard against +2 damage; it doesn't take the colour out of the contest, so it stays.* **SLIP THROUGH is the other one to watch** — *a look at the hand and a discard of Code's choice, on a d4.*
+
 | | Cards |
 |---|---|
 | **Chris (Code)** | FALSE EDGE *(Blue)* · BLADE MEMORY *(Red)* · SLIP THROUGH *(Green)* · TURN THE MIRROR *(Green)* |
