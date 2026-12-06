@@ -274,13 +274,13 @@ Range: Melee
 
 **Not Oracle cards** — *several reach into an enemy's hand or deck, which only the starting Oracle bars* (`rules/cards.md`, The Oracle Deck).
 
-**Why those are middle tier** *(Drew, 2026-12-06)*: **taking one colour out of the contest is powerful** — *AXIOM, "name a colour; they cannot play it on their next reveal", is middle tier, and FALSE EDGE goes further: the named colour loses* (`cards/tiers/middle.md`). **SLIP THROUGH was far too strong — high middle, maybe high tier — and even there it needs a Save**, so the hand-read now sits behind a Mind Save. *CALL THE FALLEN borrows an enemy's card and BARBED REMINDER reads a hand; SEASONED SHOT's d8 and forced choice, and MIXED PLATE's two Effects at once, are the step up for Flint.*
+**Why those are middle tier** *(Drew, 2026-12-06)*: **taking one colour out of the contest is powerful** — *AXIOM, "name a colour; they cannot play it on their next reveal", is middle tier, and FALSE EDGE goes further: the named colour loses* (`cards/tiers/middle.md`). **SLIP THROUGH was far too strong — high middle, maybe high tier — and even there it needs a Save.** *The look-and-discard is gone entirely* (Drew, 2026-12-06): **the swap alone is very powerful, and it sits behind a Body Save at DC 10 + Code's Mind — 14 today.** *Body, because a Save against forced movement is a Body Save* (`rules/resolution.md`, Saves). *The DC is written as a formula on purpose, the way Drew wanted: it grows with Code.* *CALL THE FALLEN borrows an enemy's card and BARBED REMINDER reads a hand; SEASONED SHOT's d8 and forced choice, and MIXED PLATE's two Effects at once, are the step up for Flint.*
 
 **The shape, per player** *(Drew, 2026-12-06)*: **three cards at about the power of what they already hold, and two of middle-tier quality.**
 
 | | At their level | Middle tier |
 |---|---|---|
-| **Chris (Code)** | BLADE MEMORY *(Red)* · TURN THE MIRROR *(Green)* · BORROWED FACE *(Green)* | FALSE EDGE *(Blue)* · SLIP THROUGH *(Green — high middle, with a Save)* |
+| **Chris (Code)** | BLADE MEMORY *(Red)* · TURN THE MIRROR *(Green)* · BORROWED FACE *(Green)* | FALSE EDGE *(Blue)* · SLIP THROUGH *(Green — high middle; the swap only, behind a Save)* |
 | **Pat (Caine)** | FATHER'S COUNT *(Red)* · LOCK SHIELDS *(Blue)* · STANDING WATCH *(Green)* | CALL THE FALLEN *(Green)* · BARBED REMINDER *(Red)* |
 | **Kevin (Flint)** | SCRAP POT *(Red)* · TABLE SCRAPS *(Blue)* · FRUIT FUSE *(Green)* | SEASONED SHOT *(Red)* · MIXED PLATE *(Red)* |
 
@@ -303,7 +303,7 @@ Range: Melee
 **SLIP THROUGH**
 GREEN — SOUL
 Attack: Soul + d4
-Effect: Swap positions with the defender. They make a Mind Save, DC 13; on a failure, look at their hand and they discard a card of your choice.
+Effect: The defender makes a Body Save, DC 10 + your Mind. On a failure, swap positions with them.
 Defense Effect: You may change position.
 Range: Both
 *"The wall wasn't solid a moment ago."*
