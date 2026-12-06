@@ -318,6 +318,7 @@ What the kit delivers so far:
 **Full Hand: X** — *if your hand is full when this resolves, X.* **Full means at least as many cards as your hand size.**
 
 - **The other way to be full while playing from hand** *(Drew spotted it, 2026-12-06)*: **hand size only limits the start-of-turn draw** — *"draw until you reach your maximum hand size"* (`rules/combat.md`, Turn Structure) — **and nothing makes you discard down.** *Every "draw a card" that lands between his turns — a Defense Effect that draws, an ally's AID — puts him over his hand size.* **Over by one, he can play a card and still be full when it lands.** *So the sandbag has a second engine: draw on defence, hold, then swing from hand with the bonus intact.*
+- **And the sneakiest route** *(Drew, 2026-12-06)*: **a Wound counts as a card in hand.** *An enemy who puts one straight into a full hand — FLAY does exactly that* (`cards/barracuda.md`) — **has put him over his hand size, and handed him his bonus.** *Any status card that lands in hand does the same. The cards that are meant to hurt a sandbagger end up feeding him.*
 
 - **Why a keyword:** *Flow* became Chris's signature word (`rules/card-glossary.md`, Flow); **Full Hand would name his other habit** — *the same shape of rule, a condition then a payoff, short enough to print.*
 - **What it rewards:** attacking and defending with Passives, and holding a sculpted hand. **Playing from hand switches it off until the next draw.**
