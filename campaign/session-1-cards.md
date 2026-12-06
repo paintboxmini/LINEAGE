@@ -274,13 +274,15 @@ Range: Melee
 
 **Not Oracle cards** — *several reach into an enemy's hand or deck, which only the starting Oracle bars* (`rules/cards.md`, The Oracle Deck).
 
-**Middle tier: FALSE EDGE** *(Drew, 2026-12-06)* — **taking one colour out of the contest is powerful.** *The house precedent agrees: AXIOM, "name a colour; they cannot play it on their next reveal", is middle tier, while PRESSURE, which only takes the colour they just showed, is a beginner card* (`cards/tiers/middle.md`). **FALSE EDGE goes further than AXIOM** — *the named colour loses rather than just can't be played.* **It stays out of Code's advancement deck until the table is ready for it.** *SEASONED SHOT names a colour too, but only to price a discard against +2 damage; it doesn't take the colour out of the contest, so it stays.* **SLIP THROUGH is the other one to watch** — *a look at the hand and a discard of Code's choice, on a d4.*
+**Why those are middle tier** *(Drew, 2026-12-06)*: **taking one colour out of the contest is powerful** — *AXIOM, "name a colour; they cannot play it on their next reveal", is middle tier, and FALSE EDGE goes further: the named colour loses* (`cards/tiers/middle.md`). **SLIP THROUGH was far too strong — high middle, maybe high tier — and even there it needs a Save**, so the hand-read now sits behind a Mind Save. *CALL THE FALLEN borrows an enemy's card and BARBED REMINDER reads a hand; SEASONED SHOT's d8 and forced choice, and MIXED PLATE's two Effects at once, are the step up for Flint.*
 
-| | Cards |
-|---|---|
-| **Chris (Code)** | FALSE EDGE *(Blue)* · BLADE MEMORY *(Red)* · SLIP THROUGH *(Green)* · TURN THE MIRROR *(Green)* |
-| **Pat (Caine)** | CALL THE FALLEN *(Green)* · FATHER'S COUNT *(Red)* · BARBED REMINDER *(Red)* |
-| **Kevin (Flint)** | SEASONED SHOT *(Red)* · SCRAP POT *(Red)* · TABLE SCRAPS *(Blue)* · FRUIT FUSE *(Green)* |
+**The shape, per player** *(Drew, 2026-12-06)*: **three cards at about the power of what they already hold, and two of middle-tier quality.**
+
+| | At their level | Middle tier |
+|---|---|---|
+| **Chris (Code)** | BLADE MEMORY *(Red)* · TURN THE MIRROR *(Green)* · BORROWED FACE *(Green)* | FALSE EDGE *(Blue)* · SLIP THROUGH *(Green — high middle, with a Save)* |
+| **Pat (Caine)** | FATHER'S COUNT *(Red)* · LOCK SHIELDS *(Blue)* · STANDING WATCH *(Green)* | CALL THE FALLEN *(Green)* · BARBED REMINDER *(Red)* |
+| **Kevin (Flint)** | SCRAP POT *(Red)* · TABLE SCRAPS *(Blue)* · FRUIT FUSE *(Green)* | SEASONED SHOT *(Red)* · MIXED PLATE *(Red)* |
 
 **FALSE EDGE**
 BLUE — MIND
@@ -301,7 +303,7 @@ Range: Melee
 **SLIP THROUGH**
 GREEN — SOUL
 Attack: Soul + d4
-Effect: Swap positions with the defender. Look at their hand; they discard a card of your choice.
+Effect: Swap positions with the defender. They make a Mind Save, DC 13; on a failure, look at their hand and they discard a card of your choice.
 Defense Effect: You may change position.
 Range: Both
 *"The wall wasn't solid a moment ago."*
@@ -371,6 +373,40 @@ Effect: At the start of the defender's next turn, they change position or take 3
 Defense Effect: At the start of the attacker's next turn, they change position or take 3 damage.
 Range: Ranged
 *"Ripe enough to pop."*
+
+**Added 2026-12-06 to make the three-and-two:**
+
+**BORROWED FACE**
+GREEN — SOUL
+Attack: Soul + d6
+Effect: Your next attack counts as the colour of the defender's card.
+Defense Effect: Your next defence counts as the colour of the attacker's card.
+Range: Both
+*"You'd know it anywhere. That's the trouble."*
+
+**LOCK SHIELDS**
+BLUE — MIND
+Attack: Mind + d6
+Effect: If this is a tie, draw a card.
+Defense Effect: If this is a tie, the attacker's Effect does not happen.
+Range: Melee
+*"Shoulder to shoulder. Nothing gets through."*
+
+**STANDING WATCH**
+GREEN — SOUL
+Attack: Soul + d6
+Effect: Summon a spirit to your position. It carries the Ongoing Effect: whenever you tie, heal 2.
+Defense Effect: Same as Effect.
+Range: Both
+*"The dead keep their posts."*
+
+**MIXED PLATE**
+RED — BODY
+Attack: Body + d6
+Effect: Play a second card from your hand face up. Its Effect happens too.
+Defense Effect: Draw a card.
+Range: Melee
+*"A little of everything. Trust me."*
 
 **Cut from the brainstorm:** KNIFE HUM *(blanking and a fight-long ban — tracking; PRESSURE already does the one-reveal version)*, HOLD THE LINE and SPIRIT ANCHOR *(tangled, and mostly Protect, Rooted and turn delay)*, POUR BETWEEN *(the least new)*.
 
