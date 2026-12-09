@@ -6,6 +6,8 @@
 
 ## The storm
 
+*Possibly on the return trip instead* (`campaign/voyage-to-the-capital.md`) — **"a couple of days out from the capital" reads the same in either direction.** *If it moves, the plunder is no longer the party's money for getting into the city; it becomes what they carry home.*
+
 **A couple of days out from the capital.** *Wind on the river web doesn't blow from anywhere in particular — it breathes, every side at once* (`world/geography-overview.md`, River system).
 
 **Three rounds. Each player picks a job and rolls, DC 13:** *hold the wheel* (Ship Piloting or Mind), *reef the sails* (Body), *secure the cargo* (Body), *keep the fleet in sight* (Mind). **Every failure costs one, GM's pick:** a hired hand overboard · a spar or a sail · **one of Harlock's crates** · a ship lost in the dark until morning.

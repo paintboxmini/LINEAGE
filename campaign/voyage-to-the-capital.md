@@ -12,7 +12,7 @@
 
 1. ~~**The Coil**~~ — **skipped** *(session 5: they saw it and noped out; it surfaces elsewhere next time)* (`campaign/session-4-plan.md`, Getting out in the bush; `places/the-coil.md`).
 2. **Barracuda, the first time** — **played as a fog ambush, session six: boarders routed, Code took his ship, Barracuda left in the water** (`campaign/session-6-log.md`).
-3. **The storm and the Drowned Temple** *(Drew, 2026-12-06)* — **a couple of days out, a storm throws them off course onto a rarely visited island: forest, ruins, three puzzles, two fights, about 600 gold** (`places/the-drowned-temple.md`). *Then the capital, and the Waterworks.*
+3. **The storm and the Drowned Temple** *(Drew, 2026-12-06)* — **a couple of days out, a storm throws them off course onto a rarely visited island: forest, ruins, three puzzles, two fights, about 600 gold** (`places/the-drowned-temple.md`). *Then the capital, and the Waterworks.* **Maybe on the way home instead** *(Drew, 2026-12-09, not decided)*: **with a session cancelled, the next one may open with the voyage done and the party in the capital**, *and the storm and the temple come on the return trip.*
 3. **The water between** — weather, hazards and a beast, thinning the hired hands.
 4. **Barracuda, again**, later in the voyage, *where they thought they'd lost him.*
 
