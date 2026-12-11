@@ -33,6 +33,8 @@
 
 **So the gap isn't in how the simulator plays cards. It's in everything outside the cards** — *explosives, terrain, surprise, allies, picking when to stop fighting.* **A better card-playing simulator would not close it.** **Recording what the players did to change each fight would show how much it is worth.**
 
+**Drew's read** *(2026-12-11)*: **that is the game working as intended** — *players who choose well can change a fight before it starts.* **Not a problem to fix, and the simulator doesn't need to chase it.** *His own note on himself: his feel for the numbers is strong; his weakness is not telling the players no often enough — he lets them get away with a lot, Chris especially.*
+
 ## What to record from now on
 
 **Five lines per fight:**
