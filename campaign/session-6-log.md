@@ -6,7 +6,9 @@
 
 ## Flint levels up
 
-**+1 Body** (`campaign/kevin.md`, Stats) **and INTERRUPT** (`cards/blue-mind.md`).
+**+1 Body** (`campaign/kevin.md`, Stats) **and INTERRUPT** (`cards/blue-mind.md`) — *passing REEL IN and CALCULATE, which are Code's: the piles were mixed* (`campaign/card-picks.md`).
+
+**Code took SILVER FLASH** (passed SIZE UP, DISTRACT). **Caine took SENTRY'S CALL** (passed SHELTER, ALIGN) — *a Gollop card* (`cards/gollop.md`). *From Drew's photos, sent 2026-12-11.*
 
 ## Ship logistics
 

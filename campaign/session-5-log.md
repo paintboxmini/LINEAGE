@@ -42,6 +42,10 @@
 - **Tristan, the steersman, secretly resents that their old crew were killed.** **Code caught on, and is working on building trust** (`characters/the-four-muirn.md`). *The four are named: Tristan, Bwimmer, Belder, Borager.*
 - **Borager held the line for Caine.**
 
+## Advancement
+
+*From Drew's photos (sent 2026-12-11); Kevin was out.* **Code took HARDEN** (passed SILVER FLASH, SHARD). **Caine took DRILLED** (passed SENTRY'S CALL, SHARED BURDEN) (`campaign/card-picks.md`).
+
 ## Drew's calls
 
 - **Not much else without Kevin.** **No big Barracuda confrontation without Kevin** — *he pushed for the pirate story, and he has already missed too many of its beats* (`campaign/voyage-to-the-capital.md`).

@@ -1,8 +1,8 @@
 # Card picks and passes
 
-*Every card offered to a player at this table, and whether they took it. Started 2026-12-11 from the session logs and Drew's advancement photos (top card in each photo is the pick — `campaign/README.md`). **A card passed every time it's offered is telling you something the simulator can't.***
+*Every card offered to a player at this table, and whether they took it. Started 2026-12-11 from the session logs and Drew's advancement photos (top card in each photo is the pick — `campaign/README.md`; in a sideways photo, the card on its own). **A card passed every time it's offered is telling you something the simulator can't.***
 
-**Add each advancement here** — *who was offered what, and what they took.* **Five advancements in, the sample is small; read it as a lean, not a verdict.**
+**Add each advancement here** — *who was offered what, and what they took.* **Seven advancements in, the sample is still small; read it as a lean, not a verdict.**
 
 ---
 
@@ -11,41 +11,53 @@
 | When | Player | Took | Passed |
 |---|---|---|---|
 | Session 0 draft | — | *18 cards drafted* (`campaign/session-1-cards.md`, This table's Oracle, as it stands) | **Left in the packs by everyone:** PULL, NAILED, MARKED, FORESEE, VEIL, STUDY, INTERRUPT, AID, SHARED BURDEN |
-| Advancement 1 | Code | **QUICKEN** | SHADE AWAY, INTERCEPT |
+| Advancement 1 *(session 1)* | Code | **QUICKEN** | SHADE AWAY, INTERCEPT |
 | | Caine | **STIR** | BLINDSIDE, SLIP THE BLADE |
 | | Flint | **DISSECT** | ENFEEBLE, FOOTWORK |
-| Advancement 2 | Code | **WEATHERED** | ALIGN, BRISTLE |
+| Advancement 2 *(session 2)* | Code | **WEATHERED** | ALIGN, BRISTLE |
 | | Caine | **STRIKE** | CALLED SHOT, PATIENCE |
 | | Flint | **SMOKESCREEN** | CORNER, GUARD |
-| Advancement 3 | Code | **ACCELERANDO** *(his custom)* | MIRROR STEP, DISTRACT |
+| Advancement 3 *(session 3)* | Code | **ACCELERANDO** *(his custom)* | MIRROR STEP, DISTRACT |
 | | Caine | **SPEAK** *(his custom)* | SHARED BURDEN, GUARD |
-| | Flint | **FRESH GROUND** *(his custom)* | PINNED *(his custom)*, CHARGE |
-| Advancement 4 | Code | **MIRROR STEP** | *not recorded* |
-| | Caine | **BRISTLE** | *not recorded* |
-| Advancement 5 | Flint | **INTERRUPT** | *not recorded* |
+| | Flint | **FRESH GROUND** *(his custom)* | PINNED *(his custom, printed as OVER THE PASS)*, CHARGE |
+| Advancement 4 *(session 4)* | Code | **MIRROR STEP** | *no photo* |
+| | Caine | **BRISTLE** | *no photo* |
+| Advancement 5 *(session 5, Kevin out)* | Code | **HARDEN** | SILVER FLASH, SHARD *(his planned custom)* |
+| | Caine | **DRILLED** | SENTRY'S CALL, SHARED BURDEN *(the reworked printing)* |
+| Advancement 6 *(session 6)* | Code | **SILVER FLASH** | SIZE UP, DISTRACT |
+| | Caine | **SENTRY'S CALL** | SHELTER, ALIGN |
+| | Flint | **INTERRUPT** | REEL IN, CALCULATE |
 
-*Sources: `campaign/session-1-log.md`, `session-2-log.md`, `session-3-log.md`, `session-4-log.md`, `session-6-log.md`.*
+*Sources: `campaign/session-1-log.md` through `session-6-log.md`, and Drew's photos (sent 2026-12-11). **Code has two photos for advancement 5** — SILVER FLASH on top in the first, HARDEN in the second. **Read as HARDEN taken**, because SILVER FLASH was offered again at advancement 6.*
+
+**The piles were mixed at advancement 6.** *Flint was offered REEL IN and CALCULATE — both Code's — and Code was offered SIZE UP, which is Flint's* (`campaign/session-1-cards.md`, The draft leftovers, worked). **That is how INTERRUPT reached Flint "by accident"** (`campaign/session-6-log.md`). *SENTRY'S CALL is a Gollop card* (`cards/gollop.md`) *that has found its way into Caine's pile.*
 
 ## Cards offered more than once
 
 | Card | Offered | Taken | |
 |---|---|---|---|
-| **GUARD** | 2 | **0** | *Passed by Flint, then by Caine. The only card passed every time it's come up more than once* |
-| **SHARED BURDEN** | 2 | **0** | *Left in the draft, passed by Caine — **then reworked** (`campaign/session-1-cards.md`, The draft leftovers, worked) and now in Pat's deck* |
+| **SHARED BURDEN** | 3 | **0** | *Left in the draft, passed by Caine — **and passed again after the rework.** The fix didn't change his mind* |
+| **GUARD** | 2 | **0** | *Passed by Flint, then by Caine* |
+| **ALIGN** | 2 | **0** | *Passed by Code, then by Caine* |
+| **DISTRACT** | 2 | **0** | *Passed by Code both times* |
 | **MIRROR STEP** | 2 | 1 | *Passed by Code once, taken by Code the next time* |
 | **BRISTLE** | 2 | 1 | *Passed by Code, taken by Caine* |
+| **SILVER FLASH** | 2 | 1 | *Passed by Code for HARDEN, taken the next time* |
+| **SENTRY'S CALL** | 2 | 1 | *Passed by Caine for DRILLED, taken the next time* |
 | **INTERRUPT** | 2 | 1 | *Left in the draft, taken by Flint* |
 
 ## What it leans toward
 
-- **Their own cards win.** **Three of the four times a player's custom card was offered, they took it.** *The one passed custom was PINNED — and Flint took his other custom, FRESH GROUND, over it.*
-- **GUARD is the card to watch.** *Two offers, two passes, by two different players. It's in Caine's advancement deck now; if he passes it too, it's telling you something.*
-- **The draft leftovers leaned one way**: *six of the nine were Blue, six were Ranged, and all were support or status cards on small dice* (`campaign/session-1-cards.md`, What the draft actually left, session 0). **The reworked ones haven't been offered since — their next offers are the test of the rework.**
-- **What gets taken is mostly something the player does themselves** — *a move, a buff, a hit* — **over something done to an enemy.** *A lean from twelve picks, not a rule.*
+- **Cards that look after allies get passed.** *SHARED BURDEN three times, GUARD twice, ALIGN twice, SHELTER and PATIENCE once each — nine offers of protect-or-support-an-ally, and none taken.* **The two ally cards that were taken, STIR and SENTRY'S CALL, give everyone something while still doing something for the player who plays it.**
+- **Cards written for them usually win — not always.** *When a card written for that player — a custom or a refill card — was offered to them, they took it six times out of nine.* **The three passes: PINNED (for FRESH GROUND), SHARD and SILVER FLASH (both for HARDEN)** — *every one of them lost to another card written for the same player.*
+- **Red is taken most often**: *seven of sixteen offers, against four of thirteen for Blue and five of fifteen for Green.*
+- **Something they do themselves beats something done to an enemy.** *Debuff cards — ENFEEBLE, CALLED SHOT, CORNER, BLINDSIDE, DISTRACT twice — went unpicked.*
+
+**For design:** *a support card at this table has to pay the player who plays it too, or it sits in the pile.* **SHARED BURDEN has now failed both before and after its fix; GUARD and ALIGN are next in line.**
 
 ## How to record
 
-**One line per player per advancement: what they were offered, what they took.** *The photos already hold it; this is just where it gets written down. Advancements 4 and 5 are missing their passes — if the photos still exist, they'd fill the gap.*
+**One line per player per advancement: what they were offered, what they took.** *The photos already hold it; this is just where it gets written down. Advancement 4's passes have no photo.*
 
 ## Related Documents
 
