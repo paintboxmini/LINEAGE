@@ -28,7 +28,7 @@
 | | Caine | **SENTRY'S CALL** | SHELTER, ALIGN |
 | | Flint | **INTERRUPT** | REEL IN, CALCULATE |
 
-*Sources: `campaign/session-1-log.md` through `session-6-log.md`, and Drew's photos (sent 2026-12-11). **Code has two photos for advancement 5** — SILVER FLASH on top in the first, HARDEN in the second. **Read as HARDEN taken**, because SILVER FLASH was offered again at advancement 6.*
+*Sources: `campaign/session-1-log.md` through `session-6-log.md`, and Drew's photos (sent 2026-12-11; saved in `campaign/images/advancement/`). **Code has two photos for advancement 5** — SILVER FLASH on top in the first, HARDEN in the second. **Read as HARDEN taken**, because SILVER FLASH was offered again at advancement 6.*
 
 **The piles were mixed at advancement 6.** *Flint was offered REEL IN and CALCULATE — both Code's — and Code was offered SIZE UP, which is Flint's* (`campaign/session-1-cards.md`, The draft leftovers, worked). **That is how INTERRUPT reached Flint "by accident"** (`campaign/session-6-log.md`). *SENTRY'S CALL is a Gollop card* (`cards/gollop.md`) *that has found its way into Caine's pile.*
 
