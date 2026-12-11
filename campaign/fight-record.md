@@ -1,0 +1,49 @@
+# Fight record
+
+*Every real fight at Drew's table, in five lines, next to what the simulator said. Started 2026-12-11 from the session logs, at the suggestion of an outside review. **The point is calibration**: the simulator answers "which fight is harder", and this record answers "how hard is that at this table".*
+
+**Add a fight after each session** (template at the bottom). *Rounds and HP lost weren't written down for the early fights — from now on they are the two numbers worth asking for.*
+
+---
+
+## The fights so far
+
+| # | Session | Who fought | Against | How it went | Simulator said |
+|---|---|---|---|---|---|
+| 1 | 1 | Code, Caine *(Flint arrived late)*, with Bartho's dockworkers | **6 Wrackclaws** | **Rolled them over** | **67%** for two, **100%** for three |
+| 2 | 2 | The party | **3 drunk Riverdogs, run as Boss + Tough + Slinger** (`bestiary/toughs.md`) | **Won; Code down to 1 HP** | **~81%, about one Down** |
+| 3 | 2 | Flint, Xander, the Mangy Dog | **A whole-bar brawl at the Thieves Den** | **Won**, then drinks | *Not measured — narrated* |
+| 4 | 3 | The party | **The Foulhaul, run at Mind 2 / Body 6 / Soul 3** | **Killed it** | **100%, almost no Downs** |
+| 5 | 4 | Code, Caine, 2 of the Fancy's pirates, Bean hiding | **The Muirn hunter ship: 16, six at a time** | **Easy; barely hurt.** Four surrendered | **About 8%** with six at once |
+| 6 | 5 | Caine and Borager, then Code and the Fancy's pirates | **A Gowra** | **Caine took 15 in round one and was dropped to 0 in round two. Then the rest took it down without anyone else at risk** | Caine alone: **24%**; the group: **98%** |
+| 7 | before 6 | Flint alone | **4 of Barracuda's deckhands** | **Grenade into one man's hands, a shot to another's face, then he got away** | **2%** to win it outright |
+| 8 | 6 | The party and crew | **Barracuda's boarding party, in fog** | **Routed them** | *Not measured — numbers not recorded* |
+| 9 | 6 | Code | **Barracuda, at the rail and in the water** | **Over the rail, face taken, left in the water** | *Not a card fight* |
+
+*Simulator numbers are for the party as it stood then where it mattered (Kevin absent in sessions 4 and 5), 400 fights a row, measured 2026-12-11.*
+
+## What it shows so far
+
+**When the fight is a straight fight, the simulator and the table agree.** *Wrackclaws, the Riverdogs, the Foulhaul, and both halves of the Gowra all landed where the numbers said — the Riverdogs almost exactly: about one Down predicted, Code at 1 HP on the night.*
+
+**The big gaps are all fights the players changed before the cards came out.**
+
+- **The hunter ship (8% on paper, easy at the table):** *a bomb blew a hole in their hull, the dinghy crash killed four, the party got a surprise round, the enemy was fighting a fire, and the Fancy's crew boarded behind them.*
+- **Flint's ambush (2% to win it):** *he didn't fight it out. A grenade, one shot, and gone.*
+
+**So the gap isn't in how the simulator plays cards. It's in everything outside the cards** — *explosives, terrain, surprise, allies, picking when to stop fighting.* **A better card-playing simulator would not close it.** **Recording what the players did to change each fight would show how much it is worth.**
+
+## What to record from now on
+
+**Five lines per fight:**
+
+1. **Who fought, and against what and how many**
+2. **How many rounds**
+3. **Who went Down**
+4. **Roughly how much HP the party lost**
+5. **What changed the fight before or during it** — *ambush, terrain, explosives, allies, retreat, talking it down* — **or "a straight fight"**
+
+## Related Documents
+
+- `rules/gm-guide.md`, How many of them — the simulator's numbers and the calibration note
+- `campaign/session-1-log.md` through `campaign/session-6-log.md`
