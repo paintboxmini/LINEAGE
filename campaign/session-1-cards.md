@@ -424,5 +424,5 @@ Range: Both
 
 ## Open
 
-- Whether the spotlight cards Code earns (`experimental/code-concept-cards.md`) count against his nine, or sit outside the cap
-- What the review pile is actually reviewed against, and when
+- ~~Whether the spotlight cards Code earns (`experimental/code-concept-cards.md`) count against his nine, or sit outside the cap~~ *Settled (2026-12-11): moot: decks are twelve now, one per player.*
+- ~~What the review pile is actually reviewed against, and when~~ *Settled (2026-12-11): moot: the advancement decks replaced it.*

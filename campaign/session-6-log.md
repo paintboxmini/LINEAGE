@@ -47,6 +47,6 @@
 
 ## Open
 
-- **The two Hardwire Soul Saves** — *how they went*
-- **What Code does with Barracuda's ship**, and how long the face holds
+- ~~**The two Hardwire Soul Saves** — *how they went*~~ *Settled (2026-12-11): let go; Drew asks for one from the next use.*
+- ~~**What Code does with Barracuda's ship**, and how long the face holds~~ *Settled (2026-12-11): Code revealed himself, the crew joined, and the ship is the Red Fisher.*
 - **What Rusty's Anchor is hired for** in the capital

@@ -83,6 +83,6 @@
 ## Open
 
 - **The pay** — 30 suggested
-- **Whether Amelia lets it off the deck**, and what she says to Harlock afterwards
+- ~~**Whether Amelia lets it off the deck**, and what she says to Harlock afterwards~~ *Settled (2026-12-11): the crate moved smoothly and sits at Buttons and Such.*
 - **Who sets the crate up**, and whether the party sees them
 - **Whose stall Buttons and Such is**

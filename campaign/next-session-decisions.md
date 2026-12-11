@@ -24,33 +24,11 @@
 - **What the crews know about the cargo.** *They asked what they were carrying* (`campaign/session-4-log.md`); *a tunnel delivery is when they find out.*
 - **Whether the four Muirn turn** — *Barracuda is gone, so the obvious moment has passed; the capital is the next one* (`characters/the-four-muirn.md`).
 
-## 3. Looks settled — confirm, and they'll be struck
+## 3. Settled — cleared 2026-12-11
 
-*Each of these is still under an "Open" heading in its file. The answer is in brackets.*
+**Drew confirmed the lot.** *24 entries struck through in their files with the answer beside them; the six rulings in `rules/early-campaign-cards.md` now sit under "Rulings made after the screen"; and `campaign/session-1-convergence.md`'s notes moved out of its open section.* **The full list went from 325 decisions to 289** (`agent-tools/list-open.py`).
 
-**Session files**
-- `campaign/session-1-cards.md` — *whether spotlight cards count against Code's nine; what the review pile is reviewed against* → **moot: decks are twelve now, one per player** (`campaign/session-1-cards.md`, Now — one deck per player again)
-- `campaign/session-1-log.md` — *whether the count still happens; what Kino makes of Code* → **the game moved past the count; Code was initiated** (`campaign/session-2-log.md`)
-- `campaign/session-2-log.md` — *whether each new card went to the deck or the bank; the initiation, to be written up* → **the decks were rebuilt; the initiation is written**
-- `campaign/session-2-crate.md` — *whether Amelia lets it off the deck* → **the crate moved smoothly and is at Buttons and Such**
-- `campaign/session-2-scarves.md` — *which mark, A, B or C* → **B, Mercer's agent**; *who saw the crates* → **a Red Scarf; Kino knows**
-- `campaign/session-3-log.md` — *how bad the fire was* → **only the Den burned; the Strays reopened somewhere nicer**; *where Barracuda's gone* → **settled several times over**; *the FourthEye runs, first one* → **they're sailing it now**; *each player's nine* → **decks rebuilt**
-- `campaign/session-4-log.md` — *Flint, Kevin's to decide* → **hired crews, fought his way out**; *the four Muirn, Chris names them* → **Tristan, Bwimmer, Belder, Borager**; *the passed advancement cards* → **superseded by the deck lists**
-- `campaign/session-4-plan.md` — *whether the raiders survive* → **four joined the crew**
-- `campaign/session-5-log.md` — *Flint's advancement* → **+1 Body and INTERRUPT**
-- `campaign/session-6-log.md` — *the two Hardwire Soul Saves* → **let go; asked for from the next use**; *how long the face holds* → **Code revealed himself; the crew joined**
-- `campaign/voyage-to-the-capital.md` — *the route* → **moot if the next session opens in the capital**
-
-**Characters**
-- `characters/barracuda.md` — *where the Water Wing lies* → **the party has her, reskinned, with Samuel at the helm**
-- `characters/samuel-gullis.md` — *where on the docks the Water Wing lies* → **same**
-- `campaign/chris.md` — *MEASURE, SEED, KILLSWITCH; Chris kept SEED* → **settled; SHARD is in his advancement deck**
-
-**Rules**
-- `rules/early-campaign-cards.md` — **all six entries are rulings already made** (Lifesteal, Quick, UNDERSTANDING, seat pressure, CORNER) → **they're answers sitting under an "Open" heading; the fix is to move the heading, not delete anything**
-
-**Not questions at all**
-- `campaign/session-1-convergence.md` — *its "Still open" section holds statements and retired notes the tool counts as questions* → **retitle the section so it stops being counted**
+**Striking is the convention**: *a struck bullet — `- ~~…~~` — is skipped by the tool, and the answer stays readable beside it.*
 
 ## Related Documents
 

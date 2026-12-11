@@ -166,6 +166,6 @@
 
 ## Open
 
-- **Which mark** — A, B or C
-- **Who saw the crates**, and whether Kino raises it now or keeps it
+- ~~**Which mark** — A, B or C~~ *Settled (2026-12-11): B, Mercer's agent.*
+- ~~**Who saw the crates**, and whether Kino raises it now or keeps it~~ *Settled (2026-12-11): a Red Scarf saw; Kino knows.*
 - **What Code's scarf looks like on him**, and whether the kids ever stop calling him a mummer

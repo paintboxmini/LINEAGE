@@ -91,6 +91,6 @@
 
 ## Open
 
-- **The route** — *which islands, and how many days*
+- ~~**The route** — *which islands, and how many days*~~ *Settled (2026-12-11): moot if the next session opens in the capital.*
 - **Whether the four Muirn turn** — and when
 - **Who meets the crates in the tunnel**, and who is paid not to look (How the FourthEye gets in, above)

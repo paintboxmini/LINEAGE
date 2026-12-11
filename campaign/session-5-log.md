@@ -53,5 +53,5 @@
 
 ## Open
 
-- **Flint's advancement** — *the text week that was to earn his stat point and card didn't happen*
+- ~~**Flint's advancement** — *the text week that was to earn his stat point and card didn't happen*~~ *Settled (2026-12-11): +1 Body and INTERRUPT (`campaign/session-6-log.md`).*
 - **What the Gowra venom and meat do** — *Kevin and Drew, at the table*

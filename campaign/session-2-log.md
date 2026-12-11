@@ -225,5 +225,5 @@
 
 - **What Code's scarf cost**
 - **The two new crewmen's names**, and **what Barb and the crew are paid**
-- **Whether each new card went into the deck or the bank**, and what came out
-- **The initiation** — written up once Chris and Drew have played it
+- ~~**Whether each new card went into the deck or the bank**, and what came out~~ *Settled (2026-12-11): the decks were rebuilt per player.*
+- ~~**The initiation** — written up once Chris and Drew have played it~~ *Settled (2026-12-11): written up above.*

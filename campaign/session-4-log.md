@@ -112,9 +112,9 @@
 
 ## Open
 
-- **Flint** — *Kevin's to decide*
+- ~~**Flint** — *Kevin's to decide*~~ *Settled (2026-12-11): hired crews for both ships, then fought his way out of the ambush.*
 - **What Mercer's book is**
 - **The older girl now running the Ribs** — her name
-- **The four Muirn** — *Chris names them* (`characters/the-four-muirn.md`, written 2026-11-16 for his Red Button Society plans)
+- ~~**The four Muirn** — *Chris names them* (`characters/the-four-muirn.md`, written 2026-11-16 for his Red Button Society plans)~~ *Settled (2026-12-11): Tristan, Bwimmer, Belder, Borager.*
 - **The crew's question about the cargo** — *they're carrying it to the capital now*
-- **The passed advancement cards**, from the photos
+- ~~**The passed advancement cards**, from the photos~~ *Settled (2026-12-11): superseded by the per-player deck lists.*

@@ -75,7 +75,7 @@
 
 ## Not Yet Set
 
-- **Where the Water Wing lies**, and who, if anyone, watches her
+- ~~**Where the Water Wing lies**, and who, if anyone, watches her~~ *Settled (2026-12-11): the party has her, reskinned, with Samuel at the helm.*
 - **Which of his men swapped the dice**
 - **Appearance and voice**, beyond Barbossa
 

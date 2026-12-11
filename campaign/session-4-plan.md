@@ -66,4 +66,4 @@
 
 ## Open
 
-- **Whether the raiders survive, are let go, or are brought back to the Nest** — *and what Muirn prisoners in the Nest would set off*
+- ~~**Whether the raiders survive, are let go, or are brought back to the Nest** — *and what Muirn prisoners in the Nest would set off*~~ *Settled (2026-12-11): four surrendered and joined the crew.*

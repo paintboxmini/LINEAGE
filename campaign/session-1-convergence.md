@@ -175,22 +175,22 @@ Nothing yet — this file asserts nothing in canon on its own. If the opening ho
 
 ---
 
-## Still open, as of 2026-09-19
+## Where it stood, 2026-09-19
 
 **The grouping is settled and the device is settled.** All three arrive by water, all three are stopped by the same lockdown, and two of them arrive together. *This replaces the note that previously stood here saying the introduction and grouping were not settled — that was true on the 18th and stopped being true on the 19th.*
-
-**What is genuinely still open:**
-
-- **What happened to Rynmori, Chris's father** — deliberately unwritten, and a thread rather than a gap.
-- **How far the University's hostility goes** — the whole institution, a faction, or one office (`places/abyssal-ruins.md`, It is an antagonist now). Reserved for Chris's player.
-- **When the pursuit shows up.** It only has to be true in session one, not present.
-- **The fourth seat**, unchanged.
 
 **Two older notes retired on 2026-09-19**, recorded so nobody reinstates them:
 
 - *"Chris's route to the Nest is open"* — it is not; Kevin brought him.
 - *"Chris has no obligation pulling him"* — he has the heaviest one at the table. **Kevin has that role now**, and has it more completely: Chris was merely unattached, and Kevin is actively choosing against his own interests.
 - *"Kevin is overseeing a wine shipment when Session 1 opens"* — he is carrying nothing. The wine trade is his history with the port, not his errand in it.
+
+## Still open
+
+- **What happened to Rynmori, Chris's father** — deliberately unwritten, and a thread rather than a gap.
+- **How far the University's hostility goes** — the whole institution, a faction, or one office (`places/abyssal-ruins.md`, It is an antagonist now). Reserved for Chris's player.
+- **When the pursuit shows up.** It only has to be true in session one, not present.
+- **The fourth seat**, unchanged.
 
 ---
 

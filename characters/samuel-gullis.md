@@ -37,7 +37,7 @@
 ## Not Yet Set
 
 - **Appearance and voice** beyond the above
-- **Where on the docks the Water Wing lies**, and what a month unused has done to her
+- ~~**Where on the docks the Water Wing lies**, and what a month unused has done to her~~ *Settled (2026-12-11): she sails with the party now.*
 - **Whether he knows it was Barracuda's man who swapped his dice**
 - **Whether he sails under a Guild commission** (`factions-and-races/the-pirate-guild.md`) — *or is exactly the kind of pirate a commission is meant to tell apart*
 - **What Flint is paying him**

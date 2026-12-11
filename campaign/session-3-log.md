@@ -124,14 +124,14 @@
 
 ## Open
 
-- **How bad the fire was** — the Den damaged, or burned down? *Fire is what the Nest fears most* (`places/vultures-nest.md`, What Grows Here). **Did anyone see Caine set it?**
+- ~~**How bad the fire was** — the Den damaged, or burned down? *Fire is what the Nest fears most* (`places/vultures-nest.md`, What Grows Here). **Did anyone see Caine set it?**~~ *Settled (2026-12-11): only the Den burned; the Strays reopened somewhere nicer.*
 - **Why a Vessk is working a door in the Nest** — *the Vessk are the closed northern tribe, a long way from home* (`factions-and-races/races-lizardkin.md`)
-- **Barracuda** — where he's gone, and what he does when he finds Samuel *not* at sea with a new ship
+- ~~**Barracuda** — where he's gone, and what he does when he finds Samuel *not* at sea with a new ship~~ *Settled (2026-12-11): back in the Nest, then the chase, then the fog (`characters/barracuda.md`).*
 - **The Pneum Foulhaul** — what "help" the party promised, and to whom
 - **The quarantine** — whether what they saw at Pneum is enough to satisfy Bartho
 - **Names**: the retired master sailor; Barb's two crewmen
 - **Pneum's unclaimed reward** — *and what the congregation makes of rescuers who never came back*
-- **Each player's nine** out of what they now hold
+- ~~**Each player's nine** out of what they now hold~~ *Settled (2026-12-11): the decks were rebuilt per player.*
 - **Gold** — what the repairs and the new crew cost
-- **The FourthEye runs** — **the first one waits on the party**: Kevin and Pat want to sail it themselves, and Chris hasn't been asked. *Caine is meant to be in the dark — sailing it himself puts him on board with the cargo.* Also: what Harlock pays, and how much Code knows
+- ~~**The FourthEye runs** — **the first one waits on the party**: Kevin and Pat want to sail it themselves, and Chris hasn't been asked. *Caine is meant to be in the dark — sailing it himself puts him on board with the cargo.* Also: what Harlock pays, and how much Code knows~~ *Settled (2026-12-11): the party is sailing the first one.*
 - **Caine's one-month pass** — *when it runs out*
