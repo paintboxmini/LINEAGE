@@ -39,7 +39,7 @@
 
 **Sailing roleplay and crew bonding for the rest of the night.**
 
-- **Tristan, the steersman, secretly resents that their old crew were killed.** **Code caught on, and is working on building trust** (`characters/the-four-muirn.md`). *The four are named: Tristan, Bwimmer, Belder, Borager.*
+- **Tristan, the steersman, secretly resents that their old crew were killed.** **Code caught on, and is working on building trust** (`characters/the-four-muirn.md`). *The four are named: Tristan, Blemer (first given as Bwimmer), Belder, Borager.*
 - **Borager held the line for Caine.**
 
 ## Advancement

@@ -18,6 +18,8 @@
 
 - **Accepted:** **Kylian Kross is the retired master sailor** *(Drew heard it as "Gillian Cross")*. **The Red Fisher's officers' names** — Alice Blackwake, Marlow Tidewell, Garrick Salt (`bestiary/barracudas-crew.md`). **Burrowkin is Chris's word for the Borrowers** — *real, though less rabbit-like than his art* (`factions-and-races/races-borrowers.md`). **The ship's names: Black Death, then Kingfisher, then Red Fisher.**
 - **Not so:** **Bean is not a Glasskin, and he's about ten, not fourteen** (`places/vultures-nest.md`, Kino and Bean). **The bath house is not officially in its final week of construction.** **There is no Salaboar meat.** **The passive income was never discussed** — *no source.* **No ship stats or ship roles**: *an interesting idea, no need for it.*
+- **Also accepted** *(2026-12-12)*: **Bwimmer renamed Blemer; Tristan, Blemer and Borager are the Tagger brothers** (`characters/the-four-muirn.md`). **Belder runs the Adolla Stand at Reedmark** — *the stand exists; its figures and income don't.* **Kino is fifteen and aged out of the Scarves**, which is why he sails with Code (`places/vultures-nest.md`, Kino and Bean).
+- **Open:** **who Talon Cake is** — *a 13-year-old Borrower deck runner; not one of the kids rescued from Mercer's. Drew doesn't know yet.*
 - **Unsure:** **the 200 gold of treasures** at the Adolla Stand — *probably accurate.*
 - **Still to raise** — *the race traits are D&D and don't carry over; the Shunka, Lizardkin and Riverdog descriptions conflict with the files; Caine, Flint, the Holly Mint and Rusty's Anchor are other players' to assign.*
 

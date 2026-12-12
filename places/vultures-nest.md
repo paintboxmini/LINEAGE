@@ -223,7 +223,7 @@ Kino surfaces again if the party stays long enough or returns. He'll pretend it 
 
 ### Kino and Bean
 
-**Kino / "Sawyer"** — fifteen. Messy brown hair, green eyes. Red scarf tied properly. Runs a kid theft operation on the docks. Gives the name Sawyer without hesitation. Doesn't correct people who use it. Keeps Kino private.
+**Kino / "Sawyer"** — fifteen. **Past fourteen, so aged out of the Scarves** (Fourteen, below) — *which is why he sails with Code now, as his lieutenant aboard the Red Fisher* (Drew, 2026-12-12; `campaign/handouts/chris/captains-crew.md`). Messy brown hair, green eyes. Red scarf tied properly. Runs a kid theft operation on the docks. Gives the name Sawyer without hesitation. Doesn't correct people who use it. Keeps Kino private.
 
 He will hand the bags back completely clean if it comes to that. Charming about it. The party will like him despite themselves. *In progress — see note below.*
 
