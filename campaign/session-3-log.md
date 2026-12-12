@@ -21,7 +21,7 @@
 ## The voyage to Pneum
 
 - **2.5 days out; 1 day back**, *running with the current on the return* (`world/geography-overview.md`, River system).
-- **On the way out they stopped at a small unnamed village** — about twenty people — to restock. **Code asked whether anyone there had ever sailed.** *Drew rolled for the odds and rolled very high:* **a retired master sailor lives there, and they hired him.** *Not yet named.*
+- **On the way out they stopped at a small unnamed village** — about twenty people — to restock. **Code asked whether anyone there had ever sailed.** *Drew rolled for the odds and rolled very high:* **a retired master sailor lives there, and they hired him.** **He is Kylian Kross** *(named by Chris; Drew, 2026-12-12 — `campaign/handouts/chris/captains-crew.md`)*: *55, Sailing +2, Repair +3; master shipwright of the Red Fisher now.*
 
 ### The Shred
 
@@ -81,7 +81,7 @@
 
 - **Flint got his cooking done** on the voyages — *his own records hold what rounds and drinks he made.*
 - **Caine spent time alone with Barb** on the way home. **She told him to wait until they're back in the Nest and ask her out properly.** *He has a date with her tonight.*
-- **Code spent the whole trip shadowing the retired master sailor**, learning as much about sailing as he could. *The sailor is still unnamed.*
+- **Code spent the whole trip shadowing the retired master sailor**, learning as much about sailing as he could. *The sailor is Kylian Kross* (above).
 
 ### Bartho, and the barge
 
@@ -129,7 +129,7 @@
 - ~~**Barracuda** — where he's gone, and what he does when he finds Samuel *not* at sea with a new ship~~ *Settled (2026-12-11): back in the Nest, then the chase, then the fog (`characters/barracuda.md`).*
 - **The Pneum Foulhaul** — what "help" the party promised, and to whom
 - **The quarantine** — whether what they saw at Pneum is enough to satisfy Bartho
-- **Names**: the retired master sailor; Barb's two crewmen
+- ~~**Names**: the retired master sailor~~ *Settled (2026-12-12): Kylian Kross.* — **Barb's two crewmen** *still unnamed*
 - **Pneum's unclaimed reward** — *and what the congregation makes of rescuers who never came back*
 - ~~**Each player's nine** out of what they now hold~~ *Settled (2026-12-11): the decks were rebuilt per player.*
 - **Gold** — what the repairs and the new crew cost

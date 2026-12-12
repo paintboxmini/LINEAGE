@@ -26,15 +26,15 @@
 
 ## Now: the Red Fisher's crew *(session six; Drew, 2026-12-05)*
 
-**Code revealed who he was, and the crew joined him — reluctantly.** *Their captain went over the rail in a fog and his own men left him in the water, on the word of the thing wearing his face.* **The ship was the Black Death; the party renamed her the Red Fisher** (`campaign/session-6-log.md`).
+**Code revealed who he was, and the crew joined him — reluctantly.** *Their captain went over the rail in a fog and his own men left him in the water, on the word of the thing wearing his face.* **The ship was the Black Death; the party renamed her Kingfisher, then Red Fisher** (`campaign/session-6-log.md`; Drew, 2026-12-12).
 
 **What they are:** **Nest pirates, sailing under a Guild commission** (`characters/barracuda.md`; `factions-and-races/the-pirate-guild.md`) — *a mixed crew off the Nest's docks, and the boarding party the Fancy just routed was their own mates.* **They follow whoever holds the ship.** *Reluctance is the honest word: they lost the fight, their captain, and their friends in the same hour, and the new captain is not a man.*
 
 **The three officers**, now the people Code has to win or watch — *roles offered; names are Chris's, as with the four Muirn:*
 
-- **The quartermaster — Negotiation +2** *(Drew, 2026-12-06)* — *keeps the shares and the ship's books, and speaks for the crew's vote. Knows exactly what the Guild commission says, and what Harlock is owed.*
-- **The boatswain — Teamwork +1** *(Drew)* — *runs the deck, and led the hooks and fire arrows in the fog. The most bitter about the boarding party.*
-- **The helm master — Ship Piloting +3** *(Drew; was "sailing master")* — *steers and navigates. Kept the Black Death on the Fancy's tail through the fog; good enough to be worth keeping.*
+- **Alice Blackwake, the quartermaster** *(Glasskin, 38 — named by Chris)* **— Negotiation +2** *(Drew, 2026-12-06)* — *keeps the shares and the ship's books, and speaks for the crew's vote. Knows exactly what the Guild commission says, and what Harlock is owed.*
+- **Garrick Salt, the boatswain** *(Riverdog, 35 — named by Chris)* **— Teamwork +1** *(Drew)* — *runs the deck, and led the hooks and fire arrows in the fog. The most bitter about the boarding party.*
+- **Marlow Tidewell, the helm master** *(Riverdog, 42, a former privateer — named by Chris)* **— Ship Piloting +3** *(Drew; was "sailing master")* — *steers and navigates. Kept the Black Death on the Fancy's tail through the fog; good enough to be worth keeping.*
 
 ### GM only
 

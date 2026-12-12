@@ -12,4 +12,13 @@
 
 **Spellings as Chris wrote them, and the files' spelling:** *Vulture's Rest / Roost* → Vulture's Nest · *Arden Coise* → Alden Coise · *Reed Mark* → Reedmark · *Shokun* → Shunka · *Beans* → Bean · *Flint Pepperstone* → Flint Pepper · *Lizarkin / Lizardfolk* → Lizardkin · *Saint Adolla* → Saint Adollo.
 
-**Drew's review notes**, when made, go in the session or character files they touch, not here.
+## Drew's rulings *(2026-12-12)*
+
+*Most of it isn't accurate — Chris overstepped in several places. What's settled:*
+
+- **Accepted:** **Kylian Kross is the retired master sailor** *(Drew heard it as "Gillian Cross")*. **The Red Fisher's officers' names** — Alice Blackwake, Marlow Tidewell, Garrick Salt (`bestiary/barracudas-crew.md`). **Burrowkin is Chris's word for the Borrowers** — *real, though less rabbit-like than his art* (`factions-and-races/races-borrowers.md`). **The ship's names: Black Death, then Kingfisher, then Red Fisher.**
+- **Not so:** **Bean is not a Glasskin, and he's about ten, not fourteen** (`places/vultures-nest.md`, Kino and Bean). **The bath house is not officially in its final week of construction.** **There is no Salaboar meat.** **The passive income was never discussed** — *no source.* **No ship stats or ship roles**: *an interesting idea, no need for it.*
+- **Unsure:** **the 200 gold of treasures** at the Adolla Stand — *probably accurate.*
+- **Still to raise** — *the race traits are D&D and don't carry over; the Shunka, Lizardkin and Riverdog descriptions conflict with the files; Caine, Flint, the Holly Mint and Rusty's Anchor are other players' to assign.*
+
+*Everything else stays a proposal. Rulings land in the files they touch; this list is the index.*

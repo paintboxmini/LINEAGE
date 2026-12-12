@@ -227,7 +227,7 @@ Kino surfaces again if the party stays long enough or returns. He'll pretend it 
 
 He will hand the bags back completely clean if it comes to that. Charming about it. The party will like him despite themselves. *In progress — see note below.*
 
-**Bean** — second in command. Probably not his real name either. Too eager. Telegraphs everything with his eyes a half-second before it happens. The visible one. Players who think they've figured out the operation because of Bean have not figured out the operation.
+**Bean** — second in command. **About ten years old, and not a Glasskin** *(Drew, 2026-12-12)*. Probably not his real name either. Too eager. Telegraphs everything with his eyes a half-second before it happens. The visible one. Players who think they've figured out the operation because of Bean have not figured out the operation.
 
 Kino keeps him close anyway.
 

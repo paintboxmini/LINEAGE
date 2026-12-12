@@ -4,7 +4,7 @@
 
 **Where they are** *(session 5)*: **halfway to the capital**, *the Fancy painted in Gowra blood with meat drying in the rigging, a ram on her bow — the Bowsprit Lance — and full crews on both ships* (`campaign/session-5-log.md`).
 
-**Aboard:** Code, Caine, Kino and Bean, the retired master sailor, Samuel and Xander *(if they sailed)*, the hired pirates, and **four pressed Muirn** (`campaign/session-4-log.md`). *Flint is aboard or following in the Holly Mint — Kevin's call.* **Barb is not aboard** — *she's in the Nest, stood up* (`characters/barb.md`).
+**Aboard:** Code, Caine, Kino and Bean, the retired master sailor (Kylian Kross), Samuel and Xander *(if they sailed)*, the hired pirates, and **four pressed Muirn** (`campaign/session-4-log.md`). *Flint is aboard or following in the Holly Mint — Kevin's call.* **Barb is not aboard** — *she's in the Nest, stood up* (`characters/barb.md`).
 
 ---
 
