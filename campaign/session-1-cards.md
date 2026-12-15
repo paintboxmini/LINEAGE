@@ -420,6 +420,22 @@ Range: Both
 
 *Why it works* (`campaign/chris.md`, How Chris plays — the sandbag): **a Passive attacks without spending a card from hand, so it is the usual way to swing with a full hand.** *Playing or defending from hand breaks it until the next draw* — **unless draws between his turns have put him over his hand size, which nothing prevents; then he can play a card and stay full** (`campaign/chris.md`, Full Hand). **It is the one Ongoing Effect a character may set up before initiative** (`rules/combat.md`, Ongoing Effects), *then he draws back to full when initiative is rolled — so it opens the fight switched on.*
 
+**CONVERSION — Pat's idea for Code** *(Drew, 2026-12-15; proposal, not yet approved)*
+
+*As Pat wrote it:* Green; Soul + a die; **Effect:** charm — target enemy won't attack you on their next turn; **Defense:** same as Effect; Range open; *"If you can't lick 'em, join 'em!!"*
+
+*Proposed table version:*
+
+**CONVERSION**
+GREEN — SOUL
+Attack: Soul + d4
+Effect: The defender can't attack you on their next turn.
+Defense Effect: The attacker can't attack you on their next turn.
+Range: Both
+*"If you can't lick 'em, join 'em!"*
+
+*Notes:* **the mirror of MOCKERY and INTERCEPT, which force an enemy to attack you — nothing in the core pool forbids it**, so it's a genuinely new shape. **The edge to settle: when Code is the only one they can reach, it costs them the whole attack** — *the shape the starting Oracle bars* (`rules/cards.md`, The Oracle Deck). *Either add "if they have anyone else to attack", or keep the clean text and treat it as middle tier.* **The fiction is Chris's**: *conversion is what Silverlings do* (`campaign/silverlings.md`), **so ask him whether it's Code's.**
+
 **Cut from the brainstorm:** KNIFE HUM *(blanking and a fight-long ban — tracking; PRESSURE already does the one-reveal version)*, HOLD THE LINE and SPIRIT ANCHOR *(tangled, and mostly Protect, Rooted and turn delay)*, POUR BETWEEN *(the least new)*.
 
 ## Open
