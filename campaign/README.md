@@ -15,6 +15,8 @@ The split against `experimental/`: experimental holds world lore that isn't sett
 
 **Drew doesn't track player gold** *(2026-12-14)* — *the players keep their own count. Don't build an accounting of it; a player's stated total stands unless something at the table says otherwise.*
 
+**Cards one player designs for another go in the advancement deck as a suggestion** *(Drew, 2026-12-17)* — *the owner meets it in an offer and can pass. Passing is a legitimate answer, not a slight* (CONVERSION, Pat's design for Code — `campaign/session-1-cards.md`).
+
 **No item cards** *(Drew, 2026-12-05)* — *the players agreed: items stay on the sheet, not in a pile beside the deck.*
 
 **Fiction is the player's, mechanics are the GM's** *(2026-09-26)*. Who the character is, what they want, what they want to be able to do: theirs, and the reason any of these files are worth reading. **The rule that makes it work at the table is Drew's**, because balance is only visible from the whole pool and because the game has to outlive any one character. A player's mechanical idea is input and it is wanted — it gets taken seriously and then designed. *Chris asked for a touch restriction on Mimicry; the three-rung ladder it became is `campaign/chris.md`, What it can't do.*

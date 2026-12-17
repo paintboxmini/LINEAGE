@@ -280,7 +280,7 @@ Range: Melee
 
 | | At their level | Middle tier |
 |---|---|---|
-| **Chris (Code)** | BLADE MEMORY *(Red)* · TURN THE MIRROR *(Green)* · BORROWED FACE *(Green)* | FALSE EDGE *(Blue)* · SLIP THROUGH *(Green — high middle; the swap only, behind a Save)* |
+| **Chris (Code)** | BLADE MEMORY *(Red)* · TURN THE MIRROR *(Green)* · BORROWED FACE *(Green)* · **CONVERSION** *(Green; Pat's design, added 2026-12-17)* | FALSE EDGE *(Blue)* · SLIP THROUGH *(Green — high middle; the swap only, behind a Save)* |
 | **Pat (Caine)** | FATHER'S COUNT *(Red)* · LOCK SHIELDS *(Blue)* · STANDING WATCH *(Green)* | CALL THE FALLEN *(Green)* · BARBED REMINDER *(Red)* |
 | **Kevin (Flint)** | SCRAP POT *(Red)* · TABLE SCRAPS *(Blue)* · FRUIT FUSE *(Green)* | SEASONED SHOT *(Red)* · MIXED PLATE *(Red)* |
 
@@ -420,11 +420,11 @@ Range: Both
 
 *Why it works* (`campaign/chris.md`, How Chris plays — the sandbag): **a Passive attacks without spending a card from hand, so it is the usual way to swing with a full hand.** *Playing or defending from hand breaks it until the next draw* — **unless draws between his turns have put him over his hand size, which nothing prevents; then he can play a card and stay full** (`campaign/chris.md`, Full Hand). **It is the one Ongoing Effect a character may set up before initiative** (`rules/combat.md`, Ongoing Effects), *then he draws back to full when initiative is rolled — so it opens the fight switched on.*
 
-**CONVERSION — Pat's idea for Code** *(Drew, 2026-12-15; proposal, not yet approved)*
+**CONVERSION — Pat's idea for Code** *(Drew, 2026-12-15; **approved 2026-12-17 and added to Code's advancement deck**)*
 
 *As Pat wrote it:* Green; Soul + a die; **Effect:** charm — target enemy won't attack you on their next turn; **Defense:** same as Effect; Range open; *"If you can't lick 'em, join 'em!!"*
 
-*Proposed table version:*
+*The table version, exactly as approved:*
 
 **CONVERSION**
 GREEN — SOUL
@@ -434,7 +434,9 @@ Defense Effect: The attacker can't attack you on their next turn.
 Range: Both
 *"If you can't lick 'em, join 'em!"*
 
-*Notes:* **the mirror of MOCKERY and INTERCEPT, which force an enemy to attack you — nothing in the core pool forbids it**, so it's a genuinely new shape. **The edge to settle: when Code is the only one they can reach, it costs them the whole attack** — *the shape the starting Oracle bars* (`rules/cards.md`, The Oracle Deck). *Either add "if they have anyone else to attack", or keep the clean text and treat it as middle tier.* **The fiction is Chris's**: *conversion is what Silverlings do* (`campaign/silverlings.md`), **so ask him whether it's Code's.**
+*Notes:* **the mirror of MOCKERY and INTERCEPT, which force an enemy to attack you — nothing in the core pool forbids it**, so it's a genuinely new shape. **Tier: the top of Code's current level, not middle** *(Drew, 2026-12-17)* — *"I don't think it's that strong."* **The strong case is one-on-one**, *where Code is the only one an enemy can reach and it costs them the attack;* **Drew judges that still okay. No extra text on the card.**
+
+**Another player designed it, and that's fine** *(Drew, 2026-12-17)*: **in an advancement deck it's only a suggestion** — *Chris sees it in an offer and can pass, which is a perfectly legitimate answer.*
 
 **Cut from the brainstorm:** KNIFE HUM *(blanking and a fight-long ban — tracking; PRESSURE already does the one-reveal version)*, HOLD THE LINE and SPIRIT ANCHOR *(tangled, and mostly Protect, Rooted and turn delay)*, POUR BETWEEN *(the least new)*.
 
