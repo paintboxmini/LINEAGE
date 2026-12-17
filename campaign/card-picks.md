@@ -36,7 +36,7 @@
 
 | Card | Offered | Taken | |
 |---|---|---|---|
-| **SHARED BURDEN** | 3 | **0** | *Left in the draft, passed by Caine — **and passed again after the rework.** The fix didn't change his mind* |
+| **SHARED BURDEN** | 3 | **0** — *cut from the advancement decks, 2026-12-17* | *Left in the draft, passed by Caine — **and passed again after the rework.** The fix didn't change his mind* |
 | **GUARD** | 2 | **0** | *Passed by Flint, then by Caine* |
 | **ALIGN** | 2 | **0** | *Passed by Code, then by Caine* |
 | **DISTRACT** | 2 | **0** | *Passed by Code both times* |

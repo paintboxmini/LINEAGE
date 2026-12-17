@@ -456,6 +456,8 @@ Range: Both
 - **Not in any pile:** **Kevin's PINNED, MOCKERY and SECOND HELPING; Pat's NAILED and SHARED BURDEN; Chris's REEL IN and CALCULATE.** *SHARED BURDEN was offered to Caine at advancement 5, and REEL IN and CALCULATE to Flint at advancement 6, so all three were in play recently.*
 - **Not yet added:** the second refill, POISED and CONVERSION.
 
+**Fixed the same day** *(Drew, 2026-12-17)*: **SIZE UP and MARKED moved to Kevin's pile. MOCKERY, NAILED and REEL IN found and put back** — *Kevin's, Pat's and Chris's.* **SHARED BURDEN and CALCULATE are cut from the advancement decks** — *not re-added.* **PINNED and SECOND HELPING couldn't be found** and **are reprinted and re-added to Kevin's pile.** *No pick of either is on record* (`campaign/card-picks.md`). **Drew photographs all three players' full collections at the next session.**
+
 ## Open
 
 - ~~Whether the spotlight cards Code earns (`experimental/code-concept-cards.md`) count against his nine, or sit outside the cap~~ *Settled (2026-12-11): moot: decks are twelve now, one per player.*
