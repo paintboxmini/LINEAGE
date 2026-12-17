@@ -4,7 +4,7 @@ Reference art for the player characters and their peoples. Nothing here is offic
 
 ## Contents
 
-- `advancement/` — **Drew's advancement photos**, one per player per advancement, named `adv<number>-<character>-<card taken>.jpg`. *Top card is the pick; in a sideways photo, the card on its own* (`campaign/card-picks.md`). *Advancement 5 has a second photo of Code's offer, `adv5-code-first-arrangement.jpg`, with SILVER FLASH on top before he settled on HARDEN.*
+- `advancement/` — **Drew's advancement photos**, one per player per advancement, named `adv<number>-<character>-<card taken>.jpg`. *Top card is the pick; in a sideways photo, the card on its own* (`campaign/card-picks.md`). *`decks-2026-12-17.jpg` is all three advancement piles laid out — Kevin's, Pat's, Chris's, left to right* (`campaign/session-1-cards.md`, Deck check). *Advancement 5 has a second photo of Code's offer, `adv5-code-first-arrangement.jpg`, with SILVER FLASH on top before he settled on HARDEN.*
 
 - `shunka-reference-cane-corso.jpg` — Pat's inspiration image for Shunka appearance (`factions-and-races/races-shunka.md`)
 - `chris-code-reference.jpg` — Chris's image for Code (`campaign/chris.md`)

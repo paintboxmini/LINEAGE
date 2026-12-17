@@ -440,6 +440,22 @@ Range: Both
 
 **Cut from the brainstorm:** KNIFE HUM *(blanking and a fight-long ban — tracking; PRESSURE already does the one-reveal version)*, HOLD THE LINE and SPIRIT ANCHOR *(tangled, and mostly Protect, Rooted and turn delay)*, POUR BETWEEN *(the least new)*.
 
+### Deck check *(2026-12-17, from Drew's photo — `campaign/images/advancement/decks-2026-12-17.jpg`)*
+
+**What's in each pile now:**
+
+| | Pile, as photographed | |
+|---|---|---|
+| **Kevin (Flint)** | FILLET, CHARGE, FOOTWORK, TODAY'S SPECIAL, COMMUNION, DISORIENT, ENFEEBLE | 7 |
+| **Pat (Caine)** | PUSH, INTERCEPT, GOOD BOY, PATIENCE, STAY, BLINDSIDE, GUARD, ALIGN, SHELTER | 9 |
+| **Chris (Code)** | SIZE UP, DISTRACT, SLIP THE BLADE, TRANSPOSE, INTERFERENCE, MARKED, SHARD, OPENING, PRESSURE | 9 |
+
+**Against the lists above** (Now — one deck per player again; the first refill; the picks in `campaign/card-picks.md`):
+
+- **In the wrong pile:** **SIZE UP and MARKED are Kevin's**, sitting in Chris's.
+- **Not in any pile:** **Kevin's PINNED, MOCKERY and SECOND HELPING; Pat's NAILED and SHARED BURDEN; Chris's REEL IN and CALCULATE.** *SHARED BURDEN was offered to Caine at advancement 5, and REEL IN and CALCULATE to Flint at advancement 6, so all three were in play recently.*
+- **Not yet added:** the second refill, POISED and CONVERSION.
+
 ## Open
 
 - ~~Whether the spotlight cards Code earns (`experimental/code-concept-cards.md`) count against his nine, or sit outside the cap~~ *Settled (2026-12-11): moot: decks are twelve now, one per player.*
