@@ -26,6 +26,48 @@
 
 **Kino's answer, in Drew's words:** *to protect his friends. He's tired of being a common thief, tossed about by the whims of people with power.*
 
+**Kino, as Drew sent it** *(drafted with Drew, 2026-12-18)*:
+
+> Kino let the rapier tip drop to the deck. For a second he looked like he'd duck it with a grin and a joke, the way he always does. Then he didn't.
+>
+> "To protect them. Bean. The Ribs. All of them."
+>
+> He turned the blade in the lanternlight, frowning at it.
+>
+> "My whole life, somebody bigger decides where we sleep, what we steal, who gets taken off the street. Mercer. Lusk. The Compact. Whoever's got the coin that week. We just get tossed around."
+>
+> He brought the sword back up into his too-wide stance.
+>
+> "A thief takes what he can and runs. I'm done running. I want to be the thing they have to get past."
+>
+> A beat. The grin crept back.
+>
+> "…Also it looks *really* good."
+
+**Chris, as Code:**
+
+> Code chuckled.
+>
+> "Well, looking cool certainly has its merits."
+>
+> He stepped forward, gesturing toward Kino's feet.
+>
+> "Bring your stance in a little. You're standing as though you intend to hold back the whole world."
+>
+> His smile softened.
+>
+> "There is a difference between wanting to be strong and wanting to be strong for someone. Never lose sight of that difference. Power has a curious way of turning men into the very things they once stood against."
+>
+> Code extended his hand, silver gathering along his fingertips until it formed a slender blade.
+>
+> "If you wish to become the thing they have to get past, Kino, then I suppose we ought to make you rather difficult to get past."
+>
+> He raised his blade.
+>
+> "Shall we?"
+
+**What it settles:** **Code is teaching Kino the sword.** *A lesson Code keeps giving Kino is one he could stand to hear himself — "power has a curious way of turning men into the very things they once stood against" sits right beside Hardwire's cost* (`campaign/chris.md`, Hardwire's cost).
+
 ---
 
 ## Barb in the galley *(Kevin and Drew, by text; 2026-12-18)*
