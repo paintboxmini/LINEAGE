@@ -42,6 +42,7 @@ The split against `experimental/`: experimental holds world lore that isn't sett
 | `campaign/session-4-log.md` | **What actually happened in session four** — the warehouse rescue, Mercer, the Muirn ship |
 | `campaign/session-5-log.md` | **What actually happened in session five** — the Coil skipped, the Bowsprit Lance, the Gowra, Borager |
 | `campaign/next-session-decisions.md` | **The short list of decisions** — what's needed before next session, and what looks settled. *The full inventory is `agent-tools/list-open.py`* |
+| `campaign/text-scenes.md` | **Scenes played by text between sessions**, as the players and Drew wrote them |
 | `campaign/handouts/` | **Documents the players made**, saved as received — *transcribed, with page images. Chris's first three: the Red Fisher's crew, the Red Button Book, Races of the Realm* |
 | `campaign/card-picks.md` | **Every card offered at advancement, and whether it was taken** — *what the players actually value* |
 | `campaign/fight-record.md` | **Every real fight in five lines**, next to what the simulator said — *the table's calibration* |
