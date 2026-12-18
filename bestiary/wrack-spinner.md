@@ -6,6 +6,8 @@
 
 **Mini:** **Drew's red spider** (`bestiary/minis/README.md`, `red-spider.jpg`) — *dog-sized, spined, a cluster of yellow eyes.*
 
+**Art:** `bestiary/images/wrack-spinner-art-01.jpg` *(Drew's, 2026-12-18)*
+
 **Mind 4 / Body 2 / Soul 2 — HP 14**
 **Creature Threat Rating:** 8
 
