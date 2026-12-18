@@ -321,12 +321,12 @@ Range: Both
 **CALL THE FALLEN**
 GREEN — SOUL
 Attack: Soul + d4
-Effect: Summon a spirit to your position. At the start of every turn, it uses the Effect of the defender's card for you.
-Defense Effect: Summon a spirit to your position. At the start of every turn, it uses the Effect of the attacker's card for you.
+Effect: Summon a spirit to your position. At the start of each of your turns, it uses the Effect of the defender's card for you.
+Defense Effect: Summon a spirit to your position. At the start of each of your turns, it uses the Effect of the attacker's card for you.
 Range: Both
 *"They still know the drill."*
 
-*Changed at print (Drew, 2026-12-18): **"at the start of your next turn" became "at the start of every turn"** — the spirit keeps using the borrowed Effect for as long as it stands, not once. A spirit is an Object, so it can be destroyed (`rules/combat.md`, Objects).*
+*Changed at print (Drew, 2026-12-18): **"at the start of your next turn" became "at the start of every turn"** — the spirit keeps using the borrowed Effect for as long as it stands, not once. **Every turn means each of Caine's turns** (Drew, 2026-12-18) — *a spirit takes no turn of its own, so read literally "every turn" would have fired on everyone's, enemies included; the wording now says "each of your turns."* A spirit is an Object, so it can be destroyed (`rules/combat.md`, Objects).*
 
 **FATHER'S COUNT**
 RED — BODY
