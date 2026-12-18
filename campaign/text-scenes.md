@@ -66,7 +66,61 @@
 >
 > "Shall we?"
 
-**What it settles:** **Code is teaching Kino the sword.** *A lesson Code keeps giving Kino is one he could stand to hear himself — "power has a curious way of turning men into the very things they once stood against" sits right beside Hardwire's cost* (`campaign/chris.md`, Hardwire's cost).
+**Kino lunges. Chris, as Code — the end of the lesson:**
+
+> As Kino lunges, Code takes the likeness of Bean, his eyes filled with pure terror. Before Kino stands one of the very people he had sworn to protect.
+>
+> In that moment of hesitation, Code flows past him like liquid silver, taking the lantern from its hook.
+>
+> When Kino turns, he finds himself staring into his own eyes. Code raises the lantern between them, studying the face he now wears.
+>
+> "I've owned better faces."
+>
+> With a smile, Code melts back into his own likeness. There is something unnatural about its perfection. Every strand of hair, every crease in his coat, even the dirt upon his face seems almost deliberately placed.
+>
+> "Remember, Kino. I didn't win because I drew my sword. I won because you hesitated to use yours."
+>
+> He lowers the lantern.
+>
+> "And that's okay. The character of a man is revealed in his mercy. I saw it in your eyes. You couldn't bring yourself to hurt your friend."
+>
+> Code smiles.
+>
+> "I can use that."
+>
+> He turns toward the open sea, raising the lantern against the night sky.
+>
+> "The others are safe now. I've secured for them the freedom to live for themselves. I'm not here to buy or trade, Kino. I'm here to liberate. Freedom is the only form worth fighting for."
+>
+> For a moment, Code watches the stars.
+>
+> "They are free. I am not. Not yet. And should I die, I don't want my dream to die with me."
+>
+> He turns back to Kino, placing a hand upon his shoulder and handing him the lantern.
+>
+> "We only have each other."
+>
+> Code fastens a second red button just above Kino's first.
+>
+> "From this night forward, you are Kino Raines, Lieutenant of the Red Fisher."
+>
+> He smiles.
+>
+> "Now go get some sleep, little brother. Next time, we train in front of the whole crew. We're going to put on quite the performance."
+>
+> Code begins making his way below deck.
+>
+> "Oh, and Kino? Nail the sword spin next time."
+
+**Drew:** *Kino nods with a smile, and the two part.*
+
+**What it settles:** **Code is teaching Kino the sword.** **Code has taken Kino as his brother: Kino Raines, Lieutenant of the Red Fisher — a second red button above the first.** **Next lesson is in front of the whole crew, as a performance.**
+
+**GM notes:**
+
+- **"They are free. I am not. Not yet."** *At the Oracle, Code was asked "Free, or seen?" and chose freedom* (`campaign/gm-reads.md`; `campaign/session-3-log.md`, The third advancement). **Here he says he doesn't have it yet.**
+- **His own face is "almost deliberately placed"** — *it is a copy: the face he imprinted, Rynmori's* (`campaign/chris.md`, The child shape, and the moults). *Chris wrote the tell himself.*
+- **A public sword lesson on the deck of a ship where Tristan is recruiting for a mutiny** (Blemer's warning, below). *Code doesn't know — Blemer told only Caine. A show of strength in front of the whole crew lands differently on the men Tristan has been talking to.* *A lesson Code keeps giving Kino is one he could stand to hear himself — "power has a curious way of turning men into the very things they once stood against" sits right beside Hardwire's cost* (`campaign/chris.md`, Hardwire's cost).
 
 ---
 
