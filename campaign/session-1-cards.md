@@ -321,10 +321,12 @@ Range: Both
 **CALL THE FALLEN**
 GREEN — SOUL
 Attack: Soul + d4
-Effect: Summon a spirit to your position. At the start of your next turn, it uses the Effect of the defender's card for you.
-Defense Effect: Summon a spirit to your position. At the start of your next turn, it uses the Effect of the attacker's card for you.
+Effect: Summon a spirit to your position. At the start of every turn, it uses the Effect of the defender's card for you.
+Defense Effect: Summon a spirit to your position. At the start of every turn, it uses the Effect of the attacker's card for you.
 Range: Both
 *"They still know the drill."*
+
+*Changed at print (Drew, 2026-12-18): **"at the start of your next turn" became "at the start of every turn"** — the spirit keeps using the borrowed Effect for as long as it stands, not once. A spirit is an Object, so it can be destroyed (`rules/combat.md`, Objects).*
 
 **FATHER'S COUNT**
 RED — BODY
@@ -403,10 +405,12 @@ Range: Both
 **MIXED PLATE**
 RED — BODY
 Attack: Body + d6
-Effect: Play a second card from your hand face up. Its Effect happens too.
+Effect: Play a second card from your hand face up. Its Effect happens.
 Defense Effect: Draw a card.
 Range: Melee
 *"A little of everything. Trust me."*
+
+*Changed at print (Drew, 2026-12-18): **"Its Effect happens too" became "Its Effect happens"**, so it doesn't read as though the second card's damage lands as well. **Only the second card's Effect** — not its attack.*
 
 **For Chris's sandbag** *(Drew, 2026-12-06)* — *goes to Code's advancement deck in the next round:*
 

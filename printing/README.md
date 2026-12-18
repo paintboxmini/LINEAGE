@@ -89,11 +89,11 @@ CHROME=/opt/pw-browsers/chromium-1194/chrome-linux/chrome
 
 **`generate-rules-pdf.py` writes its HTML next to itself, not next to your working directory.** Run it from anywhere and the output lands in `printing/`. *This dropped a stray `items.html` into the repo on 2026-09-22.* **Generate into a scratch directory and move the output there before doing anything else**, or check `git status` after.
 
-**Nothing generated for chat belongs in the repo.** The tracked HTML in this folder is the format, regenerated from the markdown by the scripts above. A one-off catalog or a single rules document built for somebody to read is output, and it goes to the person rather than into the tree.
+**Nothing generated for chat belongs in the repo.** The format lives in the scripts above and in `manifest.txt`; the HTML they write is build output and isn't tracked either. A one-off catalog or a single rules document built for somebody to read is output, and it goes to the person rather than into the tree.
 
-### What the tracked HTML is for
+### What the manifest is for
 
-**The 15 HTML files in this folder are the conventions, in executable form.** They are derived from the markdown and they are in git so that a change to a card is visible as a change to the sheet that prints it. *That is also what `./generate-all.sh` is really for — not the PDFs. Reasoning about which sheets should have moved after a rules edit has failed three times out of three, and rebuilding everything and diffing has caught it three out of three.* **The staleness check is the load-bearing half of that script and it does not need Chrome.**
+**`manifest.txt` is how a change to a card shows up as a change to the sheet that prints it.** One line per sheet with a hash of its HTML; rebuild, and a hash that moved names the sheet. *The HTML itself was committed for this job until 2026-09-25 — fifteen files nobody read — and the manifest replaced it* (Building everything, above). *That is also what `./generate-all.sh` is really for — not the PDFs. Reasoning about which sheets should have moved after a rules edit has failed three times out of three, and rebuilding everything and diffing has caught it three out of three.* **The staleness check is the load-bearing half of that script and it does not need Chrome.**
 
 ---
 
@@ -151,11 +151,12 @@ than a gap.*
 |---|---|
 | `generate-all.sh` | The entry point. Rebuilds everything and reports what moved. |
 | `generate-cards.py` | Card sheets. **Holds the seated set lists** — which cards are in the Oracle, the expansion and each encounter set. |
-| `generate-rules-pdf.py` | `packet` and `play-reference`. |
+| `generate-rules-pdf.py` | `packet`, `play-reference` and `turn-guide`. |
 | `generate-sheets.py` | Character sheets. Recomputes HP, hand size, initiative and deck maximum from each stat table, so a stat change has to come back through here. |
 | `generate-blanks.py`, `make-grain.py` | Blank stock and the paper-grain textures in `assets/`. |
 | `assets/` | Fonts and grain textures. **Inputs, and tracked** — an asset changing makes every PDF stale, which `generate-all.sh` checks for. |
-| `*.html` | Generated, and **tracked**: they are text, they diff cheaply, and they are what the staleness check compares against. |
+| `*.html` | Generated, and **not tracked** since 2026-09-25. They are rebuilt by `generate-all.sh` and hashed into `manifest.txt`. |
+| `manifest.txt` | **Tracked.** One line per sheet — what it holds and its hash — plus the repo's one card count. **The staleness check runs against it.** |
 | `card-art-prompts.md`, `sheet-art-prompts.md`, `card-styling-notes.md` | Working notes for the art and the layout. |
 
 **`generate-all.sh` builds print artifacts and nothing else, deliberately.**
