@@ -20,6 +20,8 @@ Pip formed from fragments of Steve's consciousness during the Final Current bath
 
 A bubble dragon. Small, iridescent, made of something that's already halfway gone. Big rainbow eyes. Wings like soap film. Orbits Steve constantly.
 
+**Art:** `characters/images/pip-art-01.jpg` *(2026-12-18)*
+
 **Pip is an invoice.** Wren spoke a binding statement about Steve's future that wasn't Wren's to speak (`characters/wren.md`, The declaration made on Steve's behalf). He went to the water without Wren, the pledge couldn't be kept, and the world charged the Price to the person it had been spoken *about* rather than the one who spoke it. Something is gone out of Steve. Whatever went into Pip is not in him anymore.
 
 **Pip is also a wonder.** Delighted by things, bad at hiding, gets bored, gets underfoot. None of that is a costume over the debt; it is simply also true.

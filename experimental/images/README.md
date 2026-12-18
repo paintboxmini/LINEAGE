@@ -18,3 +18,14 @@ Five pieces of mood art for female entities. **Not tied to anything yet** — no
 - `entity-pale-gold-ruin.jpg` — pale figure with a gold, branching crown in a ruined chapel, one hand ending in bone claws
 - `entity-cracked-thorn-crown.jpg` — woman with cracked, porcelain-pale skin, a thorn crown and a gold spiked halo, wrapped in chains
 
+### Unassigned *(Drew, 2026-12-18)*
+
+Sent as artwork for the game, with nothing in the files they clearly depict. **Kept here until they have a home**; the guesses are only guesses.
+
+- `unassigned-spined-crab-horror.jpg` — huge black eyes, a spined shell, two big claws, a scorpion's tail and a tongue
+- `unassigned-ship-graveyard.jpg` — wrecked ships stacked in a moonlit harbour, a few lanterns, a lone rowboat
+- `unassigned-swamp-galleon.jpg` — a galleon at anchor among giant trees in green swamp water. *Gharial is the swamp island on the map* (`places/gharial.md`)
+- `unassigned-chest-maw-horror.jpg` — a tall, slick, spined figure whose chest opens into a toothed mouth
+- `unassigned-crone-with-crows.jpg` — an old woman in a ragged hood on a rotten dock, lantern staff, knife, two crows
+- `unassigned-fog-bird-and-lantern.jpg` — a huge dark bird in fog facing a small goggled figure with a lantern; grey human shapes behind; glowing flowers. *Could be the Fog Basin — a Fogcaller with Echoes* (`bestiary/fogcaller.md`, `bestiary/echo.md`)
+- `unassigned-root-hollow-tree.jpg` — a great tree whose roots open on a glowing hollow. *Could be the Root Heart* (`bestiary/root-heart.md`)

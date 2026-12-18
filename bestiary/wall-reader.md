@@ -4,6 +4,8 @@
 
 **Cards:** `cards/wall-reader.md`
 
+**Art:** `bestiary/images/wall-reader-art-01.jpg` *(2026-12-18)*
+
 **Mind 1 / Body 4 / Soul 3 — HP 20**
 **Creature Threat Rating:** 8
 

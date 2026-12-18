@@ -6,6 +6,8 @@
 
 **Cards:** `cards/weeping-wolf.md`
 
+**Art:** `bestiary/images/weeping-wolf-art-01.jpg` *(2026-12-18 — small, too low-resolution to print at card size)*
+
 **A mini-boss** *(Drew, 2026-10-02)* — one wolf is an encounter on its own.
 
 **Mind 4 / Body 5 / Soul 4 — HP 28**
