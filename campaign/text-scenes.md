@@ -96,7 +96,7 @@
 
 - **Barb is aboard, sailing with the fleet, and Flint has appointed her captain of the Holly Mint** (`characters/barb.md`).
 - **She's unsure the crew will respect a young woman as captain**, *though over half of them are family of hers, by Flint's account.* **Flint is finding her someone to relay her orders** — *"I have just the guy in mind."*
-- **Caine has been treating her like a ghost since their first night.** **Flint told her Caine has a surprise for her** — *"something so special he fought an entire pirate crew just to bring it to you,"* and a wink about perfume. **Caine doesn't know Flint has promised this.**
+- **Caine has been treating her like a ghost since their first night.** **Flint told her Caine has a surprise for her** — *"something so special he fought an entire pirate crew just to bring it to you,"* and a wink about perfume. **And it's real**: *Caine commissioned a hollow glass rose at Reedmark, to fill with perfume from the capital for her* (`campaign/session-6-log.md`, Reedmark). **Flint knew — hence the wink.**
 
 ---
 

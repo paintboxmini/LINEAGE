@@ -18,6 +18,12 @@
 
 **A small settlement on the way, where they resupplied.** **There they found another ship bound for the capital to trade: Rusty's Anchor**, captained by **Rusty**, a Riverdog (`characters/rusty.md`). **Code offered to hire their services once they reach the capital.**
 
+**Also at Reedmark** *(Drew, 2026-12-18 — left out of the first account)* (`places/reedmark.md`):
+
+- **They found a glassblower, and Flint set up an ongoing trade deal with him** — *details to come.*
+- **They left Belder there, running a small stall selling the party's goods.**
+- **Caine commissioned a hollow glass rose from the glassblower** — **to fill with perfume from the capital, as a gift for Barb.**
+
 ## Barracuda, in the fog
 
 **After Reedmark, a thick fog settled in, and Barracuda ambushed them in it** (`characters/barracuda.md`). **No magic cannon — fire arrows and grappling hooks, then a boarding party onto Fortune's Fancy.** **The party fought valiantly and routed the boarders.**
