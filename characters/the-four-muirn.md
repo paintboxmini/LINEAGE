@@ -32,6 +32,7 @@
 
 - **They know of the cursegiver family** — *every Muirn does* (`factions-and-races/races-lizardkin.md`, The Cursegivers). **They will not talk about it to a stranger**, and **they go quiet if shown Caine's scrap.** *Belder, the elder, recognises what it is.* **This is Pat's thread** (`campaign/pat.md`) — *what Chris's plans turn up should reach it through Caine, not around him.*
 - **Tristan, the steersman, knows the way home.** *Gharial is found by following somebody, not by asking* (`places/gharial.md`). **They are that somebody** — *if they ever choose to be.*
+- **Tristan is plotting a mutiny for revenge** *(2026-12-18)*, *talking with Barracuda's old crew.* **Blemer told Caine in secret — it must never be known** (`campaign/text-scenes.md`, Blemer's warning). **Caine answered with a supper and an open door: anyone may leave at the capital, with 5 gold apiece.**
 - **Whether they turn** (`campaign/voyage-to-the-capital.md`, Open). **Barracuda is the obvious moment.** *What the Red Button Society offers them is the strongest reason they have not to — a place, rather than a hold.*
 - **They have every reason to hate the ship they're on.** *That fades with how they're treated, not with time.*
 

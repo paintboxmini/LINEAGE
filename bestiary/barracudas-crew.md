@@ -38,6 +38,8 @@
 
 ### GM only
 
+- **Tristan has been sounding them out for a mutiny** *(2026-12-18 — `campaign/text-scenes.md`, Blemer's warning)*. **Caine has offered every one of them a paid exit at the capital: 5 gold apiece.** *Who takes it, and who stays for Tristan, is the next question.*
+
 - **Barracuda is alive and will be picked up** (`characters/barracuda.md`). **Some of this crew will want to know it** — *and some will not.*
 - **"Which of his men swapped the dice" is still open** (`characters/barracuda.md`, Not Yet Set). **One fits now: one of these three** — *the hand that switched Samuel's loaded dice at the Den. And Samuel is on the Water Wing, in the same fleet.* **Offered, not set.**
 - **They are Guild men under a captain who is not in the Guild.** *Harlock has been looking the other way about the Water Wing* (`characters/harlock.md`, Threads). **A whole Guild ship changing hands is harder to look away from.**

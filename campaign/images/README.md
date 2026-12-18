@@ -8,6 +8,7 @@ Reference art for the player characters and their peoples. Nothing here is offic
 
 - `shunka-reference-cane-corso.jpg` — Pat's inspiration image for Shunka appearance (`factions-and-races/races-shunka.md`)
 - `chris-code-reference.jpg` — Chris's image for Code (`campaign/chris.md`)
+- `text-scenes/flint-vegetable-cuts.jpg` — *the vegetable-cuts chart Flint handed Barb to study* (`campaign/text-scenes.md`, Barb in the galley)
 - `kino-and-code-night-practice.jpg` — *Kino practising his fencing by lantern light on the Red Fisher, Code watching from the rail. Drew's, from a prompt written 2026-12-18. **Official campaign art.***
 - `kevin-flint-reference.png` — Kevin's image for Flint (`campaign/kevin.md`)
 
