@@ -7,3 +7,14 @@ Reference art and maps that aren't ready for canon yet. Nothing here is official
 ## Contents
 
 - `ollies-mermaids-approved-01.png` — first Ollie-approved art for her mermaids (`experimental/ollies-island.md`)
+
+### Female entities — inspiration *(Drew, 2026-12-18)*
+
+Five pieces of mood art for female entities. **Not tied to anything yet** — no creature, place or character uses them, and none of them decides anything.
+
+- `entity-armillary-crown.jpg` — robed, armoured figure with skeletal hands; in place of a head, brass armillary rings around a black void with purple light
+- `entity-tentacled-weaver.jpg` — many-limbed figure in purple, draped in webbing, with tentacles below. *Drew's aside: "could be a wrackclaw hive mother 😂"* — a joke, not a decision
+- `entity-red-veil.jpg` — woman veiled in dripping red strands, a spiked halo, bone spurs at the shoulder
+- `entity-pale-gold-ruin.jpg` — pale figure with a gold, branching crown in a ruined chapel, one hand ending in bone claws
+- `entity-cracked-thorn-crown.jpg` — woman with cracked, porcelain-pale skin, a thorn crown and a gold spiked halo, wrapped in chains
+
