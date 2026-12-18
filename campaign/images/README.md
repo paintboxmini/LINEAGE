@@ -11,5 +11,6 @@ Reference art for the player characters and their peoples. Nothing here is offic
 - `text-scenes/flint-vegetable-cuts.jpg` — *the vegetable-cuts chart Flint handed Barb to study* (`campaign/text-scenes.md`, Barb in the galley)
 - `kino-and-code-night-practice.jpg` — *Kino practising his fencing by lantern light on the Red Fisher, Code watching from the rail. Drew's, from a prompt written 2026-12-18. **Official campaign art.***
 - `kevin-flint-reference.png` — Kevin's image for Flint (`campaign/kevin.md`)
+- `caine-art-01.jpg` — *Caine on the deck at dusk, the three spirit dogs at his side.* **Drew's, from a prompt written 2026-12-18, to replace the online stock image** — *built from what the files say plus a few guesses (coat, eyes, scar, sash). **Pending Pat's approval**; if he doesn't take to it, the stock image stays his marker.*
 
-**At the table these are the players' position markers** — printed at card size with the character's name along the bottom, sleeved, the same recipe as the creature markers (`bestiary/images/README.md`). Caine's uses the Shunka reference above.
+**At the table these are the players' position markers** — printed at card size with the character's name along the bottom, sleeved, the same recipe as the creature markers (`bestiary/images/README.md`). Caine's uses `caine-art-01.jpg` *(from 2026-12-18, pending Pat)*; before that, the Shunka reference above.
