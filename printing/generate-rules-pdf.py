@@ -124,6 +124,14 @@ def convert(md_text, title):
             out.append(f'<h2>{inline(line[3:])}</h2>')
             i += 1
             continue
+        # Sub-sections. Without this a `### ` line fell through to the
+        # paragraph branch and printed as raw text — "### Advantage &
+        # Disadvantage" on the page, 45 times across the rules files
+        # (harness issue, fixed 2026-12-18).
+        if line.startswith('### '):
+            out.append(f'<h3>{inline(line[4:])}</h3>')
+            i += 1
+            continue
 
         # Table
         if line.startswith('|'):
@@ -233,6 +241,14 @@ h2 {{
   color: #2C5F9E;
   border-bottom: 1px solid #ccc;
   padding-bottom: 1.5mm;
+}}
+
+h3 {{
+  font-size: 11pt;
+  margin: 5mm 0 2mm 0;
+  color: #2C5F9E;
+  break-after: avoid;
+  page-break-after: avoid;
 }}
 
 p {{

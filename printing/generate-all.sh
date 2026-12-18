@@ -72,9 +72,16 @@ trap 'rm -f "$BEFORE" "$AFTER"' EXIT
 [ -f manifest.txt ] && cp manifest.txt "$BEFORE" || : > "$BEFORE"
 python3 manifest.py --print > "$AFTER"
 
+# Only the "Print artifacts" section names sheets. The card-count summary
+# above it is prose, and diffing the whole file once reported "three.html",
+# "core.html" and "cleared,.html" as stale sheets after a count change — its
+# first words read as file names (harness issue, fixed 2026-12-18).
+artifacts() { awk '/^## Print artifacts/ {p=1; next} /^## / {p=0} p' "$1"; }
+
 mapfile -t CHANGED < <(
   diff --changed-group-format='%>' --unchanged-group-format='' \
-       "$BEFORE" "$AFTER" 2>/dev/null | awk '!/^#/ && NF {print $1 ".html"}')
+       <(artifacts "$BEFORE") <(artifacts "$AFTER") 2>/dev/null \
+    | awk '!/^#/ && NF {print $1 ".html"}')
 
 # The HTML is no longer the whole input. Cards reference fonts and stock
 # textures out of assets/, so an asset can change while every .html stays

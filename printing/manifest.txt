@@ -13,7 +13,7 @@
     cleared, on the bench    45
     middle tier              37
 
-  every card in cards/      426   (Red 150, Blue 131, Green 141, colourless 4)
+  every card in cards/      434   (Red 153, Blue 133, Green 144, colourless 4)
 
 ## Print artifacts
 
@@ -34,6 +34,6 @@
   card-print-signatures           15 cards  7b19df7d4628
   card-print-washed-ashore        12 cards  e3989ec1d177
   character-sheets                4 sheets  39b0a7b322a9
-  packet                       15 sections  f3368dcf8ea1
-  play-reference               44 sections  67a05f944a7e
-  turn-guide                    4 sections  15c42da3f9f6
+  packet                       15 sections  1f48a9d62454
+  play-reference               44 sections  1ce2732ecca1
+  turn-guide                    4 sections  5bf31cf53007
