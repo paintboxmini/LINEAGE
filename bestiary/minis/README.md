@@ -16,6 +16,7 @@ From Drew's description of the rest of the collection:
 - **An army of knights, with cavalry**
 - **An army of samurai, plus ninjas**
 - **Handmade minis and handmade set pieces**
+  - **A black epoxy slime** *(Drew, 2026-12-18)* — *a puddle on the floor; on a dark enough floor, not seen at all.* **No creature yet.** *Drew may freehand it at the table first; design it properly afterwards, from whatever it did there.*
 - **Flora**: model plants and terrain growth
 - **Official D&D minis**, including **a beholder** and **an adult red dragon**
 - **Flat cutouts**: printed art on clear acrylic standees, so any picture can become a mini (`flat-cutout-example.jpg`). *That makes the art in `bestiary/images/` usable as minis too.*
