@@ -2,6 +2,8 @@
 
 *Ambient encounter — Lowland Fog Basin, outskirts of Eclipseria.*
 
+**Art:** `bestiary/images/fogcaller-and-echoes-art-01.jpg` *(2026-12-18 — the grey shapes behind the Fogcaller)*
+
 Not a threat. Not quite.
 
 ---

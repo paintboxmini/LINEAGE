@@ -4,6 +4,8 @@
 
 **Cards:** `cards/fogcaller-basin.md`
 
+**Art:** `bestiary/images/fogcaller-and-echoes-art-01.jpg` *(2026-12-18 — a Fogcaller in the Basin fog, with Echoes behind it)*
+
 **Mind 2 / Body 4 / Soul 3 — HP 21**
 **Creature Threat Rating:** 9
 
