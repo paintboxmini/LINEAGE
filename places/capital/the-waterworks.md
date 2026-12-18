@@ -53,6 +53,7 @@ The Bazaar predates most of the current Waterworks infrastructure and was simply
 - `places/capital/underground-bazaar.md` — the hidden pocket
 - `places/capital/underground-tavern.md` — the hidden pocket's other half, and the mine's upper mouth
 - `places/capital/the-wallows.md` — the mine shaft descending through this layer
+- `places/capital/the-sunken-run.md` — Harlock's smuggling route, from a sluice on the Quiet Arm to the Bazaar's junction *(2026-12-18)*
 - `places/capital/capital.md` — the city above
 - `factions-and-races/the-cellar-custodians.md` — who runs this level
 - `factions-and-races/the-weavers.md` — the guild sharing these tunnels

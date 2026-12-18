@@ -89,8 +89,14 @@
 - **The inner districts have barriers**, and **getting past them is nothing like breaking into a warehouse** — *a dome of Weaver threads that holds whoever touches it* (`places/capital/capital.md`, The Inner Precinct).
 - **Even the gate is a search** — bags opened on the stone, magic noted on a slate and *quietly reported upward* (`places/capital/capital.md`, Arrival — The Gate).
 
+## The session of 2026-12-18 — voyage done *(Drew, 2026-12-18)*
+
+**It opens with the fleet at the capital, approaching from the southeast, away from any main entry.** **Nothing came to a head on the way, so every thread arrives with them** — *subject to change at the table.* **If the party chooses more days at sea**, *the fallback is the Drowned Temple and settling the mutiny* (`places/the-drowned-temple.md`).
+
+**The way in is the Sunken Run** (`places/capital/the-sunken-run.md`): **a Custodian station on the Quiet Arm whose Station Chief takes Harlock's money, then a long, grinding maze of old-kingdom tunnels to the Bazaar.** *It's built not to be finished in one session.*
+
 ## Open
 
 - ~~**The route** — *which islands, and how many days*~~ *Settled (2026-12-11): moot if the next session opens in the capital.*
 - **Whether the four Muirn turn** — and when
-- **Who meets the crates in the tunnel**, and who is paid not to look (How the FourthEye gets in, above)
+- **Who meets the crates in the tunnel**, and who is paid not to look — *suggested (2026-12-18): **Ansel Grieve**, Station Chief of Low Sluice Station, is paid not to look; **Giblets' porters** meet the crates, and two have gone missing in the Run (`places/capital/the-sunken-run.md`). Drew to confirm.*

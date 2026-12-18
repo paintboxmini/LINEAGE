@@ -12,10 +12,10 @@
 
 ## 1. Before next session
 
-*Next session most likely opens with the party arriving at Eclipseria, with the Drowned Temple possibly saved for the way home* (`campaign/voyage-to-the-capital.md`).
+**Session of 2026-12-18 (Drew): it opens with the voyage done and the fleet at the capital, from the southeast. Nothing came to a head on the way, so every thread arrives with them** — *subject to change at the table; if the party wants more days at sea, the fallback is the Drowned Temple and the mutiny* (`campaign/voyage-to-the-capital.md`). **The way in is the Sunken Run** (`places/capital/the-sunken-run.md`).
 
-- **Does the Drowned Temple happen before the capital or on the way home?** (`places/the-drowned-temple.md`) *If before: the island's and temple's names.*
-- **Who meets Harlock's crates in the Waterworks tunnel, and who is paid not to look** (`campaign/voyage-to-the-capital.md`, How the FourthEye gets in). *The Giblets stall is the suggestion.*
+- **The Sunken Run's suggestions, for Drew to confirm**: *Station Chief Ansel Grieve at the gate; Giblets' porters (one alive, Nettle) on the far end; the Quiet Arm coming in from the southeast; Harlock's sign a fishhook; four crates; the tolls* (`places/capital/the-sunken-run.md`, Open).
+- **Who meets Harlock's crates in the Waterworks tunnel, and who is paid not to look** (`campaign/voyage-to-the-capital.md`, How the FourthEye gets in). *Suggested: Grieve is paid not to look, and Giblets' porters carry them (the Sunken Run).*
 - **Who goes in by the gate, and what it costs.** *The gate charges per person, per day of stay* (`places/capital/capital.md`, Arrival — The Gate). **The fleet carries four crews** — *the Fancy, the Water Wing, the Red Fisher, and the four Muirn* — **so who comes ashore is a real number.**
 - **What name each of them gives at the gate.** *Names, origin and business go on the slate. Code has a face for every answer; the others don't.*
 - **What Rusty's Anchor is hired for, and the price** (`characters/rusty.md`).

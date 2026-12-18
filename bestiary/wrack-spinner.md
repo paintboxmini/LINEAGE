@@ -1,0 +1,41 @@
+# Wrack Spinner
+
+*The swarm's long-legged cousin, in the tunnels under Eclipseria. Built 2026-12-18 for the Sunken Run (`places/capital/the-sunken-run.md`). **The name is a placeholder** — rename freely.*
+
+**Cards:** `cards/wrack-spinner.md`
+
+**Mini:** **Drew's red spider** (`bestiary/minis/README.md`, `red-spider.jpg`) — *dog-sized, spined, a cluster of yellow eyes.*
+
+**Mind 4 / Body 2 / Soul 2 — HP 14**
+**Creature Threat Rating:** 8
+
+**Deck (8 — 4 Blue / 2 Red / 2 Green), run from blanks only:** every Blue is WEB LINE, every Red is SPINE LEG, every Green is CEILING WALK (`cards/wrack-spinner.md`).
+
+**Blank deck:** Blue — WEB LINE *(Ranged)* · Red — SPINE LEG *(Melee)* · Green — CEILING WALK *(Both)* (`rules/gm-guide.md`, Running simple creatures from a blank deck)
+
+---
+
+## What It Looks Like
+
+**A spider-crab on stilts, rust-red, the size of a dog.** Legs far too long, every joint ending in a white spine. **A cluster of small yellow eyes** at the front of a low shell. *It walks the walls and the vault of a tunnel as easily as the floor.*
+
+**This is where the web comes from.** *A Wrackclaw spits a gob of it* (`bestiary/wrackclaw.md`, The web). **A Spinner strings it** — lines across a channel, sheets over an arch, a tunnel turned into a larder. **Where there's a lot of web, there's a Spinner on the ceiling.**
+
+## How It Fights
+
+- **WEB LINE roots you, and counts as a CARRION PULL.** *A Spinner with Wrackclaws gets you into the water twice as fast* — **that's the whole danger of it.**
+- **It stays back and high.** CEILING WALK moves it; SPINE LEG is for whoever climbs up after it.
+- **Low HP.** *Get to it and it folds. Getting to it is the problem.*
+
+## How Hard
+
+*Same test as the Hauler, 600 fights a row. **A floor.***
+
+| Fight | Party wins | Party HP left, of 63 | Downs |
+|---|---|---|---|
+| **One Spinner** | ~100% | ~58 | — |
+| **Spinner + 3 Wrackclaws** | ~99% | ~45 | 0.4 |
+| **Two Spinners + 2 Wrackclaws** | ~89% | ~31 | 1.1 — *strong* |
+| **Hauler + Spinner + 2 Wrackclaws** | ~93% | ~34 | 1.0 — *strong* |
+
+**A Spinner makes everything around it worse.** *Alone it's nothing; behind a line of Wrackclaws it's the reason someone goes in the water.*

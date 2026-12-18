@@ -14,3 +14,5 @@ Creature art, one file per piece, named for the creature it shows. Each one is r
 - `briar-scratcher-art-01.jpg` — a thorn-furred Scratcher raking a man's face (`bestiary/briar-scratcher.md`) *(2026-12-18)*
 - `fogcaller-and-echoes-art-01.jpg` — a Fogcaller in the Basin fog facing a small lantern-bearer, Echoes standing in the grey behind (`bestiary/fogcaller.md`, `bestiary/echo.md`) *(2026-12-18; Drew confirmed the read)*
 - `root-heart-art-01.jpg` — the Root Heart: a great tree whose roots open on a glowing hollow (`bestiary/root-heart.md`) *(2026-12-18; Drew confirmed the read)*
+- `wrack-hauler-art-01.jpg` — a spined, black-eyed crab horror with a scorpion's tail: the Wrack Hauler (`bestiary/wrack-hauler.md`) *(2026-12-18; moved from `experimental/images/`)*
+- `wrack-mother-art-01.jpg` — a many-limbed figure in purple, veiled in web, tentacles below: the Wrack Mother (`bestiary/wrack-mother.md`) *(2026-12-18; moved from `experimental/images/`, Drew's pick)*
