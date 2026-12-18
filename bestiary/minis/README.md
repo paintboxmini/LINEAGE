@@ -1,0 +1,84 @@
+# Drew's minis
+
+*Photos of Drew's painted miniatures (2026-12-18), so a new creature can be built toward a mini he already has.*
+
+**When adding a creature to Tales Untold, look here first** *(Drew, 2026-12-18)*. **A creature that comes with a mini goes over well at the table**, so if a mini fits, build toward it. *The minis come from other games and look it. What gets used is the shape and the feel; the name, the rules and the lore come from here, same as any other creature.*
+
+**GM side, like the rest of `bestiary/`.** *A photo here can show a creature the party hasn't met yet.*
+
+---
+
+## Not photographed yet
+
+From Drew's description of the rest of the collection:
+
+- **An army of undead**
+- **An army of knights, with cavalry**
+- **An army of samurai, plus ninjas**
+- **Handmade minis and handmade set pieces**
+- **Flora**: model plants and terrain growth
+- **Official D&D minis**, including **a beholder** and **an adult red dragon**
+- **Flat cutouts**: printed art on clear acrylic standees, so any picture can become a mini (`flat-cutout-example.jpg`). *That makes the art in `bestiary/images/` usable as minis too.*
+
+---
+
+## What's on the shelf
+
+*"Could stand in for" is a guess from the picture, not a decision.*
+
+**The party** *(Drew, 2026-12-18)*
+
+| Mini | Photo | Is |
+|---|---|---|
+| **Red-and-white hooded figure** | `shelf-full.jpg` | **Code** (Chris) |
+| **Lion-headed warrior** | `shelf-right-row.jpg` | **Caine** (Pat), *standing in for a Shunka* |
+| **Chef with a frying pan**, red neckerchief | `shelf-right-row.jpg` | **Flint** (Kevin) |
+
+**Creatures**
+
+| Mini | Photo | Could stand in for |
+|---|---|---|
+| **Belly-mouth ogre**: grey, huge, a fanged mouth where its head should open, a second mouth across the belly, a club on its shoulder | `mouth-ogre.jpg`, `flesh-hound-and-mouth-ogre.jpg` | **The Gluttony Abomination**: *several gaping maws and a big weapon* (`bestiary/gluttony-abomination.md`) |
+| **Lizard warrior**: green, crocodile-headed, big cleaver | `woman-in-blue-and-croc-warrior.jpg` | **A Muirn hunter** (`bestiary/muirn-hunter.md`) |
+| **Ram-horned beast**: shaggy, brown, curled horns, gold shield | `shelf-right-row.jpg` | **A minotaur** (`bestiary/minotaur.md`) |
+| **Flesh hound**: raw red skin, spines, a fanged face | `flesh-hound-and-mouth-ogre.jpg` | — |
+| **Red spider**: dog-sized, yellow eye cluster, white spines and claws, on a red-rock base | `red-spider.jpg` | — |
+| **Spined lizard**: small, blue and purple scales, an orange spiked crest | `spined-lizard-front.jpg`, `spined-lizard-back.jpg` | — |
+| **Purple worm** with orange plates and red pores, a rider on its back | `purple-worm-with-rider.jpg` | — |
+| **Brain-squid**: floating on a clear stand, the brain exposed, green eyes, tentacles below | `brain-squid.jpg` | — |
+| **Serpent-tailed stalker**: orange body, a long purple tail curled overhead | `serpent-tailed-stalker.jpg` | — |
+| **Troll shaman**: blue skin, tusks, skull-topped staff | `troll-shaman.jpg` | — |
+| **Stone golem**: red-and-white rock body with a sword | `shelf-right-row.jpg` | — |
+| **Winged imp**: red, horned, leaping off a rock | `winged-imp.jpg` | — |
+| **Flayed demon**: pink-orange, chains | `shelf-right-row.jpg` | — |
+| **Spiny yellow thrasher**: red mouth, spikes | `shelf-front.jpg` | — |
+| **Spiked hedgehog beast**: brown and red quills, low to the ground | `shelf-full.jpg` | — |
+| **Big green brute** | `green-brute.jpg` | — |
+
+**People**
+
+| Mini | Photo |
+|---|---|
+| **Dark knight**: black armour, gold trim, greatsword | `dark-knight-greatsword.jpg` |
+| **Chain brute**: bare-bellied, cigar, chain over the shoulder, striped trousers | `chain-brute-with-cigar.jpg` |
+| **Woman in blue**: long blue skirt, dark hair | `woman-in-blue-and-croc-warrior.jpg` |
+| **Red winged-helm knight** | `green-brute.jpg` |
+| **Unpainted silver knights**, several | `shelf-front.jpg`, `shelf-top-side.jpg` |
+| **A blue-hooded figure, a fur-cloaked figure, a green-hooded archer** | `shelf-front.jpg` |
+| **A small blue ninja** | `shelf-front.jpg` |
+
+**Set pieces**
+
+- **A tree-house door**: a round wooden door in a gnarled trunk with a stone face, skeletons around it (`shelf-front.jpg`)
+
+---
+
+## Photos
+
+| File | What it shows |
+|---|---|
+| `shelf-full.jpg` | The whole shelf |
+| `shelf-front.jpg` | Top row on the game box, monsters in front |
+| `shelf-top-side.jpg` | The top row from the side |
+| `shelf-right-row.jpg` | The right-hand row in front of the boxes |
+| *the rest* | One mini each, named for what it shows |

@@ -24,3 +24,7 @@
 - **Still to raise** — *the race traits are D&D and don't carry over; the Shunka, Lizardkin and Riverdog descriptions conflict with the files; Caine, Flint, the Holly Mint and Rusty's Anchor are other players' to assign.*
 
 *Everything else stays a proposal. Rulings land in the files they touch; this list is the index.*
+
+## Also from Chris
+
+- **`pages/alden-coise-papers.jpg`** *(received 2026-12-18, via Drew)* — **a picture of Code's papers**: a Vulture's Nest resident card for "Arden Coise", financier, Red Button Society, from the Southern Territories, issued the 3rd of Harvest, Year 427, expiring Year 432, ID VR-4187, with a grey-haired, monocled gentleman in the portrait. **Chris made it** *(Drew, 2026-12-18)*. **It matches the files on the age** — a gentleman in his late forties or fifties (`campaign/chris.md`, The papers describe somebody). **Two things on it are new and stay proposals:** *"Financier"* (Drew has the real Alden Coise as a small-time merchant who carries himself like nobility, `campaign/chris.md`), and **the year — nothing in the files sets a calendar.**

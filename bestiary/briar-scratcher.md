@@ -11,6 +11,8 @@
 **Blank deck:** Blue — SKITTER AWAY *(Both)* · Red — RAKING CUT *(Melee)* · Green — NIP AND TEAR *(Melee)* (`rules/gm-guide.md`, Running simple creatures from a blank deck)
 **Cards:** `cards/briar-scratcher.md`
 
+**Art:** `bestiary/images/briar-scratcher-art-01.jpg` *(2026-12-18)*
+
 ---
 
 ## Appearance

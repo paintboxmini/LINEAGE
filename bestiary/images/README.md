@@ -9,3 +9,8 @@ Creature art, one file per piece, named for the creature it shows. Each one is r
 ## Contents
 
 - `wrackclaw-art-01.png` — Wrackclaws in the wrack line at the river's edge (`bestiary/wrackclaw.md`)
+- `wall-reader-art-01.jpg` — the many-armed figure feeling its way along a wet ledge in a ribbed tunnel (`bestiary/wall-reader.md`) *(2026-12-18)*
+- `weeping-wolf-art-01.jpg` — the grown Ocellus, eyes all down its body, dripping (`bestiary/weeping-wolf.md`) *(2026-12-18; small — too low-resolution for a card-size print)*
+- `briar-scratcher-art-01.jpg` — a thorn-furred Scratcher raking a man's face (`bestiary/briar-scratcher.md`) *(2026-12-18)*
+- `fogcaller-and-echoes-art-01.jpg` — a Fogcaller in the Basin fog facing a small lantern-bearer, Echoes standing in the grey behind (`bestiary/fogcaller.md`, `bestiary/echo.md`) *(2026-12-18; Drew confirmed the read)*
+- `root-heart-art-01.jpg` — the Root Heart: a great tree whose roots open on a glowing hollow (`bestiary/root-heart.md`) *(2026-12-18; Drew confirmed the read)*
