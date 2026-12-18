@@ -26,6 +26,14 @@ From Drew's description of the rest of the collection:
 
 *"Could stand in for" is a guess from the picture, not a decision.*
 
+**The party** *(Drew, 2026-12-18)*
+
+| Mini | Photo | Is |
+|---|---|---|
+| **Red-and-white hooded figure** | `shelf-full.jpg` | **Code** (Chris) |
+| **Lion-headed warrior** | `shelf-right-row.jpg` | **Caine** (Pat), *standing in for a Shunka* |
+| **Chef with a frying pan**, red neckerchief | `shelf-right-row.jpg` | **Flint** (Kevin) |
+
 **Creatures**
 
 | Mini | Photo | Could stand in for |
@@ -55,9 +63,6 @@ From Drew's description of the rest of the collection:
 | **Chain brute**: bare-bellied, cigar, chain over the shoulder, striped trousers | `chain-brute-with-cigar.jpg` |
 | **Woman in blue**: long blue skirt, dark hair | `woman-in-blue-and-croc-warrior.jpg` |
 | **Red winged-helm knight** | `green-brute.jpg` |
-| **Lion-headed warrior** | `shelf-right-row.jpg` |
-| **Chef with a frying pan**, red neckerchief | `shelf-right-row.jpg` |
-| **Red-and-white hooded figure** | `shelf-full.jpg` |
 | **Unpainted silver knights**, several | `shelf-front.jpg`, `shelf-top-side.jpg` |
 | **A blue-hooded figure, a fur-cloaked figure, a green-hooded archer** | `shelf-front.jpg` |
 | **A small blue ninja** | `shelf-front.jpg` |
