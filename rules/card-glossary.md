@@ -57,7 +57,7 @@ Evade stacks. Each stack protects against one attack. Only one Evade triggers pe
 
 **Cover Evade is not this keyword.** Taking cover grants a dodge that rolls the same way but persists instead of being spent, and it takes the place of your stacks while it lasts rather than adding to them (`rules/combat.md`, Positioning → Cover).
 
-**(8) Exile**
+**(9) Exile**
 Remove a card from play for the rest of combat. It does not go to the discard pile and cannot be retrieved. When combat ends, exiled cards return to their owner's discard.
 
 **A status card that is exiled is destroyed instead** — it never comes back. Exile is the one way to answer a Wound, an Exhaust, or a curse permanently in the middle of a fight.
@@ -93,7 +93,7 @@ For worked cases covering all of the above, see `rules/initiative-shift-examples
 **(4) Lifesteal**
 Heal for half the damage this attack actually dealt to HP, rounded down — after Resist and any other reduction, since that's the amount that landed.
 
-**(23) Resist**
+**(24) Resist**
 The next time an enemy successfully attacks you, take half damage rounded down. Expires after the next successful attack against you.
 
 Resist stacks. Each stack halves one successful attack; only one stack applies to a given attack. "Resist X" grants X stacks. 1 stack of Resist and 1 stack of Vulnerable (below) held at the same time cancel each other out, checked before either applies.
@@ -152,6 +152,15 @@ Prevent the next Debuff (above) applied to you. Triggers automatically the insta
 
 **Flow is not FLOW.** There is also a core card named FLOW (`cards/green-soul.md`), and Code holds it. **Whenever card text says Flow, it means this keyword, never that card** — the keyword is written *Flow*, the card's name always *FLOW*. It is a signature keyword for now — Chris's cards are the ones that use it (`cards/chris.md`), which is why the core count is zero.
 
+**(2) Reshuffle** *(Drew, 2026-12-06)*
+**When your deck is empty and you would draw, you shuffle your discard pile into a new deck. That is a Reshuffle, and nothing else is.** A Wound or any other card shuffled into your deck does not count, and neither does an effect that tells you to shuffle. *It counts whichever draw empties the deck — the start-of-turn draw, or a card that says "draw" — so drawing is how you get there faster.*
+
+**Cards and gear reward it**: *"whenever you Reshuffle…"*, or *"for each time you have Reshuffled this combat…"* **At the table, keep a die by your deck and turn it up one each time you Reshuffle** — *that is the count.*
+
+**How often it happens without trying:** *at Drew's table, in about half of fights* (Drew, 2026-12-06); *in the simulator, about one fight in three, usually once and late* (2026-12-06). **So a Reshuffle reward is mostly useless taken on its own. It is something to build toward** — *drawing, discarding, and Exiling cards out of your own deck all speed it up.* **Wounds slow it down**: *every one is another card to draw through before the payoff.*
+
+**Keep it to players for now.** *A creature's deck is small — a Wrackclaw holds four cards — so a creature with a Reshuffle reward would trigger it constantly. One that ever gets one wants a much smaller payoff.*
+
 **(4) Immunity**
 The next attack damage you would take is reduced to 0. Nothing else about the exchange changes: cards are chosen and revealed as normal, the RPS outcome stands, and the attacker's Effect and any Defense Effect trigger exactly as they otherwise would. Only the damage is negated.
 
@@ -178,6 +187,8 @@ A stat change lasts for the combat unless a card says otherwise, then the stat �
 ## Status Cards
 
 Status cards are placed into decks as consequences. They cannot be played. They must be managed.
+
+**Once a status card leaves you, it never comes back to you** *(Drew, 2026-12-06)*. **Removed is removed, even when the removal was meant to be temporary.** *Most cards come back — an Exiled card returns to its owner's discard when combat ends, and a card swapped to an opponent goes home at the end of the fight. A status card does neither.* **Exile already worked this way** (Exile, above: an exiled status card is destroyed), **and this extends it to every way a status card can leave**: *swapped, stolen, passed on.* **If it went to someone else, it is theirs now; if it went nowhere, it is gone.**
 
 ---
 

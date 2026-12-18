@@ -110,6 +110,6 @@
 
 - **What Marta makes of five Wrackclaws** — jerky, bread, or a polite no
 - **Which Red Scarf saw**, and what Kino does with it
-- **What Kino makes of Code** — a grown man asking to join a gang that exists to get children to fourteen (`places/vultures-nest.md`, Fourteen)
-- **Whether the count still happens** (`places/vultures-nest.md`, Beat five), with three of the Arcadia's crates now missing
+- ~~**What Kino makes of Code** — a grown man asking to join a gang that exists to get children to fourteen (`places/vultures-nest.md`, Fourteen)~~ *Settled (2026-12-11): Code was initiated as a Red Scarf (`campaign/session-2-log.md`).*
+- ~~**Whether the count still happens** (`places/vultures-nest.md`, Beat five), with three of the Arcadia's crates now missing~~ *Settled (2026-12-11): the game moved past the count.*
 - **Flint's trade with Marta** — what she pays in from here on, and what the Peppers say about a son selling grace on his own

@@ -307,6 +307,27 @@ What the kit delivers so far:
 
 ---
 
+## How Chris plays — the sandbag *(Drew, 2026-12-06)*
+
+**He cycles the least of the three, on purpose.** **He plays the weakest options in his hand and leans on his Passives**, so he can **hold on to a strong hand he has spent time sculpting, for when things get dire.** *Design for it: rewards for holding cards suit him far better than rewards for burning through the deck* (`rules/card-glossary.md`, Reshuffle).
+
+**First card for it: POISED** — *Ongoing: while your hand is full, your attacks deal +2 damage* (`campaign/session-1-cards.md`, For Chris's sandbag).
+
+### Full Hand — a keyword, sketched *(2026-12-06; not in use)*
+
+**Full Hand: X** — *if your hand is full when this resolves, X.* **Full means at least as many cards as your hand size.**
+
+- **The other way to be full while playing from hand** *(Drew spotted it, 2026-12-06)*: **hand size only limits the start-of-turn draw** — *"draw until you reach your maximum hand size"* (`rules/combat.md`, Turn Structure) — **and nothing makes you discard down.** *Every "draw a card" that lands between his turns — a Defense Effect that draws, an ally's AID — puts him over his hand size.* **Over by one, he can play a card and still be full when it lands.** *So the sandbag has a second engine: draw on defence, hold, then swing from hand with the bonus intact.*
+- **And the sneakiest route** *(Drew, 2026-12-06)*: **a Wound counts as a card in hand.** *An enemy who puts one straight into a full hand — FLAY does exactly that* (`cards/barracuda.md`) — **has put him over his hand size, and handed him his bonus.** *Any status card that lands in hand does the same. The cards that are meant to hurt a sandbagger end up feeding him.*
+- **And then he gives it back** *(Drew, 2026-12-06)*: **with TURN THE MIRROR, the card he swaps away is his choice** (`campaign/session-1-cards.md`) — **so the Wound goes into the enemy's hand, on an attack that was still full when it landed.** *The attack half needs a tie; the defence half doesn't, so blocking with it passes the Wound back any time he wins the reveal.*
+- **Ruling** *(Drew, 2026-12-06)*: **once a status card leaves you, it never comes back to you — even if the removal was only meant to be temporary** (`rules/card-glossary.md`, Status Cards). *So a Wound passed with TURN THE MIRROR is the enemy's now, and doesn't go home when the swapped cards do.*
+
+- **Why a keyword:** *Flow* became Chris's signature word (`rules/card-glossary.md`, Flow); **Full Hand would name his other habit** — *the same shape of rule, a condition then a payoff, short enough to print.*
+- **What it rewards:** attacking and defending with Passives, and holding a sculpted hand. **Playing from hand switches it off until the next draw.**
+- **Where it could go:** his cards, his Passives' upgrades, and gear — *a Full Hand: +1 damage weapon is a Tier 1 shape.*
+- **The thing to watch:** *Full Hand and Flow pull in different directions — Flow wants a fresh colour every reveal, Full Hand wants him not to reveal from hand at all.* **A card that pays off both is the hardest test of whether he can play the tension.**
+- **When to make it real:** *if POISED plays well and Chris wants more of it.* **Until then it is a sketch, not a glossary entry.**
+
 ## Skills
 
 **One Skill and one ability** *(Drew, 2026-11-05)*: **Netrunner is replaced by Hardwire, which is an ability, not a Skill** (Chris's packet — Drew's rulings, above).
@@ -720,7 +741,7 @@ Range: Melee
 - ~~**What name is on them**~~ — **Alden Coise** *(Chris, via Drew, 2026-11-12)*
 - Appearance, voice, backstory detail beyond the above
 - Price
-- **MEASURE, SEED, KILLSWITCH** — his starters, one per colour. *Chris kept SEED; SHARD is planned for his advancement deck (Drew, 2026-11-05).* SEED's growth rate and KILLSWITCH's d4 both want a table test
+- ~~**MEASURE, SEED, KILLSWITCH** — his starters, one per colour. *Chris kept SEED; SHARD is planned for his advancement deck (Drew, 2026-11-05).* SEED's growth rate and KILLSWITCH's d4 both want a table test~~ *Settled (2026-12-11): settled: Chris kept SEED; SHARD is in his advancement deck.*
 - **FOLLOW THROUGH** — held back as a later reward; when and how it arrives is open
 - Whether Mimicry takes a Price on top of its restrictions, or whether the restrictions are the cost. **The touch rung, added 2026-09-26, pushes hard toward the second** — the Trait now has a three-step ladder where the good end costs a scene, and that is a real price paid in fiction instead of on the sheet
 - **Whether the University hunts him publicly or quietly.** A notice would be a drawn likeness (The papers describe somebody, above). Whether they would post one depends on what they want him for and how far their reach goes, both of which are open. **The favoured shape, if they go public, is a cover story: Code wanted for the disappearance of his father** *(Drew, 2026-09-28: "diabolical")*. It recruits the whole kingdom without saying what he is, the one man who could clear him is the man he is accused of, and **anybody who saw that night from outside saw a son flee while his father went down — dragged off by a friend.** *That last part lands on Kevin too* (`campaign/kevin.md`, And then it ended badly). Still a hook, not a decision

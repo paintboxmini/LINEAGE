@@ -13,6 +13,12 @@ The split against `experimental/`: experimental holds world lore that isn't sett
 
 *The ownership doesn't change — anything filled in for Pat or Kevin is still theirs to overrule. What changes is whether a blank is a space being kept for someone or just a gap nobody is coming to fill.*
 
+**Drew doesn't track player gold** *(2026-12-14)* — *the players keep their own count. Don't build an accounting of it; a player's stated total stands unless something at the table says otherwise.*
+
+**Cards one player designs for another go in the advancement deck as a suggestion** *(Drew, 2026-12-17)* — *the owner meets it in an offer and can pass. Passing is a legitimate answer, not a slight* (CONVERSION, Pat's design for Code — `campaign/session-1-cards.md`).
+
+**No item cards** *(Drew, 2026-12-05)* — *the players agreed: items stay on the sheet, not in a pile beside the deck.*
+
 **Fiction is the player's, mechanics are the GM's** *(2026-09-26)*. Who the character is, what they want, what they want to be able to do: theirs, and the reason any of these files are worth reading. **The rule that makes it work at the table is Drew's**, because balance is only visible from the whole pool and because the game has to outlive any one character. A player's mechanical idea is input and it is wanted — it gets taken seriously and then designed. *Chris asked for a touch restriction on Mimicry; the three-rung ladder it became is `campaign/chris.md`, What it can't do.*
 
 **Weekly Friday games** from session one, 2026-10-16.
@@ -35,6 +41,12 @@ The split against `experimental/`: experimental holds world lore that isn't sett
 | `campaign/back-in-the-nest.md` | **Plans for the return** — who is after them, Harlock looking away, a new family, the shops they never found |
 | `campaign/session-4-log.md` | **What actually happened in session four** — the warehouse rescue, Mercer, the Muirn ship |
 | `campaign/session-5-log.md` | **What actually happened in session five** — the Coil skipped, the Bowsprit Lance, the Gowra, Borager |
+| `campaign/next-session-decisions.md` | **The short list of decisions** — what's needed before next session, and what looks settled. *The full inventory is `agent-tools/list-open.py`* |
+| `campaign/text-scenes.md` | **Scenes played by text between sessions**, as the players and Drew wrote them |
+| `campaign/handouts/` | **Documents the players made**, saved as received — *transcribed, with page images. Chris's first three: the Red Fisher's crew, the Red Button Book, Races of the Realm* |
+| `campaign/card-picks.md` | **Every card offered at advancement, and whether it was taken** — *what the players actually value* |
+| `campaign/fight-record.md` | **Every real fight in five lines**, next to what the simulator said — *the table's calibration* |
+| `campaign/session-6-log.md` | **What actually happened in session six** — Reedmark, Rusty's Anchor, the fog ambush, Code takes Barracuda's ship |
 | `campaign/session-4-plan.md` | **Plans for session four** — Muirn raiders on the water |
 | `campaign/session-3-log.md` | **What actually happened in session three** — the Water Wing stolen, Pneum, the Thieves Den fire |
 | `campaign/session-2-log.md` | **What actually happened in session two** |

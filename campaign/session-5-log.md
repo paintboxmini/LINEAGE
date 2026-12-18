@@ -31,7 +31,7 @@
 
 **Code had Flint help harvest the skin, the tusks, a hundred pounds of meat, and two venom sacks from the head.** **The tusks inflict Weak, so Drew ruled it a toxin** — *the venom sacks are where it comes from.*
 
-**The Fancy became a macabre scene.** **Half the meat was salted; the rest hung in strips off the rigging to dry.** **Code repainted the Fancy in another layer of red, in the Gowra's blood.**
+**The Fancy became a macabre scene.** **Half the meat was salted; the rest hung in strips off the rigging to dry** — *all of it salted or cured, none fresh* (Drew, 2026-12-05). **Code repainted the Fancy in another layer of red, in the Gowra's blood.**
 
 *The venom sacks and the meat are Kevin's kind of ingredient — what they do is decided with him at the table* (`campaign/kevin.md`, The Ingredients).
 
@@ -39,8 +39,12 @@
 
 **Sailing roleplay and crew bonding for the rest of the night.**
 
-- **Tristan, the steersman, secretly resents that their old crew were killed.** **Code caught on, and is working on building trust** (`characters/the-four-muirn.md`). *The four are named: Tristan, Bwimmer, Belder, Borager.*
+- **Tristan, the steersman, secretly resents that their old crew were killed.** **Code caught on, and is working on building trust** (`characters/the-four-muirn.md`). *The four are named: Tristan, Blemer (first given as Bwimmer), Belder, Borager.*
 - **Borager held the line for Caine.**
+
+## Advancement
+
+*From Drew's photos (sent 2026-12-11); Kevin was out.* **Code took HARDEN** (passed SILVER FLASH, SHARD). **Caine took DRILLED** (passed SENTRY'S CALL, SHARED BURDEN) (`campaign/card-picks.md`).
 
 ## Drew's calls
 
@@ -53,5 +57,5 @@
 
 ## Open
 
-- **Flint's advancement** — *the text week that was to earn his stat point and card didn't happen*
+- ~~**Flint's advancement** — *the text week that was to earn his stat point and card didn't happen*~~ *Settled (2026-12-11): +1 Body and INTERRUPT (`campaign/session-6-log.md`).*
 - **What the Gowra venom and meat do** — *Kevin and Drew, at the table*

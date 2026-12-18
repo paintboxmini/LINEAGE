@@ -223,11 +223,11 @@ Kino surfaces again if the party stays long enough or returns. He'll pretend it 
 
 ### Kino and Bean
 
-**Kino / "Sawyer"** — fifteen. Messy brown hair, green eyes. Red scarf tied properly. Runs a kid theft operation on the docks. Gives the name Sawyer without hesitation. Doesn't correct people who use it. Keeps Kino private.
+**Kino / "Sawyer"** — fifteen. **Past fourteen, so aged out of the Scarves** (Fourteen, below) — *which is why he sails with Code now, as his lieutenant aboard the Red Fisher* (Drew, 2026-12-12; `campaign/handouts/chris/captains-crew.md`). Messy brown hair, green eyes. Red scarf tied properly. **Kino Raines now** — *Code took him as his little brother and lieutenant aboard the Red Fisher, with a second red button* (`campaign/text-scenes.md`, Kino's sword lesson). **Why he wants the sword** *(Drew, 2026-12-18)*: **to protect his friends** — *he's tired of being a common thief, tossed about by the whims of people with power* (`campaign/text-scenes.md`, Kino's sword lesson). Runs a kid theft operation on the docks. Gives the name Sawyer without hesitation. Doesn't correct people who use it. Keeps Kino private.
 
 He will hand the bags back completely clean if it comes to that. Charming about it. The party will like him despite themselves. *In progress — see note below.*
 
-**Bean** — second in command. Probably not his real name either. Too eager. Telegraphs everything with his eyes a half-second before it happens. The visible one. Players who think they've figured out the operation because of Bean have not figured out the operation.
+**Bean** — second in command. **About ten years old, and not a Glasskin** *(Drew, 2026-12-12)*. Probably not his real name either. Too eager. Telegraphs everything with his eyes a half-second before it happens. The visible one. Players who think they've figured out the operation because of Bean have not figured out the operation.
 
 Kino keeps him close anyway.
 

@@ -43,6 +43,15 @@ The working counter, not the shrine. Harlan Vetch is the master smith — weapon
 
 ---
 
+### Whetstone Blade
+*Price: ~200 gold (Tier 1 weapon, `rules/equipment.md`)*
+
+**Equipment — Weapon (Tier 1). Effect:** Whenever you Reshuffle, gain Armour 1 and +1 attack damage for the rest of combat (`rules/card-glossary.md`, Reshuffle).
+
+A plain blade with a whetstone set into the guard, and a habit: every pass through a fight, it gets sharper. *Harlan Vetch sells it as a slow starter — "useless for the first ten minutes, and then it isn't."*
+
+---
+
 ### First Blood
 *Price: ~200 gold (Tier 1 armor)*
 

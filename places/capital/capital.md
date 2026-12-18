@@ -150,6 +150,8 @@ The Regency knows exactly where they went. The Regency profits from what they do
 
 ## The Inner Precinct
 
+**The barrier** *(Drew, 2026-12-05)*: **a dome of threads over the inner districts, laid out like an electric fence — a working of the Weavers** (`factions-and-races/the-weavers.md`), *binding magic drawn from the same Grid that lights the city.* **Touching it holds you in place until the authorities arrive.** *Near-invisible until it catches the light — a purple-edged shimmer, like every thread of the Grid.*
+
 Past the Marketplace's noise, closer to the Citadel, the chaos gives way to something more deliberate. The Inner Precinct is the true administrative ring around the seat of power — four Halls, each standing under the physical and political shadow of the council member who runs it. There are no intermediary guildmasters here; the council members are the operational heads of their own branches, and the Halls are simply where that work happens.
 
 **Traders' Hall.** Closest to the Marketplace edge and the most publicly accessible of the four — a broad, low building of pale stone, arches and long counters open to the day, a constant low murmur of voices and shifting paper. Licenses, Wardens, disputes, the daily commercial paperwork. Lady Elara works here.

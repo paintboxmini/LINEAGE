@@ -12,6 +12,8 @@
 
 *Worth stating plainly because it is an easy line to over-read: a glasskin player character has no speech restriction of any kind. The chord is a piece of poignancy about identity, not a disability, and running it as one would take a race off the table for no good reason.*
 
+**Lifespan: an ordinary human one, 80 to 100 years** *(Drew, 2026-12-08)*. **The elf comparison Drew gave the table** *(grace, slender builds, a strong connection to magic, pointed ears)* **stops there** — *no elvish creation story; they are not a first people, and not long-lived.*
+
 **Where they are.** Concentrated at Glasslight Reach and thin everywhere else. Most of the Cartographers Guild's surveyors are Glasskin, trained first on the Soft Edge (`factions-and-races/the-cartographers-guild.md`, Structure). Most who leave don't stop wanting to come back — losing the town means losing the only other voices that can complete your own name with you, and that pull doesn't fade the way ordinary homesickness does.
 
 **The one real exception is Pneum** (`places/pneum.md`), a People of Promise island northeast of Vulture's Nest founded by glasskin who left the Reach centuries ago. **The pull did not fade there, and it did not win either.** Their funeral barges still run the founders' road all the way back — down to the quay at the foot of the Glasslight cliffs, where the dead are released into the grey water — and then they turn around and go home. ***They tie up at the bottom of the cliff and they do not climb.*** *Every generation comes back to the town, stands under it, and leaves without going up. Nobody wrote that rule and nobody breaks it.*

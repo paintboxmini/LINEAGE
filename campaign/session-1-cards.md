@@ -268,7 +268,197 @@ Range: Melee
 - **Diversify the mechanics.** *Drew is planning to give an outside AI a game summary with card examples, keywords left out, to see what shapes come back.*
 - **Reaching into an enemy's hand and deck belongs in it.** *That is barred from the starting Oracle only; "later Oracle additions" are named as where those cards go* (`rules/cards.md`, The Oracle Deck).
 
+### The second refill *(approved 2026-12-06)*
+
+**Brainstormed by an outside AI from a keyword-free briefing, then cut down to one idea per card** (Drew, 2026-12-06). *It hit every gap asked for — hand and deck reach, the colour contest, ties — and nearly every card did two or three things; these keep the best one.* **Code's spread across colours on purpose**, since his deck already leans Blue.
+
+**Not Oracle cards** — *several reach into an enemy's hand or deck, which only the starting Oracle bars* (`rules/cards.md`, The Oracle Deck).
+
+**Why those are middle tier** *(Drew, 2026-12-06)*: **taking one colour out of the contest is powerful** — *AXIOM, "name a colour; they cannot play it on their next reveal", is middle tier, and FALSE EDGE goes further: the named colour loses* (`cards/tiers/middle.md`). **SLIP THROUGH was far too strong — high middle, maybe high tier — and even there it needs a Save.** *The look-and-discard is gone entirely* (Drew, 2026-12-06): **the swap alone is very powerful, and it sits behind a Body Save at DC 10 + Code's Mind — 14 today.** *Body, because a Save against forced movement is a Body Save* (`rules/resolution.md`, Saves). *The DC is written as a formula on purpose, the way Drew wanted: it grows with Code.* *CALL THE FALLEN borrows an enemy's card and BARBED REMINDER reads a hand; SEASONED SHOT's d8 and forced choice, and MIXED PLATE's two Effects at once, are the step up for Flint.*
+
+**The shape, per player** *(Drew, 2026-12-06)*: **three cards at about the power of what they already hold, and two of middle-tier quality.**
+
+| | At their level | Middle tier |
+|---|---|---|
+| **Chris (Code)** | BLADE MEMORY *(Red)* · TURN THE MIRROR *(Green)* · BORROWED FACE *(Green)* · **CONVERSION** *(Green; Pat's design, added 2026-12-17)* | FALSE EDGE *(Blue)* · SLIP THROUGH *(Green — high middle; the swap only, behind a Save)* |
+| **Pat (Caine)** | FATHER'S COUNT *(Red)* · LOCK SHIELDS *(Blue)* · STANDING WATCH *(Green)* | CALL THE FALLEN *(Green)* · BARBED REMINDER *(Red)* |
+| **Kevin (Flint)** | SCRAP POT *(Red)* · TABLE SCRAPS *(Blue)* · FRUIT FUSE *(Green)* | SEASONED SHOT *(Red)* · MIXED PLATE *(Red)* |
+
+**FALSE EDGE**
+BLUE — MIND
+Attack: Mind + d4
+Effect: Name a colour. The defender's next card of that colour loses the contest.
+Defense Effect: The attacker reveals their hand.
+Range: Melee
+*"I already know which face you'll wear."*
+
+**BLADE MEMORY**
+RED — BODY
+Attack: Body + d6
+Effect: Deal +2 damage this attack.
+Defense Effect: The attacker's next attack is played face up.
+Range: Melee
+*"It remembers the cut better than you do."*
+
+**SLIP THROUGH**
+GREEN — SOUL
+Attack: Soul + d4
+Effect: The defender makes a Body Save, DC 10 + your Mind. On a failure, swap positions with them.
+Defense Effect: You may change position.
+Range: Both
+*"The wall wasn't solid a moment ago."*
+
+**TURN THE MIRROR**
+GREEN — SOUL
+Attack: Soul + d6
+Effect: If this is a tie, swap a card from your hand with a random card from the defender's.
+Defense Effect: Swap a card from your hand with a random card from the attacker's.
+Range: Both
+*"I was already wearing your timing."*
+
+*Swapped cards go back to their owners when the fight ends — except a status card, which never comes back once it has left you* (`rules/card-glossary.md`, Status Cards).
+
+**CALL THE FALLEN**
+GREEN — SOUL
+Attack: Soul + d4
+Effect: Summon a spirit to your position. At the start of your next turn, it uses the Effect of the defender's card for you.
+Defense Effect: Summon a spirit to your position. At the start of your next turn, it uses the Effect of the attacker's card for you.
+Range: Both
+*"They still know the drill."*
+
+**FATHER'S COUNT**
+RED — BODY
+Attack: Body + d6
+Effect: Deal +2 damage this attack. If this is a tie, apply Initiative Shift -2 to the defender.
+Defense Effect: Gain Resist. If this is a tie, apply Initiative Shift -2 to the attacker.
+Range: Melee
+*"One... two... still standing."*
+
+**BARBED REMINDER**
+RED — BODY
+Attack: Body + d6
+Effect: If this is a tie, the defender reveals their hand and discards a card of your choice.
+Defense Effect: If this is a tie, the attacker discards a random card.
+Range: Melee
+*"The spikes remember every grip."*
+
+**SEASONED SHOT**
+RED — BODY
+Attack: Body + d8
+Effect: Name a colour. The defender discards a card of that colour, or this attack deals +2 damage.
+Defense Effect: The attacker discards a random card.
+Range: Ranged
+*"A little heat changes everything."*
+
+**SCRAP POT**
+RED — BODY
+Attack: Body + d6
+Effect: You may discard a card. This attack deals that card's die as extra damage.
+Defense Effect: Discard a card. Deal its die in damage to the attacker.
+Range: Melee
+*"Nothing goes to waste."*
+
+**TABLE SCRAPS**
+BLUE — MIND
+Attack: Mind + d4
+Effect: Look at the top card of the defender's deck. Leave it, or put it on the bottom.
+Defense Effect: Look at the top card of the attacker's deck. Leave it, or put it on the bottom.
+Range: Both
+*"Even the peel has a use."*
+
+**FRUIT FUSE**
+GREEN — SOUL
+Attack: Soul + d4
+Effect: At the start of the defender's next turn, they change position or take 3 damage.
+Defense Effect: At the start of the attacker's next turn, they change position or take 3 damage.
+Range: Ranged
+*"Ripe enough to pop."*
+
+**Added 2026-12-06 to make the three-and-two:**
+
+**BORROWED FACE**
+GREEN — SOUL
+Attack: Soul + d6
+Effect: Your next attack counts as the colour of the defender's card.
+Defense Effect: Your next defence counts as the colour of the attacker's card.
+Range: Both
+*"You'd know it anywhere. That's the trouble."*
+
+**LOCK SHIELDS**
+BLUE — MIND
+Attack: Mind + d6
+Effect: If this is a tie, draw a card.
+Defense Effect: If this is a tie, the attacker's Effect does not happen.
+Range: Melee
+*"Shoulder to shoulder. Nothing gets through."*
+
+**STANDING WATCH**
+GREEN — SOUL
+Attack: Soul + d6
+Effect: Summon a spirit to your position. It carries the Ongoing Effect: whenever you tie, heal 2.
+Defense Effect: Same as Effect.
+Range: Both
+*"The dead keep their posts."*
+
+**MIXED PLATE**
+RED — BODY
+Attack: Body + d6
+Effect: Play a second card from your hand face up. Its Effect happens too.
+Defense Effect: Draw a card.
+Range: Melee
+*"A little of everything. Trust me."*
+
+**For Chris's sandbag** *(Drew, 2026-12-06)* — *goes to Code's advancement deck in the next round:*
+
+**POISED**
+BLUE — MIND
+Attack: Mind + d4
+Effect: Ongoing — while your hand is full, your attacks deal +2 damage.
+Defense Effect: Same as Effect.
+Range: Both
+*"Everything I need is already in my hand. I'm just not using it yet."*
+
+*Why it works* (`campaign/chris.md`, How Chris plays — the sandbag): **a Passive attacks without spending a card from hand, so it is the usual way to swing with a full hand.** *Playing or defending from hand breaks it until the next draw* — **unless draws between his turns have put him over his hand size, which nothing prevents; then he can play a card and stay full** (`campaign/chris.md`, Full Hand). **It is the one Ongoing Effect a character may set up before initiative** (`rules/combat.md`, Ongoing Effects), *then he draws back to full when initiative is rolled — so it opens the fight switched on.*
+
+**CONVERSION — Pat's idea for Code** *(Drew, 2026-12-15; **approved 2026-12-17 and added to Code's advancement deck**)*
+
+*As Pat wrote it:* Green; Soul + a die; **Effect:** charm — target enemy won't attack you on their next turn; **Defense:** same as Effect; Range open; *"If you can't lick 'em, join 'em!!"*
+
+*The table version, exactly as approved:*
+
+**CONVERSION**
+GREEN — SOUL
+Attack: Soul + d4
+Effect: The defender can't attack you on their next turn.
+Defense Effect: The attacker can't attack you on their next turn.
+Range: Both
+*"If you can't lick 'em, join 'em!"*
+
+*Notes:* **the mirror of MOCKERY and INTERCEPT, which force an enemy to attack you — nothing in the core pool forbids it**, so it's a genuinely new shape. **Tier: the top of Code's current level, not middle** *(Drew, 2026-12-17)* — *"I don't think it's that strong."* **The strong case is one-on-one**, *where Code is the only one an enemy can reach and it costs them the attack;* **Drew judges that still okay. No extra text on the card.**
+
+**Another player designed it, and that's fine** *(Drew, 2026-12-17)*: **in an advancement deck it's only a suggestion** — *Chris sees it in an offer and can pass, which is a perfectly legitimate answer.*
+
+**Cut from the brainstorm:** KNIFE HUM *(blanking and a fight-long ban — tracking; PRESSURE already does the one-reveal version)*, HOLD THE LINE and SPIRIT ANCHOR *(tangled, and mostly Protect, Rooted and turn delay)*, POUR BETWEEN *(the least new)*.
+
+### Deck check *(2026-12-17, from Drew's photo — `campaign/images/advancement/decks-2026-12-17.jpg`)*
+
+**What's in each pile now:**
+
+| | Pile, as photographed | |
+|---|---|---|
+| **Kevin (Flint)** | FILLET, CHARGE, FOOTWORK, TODAY'S SPECIAL, COMMUNION, DISORIENT, ENFEEBLE | 7 |
+| **Pat (Caine)** | PUSH, INTERCEPT, GOOD BOY, PATIENCE, STAY, BLINDSIDE, GUARD, ALIGN, SHELTER | 9 |
+| **Chris (Code)** | SIZE UP, DISTRACT, SLIP THE BLADE, TRANSPOSE, INTERFERENCE, MARKED, SHARD, OPENING, PRESSURE | 9 |
+
+**Against the lists above** (Now — one deck per player again; the first refill; the picks in `campaign/card-picks.md`):
+
+- **In the wrong pile:** **SIZE UP and MARKED are Kevin's**, sitting in Chris's.
+- **Not in any pile:** **Kevin's PINNED, MOCKERY and SECOND HELPING; Pat's NAILED and SHARED BURDEN; Chris's REEL IN and CALCULATE.** *SHARED BURDEN was offered to Caine at advancement 5, and REEL IN and CALCULATE to Flint at advancement 6, so all three were in play recently.*
+- **Not yet added:** the second refill, POISED and CONVERSION.
+
+**Fixed the same day** *(Drew, 2026-12-17)*: **SIZE UP and MARKED moved to Kevin's pile. MOCKERY, NAILED and REEL IN found and put back** — *Kevin's, Pat's and Chris's.* **SHARED BURDEN and CALCULATE are cut from the advancement decks** — *not re-added.* **PINNED and SECOND HELPING couldn't be found** and **are reprinted and re-added to Kevin's pile.** *No pick of either is on record* (`campaign/card-picks.md`). **Drew photographs all three players' full collections at the next session.**
+
 ## Open
 
-- Whether the spotlight cards Code earns (`experimental/code-concept-cards.md`) count against his nine, or sit outside the cap
-- What the review pile is actually reviewed against, and when
+- ~~Whether the spotlight cards Code earns (`experimental/code-concept-cards.md`) count against his nine, or sit outside the cap~~ *Settled (2026-12-11): moot: decks are twelve now, one per player.*
+- ~~What the review pile is actually reviewed against, and when~~ *Settled (2026-12-11): moot: the advancement decks replaced it.*

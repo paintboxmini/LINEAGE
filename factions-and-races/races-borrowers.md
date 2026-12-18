@@ -1,5 +1,7 @@
 # Borrowers
 
+**Chris calls them Burrowkin** *(Drew, 2026-12-12)*. **Same people** — *the burrowers he means are these; he just doesn't know much about them yet. His handout draws them rabbit-like; they're closer to mole-like* (`campaign/handouts/chris/races-of-the-realm.md`). *Talon Cake, the Red Fisher's deck runner, and several of her crew are Borrowers* (`campaign/handouts/chris/captains-crew.md`).
+
 *Subterranean humanoids. Full entry, stat block and cards at `bestiary/borrower.md` — a people who also have a stat block, which is the ordinary case down there rather than a contradiction.*
 
 **Small, mole-like, and precise.** They carved most of the tunnel network in the Hollow Below Briarwatch over generations and know every seam, soft pocket, and load-bearing column in it. Children learn to read stone before they learn much else; a Borrower who can't tell a load-bearing seam from a soft one by feel doesn't get the chance to need a second skill.

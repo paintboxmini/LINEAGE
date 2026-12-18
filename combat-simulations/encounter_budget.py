@@ -42,7 +42,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # decks (`rules/character-creation.md`, Starting Deck).
 PARTY = [
     ('Chris', dict(mind=4, body=3, soul=3), FRONT, 'campaign/chris.md'),
-    ('Kevin', dict(mind=3, body=4, soul=2), FRONT, 'campaign/kevin.md'),
+    ('Kevin', dict(mind=3, body=5, soul=2), FRONT, 'campaign/kevin.md'),
     ('Pat',   dict(mind=3, body=3, soul=4), BACK,  'campaign/pat.md'),
 ]
 

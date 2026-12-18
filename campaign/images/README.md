@@ -4,8 +4,12 @@ Reference art for the player characters and their peoples. Nothing here is offic
 
 ## Contents
 
+- `advancement/` — **Drew's advancement photos**, one per player per advancement, named `adv<number>-<character>-<card taken>.jpg`. *Top card is the pick; in a sideways photo, the card on its own* (`campaign/card-picks.md`). *`decks-2026-12-17.jpg` is all three advancement piles laid out — Kevin's, Pat's, Chris's, left to right* (`campaign/session-1-cards.md`, Deck check). *Advancement 5 has a second photo of Code's offer, `adv5-code-first-arrangement.jpg`, with SILVER FLASH on top before he settled on HARDEN.*
+
 - `shunka-reference-cane-corso.jpg` — Pat's inspiration image for Shunka appearance (`factions-and-races/races-shunka.md`)
 - `chris-code-reference.jpg` — Chris's image for Code (`campaign/chris.md`)
+- `text-scenes/flint-vegetable-cuts.jpg` — *the vegetable-cuts chart Flint handed Barb to study* (`campaign/text-scenes.md`, Barb in the galley)
+- `kino-and-code-night-practice.jpg` — *Kino practising his fencing by lantern light on the Red Fisher, Code watching from the rail. Drew's, from a prompt written 2026-12-18. **Official campaign art.***
 - `kevin-flint-reference.png` — Kevin's image for Flint (`campaign/kevin.md`)
 
 **At the table these are the players' position markers** — printed at card size with the character's name along the bottom, sleeved, the same recipe as the creature markers (`bestiary/images/README.md`). Caine's uses the Shunka reference above.

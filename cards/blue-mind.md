@@ -503,3 +503,13 @@ Defense Effect: Gain Protect and Ward.
 Range: Melee
 *"They were going somewhere else. Not anymore."*
 
+
+---
+
+**PARE DOWN**
+BLUE — MIND
+Attack: Mind + d4
+Effect: Exile 1 card from your hand or discard pile. Draw a card.
+Defense Effect: Draw a card.
+Range: Ranged
+*"Less to carry. Less to think about."*

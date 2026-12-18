@@ -42,7 +42,9 @@ Every one of them is a good card. Failing this screen is a statement about when 
 
 ---
 
-## Open
+## Rulings made after the screen
+
+*Answers, not questions — they sat under an "Open" heading until 2026-12-11, which made the open-questions list count them.*
 
 - **Lifesteal is not a middle-tier keyword, and the ruling that said so was made on the wrong number.** On 2026-09-17 the whole mechanic went to the middle tier on the reading that healing off the damage you deal turns a winning exchange into two. It does not: `rules/card-glossary.md` has always said **half the damage that actually landed, rounded down**, after Resist and every other reduction. Two cards were restating it as the full amount — SKEWER and CONSUME — and the argument was built on their text rather than on the rule. Both now say only *Lifesteal*, which is the convention the glossary asks for. The keyword is beginner-legal by default as of 2026-09-18, and BLEED, SKEWER and CONSUME went back to the bench. PARADOX stayed in the middle tier: it fails bar 1 on its own, for reversing the RPS outcome, and the keyword was never why it was there.
 

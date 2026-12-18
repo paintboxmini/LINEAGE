@@ -4,14 +4,15 @@
 
 **Where they are** *(session 5)*: **halfway to the capital**, *the Fancy painted in Gowra blood with meat drying in the rigging, a ram on her bow — the Bowsprit Lance — and full crews on both ships* (`campaign/session-5-log.md`).
 
-**Aboard:** Code, Caine, Kino and Bean, the retired master sailor, Samuel and Xander *(if they sailed)*, the hired pirates, and **four pressed Muirn** (`campaign/session-4-log.md`). *Flint is aboard or following in the Holly Mint — Kevin's call.* **Barb is not aboard** — *she's in the Nest, stood up* (`characters/barb.md`).
+**Aboard:** Code, Caine, Kino and Bean, the retired master sailor (Kylian Kross), Samuel and Xander *(if they sailed)*, the hired pirates, and **four pressed Muirn** (`campaign/session-4-log.md`). **The Holly Mint sails with the fleet, and Barb captains her** *(Flint's appointment; `campaign/text-scenes.md`, Barb in the galley, 2026-12-18)* — *this replaces the earlier note that Barb stayed in the Nest.*
 
 ---
 
 ## The order, roughly
 
 1. ~~**The Coil**~~ — **skipped** *(session 5: they saw it and noped out; it surfaces elsewhere next time)* (`campaign/session-4-plan.md`, Getting out in the bush; `places/the-coil.md`).
-2. **Barracuda, the first time — a chase they escape.**
+2. **Barracuda, the first time** — **played as a fog ambush, session six: boarders routed, Code took his ship, Barracuda left in the water** (`campaign/session-6-log.md`).
+3. **The storm and the Drowned Temple** *(Drew, 2026-12-06)* — **a couple of days out, a storm throws them off course onto a rarely visited island: forest, ruins, three puzzles, two fights, about 600 gold** (`places/the-drowned-temple.md`). *Then the capital, and the Waterworks.* **Maybe on the way home instead** *(Drew, 2026-12-09, not decided)*: **with a session cancelled, the next one may open with the voyage done and the party in the capital**, *and the storm and the temple come on the return trip.*
 3. **The water between** — weather, hazards and a beast, thinning the hired hands.
 4. **Barracuda, again**, later in the voyage, *where they thought they'd lost him.*
 
@@ -70,18 +71,26 @@
 
 ---
 
+## How the FourthEye gets in *(Drew, 2026-12-05)*
+
+**Not through the gate** — *the gate is a search, and Harlock's crates can't survive one* (`places/capital/capital.md`, Arrival — The Gate). **Through a maintenance tunnel in the Waterworks** (`places/capital/the-waterworks.md`).
+
+*What the files already put down there, and why it fits* — **offered, not set:**
+
+- **The Underground Bazaar's entrance is a maintenance junction** — *"a service junction like a hundred others"* (`places/capital/the-waterworks.md`, The Hidden Pocket). **Open soul-economy trades are illegal topside and belong in the Bazaar** (`places/capital/capital.md`, The Marketplace).
+- **And the Bazaar has a FourthEye stall: Giblets**, *named for what it sells under the counter* (`places/capital/underground-bazaar.md`). **The obvious end of Harlock's run.**
+- **The Weavers' Grid shares those tunnels** (`places/capital/the-waterworks.md`; `factions-and-races/the-weavers.md`). *The smuggling route runs alongside the thing that powers the barriers* (The capital is not the Nest, below).
+
 ## The capital is not the Nest *(Drew, 2026-11-14)*
 
 **Nest tricks were built for Nest problems.** *Mercer was complacent and relied on his position; the Nest runs on politics, and people inside it know who not to touch.* **Eclipseria is the most advanced place in the world in technology and magic**, and the people guarding what matters there **don't care about Vulture's Nest politics** — *a name or a face that worked at the dock buys nothing.*
 
 - **Stealing a high-value target there is a different job.** *Not a thug's floor of children with one guard at the door.*
-- **The inner districts have barriers**, and **getting past them is nothing like breaking into a warehouse.** *What the barriers are is not written yet* (`places/capital/capital.md`, The Inner Precinct).
+- **The inner districts have barriers**, and **getting past them is nothing like breaking into a warehouse** — *a dome of Weaver threads that holds whoever touches it* (`places/capital/capital.md`, The Inner Precinct).
 - **Even the gate is a search** — bags opened on the stone, magic noted on a slate and *quietly reported upward* (`places/capital/capital.md`, Arrival — The Gate).
 
 ## Open
 
-- **The route** — *which islands, and how many days*
-- **Barracuda's HP**
+- ~~**The route** — *which islands, and how many days*~~ *Settled (2026-12-11): moot if the next session opens in the capital.*
 - **Whether the four Muirn turn** — and when
-- **How the FourthEye gets in.** *The capital's file only describes the road gate, and its search is exactly what Harlock's crates can't survive. Where a ship docks, who meets it, and who is paid not to look are not written*
-- **What the inner-district barriers are**
+- **Who meets the crates in the tunnel**, and who is paid not to look (How the FourthEye gets in, above)

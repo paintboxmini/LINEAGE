@@ -4,16 +4,16 @@
 
 ## The card count
 
-  three colour lists        163   (Red 60, Blue 50, Green 53)
+  three colour lists        166   (Red 61, Blue 51, Green 54)
   colourless                  3
-  core pool, all four       166
+  core pool, all four       169
 
-  of the 163 colour-list cards:
+  of the 166 colour-list cards:
     seated in a printed set  84
-    cleared, on the bench    42
+    cleared, on the bench    45
     middle tier              37
 
-  every card in cards/      423   (Red 149, Blue 130, Green 140, colourless 4)
+  every card in cards/      426   (Red 150, Blue 131, Green 141, colourless 4)
 
 ## Print artifacts
 
@@ -21,9 +21,9 @@
 # means that sheet moved and its PDF is stale.
 
   card-print-briarwatch           20 cards  4127f2e86ceb
-  card-print-core                166 cards  5b674f9085e1
+  card-print-core                169 cards  a3b9fc18825c
   card-print-items-field           3 cards  cf2682d5260f
-  card-print-items                15 cards  dab2b3e48b2f
+  card-print-items                15 cards  71a08b81ce00
   card-print-mason                 6 cards  c6964790d2d6
   card-print-nest                 53 cards  e17f88f7c09c
   card-print-oracle-1             21 cards  7deb625b82e9
@@ -35,5 +35,5 @@
   card-print-washed-ashore        12 cards  e3989ec1d177
   character-sheets                4 sheets  39b0a7b322a9
   packet                       15 sections  f3368dcf8ea1
-  play-reference               44 sections  66d753b91183
+  play-reference               44 sections  67a05f944a7e
   turn-guide                    4 sections  15c42da3f9f6

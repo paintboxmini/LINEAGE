@@ -12,9 +12,13 @@
 
 **Cards:** `cards/barracuda.md` (FLAY) · **his crew:** `bestiary/barracudas-crew.md` (JAGGED RAPIER, `cards/barracudas-crew.md`)
 
+## At the table
+
+**The fog ambush, session six** (`campaign/session-6-log.md`): **fire arrows, grappling hooks and a boarding party onto Fortune's Fancy — routed.** **Code climbed onto his ship, put him over the rail, took his face, and talked his own crew into leaving him in the water.** *He has lost two ships to these people now, and the second time someone wore his face to do it.* **He gets picked up — likely after some time stranded on an island** *(Drew, 2026-12-01)*. **His crew joined Code, reluctantly, and his ship — the Black Death — was renamed Kingfisher, then Red Fisher** *(Drew, 2026-12-05; 2026-12-12)*.
+
 ## Stats *(Drew, 2026-11-15)*
 
-**Mind 4 / Body 4 / Soul 4 — HP: a custom pool, not yet set** *(the formula would give 24; he is a boss and gets more)*
+**Mind 4 / Body 4 / Soul 4 — HP 44** *(a custom pool, Drew, 2026-12-05; the formula would give 24)*
 
 **Deck 12 — 4 Red / 4 Blue / 4 Green.** Hand size 4. Initiative 1d6 + 4.
 
@@ -71,9 +75,7 @@
 
 ## Not Yet Set
 
-- **Where the Water Wing lies**, and who, if anyone, watches her
-- **His HP** — *a custom pool; see How hard he is*
-- **His own ship**
+- ~~**Where the Water Wing lies**, and who, if anyone, watches her~~ *Settled (2026-12-11): the party has her, reskinned, with Samuel at the helm.*
 - **Which of his men swapped the dice**
 - **Appearance and voice**, beyond Barbossa
 
