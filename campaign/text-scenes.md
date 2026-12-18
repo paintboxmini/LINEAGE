@@ -120,7 +120,8 @@
 
 - **"They are free. I am not. Not yet."** *At the Oracle, Code was asked "Free, or seen?" and chose freedom* (`campaign/gm-reads.md`; `campaign/session-3-log.md`, The third advancement). **Here he says he doesn't have it yet.**
 - **His own face is "almost deliberately placed"** — *it is a copy: the face he imprinted, Rynmori's* (`campaign/chris.md`, The child shape, and the moults). *Chris wrote the tell himself.*
-- **A public sword lesson on the deck of a ship where Tristan is recruiting for a mutiny** (Blemer's warning, below). *Code doesn't know — Blemer told only Caine. A show of strength in front of the whole crew lands differently on the men Tristan has been talking to.* *A lesson Code keeps giving Kino is one he could stand to hear himself — "power has a curious way of turning men into the very things they once stood against" sits right beside Hardwire's cost* (`campaign/chris.md`, Hardwire's cost).
+- **A public sword lesson on the deck of a ship where Tristan is recruiting for a mutiny** (Blemer's warning, below). *Code doesn't know — Blemer told only Caine. A show of strength in front of the whole crew lands differently on the men Tristan has been talking to.*
+- *A lesson Code keeps giving Kino is one he could stand to hear himself — "power has a curious way of turning men into the very things they once stood against" sits right beside Hardwire's cost* (`campaign/chris.md`, Hardwire's cost).
 
 ---
 
