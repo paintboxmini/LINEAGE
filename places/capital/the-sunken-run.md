@@ -273,7 +273,7 @@
 - **People kneeling at a great bowl** — *Bowl.* **As played:** *they hold their hands open like the climbers, but reach their empty hands into the bowl, as if placing offerings* (Drew, at the table).
 - **A crowned figure behind a door, and the door chiselled away** — *Crown.*
 
-**A Wrack Hauler and two Wrackclaws** — *the Hauler dragging something heavy toward the far arch when the party comes in.* **It's a crate.**
+**A Wrack Hauler and two Wrackclaws** — *the Hauler dragging something heavy toward the far arch when the party comes in.* **It's a crate.** *From a run that went wrong — whose is left open on purpose* (Crates from failed runs, below).
 
 **Hook on the far arch: six notches.** *Beyond it the hooks get sparse — the runners only marked what they used.*
 
@@ -399,6 +399,13 @@
 - **Grieve**, if the Mother dies: **the toll waived for good**, *and a Station Chief who owes them.*
 - **Loot along the way:** 12 gold and supplies (Room 5) · 40 gold in old coin (Room 11) · ~25 gold and a flood lance (Room 14) · ~30 gold (Room 18).
 - **They come out in the city without a gate slate.** *No record they came in, which cuts both ways* (`places/capital/capital.md`, Arrival — The Gate).
+
+### Crates from failed runs *(Drew, 2026-12-19)*
+
+**The Run is littered with crates from smuggles that went wrong, and that is deliberate.** *Don't tidy them into a count that matches the missing porters.*
+
+- **Where they are now:** the one the Hauler is dragging (Room 8) · the missing porter's, in the Spinner Loft (Room 14) · Nettle's, in the Larder (Room 18).
+- **Why they're there:** *a party can come out with more crates than it carried in — or replace one it lost with one it found.* **It's a rollercoaster: the party feels it partly failed, then redeems itself.**
 
 ### For Kevin's kitchen — hints, not effects
 
