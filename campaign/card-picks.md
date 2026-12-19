@@ -2,7 +2,7 @@
 
 *Every card offered to a player at this table, and whether they took it. Started 2026-12-11 from the session logs and Drew's advancement photos (top card in each photo is the pick — `campaign/README.md`; in a sideways photo, the card on its own). **A card passed every time it's offered is telling you something the simulator can't.***
 
-**Add each advancement here** — *who was offered what, and what they took.* **Seven advancements in, the sample is still small; read it as a lean, not a verdict.**
+**Add each advancement here** — *who was offered what, and what they took.* **Eight rounds in, the sample is still small; read it as a lean, not a verdict.**
 
 ---
 
@@ -27,8 +27,10 @@
 | Advancement 6 *(session 6)* | Code | **SILVER FLASH** | SIZE UP, DISTRACT |
 | | Caine | **SENTRY'S CALL** | SHELTER, ALIGN |
 | | Flint | **INTERRUPT** | REEL IN, CALCULATE |
+| Advancement 7 *(session 7, Kevin out)* | Code | **SLIP THROUGH** *(refill; Blue since)* | FALSE EDGE *(refill)*, SHARD *(his planned custom)* |
+| | Caine | **STANDING WATCH** *(refill)* | INTERCEPT, BARBED REMINDER *(refill)* — *no photo; Drew's memory* |
 
-*Sources: `campaign/session-1-log.md` through `session-6-log.md`, and Drew's photos (sent 2026-12-11; saved in `campaign/images/advancement/`). **Code has two photos for advancement 5** — SILVER FLASH on top in the first, HARDEN in the second. **Read as HARDEN taken**, because SILVER FLASH was offered again at advancement 6.*
+*Sources: `campaign/session-1-log.md` through `session-7-log.md`, and Drew's photos (sent 2026-12-11 and 2026-12-18; saved in `campaign/images/advancement/`). **Code has two photos for advancement 5** — SILVER FLASH on top in the first, HARDEN in the second. **Read as HARDEN taken**, because SILVER FLASH was offered again at advancement 6.*
 
 **The piles were mixed at advancement 6.** *Flint was offered REEL IN and CALCULATE — both Code's — and Code was offered SIZE UP, which is Flint's* (`campaign/session-1-cards.md`, The draft leftovers, worked). **That is how INTERRUPT reached Flint "by accident"** (`campaign/session-6-log.md`). *SENTRY'S CALL is a Gollop card* (`cards/gollop.md`) *that has found its way into Caine's pile.*
 
@@ -45,13 +47,15 @@
 | **SILVER FLASH** | 2 | 1 | *Passed by Code for HARDEN, taken the next time* |
 | **SENTRY'S CALL** | 2 | 1 | *Passed by Caine for DRILLED, taken the next time* |
 | **INTERRUPT** | 2 | 1 | *Left in the draft, taken by Flint* |
+| **SHARD** | 2 | **0** | *Code's own planned custom — passed for HARDEN, then for SLIP THROUGH* |
+| **INTERCEPT** | 2 | **0** — *retired from Pat's advancement deck, 2026-12-18* | *Passed by Code at advancement 1, by Caine at 7* |
 
 ## What it leans toward
 
-- **Cards that look after allies get passed.** *SHARED BURDEN three times, GUARD twice, ALIGN twice, SHELTER and PATIENCE once each — nine offers of protect-or-support-an-ally, and none taken.* **The two ally cards that were taken, STIR and SENTRY'S CALL, give everyone something while still doing something for the player who plays it.**
-- **Cards written for them usually win — not always.** *When a card written for that player — a custom or a refill card — was offered to them, they took it six times out of nine.* **The three passes: PINNED (for FRESH GROUND), SHARD and SILVER FLASH (both for HARDEN)** — *every one of them lost to another card written for the same player.*
-- **Red is taken most often**: *seven of sixteen offers, against four of thirteen for Blue and five of fifteen for Green.*
-- **Something they do themselves beats something done to an enemy.** *Debuff cards — ENFEEBLE, CALLED SHOT, CORNER, BLINDSIDE, DISTRACT twice — went unpicked.*
+- **Cards that look after allies get passed.** *SHARED BURDEN three times, GUARD twice, ALIGN twice, SHELTER and PATIENCE once each — nine offers of protect-or-support-an-ally, and none taken.* **INTERCEPT makes eleven** — *a taunt that pulls attacks off an ally, passed twice and now retired.* **The two ally cards that were taken, STIR and SENTRY'S CALL, give everyone something while still doing something for the player who plays it.**
+- **Cards written for them usually win — not always.** *When a card written for that player — a custom or a refill card — was offered to them, they took it eight times out of fourteen.* **The six passes: PINNED (for FRESH GROUND), SHARD and SILVER FLASH (both for HARDEN), FALSE EDGE and SHARD again (for SLIP THROUGH), and BARBED REMINDER (for STANDING WATCH)** — *every one of them lost to another card written for the same player.*
+- **Blue is taken least**: *four of fifteen offers, against seven of seventeen for Red and seven of eighteen for Green* — *counting SLIP THROUGH as the Green it was printed, which is how Code saw it.* **Red and Green are about level now**; *before advancement 7 Red led.*
+- **Something they do themselves beats something done to an enemy.** *Debuff cards — ENFEEBLE, CALLED SHOT, CORNER, BLINDSIDE, DISTRACT twice, FALSE EDGE — went unpicked.*
 
 **For design:** *a support card at this table has to pay the player who plays it too, or it sits in the pile.* **SHARED BURDEN has now failed both before and after its fix; GUARD and ALIGN are next in line.**
 

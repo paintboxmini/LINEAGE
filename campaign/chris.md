@@ -334,6 +334,7 @@ What the kit delivers so far:
 
 - ~~**Netrunner +1**~~ — *retired 2026-11-05 for Hardwire.* A custom Skill, chosen at session 0 *(2026-10-03)* in place of Nature +2. It is **Persuasion, Deception and Intimidation in one tag**, done as a mind hack rather than a conversation. **Three Skills' worth of ground is why it is +1 rather than +2** — the general rule for a broad Skill, which this one is where it came from (`rules/character-creation.md`, Skills). What a hack looks like from the outside is Chris's to describe.
 - **Performance +2** — load-bearing, not decorative. See Mimicry, below: the Trait gets him the face and nothing else, so every copy he holds is a performance he is actively giving.
+- **Sailing +1** — *taken at advancement 7 (Drew, 2026-12-18).*
 
 ## Trait — Mimicry
 
@@ -420,6 +421,17 @@ Nine cards total, same shape as any character (`rules/character-creation.md`, St
 | **CALCULATE** | Blue | Ranged d4 | Moves any target, himself included, either half (`rules/combat.md`, Reading a Card) |
 
 *Three are Blue, which is also the colour his deck is one short of.*
+
+**His MEND is upgraded** *(advancement 7, Drew, 2026-12-18)*: **it heals himself or an ally, in any position.** *Code's copy only — the core MEND in `cards/green-soul.md` still reads "target ally in your position", because other decks run it (Sett and Aria, Neshi).*
+
+```
+MEND (Code's, upgraded)
+GREEN — SOUL
+Attack: Soul + d4
+Effect: You or target ally, in any position, heals 8 HP.
+Defense Effect: You or target ally, in any position, heals 8 HP.
+Range: Both
+```
 
 **Settled 2026-10-05:** his Oracle six are CALCULATE, PRESSURE, DISTRACT, MOCKERY, QUICKEN and SLIP THE BLADE (`campaign/session-1-cards.md`, The advancement decks). The list above was the shortlist.
 
@@ -628,7 +640,7 @@ The wheel is a fixed ring of slots, one per combatant (`combat-simulations/wheel
 - ~~**He is already in the Red Scarves when session one starts.**~~ **Changed by Drew, 2026-10-08: he has had no direct contact with them yet, and meeting them happens at the table.** *Chris's original call, kept for the record:* *In what role is his doc's to say* — the kid side is a gang of under-fourteens (`places/vultures-nest.md`, The Red Scarves), and he has been in the Nest two months (Two months in the Nest, above).
 - **The Red Scarves are controlled by a crime ring led by five families.** Chris wrote it; the detail is in his doc (`places/vultures-nest.md`, The Red Scarves).
 - **~~Runewrights~~ → Runemeisters** *(Drew, 2026-10-08)* — and per Chris's doc, **Rynmori's adventuring band**, not the faculty's title (`places/abyssal-ruins.md`, Gemstone University — Reserved).
-- **MEND does not heal himself, and he is fine with it** — "target ally" never means you (`rules/combat.md`, You Are Not Your Own Ally).
+- ~~**MEND does not heal himself, and he is fine with it** — "target ally" never means you (`rules/combat.md`, You Are Not Your Own Ally).~~ *Changed at advancement 7 (2026-12-18): his MEND is upgraded to heal himself or an ally in any position (Deck, above).*
 - **Still open: what his magic actually does**, as examples. Magic Expression gives the look; nothing concrete yet.
 
 ## For advancement — TRANSPOSE, INTERFERENCE, ACCELERANDO

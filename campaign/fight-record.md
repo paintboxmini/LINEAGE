@@ -19,8 +19,9 @@
 | 7 | before 6 | Flint alone | **4 of Barracuda's deckhands** | **Grenade into one man's hands, a shot to another's face, then he got away** | **2%** to win it outright |
 | 8 | 6 | The party and crew | **Barracuda's boarding party, in fog** | **Routed them** | *Not measured — numbers not recorded* |
 | 9 | 6 | Code | **Barracuda, at the rail and in the water** | **Over the rail, face taken, left in the water** | *Not a card fight* |
+| 10 | 7 | Code and Caine *(Kevin out)* | **3 Wrack Haulers and 2 Wrack Spinners**, *drawn by the noise of breaking into a sealed station* (`places/capital/the-sunken-run.md`) | **Won.** *They tried to run; Caine was too slow, set down his crates and set up an Ongoing Effect instead of being caught. Then they kept winning the colour contests* | **About 1%** |
 
-*Simulator numbers are for the party as it stood then where it mattered (Kevin absent in sessions 4 and 5), 400 fights a row, measured 2026-12-11.*
+*Simulator numbers are for the party as it stood then where it mattered (Kevin absent in sessions 4 and 5), 400 fights a row, measured 2026-12-11.* *Fight 10 measured 2026-12-19 the same way: Code M4/B3/S3 and Caine M3/B3/S4 on core-pool decks, against the creatures as written.*
 
 ## What it shows so far
 
@@ -35,6 +36,8 @@
 
 **Drew's read** *(2026-12-11)*: **that is the game working as intended** — *players who choose well can change a fight before it starts.* **Not a problem to fix, and the simulator doesn't need to chase it.** *His own note on himself: his feel for the numbers is strong; his weakness is not telling the players no often enough — he lets them get away with a lot, Chris especially.*
 
+**Session 7 is the first straight fight with a big gap** *(2026-12-19)*. **About 1% on paper, won at the table** — *Drew's read: "they just kept winning the rock, paper, scissors."* *One fight, and a run of good contests can do that — but nothing outside the cards changed it, so it's the first case where the simulator itself may be low. **Worth watching, not acting on.** Rounds, Downs and HP lost weren't sent yet* (`campaign/session-7-log.md`, Open).
+
 ## What to record from now on
 
 **Five lines per fight:**
@@ -48,4 +51,4 @@
 ## Related Documents
 
 - `rules/gm-guide.md`, How many of them — the simulator's numbers and the calibration note
-- `campaign/session-1-log.md` through `campaign/session-6-log.md`
+- `campaign/session-1-log.md` through `campaign/session-7-log.md`

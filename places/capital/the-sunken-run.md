@@ -6,6 +6,8 @@
 
 **Built for the session of 2026-12-18**, which opens with the voyage done (Arrival, below). *Zone 1 is stocked to run tonight. Zones 2 and 3 are stocked too, in less detail, in case the party moves fast.*
 
+**Played in session 7** (`campaign/session-7-log.md`): **Code and Caine got through Zone 1 and long-rested at the Threshold (Room 8).** *What changed at the table is marked in the rooms below — **as played**.*
+
 ---
 
 ## What it is
@@ -63,6 +65,8 @@
 | **A work chit with his mark**, so a Custodian patrol doesn't look twice (Room 6) | **5** each |
 
 *Scale to what the party has. The point is that every trip out to rest costs money, and the Run is long.*
+
+**As played:** *the party was let in without much incident, and **Code paid a little extra for their own passage** — they can come through again later on their own business, not only Harlock's* (`campaign/session-7-log.md`).
 
 ### Other ways through
 
@@ -212,6 +216,11 @@
 
 ### 4. Feeding Cistern — *Low*
 
+**As played (session 7):** **the corpse is a dead Custodian, not Giblets' porter** — *the party didn't touch it or go near it*, **so the satchel and Giblets' token below aren't here.** **The whole room is waist-deep, and you feel web against your feet as you push through.** *They navigated it well, so the Spinner never came down.*
+
+*As written:*
+
+
 **A square cistern, steps down into black water, web strung corner to corner above it.** **A Wrack Spinner and three Wrackclaws.** *The Spinner is on the ceiling and isn't seen until it moves.*
 
 **A dead porter**, *a ghoul, half-wrapped in web and half in the water.* **His satchel:** a stub of chalk, a hooked iron tag stamped with an eye *(Giblets' token — the Bazaar door knows it)*, and something wrapped in waxed cloth that used to be lunch. **His crate is gone** — *dragged off down the Run* (Room 14).
@@ -241,7 +250,9 @@
 
 **Hook on the far end: four notches.**
 
-**Exits:** Room 4 (ledge) · Room 5 · Room 7 · the sealed station *(locked)*.
+**As played (session 7):** **the party punched a hole in the sealed station's door and Code went through**, *and they filled Caine's glass rose with the glowing water.* **The noise brought 3 Haulers and 2 Spinners from a side passage** — *and the party won.* **The hole is still there.**
+
+**Exits:** Room 4 (ledge) · Room 5 · Room 7 · the sealed station *(a hole in the door now)*.
 
 ### 7. Collapsed Arch — *Line*
 
@@ -257,14 +268,14 @@
 
 - **People carrying fish up from a river** — *Fish.*
 - **People with open hands climbing a stair to a city** — *Open Hand.*
-- **People kneeling at a great bowl** — *Bowl.*
+- **People kneeling at a great bowl** — *Bowl.* **As played:** *they hold their hands open like the climbers, but reach their empty hands into the bowl, as if placing offerings* (Drew, at the table).
 - **A crowned figure behind a door, and the door chiselled away** — *Crown.*
 
 **A Wrack Hauler and two Wrackclaws** — *the Hauler dragging something heavy toward the far arch when the party comes in.* **It's a crate.**
 
 **Hook on the far arch: six notches.** *Beyond it the hooks get sparse — the runners only marked what they used.*
 
-**A good place to stop tonight.**
+**A good place to stop tonight.** **As played: it was — the party long-rested here** *(Drew's call at the table, after the big fight)*.
 
 **Exits:** Room 7 · Room 9.
 
@@ -375,7 +386,7 @@
 
 ### 20. The Bazaar Junction
 
-**"A service junction like a hundred others"** (`places/capital/the-waterworks.md`, The Hidden Pocket). **A door with an eye-shaped peephole.** *Giblets' token from Room 4 opens it; Nettle opens it; knocking gets a long look through the hole.* **Beyond it, the Underground Bazaar** (`places/capital/underground-bazaar.md`).
+**"A service junction like a hundred others"** (`places/capital/the-waterworks.md`, The Hidden Pocket). **A door with an eye-shaped peephole.** *Nettle opens it; knocking gets a long look through the hole.* *Giblets' token was in Room 4's satchel, which isn't there as played — if Drew wants a token, the porter who carried it is still missing.* **Beyond it, the Underground Bazaar** (`places/capital/underground-bazaar.md`).
 
 ---
 

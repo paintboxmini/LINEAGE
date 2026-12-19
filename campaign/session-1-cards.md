@@ -280,7 +280,7 @@ Range: Melee
 
 | | At their level | Middle tier |
 |---|---|---|
-| **Chris (Code)** | BLADE MEMORY *(Red)* · TURN THE MIRROR *(Green)* · BORROWED FACE *(Green)* · **CONVERSION** *(Green; Pat's design, added 2026-12-17)* | FALSE EDGE *(Blue)* · SLIP THROUGH *(Green — high middle; the swap only, behind a Save)* |
+| **Chris (Code)** | BLADE MEMORY *(Red)* · TURN THE MIRROR *(Green)* · BORROWED FACE *(Green)* · **CONVERSION** *(Green; Pat's design, added 2026-12-17)* | FALSE EDGE *(Blue)* · SLIP THROUGH *(Blue since 2026-12-18, printed Green — high middle; the swap only, behind a Save)* |
 | **Pat (Caine)** | FATHER'S COUNT *(Red)* · LOCK SHIELDS *(Blue)* · STANDING WATCH *(Green)* | CALL THE FALLEN *(Green)* · BARBED REMINDER *(Red)* |
 | **Kevin (Flint)** | SCRAP POT *(Red)* · TABLE SCRAPS *(Blue)* · FRUIT FUSE *(Green)* | SEASONED SHOT *(Red)* · MIXED PLATE *(Red)* |
 
@@ -301,12 +301,14 @@ Range: Melee
 *"It remembers the cut better than you do."*
 
 **SLIP THROUGH**
-GREEN — SOUL
-Attack: Soul + d4
+BLUE — MIND
+Attack: Mind + d4
 Effect: The defender makes a Body Save, DC 10 + your Mind. On a failure, swap positions with them.
 Defense Effect: You may change position.
 Range: Both
 *"The wall wasn't solid a moment ago."*
+
+*Changed at advancement 7 (Drew, 2026-12-18): **Green became Blue** — so it is Mind + d4, not Soul + d4. Printed Green; Code took it that way. **Code's pick at advancement 7.***
 
 **TURN THE MIRROR**
 GREEN — SOUL
@@ -461,6 +463,19 @@ Range: Both
 - **Not yet added:** the second refill, POISED and CONVERSION.
 
 **Fixed the same day** *(Drew, 2026-12-17)*: **SIZE UP and MARKED moved to Kevin's pile. MOCKERY, NAILED and REEL IN found and put back** — *Kevin's, Pat's and Chris's.* **SHARED BURDEN and CALCULATE are cut from the advancement decks** — *not re-added.* **PINNED and SECOND HELPING couldn't be found** and **are reprinted and re-added to Kevin's pile.** *No pick of either is on record* (`campaign/card-picks.md`). **Drew photographs all three players' full collections at the next session.**
+
+### Advancement 7 *(session 7, 2026-12-18 — Kevin out)*
+
+**The second refill went into the piles before the session.** *From Drew's account and photo* (`campaign/card-picks.md`; `campaign/images/advancement/adv7-code-slip-through.jpg`):
+
+- **Code took SLIP THROUGH** — *passed FALSE EDGE and SHARD.* **SLIP THROUGH is Blue now** (the card, above).
+- **Caine took STANDING WATCH** — *passed INTERCEPT and BARBED REMINDER* (no photo; Drew's memory).
+- **Every passed card went back into its pile, except INTERCEPT — retired from Pat's advancement deck** *(Drew, 2026-12-18)*. *Passed by Code at advancement 1 and by Caine at 7.*
+
+**Upgrades at the same advancement** *(Drew, 2026-12-18)* — **to the player's copy only; the core card in `cards/` is unchanged**, because other decks run it:
+
+- **Code's MEND** heals **himself or an ally, in any position** (`campaign/chris.md`, Deck).
+- **Caine's LEVEL THE FIELD** is **Soul + d6**, and its Defense Effect **removes one Debuff from himself and one from each ally** (`campaign/pat.md`, Deck).
 
 ## Open
 

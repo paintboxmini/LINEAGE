@@ -99,6 +99,7 @@ What's summoned: the spirits of the three Shunka royals born cursed — the last
 
 - **Survival +2**
 - **Animal Handling +2**
+- **Perception, Body — Senses +1** — *hearing movement, feeling vibration, sudden danger, ambushes* (`rules/resolution.md`, Senses (Body) — Timing & Physical Signal). *Taken at advancement 7 (Drew, 2026-12-18).*
 
 ## Gear and coin
 
@@ -178,6 +179,17 @@ Generations of Shunka who turned to wild magic trying to break the curse, and fa
 Nine cards total, same shape as any character (`rules/character-creation.md`, Starting Deck): **3 custom cards** (all 3 now written — `campaign/pat-cards.md`: HOLD THE LINE, HERE BOY, LET'S GO), drawn from a list of ideas Pat gave Drew, plus **6 from the normal Oracle draft** alongside the rest of the table.
 
 **Drafted at session 0, 2026-10-03:** CLOSE IN, PAIN IS FUEL, OPEN GUARD and SHATTER (Red), CHAIN (Blue), LEVEL THE FIELD (Green) — all six printed as written in `cards/`. **With his customs that is 5 Red / 1 Blue / 2 Green, plus HOLD THE LINE in no colour**, against the 3 Red / 2 Blue / 4 Green his stats suggest. *Body-led rather than Soul-led, and a choice rather than a mistake* — the heuristic bends at the draft, and Red is where the bigger dice are (`rules/cards.md`, Deck Building). Passives STRONGJAW and HACKLES RISE sit outside the nine.
+
+**His LEVEL THE FIELD is upgraded** *(advancement 7, Drew, 2026-12-18)*: **the die is a d6, and the Defense Effect cleans his side instead of stripping theirs.** *Caine's copy only — the core card in `cards/green-soul.md` is unchanged, because other decks may run it.*
+
+```
+LEVEL THE FIELD (Caine's, upgraded)
+GREEN — SOUL
+Attack: Soul + d6
+Effect: All enemies lose one Positive Status Effect of your choice.
+Defense Effect: Remove one Debuff from yourself and one from each ally.
+Range: Both
+```
 
 **What Pat wants to build toward** *(session 0, via Drew, 2026-10-04)*: **more summons, synergies with winning ties, and cards that buy time.**
 

@@ -95,6 +95,8 @@
 
 **The way in is the Sunken Run** (`places/capital/the-sunken-run.md`): **a Custodian station on the Quiet Arm whose Station Chief takes Harlock's money, then a long, grinding maze of old-kingdom tunnels to the Bazaar.** *It's built not to be finished in one session.*
 
+**Played** (`campaign/session-7-log.md`): **Rusty's Anchor and the Holly Mint went in by the main southern gate; the Fancy and the Red Fisher went on to the Run.** *A bribe at a Custodian bridge checkpoint, Barracuda's hidden gems found and split, and Code and Caine through Zone 1 by the end of the night.*
+
 ## Open
 
 - ~~**The route** — *which islands, and how many days*~~ *Settled (2026-12-11): moot if the next session opens in the capital.*

@@ -12,17 +12,19 @@
 
 ## 1. Before next session
 
-**Session of 2026-12-18 (Drew): it opens with the voyage done and the fleet at the capital, from the southeast. Nothing came to a head on the way, so every thread arrives with them** — *subject to change at the table; if the party wants more days at sea, the fallback is the Drowned Temple and the mutiny* (`campaign/voyage-to-the-capital.md`). **The way in is the Sunken Run** (`places/capital/the-sunken-run.md`).
+**Session 7 is played** (`campaign/session-7-log.md`): **Code and Caine are at the Threshold of the Old Halls, rested, with Zone 2 ahead** (`places/capital/the-sunken-run.md`). **Next session most likely picks up there.**
 
-- **The Sunken Run's suggestions, for Drew to confirm**: *Station Chief Ansel Grieve at the gate; Giblets' porters (one alive, Nettle) on the far end; the Quiet Arm coming in from the southeast; Harlock's sign a fishhook; four crates; the tolls* (`places/capital/the-sunken-run.md`, Open).
-- **Who meets Harlock's crates in the Waterworks tunnel, and who is paid not to look** (`campaign/voyage-to-the-capital.md`, How the FourthEye gets in). *Suggested: Grieve is paid not to look, and Giblets' porters carry them (the Sunken Run).*
-- **Who goes in by the gate, and what it costs.** *The gate charges per person, per day of stay* (`places/capital/capital.md`, Arrival — The Gate). **The fleet carries four crews** — *the Fancy, the Water Wing, the Red Fisher, and the four Muirn* — **so who comes ashore is a real number.**
-- **What name each of them gives at the gate.** *Names, origin and business go on the slate. Code has a face for every answer; the others don't.*
+- **Session 7's Open list** — *Flint's whereabouts, the Water Wing, the two costs, what Code saw in the sealed station, the crates, the tide die, the gems, and names for the two checkpoint Custodians* (`campaign/session-7-log.md`, Open).
+- **How Flint rejoins when Kevin's back** — *he isn't in the Run, and the Run is a long way back to the station.*
+- **The Sunken Run's suggestions, still to confirm**: *Nettle (alive in Zone 3); Harlock's sign a fishhook; the Quiet Arm coming in from the southeast — **played that way**; four crates* (`places/capital/the-sunken-run.md`, Open).
+- **Who meets Harlock's crates at the far end** (`campaign/voyage-to-the-capital.md`, How the FourthEye gets in). *Suggested: Giblets' porters — one is alive in the Larder.*
+- ~~**Who goes in by the gate, and what it costs.**~~ *Played (session 7): Rusty's Anchor and the Holly Mint went in by the main southern gate; the party went by the Run. The gate fee isn't recorded.*
+- ~~**What name each of them gives at the gate.**~~ *Moot for the party (session 7): they went in by the Run, so there's no slate with their names on it.*
 - **What Rusty's Anchor is hired for, and the price** (`characters/rusty.md`).
 - **Whether word got ahead of them.** *Mercer and Lusk know Flint's father is Ossian, head of the Temple of Unity, and anyone with a ship could send word upriver* (`campaign/back-in-the-nest.md`, Mercer and Lusk compare notes). **Does Ossian know his son is coming, and does anyone else?** (`characters/ossian.md`)
 - **Whether the University has eyes in the capital.** *Whether it hunts Code publicly or quietly — a notice would be a drawn likeness* (`campaign/chris.md`).
 - **What the crews know about the cargo.** *They asked what they were carrying* (`campaign/session-4-log.md`); *a tunnel delivery is when they find out.*
-- **Whether the four Muirn turn** — *Barracuda is gone, so the obvious moment has passed; the capital is the next one* (`characters/the-four-muirn.md`).
+- **Whether the four Muirn turn** — *they're aboard the Red Fisher, anchored a mile off the Run with the Fancy* (`characters/the-four-muirn.md`).
 
 ## 3. Settled — cleared 2026-12-11
 
