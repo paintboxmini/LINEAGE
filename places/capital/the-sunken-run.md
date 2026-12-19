@@ -66,7 +66,7 @@
 
 *Scale to what the party has. The point is that every trip out to rest costs money, and the Run is long.*
 
-**As played:** *the party was let in without much incident, and **Code paid a little extra for their own passage** — they can come through again later on their own business, not only Harlock's* (`campaign/session-7-log.md`).
+**As played:** *Flint, Harlock's man, made the introductions; the party was let in without much incident, and **Code paid two of Barracuda's gems for their own passage** — they can come through again later on their own business, not only Harlock's* (`campaign/session-7-log.md`).
 
 ### Other ways through
 
@@ -128,6 +128,8 @@
 | **6** | **Falling** | Water draining, floors slick, things left behind by it. **Patrol walks Room 6.** |
 
 **Move the clock one step after every fight, and after every second room explored.** **A long rest is four steps.**
+
+**As played (session 7): Drew ran it by feel instead** — *no die; one big moment of rising water the party had to outrun before a lower section went fully under, just before the Feeding Cistern.* **That works too.**
 
 - **Under water** — *a Low room at Flood*: **Body, DC 13 to swim through**; a failure takes **1d6** and comes back out the way they went in.
 - **Wading** — *a Line room at Flood*: anyone who fights there starts it **Rooted**.
@@ -250,7 +252,7 @@
 
 **Hook on the far end: four notches.**
 
-**As played (session 7):** **the party punched a hole in the sealed station's door and Code went through**, *and they filled Caine's glass rose with the glowing water.* **The noise brought 3 Haulers and 2 Spinners from a side passage** — *and the party won.* **The hole is still there.**
+**As played (session 7):** **the party punched a hole in the sealed station's door and Code slipped through**, *and filled Caine's glass rose from a glowing pool inside.* **GM side: the water glows from Aurora's threads** *(Drew, 2026-12-19 — `world/seats.md`)*. **The noise brought 3 Haulers and 2 Spinners from a side passage** — *and the party won.* **The hole is still there.**
 
 **Exits:** Room 4 (ledge) · Room 5 · Room 7 · the sealed station *(a hole in the door now)*.
 

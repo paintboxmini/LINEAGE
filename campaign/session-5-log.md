@@ -6,7 +6,7 @@
 
 ## Before they sailed
 
-**Kevin never got with Drew for his text week** (`campaign/session-4-log.md`, Flint's week). **So Flint spent his last time in the Nest hiring full crews for both of the party's ships** — *Fortune's Fancy and the Water Wing* — **and rejoined the party in time to leave.** *The Den, and Barracuda's men trying to grab him, did not happen.*
+**Kevin never got with Drew for his text week** (`campaign/session-4-log.md`, Flint's week). **So Flint spent his last time in the Nest hiring full crews for both of the party's ships** — *Fortune's Fancy and the Holly Mint* *(corrected 2026-12-19: this read "Fortune's Fancy and the Water Wing", but the Fancy **is** the Water Wing, renamed in session three — `campaign/session-3-log.md`)* — **and rejoined the party in time to leave.** *The Den, and Barracuda's men trying to grab him, did not happen.*
 
 ## On the water
 
