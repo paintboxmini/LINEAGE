@@ -117,6 +117,16 @@ What's summoned: the spirits of the three Shunka royals born cursed — the last
 
 **He wants one object, and it is the right one.**
 
+### The glass rose — and what's in it *(session 7)*
+
+**A hollow glass rose, commissioned at Reedmark as a perfume bottle for Barb** (`campaign/session-6-log.md`, Reedmark). **In the Sunken Run, Code filled it from a glowing pool in a sealed Custodian station** (`campaign/session-7-log.md`). **Caine keeps it tucked away.**
+
+**What the water does** *(Drew, 2026-12-19)*: **it's drawn to the threads** — *near a barrier or a Weaver's thread it brightens and pulls toward them* — **and followed all the way through, it leads to Aurora.** **GM side: the glow is Aurora's threads** (`world/seats.md`; `places/capital/the-wallows.md`). *Because he keeps it put away, nobody is likely to use it soon.*
+
+**Also possible, not set:** **an ingredient** — *Kevin's rule applies: hints, not effects, decided at the table* (`campaign/kevin.md`, The Ingredients) — **or something for binding magic.**
+
+**Barracuda's gems: 13** *(from Code, session 7)*.
+
 ### The scrap
 
 **A scrap of cloth off the original cursegiver, and it still carries a faint smell.**

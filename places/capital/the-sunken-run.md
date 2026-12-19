@@ -252,7 +252,7 @@
 
 **Hook on the far end: four notches.**
 
-**As played (session 7):** **the party punched a hole in the sealed station's door and Code slipped through**, *and filled Caine's glass rose from a glowing pool inside.* **GM side: the water glows from Aurora's threads** *(Drew, 2026-12-19 — `world/seats.md`)*. **The noise brought 3 Haulers and 2 Spinners from a side passage** — *and the party won.* **The hole is still there.**
+**As played (session 7):** **the party punched a hole in the sealed station's door and Code slipped through**, *and filled Caine's glass rose from a glowing pool inside.* **GM side: the water glows from Aurora's threads** *(Drew, 2026-12-19 — `world/seats.md`)* — **it's drawn to the threads, and followed all the way, it leads to Aurora** (`campaign/pat.md`, The glass rose). **The noise brought 3 Haulers and 2 Spinners from a side passage** — *and the party won.* **The hole is still there.**
 
 **Exits:** Room 4 (ledge) · Room 5 · Room 7 · the sealed station *(a hole in the door now)*.
 

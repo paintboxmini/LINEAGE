@@ -106,7 +106,7 @@
 - **Caine holds 13 gems, and his Price is about sharing with those in greater need** (`campaign/pat.md`, The Price).
 - **The dead Custodian in the Feeding Cistern** — *who, and whether anyone comes looking.*
 - **The hole in the station door** — *somebody will find it.*
-- **A rose of water that glows with Aurora's threads — and it was meant for Barb.**
+- **A rose of water that glows with Aurora's threads — and it was meant for Barb.** **Set (Drew, 2026-12-19): it's drawn to the threads, and followed all the way, it leads to Aurora.** *Caine keeps it tucked away; an ingredient or binding magic are also possible* (`campaign/pat.md`, The glass rose).
 - **What the figures at the bowl were offering.**
 
 ## Related Documents
