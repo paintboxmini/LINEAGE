@@ -19,7 +19,7 @@
 | 7 | before 6 | Flint alone | **4 of Barracuda's deckhands** | **Grenade into one man's hands, a shot to another's face, then he got away** | **2%** to win it outright |
 | 8 | 6 | The party and crew | **Barracuda's boarding party, in fog** | **Routed them** | *Not measured — numbers not recorded* |
 | 9 | 6 | Code | **Barracuda, at the rail and in the water** | **Over the rail, face taken, left in the water** | *Not a card fight* |
-| 10 | 7 | Code and Caine *(Kevin out; Flint there, unplayed, not in the fight)* | **3 Wrack Haulers and 2 Wrack Spinners**, *drawn by the noise of breaking into a sealed station* (`places/capital/the-sunken-run.md`) | **Won in five rounds, no Downs — Caine on 1 HP, Code on 6** (31 of their 38 HP gone). *They tried to run; Caine was too slow, set down his crates and set up an Ongoing Effect instead of being caught. Then they kept winning the colour contests* | **About 1%** |
+| 10 | 7 | Code and Caine *(Kevin out; Flint narrated fighting more of them alongside, untracked)* | **3 Wrack Haulers and 2 Wrack Spinners**, *drawn by the noise of breaking into a sealed station* (`places/capital/the-sunken-run.md`) | **Won in five rounds, no Downs — Caine on 1 HP, Code on 6** (31 of their 38 HP gone). *They tried to run; Caine was too slow, set down his crates and set up an Ongoing Effect instead of being caught. Then they kept winning the colour contests* | **About 1%** |
 
 *Simulator numbers are for the party as it stood then where it mattered (Kevin absent in sessions 4 and 5), 400 fights a row, measured 2026-12-11.* *Fight 10 measured 2026-12-19 the same way: Code M4/B3/S3 and Caine M3/B3/S4 on core-pool decks, against the creatures as written.*
 

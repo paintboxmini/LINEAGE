@@ -25,7 +25,7 @@
 - **Rusty's Anchor and the Holly Mint went in through the main southern gate** (`characters/rusty.md`; `characters/barb.md`).
 - **The Fancy and the Red Fisher went on, looking for the southeast smugglers' entrance.** *That's the whole fleet — the Fancy is the Water Wing, reskinned and renamed in session three* (`campaign/session-3-log.md`).
 
-**Flint was with them throughout, not played** *(Drew, 2026-12-19)*. **Drew voiced him when the party needed something he knew, and when they first met the Station Chief — Flint's the Harlock connection.**
+**Flint was with them throughout, not played** *(Drew, 2026-12-19)*. **Drew voiced him when the party needed something he knew, and when they first met the Station Chief — Flint's the Harlock connection.** **He made a couple of the night's checks and Saves**, *and was narrated fighting more Haulers and Spinners alongside the party — stated, not tracked with numbers or cards.*
 
 ## The bridge checkpoint
 
@@ -70,7 +70,7 @@
 - **The sealed station (Room 6):** **they tried to punch through the door with the blue glow under it, and once the hole was big enough, they stopped and Code slipped through.** **He filled the glass rose from a glowing pool inside** — *the hollow rose Caine had made at Reedmark, to fill with capital perfume as a gift for Barb* (`campaign/session-6-log.md`, Reedmark).
 - **The noise of breaking it open brought several Haulers and Spinners from a side passage** — *loud chittering, legs coming closer and closer.* **They ran. Caine was a little too slow, so rather than wait to be caught, he used his last moment to set down the crates he was carrying and set up an Ongoing Effect.**
 - **GM side** *(Drew, 2026-12-19)*: **the water glows from Aurora's threads** (`world/seats.md`; `places/capital/the-wallows.md`). *The Waterworks file already called it the Weavers' binding force, diluted* (`places/capital/the-waterworks.md`, The Deep Stations).
-- **The fight: 3 Wrack Haulers and 2 Wrack Spinners against Code and Caine** — *Flint, unplayed, stayed out of it.* *They saw the numbers weren't in their favour and expected to need something creative, or to run. Instead they kept winning the colour contests, and overcame a really hard fight by just not losing much.* **Five rounds. Caine ended on 1 HP and Code on 6; no Downs.** **The crates took no damage and none were lost.** **The simulator gave it about 1%** (`campaign/fight-record.md`, fight 10).
+- **The fight: 3 Wrack Haulers and 2 Wrack Spinners against Code and Caine** — *with Flint narrated fighting more of them alongside, untracked.* *They saw the numbers weren't in their favour and expected to need something creative, or to run. Instead they kept winning the colour contests, and overcame a really hard fight by just not losing much.* **Five rounds. Caine ended on 1 HP and Code on 6; no Downs.** **The crates took no damage and none were lost.** **The simulator gave it about 1%** (`campaign/fight-record.md`, fight 10).
 
 **They ended at the Threshold (Room 8), at the frieze.** **Drew added: the people kneeling at the bowl hold their hands open like the people climbing the stair — but they reach their empty hands into the bowl, as if placing offerings.** **The party long-rested there.**
 
@@ -81,6 +81,7 @@
 - **A glass rose full of glowing Quiet Arm water.**
 - **A restricted conditioning station with a hole in its door** behind them — *opening one without clearance is a firing offence for a Custodian* (`factions-and-races/the-cellar-custodians.md`).
 - **Their own way through Grieve's station, paid for with two gems.**
+- **Code has the Filigree Dagger equipped** — *Caine had been carrying it unused. Code holds it inside his body, so he still fights with Mimetic Blade* (`items/vultures-nest-items.md`; `campaign/chris.md`, Gear).
 - **Rusty's Anchor and the Holly Mint inside the city by the main gate**; **the Fancy and the Red Fisher anchored a mile off.**
 
 ## Open

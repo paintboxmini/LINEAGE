@@ -328,6 +328,12 @@ What the kit delivers so far:
 - **The thing to watch:** *Full Hand and Flow pull in different directions — Flow wants a fresh colour every reveal, Full Hand wants him not to reveal from hand at all.* **A card that pays off both is the hardest test of whether he can play the tension.**
 - **When to make it real:** *if POISED plays well and Chris wants more of it.* **Until then it is a sketch, not a glossary entry.**
 
+## Gear
+
+**The Filigree Dagger — Weapon, Tier 1: +1 attack damage** (`items/vultures-nest-items.md`). *Given to Code in session 7 (Drew, 2026-12-18); Caine had been carrying it unused.* **He holds it inside his body** — *so in the fiction he still fights with Mimetic Blade, and nobody sees the dagger.*
+
+**Barracuda's gems: 155** *(session 7)* — *uncut, from the hidden chest; roughly 17 gold each on the night's numbers* (`campaign/session-7-log.md`, The bridge checkpoint).
+
 ## Skills
 
 **One Skill and one ability** *(Drew, 2026-11-05)*: **Netrunner is replaced by Hardwire, which is an ability, not a Skill** (Chris's packet — Drew's rulings, above).

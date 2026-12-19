@@ -12,7 +12,7 @@ Items found at, traded through, or native to Vulture's Nest. Sources noted per i
 *Value: ~200 gold, found rather than bought (`rules/equipment.md`, Pricing Consumables — found gear is off the curve)*
 +1 attack damage.
 
-*It came off Lusk's counter, which is where stolen things go to become merchandise* (`places/vultures-nest.md`, The Strays, and Lusk). **Anyone who knows Lusk's stock may know it on sight** — *and it is proof of who paid for the hunt.* **Caine carries it, and doesn't use it** *(Drew, 2026-12-05)*.
+*It came off Lusk's counter, which is where stolen things go to become merchandise* (`places/vultures-nest.md`, The Strays, and Lusk). **Anyone who knows Lusk's stock may know it on sight** — *and it is proof of who paid for the hunt.* ~~**Caine carries it, and doesn't use it** *(Drew, 2026-12-05)*.~~ **Code has it now, equipped** *(session 7, Drew, 2026-12-18)* — **held inside his body, so he still fights with Mimetic Blade** (`campaign/chris.md`, Gear). *Inside him it's out of sight, which also keeps it from being recognised as Lusk's stock.*
 
 ---
 
