@@ -12,10 +12,10 @@
 
 ## 1. Before next session
 
-**Session 7 is played** (`campaign/session-7-log.md`): **Code and Caine are at the Threshold of the Old Halls, rested, with Zone 2 ahead** (`places/capital/the-sunken-run.md`). **Next session most likely picks up there.**
+**Session 7 is played** (`campaign/session-7-log.md`): **Code, Caine and Flint are at the Threshold of the Old Halls, rested, with Zone 2 ahead** (`places/capital/the-sunken-run.md`). **Next session most likely picks up there.**
 
-- **Session 7's Open list** — *Flint's whereabouts, the Water Wing, the two costs, what Code saw in the sealed station, the crates, the tide die, the gems, and names for the two checkpoint Custodians* (`campaign/session-7-log.md`, Open).
-- **How Flint rejoins when Kevin's back** — *he isn't in the Run, and the Run is a long way back to the station.*
+- ~~**Session 7's Open list**~~ *Answered (Drew, 2026-12-19) — all of it* (`campaign/session-7-log.md`, Open).
+- ~~**How Flint rejoins when Kevin's back**~~ *Moot: Flint is in the Run with them, unplayed for the night (session 7).*
 - **The Sunken Run's suggestions, still to confirm**: *Nettle (alive in Zone 3); Harlock's sign a fishhook; the Quiet Arm coming in from the southeast — **played that way**; four crates* (`places/capital/the-sunken-run.md`, Open).
 - **Who meets Harlock's crates at the far end** (`campaign/voyage-to-the-capital.md`, How the FourthEye gets in). *Suggested: Giblets' porters — one is alive in the Larder.*
 - ~~**Who goes in by the gate, and what it costs.**~~ *Played (session 7): Rusty's Anchor and the Holly Mint went in by the main southern gate; the party went by the Run. The gate fee isn't recorded.*
