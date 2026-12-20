@@ -314,6 +314,8 @@
 
 **The runners' waiting cache** *(2026-12-20)*: **a hook in a ring on the fortieth step** — *a loose riser.* **Two LONG BREATH, a RUNNER'S VINEGAR and a SANCTUARY GREEN** (`items/sunken-run-items.md`), *a few candle stubs, and a cup with five dice in it — somebody played liar's dice here, waiting for the water.*
 
+**One of the five is a piece of the Mangy Dog's set — and it's magic** *(Drew, 2026-12-20: "for Flint's collection")*. **The tell:** *bone-white and worn smooth among four plain wooden ones; it comes up six a little more often than it should, and it's warm in the hand.* **What it does is still Drew's call** (`items/the-mangy-dogs-dice.md`, What they do). **How it got onto a runners' stair is open.**
+
 **The cable runs down the stair beside the numbers** *and goes through the stone beside the tide-lock door, in its own bored hole.*
 
 **Exits:** Room 9 · the tide-lock door → Room 16.
@@ -355,11 +357,13 @@
 
 **Two Grid Spinners and two Wrackclaws** (`bestiary/grid-spinner.md`) — *Wrack Spinners changed by living beside the node.* **Live Web: anyone Rooted takes 2 at the start of each of their turns, unpreventable — unless they're in rubber.** **A tripline across the door — anyone who walks in without looking starts the fight Rooted** *(Mind, DC 13 to spot)* — *and here that means the web bites on their first turn.* **(~83% party wins, ~27 of 63 HP left — a floor.)**
 
-**The cables are the party's lever.** **Anyone in rubber** *(the Weaver's gloves or the Custodian's waders, below)* **can drag a loose live cable into the web — an Action, once: each Spinner in the room takes 1d6, unpreventable, and the cable burns through.** *Bare-handed, whoever grabs it takes the 1d6 too.* **Getting the gloves off the dead Weaver mid-fight is an Action.**
+**The current feeds them** *(Drew, 2026-12-20)*. **Drag a live cable into the web and every Grid Spinner heals 1d6** — *the node made them; it isn't going to hurt them.* **Live Web never touches them either.**
+
+**The party's lever is the other way round: cut them off.** **Anyone in rubber** *(the Weaver's gloves or the Custodian's waders, below)* **can tear the web away from the cables around the cradle — an Action: the web goes dead, and Live Web stops for the rest of the fight.** *Bare-handed, whoever does it takes 1d6, unpreventable.* **Getting the gloves off the dead Weaver mid-fight is an Action.** *With the web dead it's an ordinary Spinner fight — ~88%.*
 
 **In the bundles: the dead porter's crate** (Room 4), *and two old corpses with **about 25 gold** between them* — **a repair crew that never came out.** *Suggested, not set: the Weavers found the infestation and a Custodian came in with the Weaver as guard* (`factions-and-races/the-cellar-custodians.md`, Relationship to Other Factions).
 
-- **A Custodian**, *in chest-high rubber waders* — **the Glyphed Apron** *(Armour 1)*, **a Custodian's flood lance, waterlogged**, and **a LONG BREATH** on the belt. *The lance has a suggested rule — once a combat, a landed melee attack throws the defender into the Backline, once it's dried out — but **what it does in a player's hands is still Drew's to set.***
+- **A Custodian**, *in chest-high rubber waders* — **the Glyphed Apron** *(Armour 1)*, **a Custodian's flood lance, waterlogged**, and **a LONG BREATH** on the belt. **The lance is loot to sell** — *nobody in the party would wield it (Drew, 2026-12-20).* **The apron is conditioning-station gear** *(Drew, 2026-12-20)* — *so whoever wore it worked one of the rarest posts in the guild, which makes them an odd guard for a repair crew.*
 - **A Weaver Line Hand**, *in arm-length rubber gloves* — **the Weaver's gloves**, a resonance fork, a ripple hook, and **a SANCTUARY GREEN**.
 
 *All of it in `items/sunken-run-items.md`.*
@@ -440,8 +444,8 @@
 
 | Where | What |
 |---|---|
-| **10. The Counting Stair** — *the runners' waiting cache* | 2 LONG BREATH · 1 RUNNER'S VINEGAR · 1 SANCTUARY GREEN |
-| **14. The Spinner Loft** — *the dead Custodian* | **the Glyphed Apron** *(Armour 1)* · **the flood lance** *(suggested rule)* · rubber waders · 1 LONG BREATH |
+| **10. The Counting Stair** — *the runners' waiting cache* | 2 LONG BREATH · 1 RUNNER'S VINEGAR · 1 SANCTUARY GREEN · **a die from the Mangy Dog's set** *(for Flint)* |
+| **14. The Spinner Loft** — *the dead Custodian* | **the Glyphed Apron** *(Armour 1)* · **the flood lance** *(to sell)* · rubber waders · 1 LONG BREATH |
 | **14. The Spinner Loft** — *the dead Weaver* | **the Weaver's gloves** · a resonance fork, a ripple hook · 1 SANCTUARY GREEN |
 | **18. The Larder** | 2 SANCTUARY GREEN *(older bundles)* · 2 RUNNER'S VINEGAR *(Nettle's satchel)* |
 
@@ -471,9 +475,8 @@
 - **Whether Harlock's sign is a fishhook.**
 - **How many crates** — four is the suggestion.
 - **The tolls** — scaled to the party's purse.
-- **What Giblets pays for a recovered crate**, and **what the flood lance does** — *a suggested rule is written* (`items/sunken-run-items.md`).
+- **What Giblets pays for a recovered crate**, and **what the flood lance sells for** — *it's sale loot, not a weapon anyone will wield (Drew, 2026-12-20).*
 - **Where the Weaver hatch in the Spinner Loft goes**, and **who the repair crew were.**
-- **Where the Custodians' and Weavers' rubber comes from** *(2026-12-20)* — *Drew's suggestion is the Hullback* (`factions-and-races/the-cellar-custodians.md`, Tools).
 - **Where the Wrack Mother came from** (`bestiary/wrack-mother.md`).
 
 ## Related Documents

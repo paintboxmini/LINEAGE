@@ -27,7 +27,8 @@
 
 - **Exactly like a Wrack Spinner** (`bestiary/wrack-spinner.md`, How It Fights): **WEB LINE roots you and counts toward the water; it stays back and high; it folds when you reach it.**
 - **Live Web turns every Rooted into a clock.** *Rooted is a charge, spent by the next movement it stops* (`rules/card-glossary.md`, Rooted) — **so the way out is to try to move, lose the move, and be free.** *Until somebody does, it's 2 a turn.*
-- **The answers are in the room.** *Runner's vinegar strips Rooted; rubber stops the shock; and the cables can be turned on the Spinners* (`places/capital/the-sunken-run.md`, 14. The Spinner Loft).
+- **The current feeds them** *(Drew, 2026-12-20)*. **Drag a live cable into their web and every Grid Spinner heals 1d6**; *Live Web never touches them.* **The node made them, and it won't hurt them.**
+- **The answers are in the room.** *Runner's vinegar strips Rooted; rubber stops the shock; and **anyone in rubber can tear the web off the cables — an Action, and Live Web stops for the fight*** (`places/capital/the-sunken-run.md`, 14. The Spinner Loft). *With the web dead it's an ordinary Spinner fight — ~88%.*
 
 ## How Hard
 

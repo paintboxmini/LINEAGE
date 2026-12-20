@@ -40,7 +40,7 @@ Splash it on web: you or an ally loses all Rooted.
 
 ## Equipment
 
-*Found gear is off the curve (`rules/equipment.md`, Pricing Consumables). **Nobody in the party wears armour yet**, and Caine has no weapon with numbers (`campaign/pat.md`, Gear and coin).*
+*Found gear is off the curve (`rules/equipment.md`, Pricing Consumables). **Nobody in the party wears armour yet.*** *Caine's weapon is his barbed-wire gauntlets, Thorns 1 — the first gear the party ever got* (`campaign/pat.md`, Gear and coin).
 
 **THE GLYPHED APRON** *(name a placeholder)*
 *Armor, Tier 1 — heavy Custodian leather, tool loops at the hem, glyphs burned into the bib*
@@ -50,19 +50,18 @@ Armour 1.
 
 **Drew's idea, 2026-12-20** — *"a leather apron that has magic glyphs on it, perhaps Armour 1."* **It was meant for the dead Custodian in the Feeding Cistern** (Room 4), **but the party never checked the body**, *so it moved to the Custodian in the Loft.*
 
-**Nobody in the party can read the glyphs.** *Suggested, not set: they're the warding marks Custodians wear to work the conditioning stations, against the glow in the water* (`places/capital/the-waterworks.md`, The Deep Stations). **On this one, they hold.**
+**Nobody in the party can read the glyphs.** **They're the warding marks Custodians wear to work the conditioning stations, against the glow in the water** *(Drew, 2026-12-20)* (`places/capital/the-waterworks.md`, The Deep Stations). **Conditioning stations stay very rare, and so does this apron.** *On this one, the glyphs hold.*
 
 ---
 
-**THE FLOOD LANCE** *(suggested — what it does is Drew's to confirm)*
-*Weapon, Tier 1 — a Custodian's sluice-release lance: an iron-shod pole with a pressure chamber in the shaft*
+**THE FLOOD LANCE**
+*Loot to sell — a Custodian's sluice-release lance: an iron-shod pole with a pressure chamber in the shaft, waterlogged*
 *Source: the same dead Custodian, in the Spinner Loft*
-*Value: ~200 gold, found rather than bought*
-Once per combat, when you land a melee attack with it, the defender is thrown back into the Backline.
+*Sells for: Drew's number*
 
-**Waterlogged when found** — *it works after a long rest spent drying it out and working the chamber clear.* **Until then it's a heavy pole: no bonus.**
+**Nobody in the party would wield it** *(Drew, 2026-12-20)*, **so it has no rule — it's something to carry out and sell.** *It's Custodian guild property, so the buyer is somewhere that doesn't ask — the Bazaar* (`places/capital/underground-bazaar.md`). *The Custodians' own use is a full gate's pressure released at close range* (`factions-and-races/the-cellar-custodians.md`, Tools).
 
-*The Custodians' own use is a full gate's pressure released at close range* (`factions-and-races/the-cellar-custodians.md`, Tools). **Away from a gate it's smaller than that** — *one blast a fight, enough to knock something off its feet and out of reach.* **Thrown into the Backline, a Frontline enemy is out of melee** (`rules/combat.md`, Range) — *it has to spend a move to come back, and until it does, ranged attacks reach it.* **Rooted stops it** (`rules/card-glossary.md`, Rooted).
+~~*Suggested 2026-12-20 as a Tier 1 weapon: once per combat, a landed melee attack throws the defender into the Backline, working once dried out.*~~ *Not taken — nobody would carry it into a fight.*
 
 ---
 
@@ -73,9 +72,9 @@ Once per combat, when you land a melee attack with it, the defender is thrown ba
 *Source: the dead Weaver in the Spinner Loft*
 **No slot and no number.** *Work gear, priced by what a Weaver would pay to get them back.*
 
-**What they do is a fact about the current, not a power of the gloves**: **rubber doesn't carry it.** *Anyone in Weaver's gloves or Custodian waders isn't hurt by a Grid Spinner's Live Web* (`bestiary/grid-spinner.md`), **and can take hold of a live cable** — *which is what lets somebody turn the Loft's cables on the Spinners* (`places/capital/the-sunken-run.md`, 14. The Spinner Loft). *If Drew would rather they took a slot, they're an Accessory.*
+**What they do is a fact about the current, not a power of the gloves**: **rubber doesn't carry it.** *Anyone in Weaver's gloves or Custodian waders isn't hurt by a Grid Spinner's Live Web* (`bestiary/grid-spinner.md`), **and can take hold of a live cable** — *which is what lets somebody tear the Loft's web off the cables and kill Live Web mid-fight* (`places/capital/the-sunken-run.md`, 14. The Spinner Loft). **No slot — Drew's call, 2026-12-20.**
 
-**Custodian waders** *(crude rubber, chest-high)* **are on the dead Custodian too** — *the same protection, and the same no-slot ruling.* **Custodian waders and Weaver's gloves are Drew's, described at the table** *(recorded 2026-12-20)* (`factions-and-races/the-cellar-custodians.md`; `factions-and-races/the-weavers.md`).
+**Custodian waders** *(crude rubber, chest-high)* **are on the dead Custodian too** — *the same protection, and the same no-slot ruling.* **Custodian waders and Weaver's gloves are Drew's, described at the table** *(recorded 2026-12-20)* (`factions-and-races/the-cellar-custodians.md`; `factions-and-races/the-weavers.md`). **The rubber is rendered from Hullback blubber** (`bestiary/hullback.md`).
 
 ---
 

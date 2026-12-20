@@ -146,7 +146,7 @@ Three questions the table actually needs to answer, in this order:
 - **Long Breath** — a drink: about two hours without needing to breathe; the Wrack Mother's water doesn't hurt you. ~20 gold. *Custodian issue.*
 - **Runner's Vinegar** — splashed: you or an ally loses all Rooted. ~10 gold. *The runners' own trick.*
 - **The Glyphed Apron** *(Armor, Tier 1)* — Armour 1. ~200 gold, found.
-- **The Flood Lance** *(Weapon, Tier 1 — suggested)* — once a combat, a landed melee attack throws the defender into the Backline; works once dried out. ~200 gold, found.
+- **The Flood Lance** — loot to sell, not a weapon anyone in the party would wield. *Price: Drew's number.*
 - **Weaver's gloves, Custodian waders** — no slot, no number; rubber stops a Grid Spinner's Live Web.
 
 ---
