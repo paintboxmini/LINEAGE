@@ -363,7 +363,7 @@
 
 **In the bundles: the dead porter's crate** (Room 4), *and two old corpses with **about 25 gold** between them* — **a repair crew that never came out.** *Suggested, not set: the Weavers found the infestation and a Custodian came in with the Weaver as guard* (`factions-and-races/the-cellar-custodians.md`, Relationship to Other Factions).
 
-- **A Custodian**, *in chest-high rubber waders* — **the Glyphed Apron** *(Armour 1)*, **a Custodian's flood lance, waterlogged**, and **a LONG BREATH** on the belt. **The lance is loot to sell** — *nobody in the party would wield it (Drew, 2026-12-20).* **The apron is conditioning-station gear** *(Drew, 2026-12-20)* — *so whoever wore it worked one of the rarest posts in the guild, which makes them an odd guard for a repair crew.*
+- **A Custodian**, *in chest-high rubber waders* — **the Glyphed Apron** *(Armour 1)*, **a Custodian's flood lance, waterlogged**, and **a LONG BREATH** on the belt. **The lance is a Tier 1 weapon** — *once a combat, a landed melee attack throws the defender into the Backline, once it's dried out* — **but nobody in this party will wield it** *(it doesn't fit their looks or how they fight — Drew, 2026-12-20)*, **so here it's loot to sell.** **The apron is conditioning-station gear** *(Drew, 2026-12-20)* — *so whoever wore it worked one of the rarest posts in the guild, which makes them an odd guard for a repair crew.*
 - **A Weaver Line Hand**, *in arm-length rubber gloves* — **the Weaver's gloves**, a resonance fork, a ripple hook, and **a SANCTUARY GREEN**.
 
 *All of it in `items/sunken-run-items.md`.*
@@ -445,7 +445,7 @@
 | Where | What |
 |---|---|
 | **10. The Counting Stair** — *the runners' waiting cache* | 2 LONG BREATH · 1 RUNNER'S VINEGAR · 1 SANCTUARY GREEN · **a die from the Mangy Dog's set** *(for Flint)* |
-| **14. The Spinner Loft** — *the dead Custodian* | **the Glyphed Apron** *(Armour 1)* · **the flood lance** *(to sell)* · rubber waders · 1 LONG BREATH |
+| **14. The Spinner Loft** — *the dead Custodian* | **the Glyphed Apron** *(Armour 1)* · **the flood lance** *(Tier 1 weapon — to sell)* · rubber waders · 1 LONG BREATH |
 | **14. The Spinner Loft** — *the dead Weaver* | **the Weaver's gloves** · a resonance fork, a ripple hook · 1 SANCTUARY GREEN |
 | **18. The Larder** | 2 SANCTUARY GREEN *(older bundles)* · 2 RUNNER'S VINEGAR *(Nettle's satchel)* |
 
@@ -475,7 +475,7 @@
 - **Whether Harlock's sign is a fishhook.**
 - **How many crates** — four is the suggestion.
 - **The tolls** — scaled to the party's purse.
-- **What Giblets pays for a recovered crate**, and **what the flood lance sells for** — *it's sale loot, not a weapon anyone will wield (Drew, 2026-12-20).*
+- **What Giblets pays for a recovered crate.** ~~**What the flood lance does**~~ *— set: a Tier 1 weapon this party will sell rather than wield (Drew, 2026-12-20; `items/sunken-run-items.md`).*
 - **Where the Weaver hatch in the Spinner Loft goes**, and **who the repair crew were.**
 - **Where the Wrack Mother came from** (`bestiary/wrack-mother.md`).
 

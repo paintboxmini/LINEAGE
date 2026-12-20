@@ -55,13 +55,18 @@ Armour 1.
 ---
 
 **THE FLOOD LANCE**
-*Loot to sell — a Custodian's sluice-release lance: an iron-shod pole with a pressure chamber in the shaft, waterlogged*
+*Weapon, Tier 1 — a Custodian's sluice-release lance: an iron-shod pole with a pressure chamber in the shaft*
 *Source: the same dead Custodian, in the Spinner Loft*
-*Sells for: Drew's number*
+*Value: ~200 gold, found rather than bought*
+Once per combat, when you land a melee attack with it, the defender is thrown back into the Backline.
 
-**Nobody in the party would wield it** *(Drew, 2026-12-20)*, **so it has no rule — it's something to carry out and sell.** *It's Custodian guild property, so the buyer is somewhere that doesn't ask — the Bazaar* (`places/capital/underground-bazaar.md`). *The Custodians' own use is a full gate's pressure released at close range* (`factions-and-races/the-cellar-custodians.md`, Tools).
+**Waterlogged when found** — *it works after a long rest spent drying it out and working the chamber clear.* **Until then it's a heavy pole: no bonus.**
 
-~~*Suggested 2026-12-20 as a Tier 1 weapon: once per combat, a landed melee attack throws the defender into the Backline, working once dried out.*~~ *Not taken — nobody would carry it into a fight.*
+**The mechanics stand, and nobody in this party will wield it** *(Drew, 2026-12-20)* — **it doesn't fit their looks or how they fight.** **So at this table it's loot to sell**, *and it's Custodian guild property, so the buyer is somewhere that doesn't ask — the Bazaar* (`places/capital/underground-bazaar.md`). *Another table, or a hireling, might carry it into a fight.*
+
+*The Custodians' own use is a full gate's pressure released at close range* (`factions-and-races/the-cellar-custodians.md`, Tools). **Away from a gate it's smaller than that** — *one blast a fight, enough to knock something off its feet and out of reach.* **Thrown into the Backline, a Frontline enemy is out of melee** (`rules/combat.md`, Range) — *it has to spend a move to come back, and until it does, ranged attacks reach it.* **Rooted stops it** (`rules/card-glossary.md`, Rooted).
+
+*Briefly written as sale loot with no rule (2026-12-20); Drew's correction the same day — keep the mechanics, it just isn't anyone's weapon here.*
 
 ---
 

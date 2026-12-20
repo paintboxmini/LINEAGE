@@ -23,10 +23,9 @@ It doesn't hunt. It doesn't need to — prey this far out is rare enough that wa
 
 **Its blubber is where crude rubber comes from** *(Drew, 2026-12-20)* — *rendered and cured, it's the stuff of Custodian waders and Weaver line gloves* (`factions-and-races/the-cellar-custodians.md`, Tools; `factions-and-races/the-weavers.md`, Tools).
 
-### Not Yet Set
+**On land, it hauls out like a seal** *(Drew, 2026-12-20)* — *dragging itself up the rocks in its hull, which is how the one on this coast holds ground above the tideline* (Encounter Setup, below).
 
-- **Who hunts Hullbacks for the blubber**, and where it's rendered — *rubber is common issue for the Custodians, so somebody does.*
-- **How this one holds the rocks above the tideline** (Encounter Setup, below) — *written when it was a crab. Suggested: it hauls out like a seal and drags itself along in its hull.*
+**Who hunts them** *(Drew, 2026-12-20)*: **whaling vessels — outside contractors who take the job through the Adventurers' Hall** (`places/capital/adventurers-hall.md`, The Board). *Worth knowing: the Hall is the freelancer desk of Lord Cedric's military, and Cedric is also the Head Custodian, whose guild wears the rubber* (`factions-and-races/the-cellar-custodians.md`, Structure). **Whether that's a convenience or a racket is open.**
 
 ---
 
