@@ -8,6 +8,8 @@
 
 **Art:** `bestiary/images/wrack-spinner-art-01.jpg` *(Drew's, 2026-12-18)*
 
+**A variant: the Grid Spinner** (`bestiary/grid-spinner.md`, 2026-12-20) — *a Spinner changed by living beside a Weaver node; the same cards, plus Live Web.*
+
 **Mind 4 / Body 2 / Soul 2 — HP 14**
 **Creature Threat Rating:** 8
 

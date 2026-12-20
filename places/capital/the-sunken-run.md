@@ -80,7 +80,7 @@
 
 ## Marks: how to find your way
 
-**Three kinds of mark, made by three peoples who never compared notes.** *Reading them is the puzzle.* **None of the rules is told to the party — the evidence is in the walls.**
+**Three kinds of mark, made by three peoples who never compared notes** — *and past the Threshold, a fourth thing that isn't a mark at all (Weaver cable, below).* *Reading them is the puzzle.* **None of the rules is told to the party — the evidence is in the walls.**
 
 ### Runners' hooks
 
@@ -112,6 +112,14 @@
 | **Crown** | **the old kingdom's own rooms** — *sealed, hidden, dry* |
 
 **The key is the frieze in Room 8** — *until then the party can work it out from what's behind each arch.* **Crown appears nowhere in Zone 1, and the frieze is where they learn it.** *That's what opens the hidden rooms in Zone 2.*
+
+### Weaver cable *(2026-12-20)*
+
+**A thick black cable wrapped in crude rubber, pinned along the vault on iron brackets far newer than the stone.** *Put a hand on a bracket and it hums.* **It isn't anyone's mark, and it's the only thing in the Run that goes somewhere on purpose.** *The Weavers' lines run inside and alongside the Custodians' tunnels* (`factions-and-races/the-weavers.md`, Relationship to Other Factions).
+
+- **Where it shows:** **none in Zone 1.** *From the Hall of Pillars on it's on the vault* — **9, 10, 13, 16, 19** — **and every line ends at the node in the Spinner Loft (14).**
+- **Follow it one way and it climbs to the city** — *up the Climb (19), toward the Bazaar junction.* **Follow it the other way and it leads to the node.** *A party that trusts the cable over the hooks finds the Loft.*
+- **Where lines join, the splices shimmer purple at the edges** — *only with the lanterns out.* **That's the threads** (`factions-and-races/the-weavers.md`, How the Grid Works).
 
 ---
 
@@ -164,7 +172,7 @@
 
 ## How hard the fights are
 
-*Tested against Chris, Kevin and Pat at their session-one stats, 600 fights a row (2026-12-18). **A floor — the table plays well above the simulator**, and the party has grown since session one. HP left is out of 63.*
+*Tested against Chris, Kevin and Pat at their session-one stats, 600 fights a row (2026-12-18; the Grid Spinner rows 2026-12-20). **A floor — the table plays well above the simulator**, and the party has grown since session one. HP left is out of 63.*
 
 | Fight | Where | Party wins | HP left | Downs |
 |---|---|---|---|---|
@@ -172,9 +180,10 @@
 | **Five Wrackclaws** | the intake; wanderer | ~100% | ~50 | — |
 | **A Spinner + three Wrackclaws** | Room 4 | ~99% | ~45 | 0.4 |
 | **A Hauler + two Wrackclaws** | Room 8 | ~100% | ~44 | 0.4 |
-| **Two Spinners + two Wrackclaws** | Room 14 | ~89% | ~31 | 1.1 |
+| **Two Grid Spinners + two Wrackclaws** | Room 14 | ~83% | ~27 | 1.4 |
 | **A Hauler, a Spinner + two Wrackclaws** | Room 16 at Flood | ~93% | ~34 | 1.0 |
 | **The Wrack Mother** | Room 17 | **~80% at Ebb · ~51% at Flood** | ~25 · ~14 | 1.4 · 2.1 |
+| **The Mother + a Grid Spinner + two Wrackclaws** | Room 17, *the Loft not cleared* | **~29%** | ~7 | 2.5 |
 
 **No single fight is the threat — the run of them is.** *Each one costs a fifth of the party's HP, and there are three short rests a day.*
 
@@ -293,6 +302,8 @@
 
 **A forest of carved pillars, five arches off it.** **One pillar carries a Crown**, *low down, where a child would see it.* **Pressing it opens a door in the floor of the pillar's base** → Room 11. *Found by anyone who knows Crown and looks for it, or Mind DC 16 by searching.*
 
+**The first Weaver cable** (Marks, above) — *in through a bored hole over the Hand arch, along the vault, and out over the Fish arch.*
+
 **Exits:** Room 8 · **Open Hand** → Room 10 *(hook: seven notches)* · Room 12 · **Fish** → Room 13 · **Crown** → Room 11 *(hidden)*.
 
 ### 10. The Counting Stair — *Line*
@@ -300,6 +311,10 @@
 **A stair spiralling down, every step carved with a number.** **At the bottom, a stone door with no handle.** *Behind a grille beside it, a stone float in a dry sump.*
 
 **The tide-lock: at Flood, water fills the sump, the float rises and lifts the bar.** **The door opens at Flood and Slack, and closes at Falling.** *Runners waited here for the water* — **"Stair at Flood"** (Room 5's card). **Forcing it: Body, DC 19, loud — roll for a wanderer.**
+
+**The runners' waiting cache** *(2026-12-20)*: **a hook in a ring on the fortieth step** — *a loose riser.* **Two LONG BREATH, a RUNNER'S VINEGAR and a SANCTUARY GREEN** (`items/sunken-run-items.md`), *a few candle stubs, and a cup with five dice in it — somebody played liar's dice here, waiting for the water.*
+
+**The cable runs down the stair beside the numbers** *and goes through the stone beside the tide-lock door, in its own bored hole.*
 
 **Exits:** Room 9 · the tide-lock door → Room 16.
 
@@ -328,17 +343,34 @@
 - **Fish opens the old outflow** to the river.
 - **Bowl opens the floor of the Mother's cistern** (Room 17).
 
+**Three Weaver cables run the length of the gallery** *and join at an iron splice box by the far door, purple-edged at the seams with the lanterns out. From there one thick line goes on into the Spinner Loft.* **The levers are the old kingdom's, and nothing to do with the cables.**
+
 **The puzzle is the order.** **Fish, then Bowl: the Brood Cistern drains** — *for the rest of the Run, the Mother spawns one Wrackclaw a turn whatever the tide, and her water is a mud floor* (`bestiary/wrack-mother.md`, Traits). **Bowl first: the water has nowhere to go but back up into the gallery** — **Body, DC 13 each, or 2d6 and swept down to Room 16, alone.** *The levers settle back; try again next tide.*
 
 **Exits:** Room 9 · Room 14.
 
-### 14. The Spinner Loft — *High*
+### 14. The Spinner Loft — *High* — **a Weaver node** *(2026-12-20)*
 
-**A tall hall strung with web from floor to vault**, *bundles hanging in it like fruit.* **Two Wrack Spinners and two Wrackclaws.** **A tripline across the door — anyone who walks in without looking starts the fight Rooted** *(Mind, DC 13 to spot).*
+**A tall hall strung with web from floor to vault**, *bundles hanging in it like fruit.* **In the middle of it, a node** — *a jagged black crystal the size of a cart in an iron cradle, a soft purple glow deep inside* (`factions-and-races/the-weavers.md`, How the Grid Works). **Every cable in the Old Halls comes through the walls and ends here**, *on white ceramic bushings around the cradle.* **The web is strung along the cables, and it hums** — *purple at the edges, a note you feel in your teeth before you hear it.*
 
-**In the bundles: the dead porter's crate** (Room 4), *a couple of old corpses with **about 25 gold** between them*, and **a Custodian's flood lance, waterlogged** — *what it does in a player's hands is Drew's to set.*
+**Two Grid Spinners and two Wrackclaws** (`bestiary/grid-spinner.md`) — *Wrack Spinners changed by living beside the node.* **Live Web: anyone Rooted takes 2 at the start of each of their turns, unpreventable — unless they're in rubber.** **A tripline across the door — anyone who walks in without looking starts the fight Rooted** *(Mind, DC 13 to spot)* — *and here that means the web bites on their first turn.* **(~83% party wins, ~27 of 63 HP left — a floor.)**
 
-**Exits:** Room 13.
+**The cables are the party's lever.** **Anyone in rubber** *(the Weaver's gloves or the Custodian's waders, below)* **can drag a loose live cable into the web — an Action, once: each Spinner in the room takes 1d6, unpreventable, and the cable burns through.** *Bare-handed, whoever grabs it takes the 1d6 too.* **Getting the gloves off the dead Weaver mid-fight is an Action.**
+
+**In the bundles: the dead porter's crate** (Room 4), *and two old corpses with **about 25 gold** between them* — **a repair crew that never came out.** *Suggested, not set: the Weavers found the infestation and a Custodian came in with the Weaver as guard* (`factions-and-races/the-cellar-custodians.md`, Relationship to Other Factions).
+
+- **A Custodian**, *in chest-high rubber waders* — **the Glyphed Apron** *(Armour 1)*, **a Custodian's flood lance, waterlogged**, and **a LONG BREATH** on the belt. *The lance has a suggested rule — once a combat, a landed melee attack throws the defender into the Backline, once it's dried out — but **what it does in a player's hands is still Drew's to set.***
+- **A Weaver Line Hand**, *in arm-length rubber gloves* — **the Weaver's gloves**, a resonance fork, a ripple hook, and **a SANCTUARY GREEN**.
+
+*All of it in `items/sunken-run-items.md`.*
+
+**An iron hatch in the floor by the cradle, a Weaver's lock on it, barred from below** — *the Weavers' own way in.* **Where it goes is open.**
+
+- **Breaking the node** — *somewhere above, a district's lamps go out, and Weavers come down to see why.*
+- **The glass rose** — *if Caine has it out in here, the water in it brightens and leans toward the node.* **It's drawn to the threads** (`campaign/pat.md`, The glass rose).
+- **Whoever clears the Loft has something to tell the Weavers** — *they'd want to know.*
+
+**Exits:** Room 13 · the Weaver hatch *(barred from below)*.
 
 ### 15. The Crown Way — *hidden*
 
@@ -358,6 +390,8 @@
 
 **A long flooded gallery where the swarm hauls what it catches.** **At Ebb, two Wrackclaws. At Flood, a Wrack Hauler, a Wrack Spinner and two Wrackclaws.** *Runners crossed it at Slack* — **"Line at Slack."**
 
+**The Weaver cable runs the length of it on brackets above the waterline** — *in from the tide-lock door, out up the Climb.*
+
 **Exits:** Room 10 (tide-lock) · Room 12 (shaft) · **Bowl** → Room 17 · Room 18 · **Open Hand** → Room 19.
 
 ### 17. The Brood Cistern — *Low* — **the Wrack Mother**
@@ -368,13 +402,17 @@
 
 **The party's levers:** *fight her at Ebb · drain the cistern first* (Room 13) · *clear the Spinners first* (Room 14).
 
+**A Spinner from the Loft still up comes down to her fight, and it's a Grid Spinner** *(2026-12-20)*: **~29% instead of ~36%** — *her SWADDLE roots, and the web is live* (`bestiary/grid-spinner.md`, How Hard). **LONG BREATH and RUNNER'S VINEGAR are the answers on the shelf** — *one stops the water hurting, the other strips the Rooted before HELD UNDER* (`items/sunken-run-items.md`).
+
 **Exits:** Room 16.
 
 ### 18. The Larder — *Line*
 
 **Where the swarm stores what it catches** — *bundles in web along the walls, some old, some not.*
 
-**Nettle, alive** — *Giblets' other porter, a ghoul, webbed to the wall for nine days and cheerful about it in a way that isn't quite right.* **Nettle knows the Run, the hooks and the Bazaar door**, *and will carry a crate if someone carries them first.* **Their crate is here.** *Plus **about 30 gold** in mixed coin from older bundles.*
+**Nettle, alive** — *Giblets' other porter, a ghoul, webbed to the wall for nine days and cheerful about it in a way that isn't quite right.* **Nettle knows the Run, the hooks and the Bazaar door**, *and will carry a crate if someone carries them first.* **Their crate is here.** *Plus **about 30 gold** in mixed coin from older bundles* — **and two SANCTUARY GREENS** *off a porter from a run that went wrong* (Crates from failed runs, below).
+
+**Nettle's satchel hangs on a spur of wall just out of their reach: two RUNNER'S VINEGAR.** *"If I could've reached it, I wouldn't still be here."* (`items/sunken-run-items.md`)
 
 **Around Caine, Nettle says "the boxes."** *Never the grit.*
 
@@ -382,7 +420,7 @@
 
 ### 19. The Climb — *High*
 
-**A stair shaft going up**, *iron rungs where the stone has worn smooth, the first warmth since the station.* **Hook: the first one in a long while** — *the runners' route resumes.*
+**A stair shaft going up**, *iron rungs where the stone has worn smooth, the first warmth since the station.* **Hook: the first one in a long while** — *the runners' route resumes.* **The Weaver cable climbs the shaft beside the rungs**, *on up toward the Bazaar junction and the city.*
 
 **Exits:** Room 16 · Room 15 *(the Crown Way)* · Room 20.
 
@@ -398,6 +436,16 @@
 - **Giblets**, for the crates and for Nettle: *a meal on the house, the line skipped, and a FourthEye as a tip — which he thinks of as generous* (`places/capital/underground-bazaar.md`). **Gold for the recovered crates is Drew's number.**
 - **Grieve**, if the Mother dies: **the toll waived for good**, *and a Station Chief who owes them.*
 - **Loot along the way:** 12 gold and supplies (Room 5) · 40 gold in old coin (Room 11) · ~25 gold and a flood lance (Room 14) · ~30 gold (Room 18).
+- **Potions and gear** *(Drew asked for them, 2026-12-20 — full entries in `items/sunken-run-items.md`)*:
+
+| Where | What |
+|---|---|
+| **10. The Counting Stair** — *the runners' waiting cache* | 2 LONG BREATH · 1 RUNNER'S VINEGAR · 1 SANCTUARY GREEN |
+| **14. The Spinner Loft** — *the dead Custodian* | **the Glyphed Apron** *(Armour 1)* · **the flood lance** *(suggested rule)* · rubber waders · 1 LONG BREATH |
+| **14. The Spinner Loft** — *the dead Weaver* | **the Weaver's gloves** · a resonance fork, a ripple hook · 1 SANCTUARY GREEN |
+| **18. The Larder** | 2 SANCTUARY GREEN *(older bundles)* · 2 RUNNER'S VINEGAR *(Nettle's satchel)* |
+
+  *Ten potions in all: four SANCTUARY GREEN (heal 8), three LONG BREATH, three RUNNER'S VINEGAR.* **The Glyphed Apron was Drew's, meant for the dead Custodian in the Feeding Cistern** — *the party never checked the body, so it moved to the Loft.*
 - **They come out in the city without a gate slate.** *No record they came in, which cuts both ways* (`places/capital/capital.md`, Arrival — The Gate).
 
 ### Crates from failed runs *(Drew, 2026-12-19)*
@@ -412,6 +460,7 @@
 - **Spinner silk** — *strong, faintly sticky even dry, and it smells of salt.*
 - **A Hauler's tail barb** — *a sac at the root of it, and the flesh around it goes numb to the touch.*
 - **Whatever the Mother leaves** — *her web is warm. Nothing else down there is.*
+- **Grid Spinner silk** — *it hums for a day after it's cut, holds a purple edge in the dark, and leaves the fingertips numb.*
 
 ---
 
@@ -422,7 +471,9 @@
 - **Whether Harlock's sign is a fishhook.**
 - **How many crates** — four is the suggestion.
 - **The tolls** — scaled to the party's purse.
-- **What Giblets pays for a recovered crate**, and **what the flood lance does.**
+- **What Giblets pays for a recovered crate**, and **what the flood lance does** — *a suggested rule is written* (`items/sunken-run-items.md`).
+- **Where the Weaver hatch in the Spinner Loft goes**, and **who the repair crew were.**
+- **Where the Custodians' and Weavers' rubber comes from** *(2026-12-20)* — *Drew's suggestion is the Hullback* (`factions-and-races/the-cellar-custodians.md`, Tools).
 - **Where the Wrack Mother came from** (`bestiary/wrack-mother.md`).
 
 ## Related Documents
@@ -431,7 +482,9 @@
 - `places/capital/the-waterworks.md` — the level the Run is part of, and the Quiet Arm
 - `places/capital/underground-bazaar.md` — where it comes out; Giblets
 - `factions-and-races/the-cellar-custodians.md` — Station Chiefs, Sluicewrights, the FourthEye chain
-- `bestiary/wrackclaw.md`, `bestiary/wrack-hauler.md`, `bestiary/wrack-spinner.md`, `bestiary/wrack-mother.md` — the swarm
+- `bestiary/wrackclaw.md`, `bestiary/wrack-hauler.md`, `bestiary/wrack-spinner.md`, `bestiary/grid-spinner.md`, `bestiary/wrack-mother.md` — the swarm
+- `items/sunken-run-items.md` — the potions and gear found in the Run
+- `factions-and-races/the-weavers.md` — the cables and the node in the Spinner Loft
 - `bestiary/toughs.md` — a Custodian patrol, if it comes to blows
 - `rules/resting.md` — what a short and a long rest are
 - `places/the-coil.md` — the precedent for a hidden navigation rule with the evidence in the walls
