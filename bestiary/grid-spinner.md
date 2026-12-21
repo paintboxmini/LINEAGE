@@ -4,7 +4,9 @@
 
 **Cards:** `cards/wrack-spinner.md` — **the same three cards as a Wrack Spinner.** *Everything new about it is one Trait.*
 
-**Mini:** **Drew's red spider** (`bestiary/minis/README.md`, `red-spider.jpg`) — *the only spider on the shelf, and already the Wrack Spinner.* **Mark the Grid Spinners apart** — *a purple ring or bead under the base* — **or print a flat cutout** once there's art for one.
+**Mini:** **Drew's red spider** (`bestiary/minis/README.md`, `red-spider.jpg`) — *the only spider on the shelf, and already the Wrack Spinner.* **Mark the Grid Spinners apart** — *a purple ring or bead under the base* — **or print the art as a flat cutout.**
+
+**Art:** `bestiary/images/grid-spinner-art-01.jpg` *(Drew's, 2026-12-21)*
 
 **Mind 4 / Body 2 / Soul 2 — HP 14**
 **Creature Threat Rating:** 8 *(the Wrack Spinner's; Live Web isn't in it — How Hard, below, is the better guide)*
