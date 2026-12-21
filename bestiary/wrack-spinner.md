@@ -4,11 +4,11 @@
 
 **Cards:** `cards/wrack-spinner.md`
 
-**Mini:** **Drew's red spider** (`bestiary/minis/README.md`, `red-spider.jpg`) — *dog-sized, spined, a cluster of yellow eyes.*
+**Mini:** **print the art as a flat cutout** *(Drew, 2026-12-21 — the red spider, `bestiary/minis/README.md`, is too big next to the party's minis to stand for an ordinary Spinner; it's the Mutated Grid Spinner's now, `bestiary/mutated-grid-spinner.md`).*
 
 **Art:** `bestiary/images/wrack-spinner-art-01.jpg` *(Drew's, 2026-12-18)*
 
-**A variant: the Grid Spinner** (`bestiary/grid-spinner.md`, 2026-12-20) — *a Spinner changed by living beside a Weaver node; the same cards, plus Live Web.*
+**Variants:** **the Grid Spinner** (`bestiary/grid-spinner.md`, 2026-12-20) — *a smaller Spinner hatched beside a Weaver node; the same cards, plus Live Web* — **and its mother, the Mutated Grid Spinner** (`bestiary/mutated-grid-spinner.md`, 2026-12-21), *the Spinner Loft's mini boss.*
 
 **Mind 4 / Body 2 / Soul 2 — HP 14**
 **Creature Threat Rating:** 8

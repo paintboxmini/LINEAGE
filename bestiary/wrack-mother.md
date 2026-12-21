@@ -52,7 +52,7 @@
 | **Her + 2 Wrackclaws** — *a short fight at ebb tide* | ~80% | ~25 | 1.4 |
 | **Her + 4 Wrackclaws** — *a long fight, or Flood* | ~51% | ~14 | 2.1 |
 | **Her + a Spinner + 2 Wrackclaws** | ~36% | ~9 | 2.4 |
-| **Her + a Grid Spinner + 2 Wrackclaws** *(2026-12-20 — a Loft Spinner left alive; `bestiary/grid-spinner.md`)* | ~29% | ~7 | 2.5 |
+| **Her + a grown Grid Spinner + 2 Wrackclaws** *(2026-12-21 — the Loft's egg sac left whole; `bestiary/grid-spinner.md`)* | ~38% | ~10 | 2.3 |
 
 **The tide is the dial, and it belongs to the party.** *Fight her at ebb, fast, with the Spinners cleared from the Run first, and it's a hard fight they should win. Walk in at Flood with a Spinner still on the ceiling and it's a coin flip at best.* **Two Actions a turn would make her about 39% with two Wrackclaws** — *not recommended on top of Brood.*
 

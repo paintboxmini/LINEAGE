@@ -172,7 +172,7 @@
 
 ## How hard the fights are
 
-*Tested against Chris, Kevin and Pat at their session-one stats, 600 fights a row (2026-12-18; the Grid Spinner rows 2026-12-20; the Hauler rows re-measured at Armour 1, 2026-12-21 — *Room 16's old ~93% had been measured against a smaller Hauler than the sheet's, so the fight was always harder than it said*). **A floor — the table plays well above the simulator**, and the party has grown since session one. HP left is out of 63.*
+*Tested against Chris, Kevin and Pat at their session-one stats, 600 fights a row (2026-12-18; the Loft and Grid Spinner rows 2026-12-21; the Hauler rows re-measured at Armour 1, 2026-12-21 — *Room 16's old ~93% had been measured against a smaller Hauler than the sheet's, so the fight was always harder than it said*). **A floor — the table plays well above the simulator**, and the party has grown since session one. HP left is out of 63.*
 
 | Fight | Where | Party wins | HP left | Downs |
 |---|---|---|---|---|
@@ -180,10 +180,11 @@
 | **Five Wrackclaws** | the intake; wanderer | ~100% | ~50 | — |
 | **A Spinner + three Wrackclaws** | Room 4 | ~99% | ~45 | 0.4 |
 | **A Hauler + two Wrackclaws** | Room 8 | ~100% | ~45 | 0.3 |
-| **Two Grid Spinners + two Wrackclaws** | Room 14 | ~83% | ~27 | 1.4 |
+| **The Mutated Grid Spinner and its egg sac** — *turning on the sac once one hatches* | Room 14 | ~89% | ~30 | 1.2 |
+| *— breaking the sac at once · killing the Spinner first* | Room 14 | *~97% · ~21%* | *~40 · ~7* | *0.7 · 2.6* |
 | **A Hauler, a Spinner + two Wrackclaws** | Room 16 at Flood | ~85% | ~26 | 1.3 |
 | **The Wrack Mother** | Room 17 | **~80% at Ebb · ~51% at Flood** | ~25 · ~14 | 1.4 · 2.1 |
-| **The Mother + a Grid Spinner + two Wrackclaws** | Room 17, *the Loft not cleared* | **~29%** | ~7 | 2.5 |
+| **The Mother + a grown Grid Spinner + two Wrackclaws** | Room 17, *the egg sac left whole* | **~38%** | ~10 | 2.3 |
 
 **No single fight is the threat — the run of them is.** *Each one costs a fifth of the party's HP, and there are three short rests a day.*
 
@@ -355,11 +356,11 @@
 
 **A tall hall strung with web from floor to vault**, *bundles hanging in it like fruit.* **In the middle of it, a node** — *a jagged black crystal the size of a cart in an iron cradle, a soft purple glow deep inside* (`factions-and-races/the-weavers.md`, How the Grid Works). **Every cable in the Old Halls comes through the walls and ends here**, *on white ceramic bushings around the cradle.* **The web is strung along the cables, and it hums** — *purple at the edges, a note you feel in your teeth before you hear it.*
 
-**Two Grid Spinners and two Wrackclaws** (`bestiary/grid-spinner.md`) — *Wrack Spinners changed by living beside the node.* **Live Web: anyone Rooted takes 2 at the start of each of their turns, unpreventable — unless they're in rubber.** **A tripline across the door — anyone who walks in without looking starts the fight Rooted** *(Mind, DC 13 to spot)* — *and here that means the web bites on their first turn.* **(~83% party wins, ~27 of 63 HP left — a floor.)**
+**The Mutated Grid Spinner** (`bestiary/mutated-grid-spinner.md`) *(Drew, 2026-12-21)* — **one Spinner the node has changed far more than the rest**, *the size of a pony, sitting high in the web over the cradle like a hen.* **The red spider mini.** **Its egg sac hangs low at the front of the web** — **an Object in the Frontline, 20 HP, hit automatically** (`rules/combat.md`, Objects). **One hatchling is already out; another hatches at the start of every round after the first, until the sac is broken.** **Live Web: anyone Rooted takes 2 at the start of each of their turns, unpreventable — unless they're in rubber.** **A tripline across the door — anyone who walks in without looking starts the fight Rooted** *(Mind, DC 13 to spot)* — *and here that means the web bites on their first turn.* **(~89% party wins if they turn on the sac once the first one hatches, ~30 of 63 HP left; ~97% breaking it at once; ~21% if they kill the Spinner first and the sac last — a floor.)** *Describe the first hatching loudly. The sac is the fight.*
 
-**The current feeds them** *(Drew, 2026-12-20)*. **Drag a live cable into the web and every Grid Spinner heals 1d6** — *the node made them; it isn't going to hurt them.* **Live Web never touches them either.**
+**The current feeds them** *(Drew, 2026-12-20)*. **Drag a live cable into the web and the Spinner and every hatchling heal 1d6** — *the node made them; it isn't going to hurt them.* **Live Web never touches them either.**
 
-**The party's lever is the other way round: cut them off.** **Anyone in rubber** *(the Weaver's gloves or the Custodian's waders, below)* **can tear the web away from the cables around the cradle — an Action: the web goes dead, and Live Web stops for the rest of the fight.** *Bare-handed, whoever does it takes 1d6, unpreventable.* **Getting the gloves off the dead Weaver mid-fight is an Action.** *With the web dead it's an ordinary Spinner fight — ~88%.*
+**The party's lever is the other way round: cut them off.** **Anyone in rubber** *(the Weaver's gloves or the Custodian's waders, below)* **can tear the web away from the cables around the cradle — an Action: the web goes dead, and Live Web stops for the rest of the fight.** *Bare-handed, whoever does it takes 1d6, unpreventable.* **Getting the gloves off the dead Weaver mid-fight is an Action.** *In this fight it's worth a point or two — the sac is the lever that matters.*
 
 **In the bundles: the dead porter's crate** (Room 4), *and two old corpses with **about 25 gold** between them* — **a repair crew that never came out.** *Suggested, not set: the Weavers found the infestation and a Custodian came in with the Weaver as guard* (`factions-and-races/the-cellar-custodians.md`, Relationship to Other Factions).
 
@@ -370,6 +371,7 @@
 
 **An iron hatch in the floor by the cradle, a Weaver's lock on it, barred from below** — *the Weavers' own way in.* **Where it goes is open.**
 
+- **The egg sac, if it's left whole** — **it hatches anyway, slowly, and the brood grows into Grid Spinners out in the Run** (`bestiary/grid-spinner.md`) — *what comes back to punish the party later (Drew, 2026-12-21).* **A party that runs from the Loft leaves it whole.**
 - **Breaking the node** — *somewhere above, a district's lamps go out, and Weavers come down to see why.*
 - **The glass rose** — *if Caine has it out in here, the water in it brightens and leans toward the node.* **It's drawn to the threads** (`campaign/pat.md`, The glass rose).
 - **Whoever clears the Loft has something to tell the Weavers** — *they'd want to know.*
@@ -404,9 +406,9 @@
 
 **The Wrack Mother** (`bestiary/wrack-mother.md`). **Brood brings a Wrackclaw a turn, two at Flood, four out at most. In her water, 1d6 a turn until you climb out.**
 
-**The party's levers:** *fight her at Ebb · drain the cistern first* (Room 13) · *clear the Spinners first* (Room 14).
+**The party's levers:** *fight her at Ebb · drain the cistern first* (Room 13) · *break the egg sac in the Loft* (Room 14).
 
-**A Spinner from the Loft still up comes down to her fight, and it's a Grid Spinner** *(2026-12-20)*: **~29% instead of ~36%** — *her SWADDLE roots, and the web is live* (`bestiary/grid-spinner.md`, How Hard). **LONG BREATH and RUNNER'S VINEGAR are the answers on the shelf** — *one stops the water hurting, the other strips the Rooted before HELD UNDER* (`items/sunken-run-items.md`).
+**If the egg sac in the Loft was left whole, the brood gets out** *(2026-12-21)* — *how fast they grow is the GM's call.* **One grown Grid Spinner in her fight is ~38% instead of ~80%** — *her SWADDLE roots, and the web is live* (`bestiary/grid-spinner.md`, How Hard). **Two is ~10% — a wipe.** *The Mutated Grid Spinner itself never leaves its node.* **LONG BREATH and RUNNER'S VINEGAR are the answers on the shelf** — *one stops the water hurting, the other strips the Rooted before HELD UNDER* (`items/sunken-run-items.md`).
 
 **Exits:** Room 16.
 
@@ -465,6 +467,7 @@
 - **A Hauler's tail barb** — *a sac at the root of it, and the flesh around it goes numb to the touch.*
 - **Whatever the Mother leaves** — *her web is warm. Nothing else down there is.*
 - **Grid Spinner silk** — *it hums for a day after it's cut, holds a purple edge in the dark, and leaves the fingertips numb.*
+- **The Loft's egg sac** — *pale eggs the size of peas, a violet speck at the heart of each; warm for hours, and they buzz faintly against the teeth* (`bestiary/mutated-grid-spinner.md`).
 
 ---
 

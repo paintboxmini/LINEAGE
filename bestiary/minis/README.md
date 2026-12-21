@@ -43,7 +43,7 @@ From Drew's description of the rest of the collection:
 | **Lizard warrior**: green, crocodile-headed, big cleaver | `woman-in-blue-and-croc-warrior.jpg` | **A Muirn hunter** (`bestiary/muirn-hunter.md`) |
 | **Ram-horned beast**: shaggy, brown, curled horns, gold shield | `shelf-right-row.jpg` | **A minotaur** (`bestiary/minotaur.md`) |
 | **Flesh hound**: raw red skin, spines, a fanged face | `flesh-hound-and-mouth-ogre.jpg` | — |
-| **Red spider**: dog-sized, yellow eye cluster, white spines and claws, on a red-rock base | `red-spider.jpg` | **The Wrack Spinner** (`bestiary/wrack-spinner.md`) — *built to it, 2026-12-18*. **And the Grid Spinner** (`bestiary/grid-spinner.md`, 2026-12-20) — *the same animal changed; mark it apart with a purple ring under the base* |
+| **Red spider**: dog-sized, yellow eye cluster, white spines and claws, on a red-rock base | `red-spider.jpg` | **The Mutated Grid Spinner** (`bestiary/mutated-grid-spinner.md`) — *a mini boss, 2026-12-21.* *Built first for the Wrack Spinner (2026-12-18), but too big next to the party's minis to stand for an ordinary one (Drew, 2026-12-21) — the Wrack Spinner and the Grid Spinner use their art as cutouts now* |
 | **Spined lizard**: small, blue and purple scales, an orange spiked crest | `spined-lizard-front.jpg`, `spined-lizard-back.jpg` | — |
 | **Purple worm** with orange plates and red pores, a rider on its back | `purple-worm-with-rider.jpg` | — |
 | **Brain-squid**: floating on a clear stand, the brain exposed, green eyes, tentacles below | `brain-squid.jpg` | — |
