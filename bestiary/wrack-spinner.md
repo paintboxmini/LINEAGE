@@ -40,6 +40,6 @@
 | **One Spinner** | ~100% | ~58 | — |
 | **Spinner + 3 Wrackclaws** | ~99% | ~45 | 0.4 |
 | **Two Spinners + 2 Wrackclaws** | ~89% | ~31 | 1.1 — *strong* |
-| **Hauler + Spinner + 2 Wrackclaws** | ~93% | ~34 | 1.0 — *strong* |
+| **Hauler + Spinner + 2 Wrackclaws** | ~85% | ~26 | 1.3 — *strong* *(re-measured 2026-12-21 with the Hauler at Armour 1 and its full stats — the old ~93% was run against a smaller Hauler)* |
 
 **A Spinner makes everything around it worse.** *Alone it's nothing; behind a line of Wrackclaws it's the reason someone goes in the water.*

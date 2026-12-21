@@ -172,16 +172,16 @@
 
 ## How hard the fights are
 
-*Tested against Chris, Kevin and Pat at their session-one stats, 600 fights a row (2026-12-18; the Grid Spinner rows 2026-12-20). **A floor — the table plays well above the simulator**, and the party has grown since session one. HP left is out of 63.*
+*Tested against Chris, Kevin and Pat at their session-one stats, 600 fights a row (2026-12-18; the Grid Spinner rows 2026-12-20; the Hauler rows re-measured at Armour 1, 2026-12-21 — *Room 16's old ~93% had been measured against a smaller Hauler than the sheet's, so the fight was always harder than it said*). **A floor — the table plays well above the simulator**, and the party has grown since session one. HP left is out of 63.*
 
 | Fight | Where | Party wins | HP left | Downs |
 |---|---|---|---|---|
 | **Three Wrackclaws** | Room 2 | ~100% | ~59 | — |
 | **Five Wrackclaws** | the intake; wanderer | ~100% | ~50 | — |
 | **A Spinner + three Wrackclaws** | Room 4 | ~99% | ~45 | 0.4 |
-| **A Hauler + two Wrackclaws** | Room 8 | ~100% | ~44 | 0.4 |
+| **A Hauler + two Wrackclaws** | Room 8 | ~100% | ~45 | 0.3 |
 | **Two Grid Spinners + two Wrackclaws** | Room 14 | ~83% | ~27 | 1.4 |
-| **A Hauler, a Spinner + two Wrackclaws** | Room 16 at Flood | ~93% | ~34 | 1.0 |
+| **A Hauler, a Spinner + two Wrackclaws** | Room 16 at Flood | ~85% | ~26 | 1.3 |
 | **The Wrack Mother** | Room 17 | **~80% at Ebb · ~51% at Flood** | ~25 · ~14 | 1.4 · 2.1 |
 | **The Mother + a Grid Spinner + two Wrackclaws** | Room 17, *the Loft not cleared* | **~29%** | ~7 | 2.5 |
 

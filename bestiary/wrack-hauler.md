@@ -13,7 +13,7 @@
 
 **Blank deck:** Blue — CARRION PULL *(Ranged)* · Red — BREAKER CLAW *(Melee)* · Green — TAIL BARB *(Both)* (`rules/gm-guide.md`, Running simple creatures from a blank deck)
 
-**Trait — Shell:** Armour 2, permanently.
+**Trait — Shell:** Armour 1, permanently. *(Was Armour 2 until 2026-12-21 — Drew ran session 7's Haulers without it, because chewing through 28 HP at Armour 2 was going to turn the fight into a slog. Armour 1 is the settled number.)*
 
 ---
 
@@ -27,17 +27,19 @@
 
 - **BREAKER CLAW puts a Wound in your hand.** *Three fingers, no angle to lever them off* — the injury it leaves is the kind you carry.
 - **TAIL BARB roots you; CARRION PULL counts you toward the water.** *Two pulls and you are in.* **In the Wrack Mother's cistern, that is her water** (`bestiary/wrack-mother.md`).
-- **Armour 2** takes the sting out of light hits. *Big hits are the answer.*
+- **Armour 1** takes a little off every hit. *It's a long fight against a lot of HP, not a wall.*
 
 ## How Hard
 
-*Tested against Chris, Kevin and Pat at their session-one stats, fighting to the end, 600 fights a row (2026-12-18). **A floor — Drew's table plays well above the simulator.***
+*Tested against Chris, Kevin and Pat at their session-one stats, fighting to the end, 600 fights a row (re-measured at Armour 1, 2026-12-21). **A floor — Drew's table plays well above the simulator.***
 
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
-| **One Hauler** | ~100% | ~54 | — |
-| **Hauler + 2 Wrackclaws** | ~100% | ~44 | 0.4 |
-| **Two Haulers** | ~94% | ~33 | 0.8 — *strong* |
+| **One Hauler** | ~100% | ~55 | — |
+| **Hauler + 2 Wrackclaws** | ~100% | ~45 | 0.3 |
+| **Two Haulers** | ~98% | ~37 | 0.7 — *strong* |
+
+*At Armour 2 two Haulers were ~94% with ~33 left — the step down is about four HP of party left over, not a different fight.*
 
 **It doesn't win fights; it drains them.** *One Hauler costs the party about ten HP, and in a dungeon with nowhere to rest, that's what it's for.*
 
