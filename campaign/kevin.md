@@ -61,7 +61,7 @@ Chronically shirked his actual studies and rituals to cook instead — and the c
 
 ## Gemstone University
 
-**He reads culinary arts at Gemstone University** — the institution cut into the rim of the Abyssal Ruins (`places/abyssal-ruins.md`, Gemstone University), named by Chris's player, who is a student there for entirely different reasons. **That is where Kevin met Chris** (`campaign/chris.md`).
+**He reads culinary arts at Gemstone University** — the institution cut into the rim of the Abyssal Ruins (`places/abyssal-ruins.md`, Gemstone University), named by Chris's player. **That is how Flint knows Code, and he understands him to be a fellow student** *(Drew, 2026-12-22)*. *That's Flint's understanding, not a fact about Code: what Code was there is Chris's to say* (`campaign/chris.md`, The man who found him).
 
 **He is not a good student and he is barely a student.** He attends. He does not really attend. Nobody is checking, the fees are his father's problem, and *right now they probably don't even know he is gone.* The reference the table reached for was Mugen and Jin — the two of them are not the same kind of person and were never going to be, and that is the fun of it.
 

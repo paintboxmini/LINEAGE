@@ -50,7 +50,7 @@
 
 **It's friendly on the surface and gives nothing away outright.** *But it doesn't match a graduate on quiet family business, so Ossian has a reason to ask. And Flint finds out how far Mercer can reach.*
 
-*A draft to read aloud or hand over:*
+*To read aloud or hand over. Drew asked for it as a printed prop, 2026-12-22, and this is the text on it:*
 
 > To the Head Priest of the Temple of Unity,
 >
