@@ -117,9 +117,7 @@ On your turn, you may take one Action, plus one free action if you have one avai
 
 **One drink at a time** *(Drew, 2026-10-05)*. A combatant can have **one drink's effect active** at once. A drink is active while anything it gave you is still unspent — a held Quick, a Ward, a stack of Resist; healing, a draw or an Initiative Shift happen on the spot and leave nothing behind. **Drinking another replaces it:** whatever the old drink left you that is still unspent is gone, and the new one takes its place. *Kevin's Trait, Gluttony, is the exception that says so: he can have two active at once* (`campaign/kevin.md`, From session 0).
 
-**An item that costs an Action says so on itself**, and several do: Luminova Leaves and Luminova Powder both print *Use an Item — costs your Action* (`items/hollow-and-weald-items.md`, `items/turnroot-weald-items.md`). That is the exception written where somebody using the item will actually read it, rather than a category they have to remember.
-
-*The earlier wording said the reverse — that using a consumable for its mechanical effect is never free, with the orange named as the example. It was written before Kevin's kit existed and did not survive it: a character whose whole build is prepared consumables cannot be charged an Action for each one and still have a turn. The cap is what balances them, not the price of admission — one per turn, so his reload, his drink and his grenade are all bidding for the same slot.*
+**An item that costs an Action says so on itself**: a dose of FourthEye does (`items/fourtheye.md`), and Luminova Powder prints *Use an Item — costs your Action* (`items/turnroot-weald-items.md`). That is the exception written where somebody using the item will actually read it, rather than a category they have to remember.
 
 ---
 
@@ -416,3 +414,15 @@ The world does not guarantee fairness. It only guarantees consequence.
 ### GM Override
 
 The GM may declare instant death at any point if the fiction demands it — a beheading, a fall into the void, a creature that does not leave survivors. The collapse rules exist to create dramatic space, not to protect players from a world that can genuinely kill them. Use this power with intention, not frequency.
+
+<!-- print:skip-start -->
+---
+
+## Design notes
+
+### Turn Structure — consumables as a free action
+
+*The earlier wording said the reverse — that using a consumable for its mechanical effect is never free, with the orange named as the example. It was written before Kevin's kit existed and did not survive it: a character whose whole build is prepared consumables cannot be charged an Action for each one and still have a turn. The cap is what balances them, not the price of admission — one per turn, so his reload, his drink and his grenade are all bidding for the same slot.*
+
+*Luminova Leaves were named here as an item that costs an Action until 2026-12-22. That was an error; they cost a free action* (`items/hollow-and-weald-items.md`).
+<!-- print:skip-end -->

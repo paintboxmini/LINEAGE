@@ -16,7 +16,7 @@ All characters begin with:
 | Mind | 2 |
 | Soul | 2 |
 
-Distribute **3 additional points** among these stats. No single stat may exceed 5 at character creation.
+Distribute **3 additional points** among these stats. No single stat may exceed 5 at character creation. **That limit is for creation only; afterwards there is no ceiling** (Stat Increases, below).
 
 ---
 
@@ -38,7 +38,7 @@ Distribute **3 additional points** among these stats. No single stat may exceed 
 
 **Deck size = Body + Mind + Soul.** That part is the rule, for players and creatures alike, so a character's deck is the same size as a creature of the same weight.
 
-**Matching each colour's count to its stat is a heuristic, not a law** (`rules/cards.md`, Deck Building). It is a strong default — damage runs off the matching stat, so a matched deck has every card pulling at full strength — and a deck is still legal when it is off-ratio. **An off-ratio deck is simply worse unless something pays for it**, which is a design space rather than a mistake.
+**Matching each colour's count to its stat is a heuristic, not a law** (`rules/cards.md`, Deck Building). It is a strong default — damage runs off the matching stat, so a matched deck has every card pulling at full strength — and a deck is still legal when it is off-ratio. **Making an off-ratio deck work is yours to figure out**, out of Traits, equipment and what particular cards do (`rules/cards.md`, Off-ratio decks).
 
 ---
 
@@ -366,6 +366,8 @@ The GM reveals **3 cards**; the player chooses **1** to add to their deck perman
 **Advancement is when the bank opens.** Swap between deck and bank freely then, in either direction and as many cards as you like, as long as the deck ends at or under its maximum. Between advancements the deck is what it is.
 
 ### Stat Increases
+**There is no ceiling on a stat after creation; it can keep rising for as long as the character earns it** *(Drew, 2026-12-22)*. The maximum of 5 applies only while making a character (Stats, above).
+
 Stat increases are rare and are not tied to card count. They are earned by **pivotal character development** — a moment where something in the character genuinely and permanently changes — and what qualifies is the GM's call. **They are taken at advancement**, like everything else that changes a sheet permanently: the moment earns the increase, advancement is where it lands.
 
 These moments should feel earned, not scheduled.
@@ -380,7 +382,7 @@ A card played enough, meaningfully, can become a Passive beyond your starting tw
 
 **Not every card clears that bar.** A card with a real fictional throughline about identity — not just a good trick — is what Promotion is for. A card that's purely a mechanical maneuver, with nothing to say about who the character *is*, doesn't become a Passive just because it got played a lot; that kind of heavy use is better rewarded another way — a Bonus Card, a Distance pick that leans into it.
 
-The retiring card returns to the GM/Oracle pool, same as any card leaving a deck permanently.
+The retiring card is out of circulation, same as any card leaving a deck permanently (Permanent Removal, below).
 
 **Promotion isn't the only door.** A Passive can also be granted directly, GM's call, when the fiction earns it outright — a fusion, an awakening, a bond taking hold — with no card involved at all. That's the same authority that lets a character start with a Passive at creation with no play history behind it yet; Promotion is just the version of that authority that runs through a card already in play.
 
@@ -388,7 +390,7 @@ The retiring card returns to the GM/Oracle pool, same as any card leaving a deck
 
 **Bonus Cards** — Exceptional fiction, clever play, or the right action at the right moment may occasionally earn an extra card outside the normal end-of-session reward. Rare. Entirely at GM discretion.
 
-**Permanent Removal** — Cards can be permanently removed from a deck. This can be a boon (cutting a weak card to tighten what remains) or a bane (losing something valuable as a consequence). A deck that has had things removed is not diminished — it is shaped.
+**Permanent Removal** — **A permanently removed card is out of circulation. It does not go back into an advancement deck** *(Drew, 2026-12-22)*. This can be a boon (cutting a weak card to tighten what remains) or a bane (losing something valuable as a consequence). A deck that has had things removed is not diminished — it is shaped.
 
 This is a different thing from banking a card, and the difference is whether you still own it. A banked card is out of the deck and still yours; a removed card is gone, and a card removed as a consequence does not land safely in the bank on the way out.
 
@@ -396,9 +398,15 @@ This is a different thing from banking a card, and the difference is whether you
 
 **They sit outside the cap.** A curse does not evict one of your cards to make room for itself — it goes on top, and your deck is simply larger than your stats until you are rid of it. That is the shape of the cost: the deck you built is still in there whole, diluted, and every draw is a little less likely to find it.
 
+<!-- print:skip-start -->
 ---
 
-## Open
+## Design notes
 
-- Whether a card **permanently removed** from a deck returns to that player's advancement deck or leaves the game entirely
-- **What pays for an off-ratio deck.** The imbalance is a real cost and the interesting version is a mechanic that answers it — see `rules/cards.md`, Deck Building, Paying for an off-ratio deck. Nothing in the bestiary does this yet
+**This file had two open questions, and Drew settled both on 2026-12-22.**
+
+- **Where a permanently removed card goes.** *Out of circulation* (Permanent Removal, above). **Promotion used to say its retiring card "returns to the GM/Oracle pool, same as any card leaving a deck permanently"**; it follows the same ruling now.
+- **What pays for an off-ratio deck.** *Nothing has to. The player works it out* (`rules/cards.md`, Off-ratio decks).
+
+**The stat ceiling was never written down for after creation**, so the creation limit of 5 could be read as permanent. *It isn't* (Stat Increases, above).
+<!-- print:skip-end -->
