@@ -10,7 +10,7 @@ A tall grey-green rush growing in standing shallows on soft ground, in stands de
 
 It only takes on **long-settled deposit** — mud the river has been quietly adding to for decades. New silt is too loose, scoured bank is too hard, and a bar that has moved in living memory will not hold a stand.
 
-Which means a good siftreed stand is a marker. It says this ground has been collecting since before anybody watching was born, and the town already has two other things that say the same thing about the same mud and has never put them together: the wrecks and foundations the deep slow tide uncovers, and the lights that are sitting on those sites before the tide exposes them (`bestiary/spooklight.md`).
+Which means a good siftreed stand is a marker. It says this ground has been collecting since before anybody watching was born, and the town already has two other things that say the same thing about the same mud and has never put them together: the Foulhaul families that live on it (`bestiary/foulhaul.md`), and the lights that wait on it at night (`bestiary/spooklight.md`).
 
 ---
 
@@ -38,4 +38,4 @@ Everything else depends entirely on what came up, which makes siftreed less a cr
 
 - `bestiary/foulhaul.md` — who else is on that bank, and why the encounter begins with a minute of warning
 - `bestiary/spooklight.md` — the other marker for old deposit, and the connection the town has never made
-- `places/vultures-nest.md` — the tide that uncovers the rest of it
+- `places/vultures-nest.md` — the town whose older versions are in that mud

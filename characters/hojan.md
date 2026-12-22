@@ -8,7 +8,7 @@
 
 ## His Faith
 
-**The river god, as the Temple of the Rivers keeps it** (`places/capital/capital.md`, Temple of the Rivers). Its teaching, said at every gathering: **the rivers are the blood of the world, and the world lives because they move.** *Vulture's Nest sits at the heart of the river web* (`world/geography-overview.md`), *so this is the faith a river port would have, and the Nest is where it is most at home outside the capital.*
+**The river god, as the Temple of the Rivers keeps it** (`places/capital/capital.md`, Temple of the Rivers). Its teaching, said at every gathering: **the rivers are the blood of the world, and the world lives because they move.** *That is how the river ports say it. The capital says it of itself — the blood of Eclipseria, and the city lives — and both are meant* (Drew, 2026-12-22). *Vulture's Nest sits at the heart of the river web* (`world/geography-overview.md`), *so this is the faith a river port would have, and the Nest is where it is most at home outside the capital.*
 
 **What Hojan takes from it is one thing: water held still goes bad.** A pond with no outlet rots. **So does a child who is held** — bound to a floor, locked in at night, kept. *That is his whole argument against the warehouses, and he makes it from scripture rather than from anger, which annoys the people he makes it to more.*
 

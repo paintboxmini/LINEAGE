@@ -7,7 +7,7 @@ Plants, filed by organism the way the bestiary files animals. One file each, sam
 | Plant | Gate |
 |-------|------|
 | Hush Bloom | **patience.** It only opens in genuine stillness, and two people working a patch do worse than one |
-| Stiltwood | **a tide window.** The good wood is underwater except on the deep slow tide |
+| Stiltwood | **a tide window.** The good wood is underwater, and only a long slow tide is still enough for long enough to cut it |
 | Nobody's Pepper | **records.** Picking is trivial; knowing which spoil bank it came off is ledger work |
 | Dock Beard | **neglect.** It has to be three years old, and the crews scrape on a schedule to prevent exactly that |
 | Hardrun | **conditions.** It is only worth cutting while the water is running hard enough that nobody wants to be out in it |

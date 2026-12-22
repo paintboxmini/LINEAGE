@@ -18,7 +18,7 @@
 
 **Lush, close forest over old stone.** Through the trees, **a temple roof broken open to the sky**, green to the eaves. **One way up: a stair from the beach, choked in vine.** *There is nothing else on the island to wander toward, and the stair is obvious.*
 
-**It was a temple of the Rivers** — *far older than the one in the capital* (`places/capital/capital.md`, The Temple District). **The tide comes into its lower halls and goes out again**, the way the capital's temple teaches that the rivers breathe.
+**It was a temple of the Rivers** — *far older than the one in the capital* (`places/capital/capital.md`, The Temple District). **The water in its lower halls runs out and comes back**, and it isn't the river tide doing it (Why the halls breathe, below).
 
 ---
 
@@ -49,6 +49,10 @@
 **The lower halls breathe.** **The water runs out for three rounds, then comes back in for two** — *a pulse and a pause, over and over.*
 
 **The clue is on the walls, not in anybody's mouth:** *the weed line, and a carved frieze of a river drawn as three long strokes and two short ones* — **out, out, out, in, in.** *A party that counts it walks the halls dry.*
+
+**Why the halls breathe — GM only** *(Drew, 2026-12-22)*. **The water learned it from the worshippers.** For centuries the faithful sang here, three beats of song and two of silence, and the water still keeps time after they're gone. **The frieze is that song, written down** — *the long strokes are sung, the short ones are kept silent.* A place takes on whatever is repeated in it for long enough, which makes this a Resonant Place of **Song and Silence** (`world/resonant-places.md`). *The Silent Choir opens off the pool because it belongs to the same Seat.*
+
+*It has nothing to do with the river tide, which changes speed and not height* (`world/geography-overview.md`, Fast tide and slow tide), *and nobody works it. The pool in the capital's temple rises and falls too, but that is the Custodians' gates* (`places/capital/capital.md`, Temple of the Rivers).
 
 - **Caught by the water coming in:** Body Save DC 13, **or 1d6 and swept back to the stair.**
 - **At low water, the offering pool at the bottom drains** — *and its floor is the plunder* (below).
@@ -93,10 +97,10 @@
 
 ## Open
 
-- **Why the lower halls breathe** *(raised by Drew, 2026-12-22)* — *the river tide only changes speed, not height, and there are no Custodians here working gates, so nothing explains water that runs out for three rounds and back for two.*
+- ~~**Why the lower halls breathe**~~ *— set (Drew, 2026-12-22): the water learned it from centuries of singing (3. The tide halls).*
 - **The island's name, and the temple's**
 - **Whether the faithful were the temple's own priests**
-- **Anything the party can bring back to the capital's Temple of the Rivers** — *Fenn, the pool-keeper, would want to hear about a temple where the water still breathes* (`places/capital/capital.md`)
+- **Anything the party can bring back to the capital's Temple of the Rivers** — *Fenn, the pool-keeper, would want to hear about a temple where the water still breathes and nobody works it* (`places/capital/capital.md`)
 
 ## Related Documents
 

@@ -16,7 +16,7 @@ The best stands are on stretches that run fast most of the year, which in the Ne
 
 ## Harvesting
 
-**You cut it in exactly the conditions nobody wants to be on the water in.** The window is not rare, the way the deep slow tide is; fast tide comes round like clockwork and everyone knows when. The problem is that a fast-tide narrows is where the current is worst, the footing is underwater, and the boat you are working from is the only thing between you and a long swim.
+**You cut it in exactly the conditions nobody wants to be on the water in.** The window is not rare, the way the long slow tide is; fast tide comes round like clockwork and everyone knows when. The problem is that a fast-tide narrows is where the current is worst, the footing is underwater, and the boat you are working from is the only thing between you and a long swim.
 
 So it is cut from a boat, by people who are good with a boat, and it is the one harvest in the region where **the skill being tested is the crew's rather than the forager's.** A brilliant naturalist with no river hands comes back empty. Two competent rowers and somebody with a knife come back loaded.
 
