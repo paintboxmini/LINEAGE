@@ -62,7 +62,7 @@
 
 ## The Run
 
-**They had fun working out the tide paint and the hooks.** *Clunky at first — Drew's own account: not enough prep time — then good.*
+**They had fun working out the paint lines and the hooks.** *They know the lines mark how high the water rises, and that the Custodians control the level* (Drew, 2026-12-22). *Clunky at first — Drew's own account: not enough prep time — then good.*
 
 **The rising water was run by feel, not the die** *(Drew, 2026-12-19)*: **one moment of rising water the party had to outrun, or drown in a lower section that goes fully under at Flood** — *right before they reached the Feeding Cistern.*
 

@@ -93,9 +93,9 @@
 
 **The tell:** *the very first hook, at the Sluice Mouth, points back out of the gate they just came in by.*
 
-### Custodian tide paint
+### Custodian paint lines
 
-**A painted line on the wall at the height the water reaches at Flood.**
+**A painted line on the wall at the height the water reaches at Flood.** *The party knows what the lines mean, and knows the Custodians control the water level down here* (Drew, 2026-12-22).
 
 - **Every room is one of three kinds:** **Low** *(the line is overhead — it floods)*, **Line** *(the line is at the knee — wading at Flood)*, **High** *(no line — dry)*.
 - **A key sigil on a door is a restricted station** — *a Sluicewright's door. Opening it without a Sealed Sluice Key is a firing offence, enforced without exception* (`factions-and-races/the-cellar-custodians.md`).
@@ -194,7 +194,7 @@
 
 ## Zone 1 — the Runners' Stretch *(tonight)*
 
-**The part the Custodians still half-use.** *Cut stone, iron rings in the walls, tide paint on every surface. The hooks are thick here.*
+**The part the Custodians still half-use.** *Cut stone, iron rings in the walls, paint lines on every wall. The hooks are thick here.*
 
 **The runners' route:** 1 → 2 → 3 → 5 → 6 → 7 → 8.
 
@@ -253,9 +253,9 @@
 
 ### 6. Custodian Crossing — *Line*
 
-**A plank bridge across a deep channel, tide paint thick on every pillar.** **A door with a key sigil** at one end, *a cold blue-white glow showing under it* — **a restricted conditioning station.** *The water behind it "behaves strangely before any treatment is applied to it at all"* (`places/capital/the-waterworks.md`, The Quiet Arm). **Locked to anyone below Sluicewright rank.** *A GM hook, not a room tonight.*
+**A plank bridge across a deep channel, paint lines thick on every pillar.** **A door with a key sigil** at one end, *a cold blue-white glow showing under it* — **a restricted conditioning station.** *The water behind it "behaves strangely before any treatment is applied to it at all"* (`places/capital/the-waterworks.md`, The Quiet Arm). **Locked to anyone below Sluicewright rank.** *A GM hook, not a room tonight.*
 
-**At Rising and Falling, a Custodian patrol walks the crossing** — *three, checking the tide paint.* **They are not in on Grieve's deal.**
+**At Rising and Falling, a Custodian patrol walks the crossing** — *three, checking the paint lines.* **They are not in on Grieve's deal.**
 
 - **A chit** (5 gold at the gate): they don't look twice.
 - **Talk**: *"Grieve sent us to look at the intake line"* — **Mind, DC 13.**
@@ -297,7 +297,7 @@
 
 ## Zone 2 — the Old Halls
 
-**The old kingdom's own work.** *No tide paint past the Threshold — the Custodians don't come here. Pillars, carved arches, dry dust in places the water hasn't reached in a long time.*
+**The old kingdom's own work.** *No paint lines past the Threshold — the Custodians don't come here. Pillars, carved arches, dry dust in places the water hasn't reached in a long time.*
 
 **The runners' route:** 9 → 10 → *(the float-lock door)* → 16.
 
