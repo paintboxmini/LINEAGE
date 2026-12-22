@@ -1684,12 +1684,12 @@ def test_shared_burden_is_capped_and_survivable():
     set_table([a, mate, b])
     mate.hp = 1
     a.hp = 18
-    run('Target ally heals up to 5. You lose that much HP.', a, b, allies=[mate])
+    run('Target ally heals up to 5. You pay that much HP.', a, b, allies=[mate])
     check('the ally gained what the caster lost, and no more than 5',
           (mate.hp - 1) == (18 - a.hp) and 0 < mate.hp - 1 <= 5, (a.hp, mate.hp))
     a.hp = 2
     mate.hp = 1
-    run('Target ally heals up to 5. You lose that much HP.', a, b, allies=[mate])
+    run('Target ally heals up to 5. You pay that much HP.', a, b, allies=[mate])
     check('the caster is still standing', a.hp >= 1, a.hp)
 
 

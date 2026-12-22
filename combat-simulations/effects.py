@@ -2051,7 +2051,7 @@ def _r_shared_burden(m):
     return [TransferHP()]
 
 
-@menu(r'^target ally heals up to (\d+)\. you lose that much HP')
+@menu(r'^target ally heals up to (\d+)\. you (?:pay|lose) that much HP')
 def _r_shared_burden_capped(m):
     return [TransferHP(cap=int(m.group(1)))]
 

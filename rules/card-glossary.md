@@ -201,6 +201,7 @@ A stat change lasts for the combat unless a card says otherwise, then the stat â
 **You can't pay HP you don't have** *(Drew, 2026-12-22)*. With 2 HP, you can't pay 3. Not a keyword â€” a shared mechanic, for anything that says *Pay X HP*.
 
 - **If you can't pay, you don't get what it buys.** A card with the cost on its Attack line can't be played as an attack, and an Effect or Defense Effect that starts with one does nothing.
+- **If you choose the amount**, as on SHARED BURDEN, you can only choose what you have.
 - **It comes out of regular HP**, never temporary HP.
 - **Paying your last HP is allowed**, and you Collapse (`rules/combat.md`, Collapse & Death).
 
