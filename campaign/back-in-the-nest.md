@@ -36,7 +36,7 @@
 
 - **Code's name, his stolen papers, his Red Scarf, and the church** — *and the church sits over the Scarves' entrance* (`places/vultures-nest.md`, The Ribs). **Lusk sold it to him.**
 - **Caine for the fire**, and **that he is asking after the Muirn** (`characters/preet.md`).
-- **Flint's family: Ossian, head of the Temple of Unity** (`campaign/kevin.md`; `characters/ossian.md`). *The party is sailing to the capital, where his father is. **Anyone in the Nest with a ship going that way can send word ahead.***
+- **Flint's family: Ossian, head of the Temple of Unity** (`campaign/kevin.md`; `characters/ossian.md`). *The party is sailing to the capital, where his father is. **Anyone in the Nest with a ship going that way can send word ahead.*** **Mercer did** *(settled with Drew, 2026-12-22;* `characters/mercer.md`*, The letter to Ossian)*.
 - **The deal:** *when the hunters bring them back, Code goes to Mercer.* **They don't know yet the hunters failed** — *or that the last four joined the party* (`characters/the-four-muirn.md`).
 
 **Mercer's last order is the dangerous one: the Red Scarves pay too, and so does anyone the party has spoken to.** *Who that reaches, with the party a river away:*

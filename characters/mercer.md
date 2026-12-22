@@ -44,6 +44,31 @@
 
 **When the party next returns to the Nest, he is ready for them.** *What that looks like is open — more men, a locked office, the Compact's ear, the Bellows told what Code is — but the easy version of his warehouse does not exist any more.*
 
+## The letter to Ossian *(settled with Drew, 2026-12-22)*
+
+**Mercer wrote to Flint's father, and the letter reached Ossian before Flint did** (`characters/ossian.md`). *Lusk told him who the father was* (`campaign/back-in-the-nest.md`, Mercer and Lusk compare notes). **Lusk sent nothing.**
+
+**It's friendly on the surface and gives nothing away outright.** *But it doesn't match a graduate on quiet family business, so Ossian has a reason to ask. And Flint finds out how far Mercer can reach.*
+
+*A draft to read aloud or hand over:*
+
+> To the Head Priest of the Temple of Unity,
+>
+> You don't know me. I keep warehouses at Vulture's Nest, and it was a pleasure to have your son in our port these past months. He is a credit to you. He is well liked here, and very loyal to his friends.
+>
+> I had the chance to meet one of them. He called at my office late one night, and he left quite an impression on my desk.
+>
+> They sailed in such a hurry that nobody had time for a proper goodbye, and one or two small accounts were left open. Please don't let it trouble you. I would be glad to settle them with Flint himself, the next time he is here.
+>
+> I'm told your family's boats call with us often. I will see to it personally that they are looked after.
+>
+> Your friend on the river,
+> Mercer
+
+- **The friend is Code**, *and the desk is where he drove a blade through Mercer's book* (`campaign/session-4-log.md`, Mercer's warehouses). *The letter doesn't name him.*
+- **The last line is a threat**, *and the Holly Mint is one of those boats* (`campaign/kevin.md`, From session 0).
+- **What Ossian makes of it** is for the table.
+
 ## Not Yet Set
 
 - **First name, appearance and voice**

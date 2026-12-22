@@ -73,6 +73,8 @@ Warm, direct, unhurried, and physically present in a way retired soldiers often 
   - **He's coming home to stock the Holly Mint and send her out on the trade routes Ossian already has**. *The two of them set that up in person, and Flint's income from it starts then* (`campaign/kevin.md`, From session 0)
 
   *The fight at the Ruins and the friend the University wants aren't in what Drew described.* *As of session 7, Flint is under the capital itself* (`campaign/session-7-log.md`), *and Mercer and Lusk both know whose son he is* (`campaign/back-in-the-nest.md`, Mercer and Lusk compare notes).
+
+  **He has a second letter, from Mercer** *(settled with Drew, 2026-12-22)*: *polite, friendly, and full of things that don't fit what Flint told him* (`characters/mercer.md`, The letter to Ossian).
 - **The name.** Placeholder. Rename freely; nothing depends on it.
 - **Whether he fights.** No stat line. He was a soldier once, and the file deliberately does not say whether any of that is still in his hands.
 
