@@ -70,7 +70,7 @@ So a family that holds this holds a weapon they can fire exactly as many times a
 
 **And it is happening again.** The Vessk forced the first cursegiver by threatening her family; they keep the curse standing by threatening her descendants (The family now, below). *Osha is standing exactly where her ancestor stood, and she does not know it yet.*
 
-**She lived and practised alone, in a hut on a small island near Gharial.** *(This said she cast the curse from the hut and was unmade there, until 2026-12-22. What that leaves the hut is waiting on Drew:* `places/forget-me-not-island.md`*, What It Is — GM Only.)* There's a seam there now, ringed with forget-me-nots (`places/forget-me-not-island.md`). *Her family has never found it* — **except Freta, who found it, lived in it, and told nobody** *(Drew, 2026-10-05; `characters/freta.md`)*.
+**She lived and practised alone, in a hut on a small island near Gharial.** **It's where she agreed to lay the curse, and when she was unmade at the castle, the one place that was entirely hers came apart with her** *(settled with Drew, 2026-12-22)*. The hole that left is a seam now, ringed with forget-me-nots (`places/forget-me-not-island.md`, What It Is — GM Only). *Her family has never found it* — **except Freta, who found it, lived in it, and told nobody** *(Drew, 2026-10-05; `characters/freta.md`)*.
 
 **The family knows exactly what happened.** The war, the defeat, the curse, what it cost and who it was aimed at — none of it is hidden from them and none of it could be, because the Vessk lost badly and a loss that size is not swept anywhere. *What they cannot do is name her or picture her* (The gap in the line, below).
 

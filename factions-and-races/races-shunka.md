@@ -44,6 +44,7 @@ Both ancestry-tied: a jaw built for a dogkin's bite (RED — BODY, Melee, d6, ta
 
 ## Open
 
+- **Why the curse took generations to reach ordinary Shunka** (`campaign/pat.md`, The Call). *The old reason was that it was cast from an island far away, and that stopped being true on 2026-12-22.*
 - **When the war happened.** Not pinned to a number, and not wide open either: enough generations separate the original wild-magic attempts from Pat's mother that "recent, living memory" is hard to square with the rest of the timeline — she descends from people who were *already* trying and failing to break it. One wrinkle worth flagging before this settles all the way toward "ancient and mythic": if the cursed line ages the way an actual dog does, several generations of descent could fit inside a much shorter absolute span than the same count would take for the kinfolk-shaped Shunka. It doesn't decide anything. It just means "several generations" and "a long time ago" aren't automatically the same claim here.
 
 ## Related Documents

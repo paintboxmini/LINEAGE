@@ -28,9 +28,9 @@
 
 **Small, old, and still standing.** Somebody lived here alone, for a long time, and practised something apart from everybody else. *A thing that can erase a person was never going to be practised in the middle of a village.*
 
-**Two women lived here, generations apart.** The first was the cursegiver, and she was unmade here (`factions-and-races/races-lizardkin.md`, The Cursegivers). **The second was Freta**, Osha's great-grandmother, **and the hut is hers now** *(Drew, 2026-10-05; `characters/freta.md`)*. She found it, moved in, and told her family nothing. *A woman who lives alone needs no names and no faces, which is the one kind of person the ring cannot take much from.*
+**Two women lived here, generations apart.** The first was the cursegiver. **She lived and practised here, and this is where she agreed to lay the curse** *(settled with Drew, 2026-12-22;* `factions-and-races/races-lizardkin.md`*, The Cursegivers)*. *She laid it, and was unmade, at the Shunka queen's castle* (`factions-and-races/races-shunka.md`, The War, and the Curse). **The second was Freta**, Osha's great-grandmother, **and the hut is hers now** *(Drew, 2026-10-05; `characters/freta.md`)*. She found it, moved in, and told her family nothing. *A woman who lives alone needs no names and no faces, which is the one kind of person the ring cannot take much from.*
 
-**Nothing in it carries a name that holds.** Most of what is in it is Freta's — what she made, kept, and left. **Underneath, some of it is older**, and that is all that is left of the first woman: things she made and marks she left, none of which tells you who she was.
+**Nothing in it carries a name that holds.** Most of what is in it is Freta's — what she made, kept, and left. **Underneath, some of it is older**, and that is all that is left here of the first woman: things she made and marks she left, none of which tells you who she was.
 
 ### The scent
 
@@ -42,11 +42,11 @@
 
 ### The relic is the place
 
-*Drew, 2026-10-01.* **Not an object. The spot inside the hut where the curse was performed** — where she stood when she paid it, and where she stopped being.
+*Drew, 2026-10-01.* **Not an object. The spot inside the hut where she said yes** *(changed 2026-12-22)* — where she stood, after the Vessk had threatened everyone she had, and agreed to pay for the curse with herself.
 
 **Anyone can stand there and nothing happens.** The party can find it, and may well feel that it is the centre of everything here, but it gives them nothing. **It answers to her line, not to anyone who asks** — the same reason the scrap still smells of her when nothing else of her survived (`campaign/pat.md`, The scrap): a bloodline is not a name, and the unmaking had no grip on it.
 
-**If Osha stands there, she receives her ancestor's last thoughts and feelings.** Not a message and not words — what the woman was thinking and feeling in the moment she paid. It cannot give Osha her name or her face; those are gone. **It gives her *why*, from the inside.** **That is where the answer to Osha's question lives, and the answer is that she was put to it** *(Drew, 2026-10-01)*. What Osha feels is a woman whose people had just been ransacked by the Vessk, who had been promised worse, and who complied to protect her family and the Muirn (`factions-and-races/races-lizardkin.md`, The Cursegivers). **Not belief in the war. Fear for everyone she had, and the decision to pay so they would not.**
+**If Osha stands there, she receives what her ancestor thought and felt the night she agreed.** Not a message and not words, and not her last moment, which happened a long way from here. It cannot give Osha her name or her face; those are gone. **It gives her *why*, from the inside.** **That is where the answer to Osha's question lives, and the answer is that she was put to it** *(Drew, 2026-10-01)*. What Osha feels is a woman whose people had just been ransacked by the Vessk, who had been promised worse, and who complied to protect her family and the Muirn (`factions-and-races/races-lizardkin.md`, The Cursegivers). **Not belief in the war. Fear for everyone she had, and the decision to pay so they would not.**
 
 *And Osha is standing there under the same threat, from the same people, for the same family.* **This spot is where her decision gets made.** The party will not know any of this the first time they stand on it.
 
@@ -78,20 +78,19 @@
 
 ## What It Is — GM Only
 
-**Waiting on Drew** *(2026-12-22)*: **the curse was laid in person at the Shunka queen's castle** (`factions-and-races/races-shunka.md`, The War, and the Curse), **so she wasn't unmade here.** *This page still says she was, and so do* `characters/osha.md`*,* `characters/freta.md` *and* `characters/sebastian.md`*. What the hut and the seam are instead is his call.*
-
 **A Memory seam, and a young one to the Masons' eyes.** It presses on Memory, the domain of what remains afterward (`world/seats.md`, Grief and Memory), and **everything it does is Memory's**: names and faces that will not stay, a route that does not come home with you. *None of that is what seams do in general — every seam does what its own domain does* (`factions-and-races/the-masons.md`, Methods).
 
-**The seam is the hole she left** *(Drew, 2026-10-01)*. **She cast the curse from this hut, not at the queen's feet** — which is why it spent generations *crossing a spiritual distance* before it arrived (`campaign/pat.md`, The Call). **She was unmade here, and the unmaking left a thin place behind** where names and faces stop holding: the same thing that happened to her, leaking out. *It is also why nobody found it for so long, the Masons included — it is a place that resists being remembered.*
+**The seam is the hole she left** *(Drew, 2026-10-01)*. **She was unmade at the queen's castle, and the one place that was entirely hers came apart with her** *(settled with Drew, 2026-12-22)*. **What it left here is a thin place** where names and faces stop holding: the same thing that happened to her, leaking out. *It is also why nobody found it for so long, the Masons included — it is a place that resists being remembered.*
 
 **Sebastian does not know that.** To him it is a young Memory seam, and he binds it the way he binds any Memory seam. *Whose hut it was is nothing a Mason would ask.*
 
-**Freta does know it, and kept it to herself** (`characters/freta.md`). *She has stood on the spot. What it gave her, if anything, is not set — it answers to her line as much as it does to Osha's.*
+**Freta does know it, and kept it to herself** (`characters/freta.md`). *Whether she has stood on the spot, and what it gave her, is not set. It would answer to her as much as it does to Osha.*
 
 ## Not Yet Set
 
 - Its bearing and distance from Gharial and from the Nest — *near Gharial* is set, the rest is not
 - Where Harlock looks next for forget-me-nots
+- **Whether anything was left at the castle**, where she was actually unmade
 - The University's men — who, how many, how they found him (Chris's)
 - **Whether Freta is coming back to the hut.** *She left about a month before the party reaches Elowen, which is when the dying started there* (Drew, 2026-10-05; `places/elowen.md`)
 
