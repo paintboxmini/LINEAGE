@@ -68,9 +68,9 @@ Warm, direct, unhurried, and physically present in a way retired soldiers often 
 - **Kevin.** Kevin shirked his studies and rituals to cook instead (`campaign/kevin.md`). *Much of this closed on 2026-09-19.* Ossian loves him, assumes he will come round, thinks he is not standing up to the responsibility, and does not hide the second part well; Kevin's own summary is **"he treats me bad, but he treats me good."** Running temple wine is how the boy came to know Vulture's Nest, but **he is not carrying a shipment when Session 1 opens** — he is at that port hiding a friend from an institution that tried to take him, having chosen to, with nothing asked of him. *The line that used to stand here, about the shipment being trust or a test or a way of getting him out of the building, is retired: there is no shipment.*
 
   **Ossian knows his son is coming: Flint sent a letter ahead to tell him** *(Drew, 2026-12-22)*. *Until then he thought the boy was at school.* **What the letter told him:**
-  - **Flint has left the University, as a graduate.** *He hadn't finished: he'd been there about a year, barely a student, and left the night he fought the University's men* (`campaign/kevin.md`, Gemstone University)
+  - **Flint has left the University, as a graduate.** **That's a fib** *(Drew, 2026-12-22)*. *He never finished: he'd been there about a year, barely a student, and left the night he fought the University's men* (`campaign/kevin.md`, Gemstone University)
   - **He's been at Vulture's Nest setting up new trade for the family business.** *He has — the pepper trade with Marta* (`campaign/session-1-log.md`)
-  - **He's coming home to stock the Holly Mint and send her out on the trade routes Ossian already has**
+  - **He's coming home to stock the Holly Mint and send her out on the trade routes Ossian already has**. *The two of them set that up in person, and Flint's income from it starts then* (`campaign/kevin.md`, From session 0)
 
   *The fight at the Ruins and the friend the University wants aren't in what Drew described.* *As of session 7, Flint is under the capital itself* (`campaign/session-7-log.md`), *and Mercer and Lusk both know whose son he is* (`campaign/back-in-the-nest.md`, Mercer and Lusk compare notes).
 - **The name.** Placeholder. Rename freely; nothing depends on it.
