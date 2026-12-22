@@ -10,8 +10,8 @@ The Regency governs from the Citadel at the center of Eclipseria.
 
 Each member wears an animal mask — officially regalia, earned or assigned by reputation same as the titles they're named for. For the four who survived the attempted Seat taking, the mask is as much to cover their unnatural age as it is a symbol of power.
 
-The original party was six companions and Pendragon — seven in the room. Three died in the fight: the first to hold the Owl, the first to hold the Elephant, and Pendragon himself.
-Five members of the council survived: Oswald, Cedric, Elara, Isabella.
+The original party was six companions and Pendragon — seven in the room. Three died in the fight: the first to hold the Owl, the first to hold the Elephant, and Pendragon himself *(so the council believes — `world/the-scar.md`, GM Secret)*.
+Four members of the council survived: Oswald, Cedric, Elara, Isabella.
 Percival holds the Owl now — but he isn't the first replacement. The position turned over at least once before landing on him. Who held it in between, and what happened to that person is unknown.
 
 | Member | Title | Sphere |
@@ -37,7 +37,7 @@ The Council knows perfectly well that the boundary is Mason work (`factions-and-
 
 This is characteristic rather than exceptional. The Council knows more than it says about most things; the Masons are one more file it keeps and doesn't open in public.
 
-**What it does not have is any authority over them.** The order is independent, holds no charter, and accepts no commissions — there is nothing to revoke and nothing to buy. The Regency has never formalized the relationship, and whether it has ever tried is not established. What exists instead is a working accommodation neither side has ever put in writing: the Masons work where they judge they need to, the Regency doesn't obstruct them and doesn't advertise them, and where the two interests happen to align — as at the Weald — the Regency acts on its own side of the line without telling the order it's doing so. See The Turnroot Standing Order, below.
+**What it does not have is any authority over them.** The order is independent, holds no charter, and accepts no commissions — there is nothing to revoke and nothing to buy. The Regency has never formalized the relationship, and whether it has ever tried is not established. What exists instead is a working accommodation neither side has ever put in writing: the Masons work where they judge they need to, the Regency doesn't obstruct them and doesn't advertise them, and where the two interests happen to align — as at the Weald — the Regency acts on its own side of the line without telling the order it's doing so. See The Turnroot Standing Order, above.
 
 ## Rumors
 
@@ -50,9 +50,9 @@ What different city factions say about the council. Collected from marketplace m
 | Lord Cedric | "A man's man. Keeps the walls high and the bandits at bay. Drinks like a fish, though." | "He honors the Forge. He knows that peace is only maintained through the strength of steel." |
 | Lady Elara | "The Queen of the Market. If a coin jingles in Eclipseria, she knows the weight and the mint." | "She values gold over gods. Her shrewdness borders on greed, if you ask the Temple of Knowledge." |
 | Lord Percival | "Half-mad, if you ask me. Spends more time with dusty scrolls than with living people." | "A saint of patience. Always watching." |
-| Lady Eveline | "She never speaks, but she hears everything. |
+| Lady Eveline | "She never speaks, but she hears everything." | "She keeps the lamps lit and asks for no thanks. There are priests who could learn from her." |
 
-**What the city wonders, and never quite asks out loud.** four of the seven masks have been on the same four faces for longer than anyone alive can personally account for — grandparents' stories match grandchildren's. Nobody has a clean explanation, so the city keeps a few dirty ones in circulation instead: they don't age because whatever they are isn't quite human anymore. The masks aren't regalia, they're the only thing holding the faces underneath together. The four under the masks today aren't the same four who started. They're undead, their ancient, it's unatural, ect.
+**What the city wonders, and never quite asks out loud.** Four of the seven masks have been on the same four faces for longer than anyone alive can personally account for — grandparents' stories match grandchildren's. Nobody has a clean explanation, so the city keeps a few dirty ones in circulation instead: they don't age because whatever they are isn't quite human anymore. The masks aren't regalia, they're the only thing holding the faces underneath together. The four under the masks today aren't the same four who started. They're undead, they're ancient, it's unnatural, and so on.
 
 ## Elara vs. the Forge
 

@@ -37,4 +37,4 @@
 
 ## Outside a fight
 
-**Roll 2d10 + a stat** against 11 / 13 / 16 / 19 (Easy to Extreme) — argue for the stat that fits. **A fitting Skill adds +2.** **Discard a card whose name fits your aim** to roll 3d10 and drop the lowest.
+**Roll 2d10 + a stat** against 11 / 13 / 16 / 19 (Easy to Extreme) — argue for the stat that fits. **A fitting Skill adds +2** (+1 if it's a broad one). **Discard a card whose name fits your aim** to roll 3d10 and drop the lowest.

@@ -116,7 +116,7 @@ Undead and constructs twisted by prolonged rift exposure. Faster and more errati
 
 ## Quest Seeds
 
-*NPCs referenced below — Lord Percival, Sitrump the Scribe, Big Marcus — are not yet in the repo.*
+*Lord Percival is on the council (`world/the-regency.md`); Sitrump the Scribe and Big Marcus are at the Gilded Tusk (`places/capital/gilded-tusk.md`).*
 
 - **The Owl's Request:** Lord Percival has hired a party to retrieve a Rift-Core from the Obsidian Observatory, intended to power a ward protecting Eclipseria's Marketplace.
 - **A Ghostly Lead:** Sitrump the Scribe found a scroll suggesting the late King Bradley didn't die in the North — he was brought here in secret fifteen years ago.

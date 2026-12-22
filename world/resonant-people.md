@@ -76,6 +76,12 @@ This is the highest stable form a Resonant Person can reach.
 
 **King Pendragon, the Scar** *(Love / Binding — failed Seat-taker)* — GM-facing only. His stage is genuinely unclear and deliberately unresolved.
 
+**Elias** *(Trust and Change, Stage III — Archon)* — and he doesn't know it (`characters/elias.md`).
+
+**Aurora** *(Love and Binding, Stage III — Archon)* — bound to the Loom under Eclipseria (`world/seats.md`; `places/capital/the-wallows.md`).
+
+**The Night Ferryman** *(Navigation / Pathfinding, Stage III — Archon)* — whether he knows it isn't established (`places/the-coil.md`).
+
 **Fermata** *(Song and Silence)* — a being whose entire nature is one sustained note holding an entire boundary of silence, guarding the site the Silent Blade was cut from.
 
 The Resonant's will directs the distribution of the principle through the world. The Seat is the underlying principle; its bearer is the mechanism through which that principle is correctly expressed and distributed across reality. They determine where and how fully its expression reaches the world.

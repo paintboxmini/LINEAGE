@@ -32,7 +32,9 @@ Resonant Places pass through the same three-stage structure a Resonant Person or
 
 **The Drowned Temple** *(Song and Silence, Stage II — Alignment)* — centuries of worshippers sang three beats and kept silent for two, and the water in its lower halls still runs out for three and comes back for two (`places/the-drowned-temple.md`, 3. The breathing halls). *Drew, 2026-12-22.*
 
-**Turnroot Weald** *( , Stage II — Alignment)* — a forest whose sentience isn't metaphor, and whose pressure escalates the longer anyone stays inside it. Named here as a Resonant Place because its nature already behaves like one, and that behavior — the domain actively doing something through the place, not just marking it — is what puts it at Stage II rather than Stage I. Stage II is a ceiling here, not a waiting room: the forest carries the Thorne Throne, Change's own Embodied item, but full convergence needs its Archon holding still long enough for a place to catch up — and Elias never does. See `world/seats.md`, Change.
+**Turnroot Weald** *(Trust and Change, Stage II — Alignment)* — a forest whose sentience isn't metaphor, and whose pressure escalates the longer anyone stays inside it. Named here as a Resonant Place because its nature already behaves like one, and that behavior — the domain actively doing something through the place, not just marking it — is what puts it at Stage II rather than Stage I. Stage II is a ceiling here, not a waiting room: the forest carries the Thorne Throne, Change's own Embodied item, but full convergence needs its Archon holding still long enough for a place to catch up — and Elias never does. See `world/seats.md`, Trust and Change.
+
+**Eclipseria** *(Love and Binding)* — named an Archon of the Seat alongside Aurora and the Loom (`world/seats.md`). *How the city got there isn't written.*
 
 ---
 

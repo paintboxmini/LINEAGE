@@ -26,7 +26,7 @@ The party wakes washed ashore on the beach at the edge of the Unheld Ocean (`pla
 
 **Wrackclaw** (`bestiary/wrackclaw.md`, CTR 4) — the world's first real threat, on the riverbank or just past it. The payoff is surviving the party's first fight with nothing but starting cards, not gear.
 
-**Hullback** (`bestiary/hullback.md`, CTR 17 — calibrated against the full party, not a single attacker, with a deliberately capped 9-card deck rather than the 13 its stats would normally buy) — a real, optional risk, avoidable by giving the rocks distance and genuinely worth the danger if the party wants what it's sitting on. Its den is where the party's first actual equipment comes from (`items/washed-ashore-items.md`).
+**Hullback** (`bestiary/hullback.md`, CTR 13 — calibrated against the full party, not a single attacker, with a deliberately capped 6-card deck rather than the 13 its stats would normally buy) — a real, optional risk, avoidable by giving the rocks distance and genuinely worth the danger if the party wants what it's sitting on. Its den is where the party's first actual equipment comes from (`items/washed-ashore-items.md`).
 
 **The trail leads to the Roadhouse** (`places/roadhouse.md`) — the nearest real waypoint, and the first place with people in it.
 
