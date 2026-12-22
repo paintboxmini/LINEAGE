@@ -93,6 +93,7 @@
 
 ## Open
 
+- **Why the lower halls breathe** *(raised by Drew, 2026-12-22)* — *the river tide only changes speed, not height, and there are no Custodians here working gates, so nothing explains water that runs out for three rounds and back for two.*
 - **The island's name, and the temple's**
 - **Whether the faithful were the temple's own priests**
 - **Anything the party can bring back to the capital's Temple of the Rivers** — *Fenn, the pool-keeper, would want to hear about a temple where the water still breathes* (`places/capital/capital.md`)

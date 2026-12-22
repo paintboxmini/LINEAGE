@@ -127,6 +127,8 @@
 
 **The Run breathes with the tide, and the tide is the clock.** *Six steps, about two hours each, a full cycle in half a day.* **Keep a die on the table for it.**
 
+**The river outside only changes speed. The rise and fall in here is the Custodians' doing** *(Drew, 2026-12-22)* — *they work the sluice gates on the fast tide to force the water uphill into the city* (`places/capital/the-waterworks.md`, What It Is). *It backs up past the Threshold too, into halls they've never mapped.* **So the water answers to people:** *a gate opened early or held shut changes the tide in the Run, whatever the river is doing.*
+
 | Step | Tide | What it does |
 |---|---|---|
 | **1–2** | **Ebb** | Low rooms walkable, floors wet. **The party goes in at step 1** — *Grieve only opens at Ebb.* |

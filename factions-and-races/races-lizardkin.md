@@ -12,7 +12,7 @@
 
 ### The Vessk — the northern tribe
 
-The main one, and the one Shunka history means by *the Tithebound*. An island off the **lower east coast of the Shunka island**, both of them in the **northernmost reaches of the river web** rather than out at sea (`world/geography-overview.md`, Bearing Table). A river people on a river island, at the far end of the same network Vulture's Nest sits at the middle of.
+The main one, and the one Shunka history means by *the Tithebound*. An island off the **lower east coast of the Shunka island**, both of them in the **northernmost reaches of the river web** rather than out at sea (`world/geography-overview.md`, Bearing Table). A river people on a river island, at the far northern edge of the same network Vulture's Nest is the busiest port on.
 
 That proximity is the whole history. The Lizardkin island was small, the river's catch ran thin, and a people this at home in water needed ground that wasn't theirs — so they invaded the nearest ground there was. The Shunka repelled them cleanly in the field and the land problem was never solved, which is why it isn't over (`factions-and-races/races-shunka.md`, The War, and the Curse).
 

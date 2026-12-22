@@ -33,9 +33,9 @@ Waterfalls drive the circuit itself — climbing and falling, the push that keep
 
 **It touches the Unheld in exactly one place.** A narrow river runs down through the Glasslight cliffs to a quay at the bottom, and there the water turns to threshold. Nothing sails past that point (`places/glasslight-reach.md`). That single meeting is why the Masons, the Cartographers' Guild and the People of Promise are all stacked on the same cliff, and it is the only way anything has ever come the other way (`places/the-coil.md`).
 
-**Fast tide and slow tide.** The river tide is not a rise and fall. The water level barely moves; what changes is **how fast the water is going**. A stretch on **fast tide** runs hard and quick, and a stretch on **slow tide** goes sluggish and heavy. Every sailor on the continent talks in those two words and nobody talks about depth.
+**Fast tide and slow tide.** The river tide is not a rise and fall. The water level barely moves; what changes is **how fast the water is going**. A stretch on **fast tide** runs hard and quick, and a stretch on **slow tide** goes sluggish and heavy. Every sailor on the continent talks in those two words and nobody talks about depth. *The Waterworks under the capital is the exception, and it is man-made: the water rises and falls there because the Custodians force it to* (`places/capital/the-waterworks.md`, What It Is).
 
-**The two ends of the web are always on opposite tides.** When it is slow tide near the coast, it is fast tide near the capital. When the coast runs fast, the capital goes slow. The same network is doing two different things at the same hour, and which one a given stretch is doing depends entirely on where it sits between those ends.
+**The rivers near the coast and the rivers around Eclipseria are always on opposite tides** *(Drew, 2026-12-22)*. When the coastal rivers run fast, the central ones go slow, and the other way round. **The web has no ends** — it is circular and enclosed, and what it has instead is a middle and an outer edge. The same network is doing two different things at the same hour, and which one a given stretch is doing depends on how far out from the middle it sits.
 
 **The Unheld sets the clock.** Fast tide at the capital matches the timing of the Unheld's own high tide at the coast — the grey water is what the whole web is keeping time with, whatever the local stretch happens to be doing about it. That is the one fixed correspondence, and it is why a Vulture's Nest sailor can tell you what the capital's water is doing without having been there.
 
@@ -119,7 +119,7 @@ Bearings are rough compass sense, not survey lines. "Northeast" means *that gene
 
 **Both northern islands are river-web islands, not sea islands.** The Shunka hold one in the **northernmost reaches of the river web** — slightly west of true north, and south of Glasslight Reach, which keeps the Reach's claim to the northernmost edge of the known world and the Soft Edge's claim to the northernmost water. The Lizardkin hold a smaller island off the Shunka island's lower east coast.
 
-That they are both on the web matters more than where they sit. It is why the Lizardkin are a **river** people rather than a coastal one, why two peoples on separate islands were ever in each other's way, and why reaching either of them from Vulture's Nest is a long haul up the web rather than a sea crossing — the Nest being the densest point of the same network they live at the far end of.
+That they are both on the web matters more than where they sit. It is why the Lizardkin are a **river** people rather than a coastal one, why two peoples on separate islands were ever in each other's way, and why reaching either of them from Vulture's Nest is a long haul up the web rather than a sea crossing — the Nest being the densest point of the same network they live at the far northern edge of.
 
 **Coordinates** exist only on the Session 1 stretch, on a relative grid: the Unheld shoreline at roughly (0, −11), the Roadhouse at (0, −7) (`quests/washed-ashore.md`, `places/roadhouse.md`). Nothing else in the world is gridded and nothing needs to be.
 

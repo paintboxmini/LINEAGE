@@ -16,7 +16,7 @@ Nothing sails it. Nothing fishes it. The coastline is a hard threshold and unhel
 
 Pale white sand, giving way inland to rolling grass. Beyond that, rock in long jagged outcroppings.
 
-A river runs down to meet the water here, and the outcroppings form a **cave entrance in the river** itself. Sections of that river turn to coral — muted rather than tropical, dusty pink and grey-green, keeping to the world's flat light.
+A river bends close to the shore here **and never reaches it** — *the web touches the Unheld at Glasslight and nowhere else* (`world/geography-overview.md`, River system). It turns in under the rocks instead: the outcroppings form a **cave entrance in the river** itself. Sections of that river turn to coral — muted rather than tropical, dusty pink and grey-green, keeping to the world's flat light.
 
 **The riverbank is where anything washed up ends up**, which makes it the natural place for a find (`items/washed-ashore-items.md`).
 

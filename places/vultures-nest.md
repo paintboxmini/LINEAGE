@@ -107,7 +107,7 @@ They are People of Promise (`places/pneum.md`). The Promise holds that everythin
 
 ## The Tide
 
-The rivers keep time with the Unheld, but the Nest sits near the coastal end of the web, so it runs **slow tide when the capital runs fast** and the other way round (`world/geography-overview.md`, River system). Level barely changes; speed does. A slow-tide stretch here goes sluggish and heavy, and a slow tide that runs deeper and longer than it should is the one everybody watches for. When it does:
+The rivers keep time with the Unheld, but the Nest sits on the outer rivers, near the coast, so it runs **slow tide when the capital runs fast** and the other way round (`world/geography-overview.md`, River system). Level barely changes; speed does. A slow-tide stretch here goes sluggish and heavy, and a slow tide that runs deeper and longer than it should is the one everybody watches for. When it does:
 
 - Wrecks appear along the banks, many showing signs of apparent violence
 - Old foundations surface

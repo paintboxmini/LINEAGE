@@ -69,7 +69,7 @@ Pat hears that word in the first hour, in the first place he looks, and it is ex
 
 **The trail has three ends** *(Drew, 2026-09-30; this used to send the search north to the Lizardkin island first)*. **Osha is out alone** across the islands near Gharial, looking for what is left of her ancestor. **Her family is looking for her** — some to kill her, some to shelter her — and they are the obstacles the party meets first, out on the water, because **Gharial itself is hard to find and mostly unknown** (`places/gharial.md`). **And the Vessk** — the northern tribe, on the island off the Shunka island's lower east coast (`world/geography-overview.md`, Bearing Table) — are why the family is split: they have promised to kill the whole family if Osha breaks their plan.
 
-**That northern leg is a river journey, not a sea crossing.** The Nest sits at the densest point of the same web those islands sit at the far end of, so the search has a spine and the spine is the water.
+**That northern leg is a river journey, not a sea crossing.** The Nest sits at the densest point of the same web those islands sit at the far northern edge of, so the search has a spine and the spine is the water.
 
 **The spine is not a corridor.** The table has already seen the map and already been handed one-line teasers about half the continent — the singing cliffs, the Weald's customs, the ash desert, the crystal abyss, the Nest as the trade hub, Briarwatch farmed out to feed the capital. Players go where the teasers are. They will find a reason to go inland, and the reason does not have to be good.
 
