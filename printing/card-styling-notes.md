@@ -11,7 +11,7 @@ a 63-card deck** — provided the texture is done one specific way.
 
 ## Colour strength — turned up 2026-12-22
 
-**A card's colour has to read across a dim table** *(Drew, 2026-12-22)*. Players had trouble telling the colours apart in low light, so every card printed from here on is stronger:
+**A card's colour has to read across a dim table** *(Drew, 2026-12-22)*. Players had trouble telling the colours apart in low light, so every card printed from here on is stronger. **Drew picked this strength** off a test page, over the old look and a bolder one:
 
 - **Brighter hues**: red `#D0141E`, blue `#1250C8`, green `#0F9A32`. *They were `#9E2C2C`, `#2C5F9E` and `#2A7A3E`.*
 - **A solid 1.1 mm frame** in the card's colour. *It was a hairline at about 60% strength.*
