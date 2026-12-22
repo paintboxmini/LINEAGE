@@ -447,7 +447,7 @@
 ## What it pays
 
 - **Harlock's fee** for the run — *already arranged* (`characters/harlock.md`, Threads — The capital runs).
-- **Giblets**, for the crates and for Nettle: *a meal on the house, the line skipped, and a FourthEye as a tip — which he thinks of as generous* (`places/capital/underground-bazaar.md`). **Gold for the recovered crates is Drew's number.**
+- **Giblets**, for the crates and for Nettle: *a meal on the house, the line skipped, and a FourthEye as a tip — which he thinks of as generous* (`places/capital/underground-bazaar.md`). **50 gold a crate** *(Drew, 2026-12-22)* — *250 for the party's five, and 50 more for each one they find on the way* (Crates from failed runs, below).
 - **Grieve**, if the Mother dies: **the toll waived for good**, *and a Station Chief who owes them.*
 - **Loot along the way:** 12 gold and supplies (Room 5) · 40 gold in old coin (Room 11) · ~25 gold and a flood lance (Room 14) · ~30 gold (Room 18).
 - **Potions and gear** *(Drew asked for them, 2026-12-20 — full entries in `items/sunken-run-items.md`)*:
@@ -483,7 +483,7 @@
 
 - **The name of the Run, its rooms and its creatures** — all placeholders.
 - **The tolls** — scaled to the party's purse.
-- **What Giblets pays for a recovered crate.** ~~**What the flood lance does**~~ *— set: a Tier 1 weapon this party will sell rather than wield (Drew, 2026-12-20; `items/sunken-run-items.md`).*
+- ~~**What Giblets pays for a recovered crate**~~ *— set: 50 gold apiece (Drew, 2026-12-22).* ~~**What the flood lance does**~~ *— set: a Tier 1 weapon this party will sell rather than wield (Drew, 2026-12-20; `items/sunken-run-items.md`).*
 - **Where the Weaver hatch in the Spinner Loft goes**, and **who the repair crew were.**
 - **Where the Wrack Mother came from** (`bestiary/wrack-mother.md`).
 
