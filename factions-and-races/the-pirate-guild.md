@@ -36,6 +36,14 @@
 
 **And it is Isabella's court, which means it is for sale** (`world/the-regency.md`: the law serves whoever's paying). *A doubtful prize can be condemned for a price, and a sound one can be released for a bigger one.* **Every capture has a second fight in it, and it is fought with paper.**
 
+## When a captain brings a complaint
+
+*Settled with Drew, 2026-12-22.* **A complaint is official when a Guild captain makes it to the head's face, with two other captains present.** *Anything short of that is dock talk, and the head can choose not to hear it.*
+
+**Once it's official, he has to act:** get the ship back, make whoever took it pay for it, or risk his seat.
+
+**It matters now because of Barracuda.** *The party has taken two ships off him: the Water Wing, and the Black Death, which is the Red Fisher now* (`characters/barracuda.md`). **Harlock has heard about the Water Wing and is looking the other way** (`characters/harlock.md`, Threads). *Barracuda was left in the water in session six* (`campaign/session-6-log.md`), *so nobody has stood in front of Harlock and said it.*
+
 ## The Muirn
 
 **The Guild's standing enemy is the Muirn** *(Drew, 2026-10-12)* — the southern Lizardkin tribe, from the swamps south of the Nest (`factions-and-races/races-lizardkin.md`, The Muirn). **The Muirn hunt vessels that sail close to their territory, and the Nest's pirates return the favour.** Muirn boats are lawful prizes under the Guild's commissions.

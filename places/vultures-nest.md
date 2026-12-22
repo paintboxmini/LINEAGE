@@ -291,7 +291,7 @@ Bean thinks the telegraphing is the problem and works harder every job to fix it
 
 **Lusk leads them** *(Drew, 2026-10-08)*, and he is also their **Knot** — the family's voice among the five. **He runs a small black-market shop** off the back of the dock, where stolen things go to become merchandise, and **he is the kids' fence.** Everything sellable the chain lifts in the market reaches his counter within the hour (The operation, above).
 
-**The Strays hired Muirn raiders to chase Fortune's Fancy out of the Nest** *(Drew, 2026-11-16; `campaign/session-4-log.md`)*, **through Preet, the Vessk on their dice table, with orders to bring Caine back dead or alive** (`characters/preet.md`) — *over the Den fire, once Caine had sailed before they could reach him. Four of those raiders now crew the Fancy* (`characters/the-four-muirn.md`). **The Strays will learn how that went.** **Mercer's men saw them send it, and the Bellows and the Strays are allied against the party now** (`campaign/back-in-the-nest.md`).
+**The Strays hired Muirn raiders to chase Fortune's Fancy out of the Nest** *(Drew, 2026-11-16; `campaign/session-4-log.md`)*, **through Preet, the Vessk on their dice table, with orders to bring Caine back dead or alive** (`characters/preet.md`) — *over the Den fire, once Caine had sailed before they could reach him. The last four of those raiders joined the party* (`characters/the-four-muirn.md`). **The Strays will learn how that went.** **Mercer's men saw them send it, and the Bellows and the Strays are allied against the party now** (`campaign/back-in-the-nest.md`).
 
 **He gives them the Ribs.** *The Ribs is Strays ground*, and the kids hold it **for as long as they keep bringing him goods.** *Nobody has ever said what happens if they stop, and nobody has needed to.*
 
@@ -663,6 +663,8 @@ Jonas keeps the official port record, and the official port record is cross-refe
 **Harlock carries the Ocelli.** The Arcadia is how the animals that make FourthEye move on and off the river web (`bestiary/ocellus.md`, `items/fourtheye.md`). The crate sitting in the market right now came off her on an earlier run and has been working ever since (The Market, The Moving Crate). What is in her hold today is the trade in both directions: **the next animal coming in, and a season of scraped film going out.**
 
 **He does not know what it is for.** He knows the crate is alive, he knows it has to be landed somewhere crowded and left there, and he knows the fee is very good for a box that walks off his ship and sits in a market. He decided a while ago that the rest was not his business. That is the same posture the Custodians take at the far end of the same chain (`factions-and-races/the-cellar-custodians.md`) — cargo somebody's paid to not ask about, and everyone in the middle has agreed to be incurious for money.
+
+**Amelia knows there are crates that aren't in her logs, and doesn't like it. She doesn't know what's in them** (`characters/amelia.md`, The Crates).
 
 **So Harlock is a link, not the answer.** Who pays him, and who at the Nest is actually running the animals, is still unwritten and should stay that way — it is the thing Erubeth is here to find out (`characters/erubeth.md`, `bestiary/ocellus.md`, Not Yet Set). A party that cracks the Arcadia gets the route. They do not get the source.
 

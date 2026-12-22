@@ -58,6 +58,8 @@
 
 **He has heard the party took the Water Wing out from under Barracuda** *(Drew, 2026-11-17)*. **As head of the Guild he would normally owe Barracuda support in this** (`factions-and-races/the-pirate-guild.md`). **But he likes the party, and nobody has told him officially — so he looks the other way, for now.** *"For now" is the hook: the day somebody brings it to him formally, he has to choose* (`characters/harlock.md`).
 
+**What "formally" takes** *(settled with Drew, 2026-12-22)*: **a Guild captain says it to Harlock's face with two other captains present.** *Then he gets the ship back, makes the party pay for it, or risks his seat* (`factions-and-races/the-pirate-guild.md`, When a captain brings a complaint).
+
 ## A new family to meet
 
 **Have at least one of the other three ready when they come back** *(Drew)* — **the Marrows, the Rooks or the Vells** (`places/vultures-nest.md`, The Many Mask's legacy).

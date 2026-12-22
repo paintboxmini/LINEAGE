@@ -4,7 +4,7 @@
 
 **Where they are** *(session 5)*: **halfway to the capital**, *the Fancy painted in Gowra blood with meat drying in the rigging, a ram on her bow — the Bowsprit Lance — and full crews on both ships* (`campaign/session-5-log.md`).
 
-**Aboard:** Code, Caine, Kino and Bean, the retired master sailor (Kylian Kross), Samuel and Xander *(if they sailed)*, the hired pirates, and **four pressed Muirn** (`campaign/session-4-log.md`) — *that's how they set out. **By the capital, Tristan, Blemer and Borager are on the Red Fisher, and Belder is at Reedmark*** (`characters/the-four-muirn.md`, Where they are now). **The Holly Mint sails with the fleet, and Barb captains her** *(Flint's appointment; `campaign/text-scenes.md`, Barb in the galley, 2026-12-18)* — *this replaces the earlier note that Barb stayed in the Nest.*
+**Aboard:** Code, Caine, Kino and Bean, the retired master sailor (Kylian Kross), Samuel and Xander *(if they sailed)*, the hired pirates, and **four pressed Muirn** (`campaign/session-4-log.md`) — *that's how they set out. **By the capital, Tristan, Blemer and Borager are on the Red Fisher, and Belder is at Reedmark*** (`characters/the-four-muirn.md`, Where they are now). **The Holly Mint sails with the fleet, and Barb captains her** *(Flint's appointment; `campaign/text-scenes.md`, Barb in the galley, 2026-12-18)* — *this replaces the earlier note that Barb stayed in the Nest.* **The two ships left the Nest together** *(Drew, 2026-12-22)*.
 
 ---
 

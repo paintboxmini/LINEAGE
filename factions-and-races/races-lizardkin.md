@@ -94,6 +94,8 @@ So a family that holds this holds a weapon they can fire exactly as many times a
 
 **Freta**, Osha's great-grandmother, is a holder too, and is not with the family. She is on Elowen, killing people in their dreams (`characters/freta.md`, `places/elowen.md`).
 
+**What the rest of the Muirn know** *(settled with Drew, 2026-12-22)*: **that the family exists and what it can do, and that the Vessk once ransacked Gharial.** **They don't know the family is under threat now, or that Osha has left.** *So any Muirn could lead somebody home, and none of them could say what's wrong there. Sael is the exception, because Osha went to Pneum in person* (`places/pneum.md`, The Speaker — and why a Lizardkin leads this island).
+
 **Named, 2026-10-01:** **Vaun**, her uncle, leads the hunters (`characters/vaun.md`); **Neshi**, her older cousin, leads the shelterers and wants to bring her home (`characters/neshi.md`); **Tamm**, a young cousin, is out with Vaun and will not be able to go through with it (`characters/tamm.md`). **Draksa** is the Vessk watcher who keeps the threat in front of them (`characters/draksa.md`).
 
 **Both halves are hostile to outsiders**, and a Shunka asking after the line is the threat every one of them has been raised to expect. *Which half the party meets first changes what the family is to them.*
