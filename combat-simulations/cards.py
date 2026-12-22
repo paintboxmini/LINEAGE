@@ -53,6 +53,11 @@ class Card:
         card has one, so the absence is what marks a status card."""
         return self.attack is not None
 
+    def attack_hp_cost(self):
+        """HP the Attack line asks for, like the 3 on REPAY."""
+        m = re.search(r'\bpay\s+(\d+)\s*HP', self.attack or '', re.I)
+        return int(m.group(1)) if m else 0
+
     def range_ok(self, mine, theirs):
         """Range legality for the two positions (rules/combat.md, Range).
 

@@ -224,7 +224,7 @@ class RandomAgent(Agent):
         return self.rng.choice(opts) if opts else None
 
     def choose_defense(self, me, attacker):
-        opts = me.playable(attacker)
+        opts = me.playable(attacker, defending=True)
         return self.rng.choice(opts) if opts else None
 
 
@@ -283,7 +283,7 @@ class SimpleAI(Agent):
             c.die))
 
     def choose_defense(self, me, attacker):
-        opts = me.playable(attacker)
+        opts = me.playable(attacker, defending=True)
         if not opts:
             return None
         price = self._card_price(me)
@@ -391,7 +391,7 @@ class HumanAgent(Agent):
         return self._pick('Card', opts)
 
     def choose_defense(self, me, attacker):
-        legal = me.playable(attacker)
+        legal = me.playable(attacker, defending=True)
         if not legal:
             self.show(f'\n {me.name} has no legal defense against '
                       f'{attacker.name}.')
@@ -803,7 +803,7 @@ class KitAI(SimpleAI):
     # ---- defending ------------------------------------------------------
 
     def choose_defense(self, me, attacker):
-        opts = me.playable(attacker)
+        opts = me.playable(attacker, defending=True)
         if not opts:
             return None
         price = self._card_price(me)

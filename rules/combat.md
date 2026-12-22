@@ -117,7 +117,7 @@ On your turn, you may take one Action, plus one free action if you have one avai
 
 **Using a consumable is a free action, every consumable, unless the item's own text says otherwise.** **A consumable is gone once it's used, unless its own text says otherwise** *(both Drew, 2026-12-22)*. Eating, drinking, loading a round, throwing one of Kevin's oranges, taking back one of Chris's seeds — all the same one free action, and all competing for it.
 
-**One consumable effect at a time** *(Drew, 2026-10-05 for drinks; every consumable since 2026-12-22)*. A combatant can have **one consumable's effect active** at once. **A drink is a kind of consumable and follows the same rules as the rest.** A consumable is active while anything it gave you is still unspent — a held Quick, a Ward, a stack of Resist; healing, a draw or an Initiative Shift happen on the spot and leave nothing behind. **Using another that leaves something behind replaces it:** whatever the old one left you that is still unspent is gone, and the new one takes its place. *Kevin's Trait, Gluttony, is the exception that says so: he can have two active at once* (`campaign/kevin.md`, From session 0).
+**One consumable effect at a time** *(Drew, 2026-10-05 for drinks; every consumable since 2026-12-22)*. A combatant can have **one consumable's effect active** at once. **A drink is a kind of consumable and follows the same rules as the rest.** A consumable is active while anything it gave you is still unspent — a held Quick, a Ward, a stack of Resist; healing, a draw or an Initiative Shift happen on the spot and leave nothing behind. **Using another that leaves something behind replaces it:** whatever the old one left you that is still unspent is gone, and the new one takes its place. **Replacing one ends its benefit, never its drawback** *(Drew, 2026-12-22)*: a Terrormite Capsule still puts its two Wounds in your deck after the fight, and a Chewfat Ration still has you discarding (`items/consumables.md`, `items/vultures-nest-items.md`). *Kevin's Trait, Gluttony, is the exception that says so: he can have two active at once* (`campaign/kevin.md`, From session 0).
 
 **An item that costs an Action says so on itself.** Nothing does today. That is the exception written where somebody using the item will actually read it, rather than a category they have to remember.
 
@@ -245,7 +245,7 @@ When *attack* damage is dealt, it passes through this pipeline in fixed order:
 
 **reassignment** (the damage lands on someone else instead, in full, before anything reduces it — Protect volunteers you for an ally's hit; TURN sends an attack you're defending against at a target of your choice) → **Immunity** (held by whoever is actually receiving the damage — reduces it to 0, leaving the rest of the pipeline nothing to act on) → **Armour** (flat reduction) → **Resist / Vulnerable** (one stack of each cancels the other first; otherwise Resist halves or Vulnerable multiplies by 1.5, rounded down) → **temporary HP**, which absorbs what's left until it runs out (`rules/card-glossary.md`, Temporary HP) → apply to HP.
 
-A single attack cannot push a *standing* combatant below 0 HP (clamped to 0 = Collapse; see Collapse & Death below).
+Nothing pushes a *standing* combatant below 0 HP, attack or not (clamped to 0 = Collapse; see Collapse & Death below).
 
 **Unpreventable damage bypasses this pipeline entirely** — not as an exception carved out of it, but because the pipeline only ever governed *attack* damage in the first place. Thorns, status damage, and HP costs are not attacks, so none of the steps above apply: they cannot be reduced (Resist) or reassigned (Protect). They land on the original target, in full. **Temporary HP is not a reduction, so it still absorbs them** before regular HP does — **except an HP cost, which is always paid from regular HP** (`rules/card-glossary.md`, Temporary HP). Thorns specifically retaliates against a melee attacker after the hit lands, and is itself unpreventable.
 
@@ -381,7 +381,8 @@ Card effects that say "allies" or "enemies" never include yourself. You can't ta
 
 **If you reach 0 HP, you Collapse, whatever took you there** *(Drew, 2026-12-22)*: an attack, Thorns, status damage, or an HP cost you paid yourself.
 
-- A single attack cannot push you below 0.
+- **While you're standing, nothing takes you below 0** *(Drew, 2026-12-22)*. An attack, Thorns and status damage all stop there.
+- **You can't pay HP you don't have** *(Drew, 2026-12-22)*. With 2 HP, you can't pay 3 (`rules/card-glossary.md`, Paying HP).
 - Additional damage taken while Collapsed *can* reduce you below 0.
 - If you reach **negative half your Max HP (rounded up)**, you die.
 

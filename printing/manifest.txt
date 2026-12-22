@@ -35,5 +35,5 @@
   card-print-washed-ashore        12 cards  e283d0331e64
   character-sheets                4 sheets  39b0a7b322a9
   packet                       14 sections  a82160600adf
-  play-reference               45 sections  6089a9075a6c
+  play-reference               46 sections  a859ba63c788
   turn-guide                    4 sections  03b6f2924781
