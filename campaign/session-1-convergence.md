@@ -10,7 +10,7 @@ The table has said what it wants: **small villages with their own strange custom
 
 Vulture's Nest sits where the river web is densest (`world/geography-overview.md`, River system). The villages the party is describing are already written and they are all within reach of that one port: **Canille**, an island village in a lake northeast with masks and a Founding Hall; **Pneum**, a sleeping village on another lake island; **Apnea**, a hospice island southwest with its own Out There; **Windfall**, which causes no death and eats its own dead, and is the one place on this list with nothing wrong with it; **Gambol**, where a life ends on the day the others decide you have become afraid; **the Coil**, east, which doesn't appear on charts at all. Six strange small places, six different logics, one dock to leave from.
 
-Nowhere else does that. From the Capital you're eight days from anything. From Glasslight you're on a cliff. The Nest is the only starting point where "let's go see what that village does" is a morning decision rather than a fortnight.
+Nowhere else does that. From the Capital you're thirteen days from the nearest hub. From Glasslight you're on a cliff. The Nest is the only starting point where "let's go see what that village does" is a morning decision rather than a fortnight.
 
 **The town also teaches the game's posture in its first hour.** Official authority exists, for a price. Everyone has two names. Outsiders are welcomed loudly and watched quietly (`places/vultures-nest.md`). A party that learns to read *this* place will read Canille and Pneum correctly when they get there.
 

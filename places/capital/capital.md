@@ -129,7 +129,7 @@ Iron & Twine (tools, rope, travel gear), The Salt Pot (hot food, rations), Quill
 
 ### Why the taxes are what they are
 
-**The shortfall is paid for in coin, and the coin comes from the city.** Rates in Eclipseria are high, and high in a way people notice and complain about without being able to name a cause, because the cause is eight days away in every direction and nobody in the capital connects a tax bill to a tired field.
+**The shortfall is paid for in coin, and the coin comes from the city.** Rates in Eclipseria are high, and high in a way people notice and complain about without being able to name a cause, because the cause is thirteen days away in every direction and nobody in the capital connects a tax bill to a tired field.
 
 It is Lady Elara's sphere throughout — trade and business, every coin in the capital (`world/the-regency.md`) — which makes the food supply a commercial arrangement rather than a policy. Priced, contracted, and enforced by the Marketplace Wardens like anything else.
 

@@ -2,7 +2,7 @@
 
 Glasslight Reach, Turnroot Weald, and Vulture's Nest form a rough triangle — Glasslight Reach to the north, Turnroot Weald to the southwest, Vulture's Nest to the southeast. Eclipseria sits at the center of that triangle. Ashfall Wastes sits below Turnroot Weald; the Abyssal Ruins sit below Vulture's Nest.
 
-The Capital is roughly 8 days of travel from each major hub. Major hubs are roughly 13 days of travel apart from each other, extrapolated from that same measurement. The Regency maintains the roads and halfway-inns between them. *The party's own voyage from Vulture's Nest to the capital, by river, took **13 days*** (Drew, 2026-12-22).
+The Capital is roughly **13 days** of travel from each major hub. Major hubs are roughly **21 days** of travel apart from each other, extrapolated from that same measurement *(Drew, 2026-12-22 — the players wanted a larger world; these were 8 and 13)*. The Regency maintains the roads and halfway-inns between them. *The party's own voyage from Vulture's Nest to the capital, by river, took 13 days with a few stops and no dawdling* (`campaign/voyage-to-the-capital.md`), *and Harlock's freight takes two weeks each way* (`characters/harlock.md`).
 
 ## The Kings Road
 
@@ -113,9 +113,9 @@ Bearings are rough compass sense, not survey lines. "Northeast" means *that gene
 - Briarwatch is cut into **Turnroot Weald's own eastern edge**, and its western fence is the boundary against the Weald.
 - Forget-Me-Not Island lies **near Gharial** (`places/forget-me-not-island.md`); no bearing set.
 
-**Distances.** The Capital is roughly 8 days from each of the three hubs. The hubs are roughly 13 days from each other. The Kings Road runs as three spokes, hub to centre — so the Turnroot spoke runs **northeast** from the Weald toward Eclipseria, and the Glasslight spoke runs **south** from the Reach.
+**Distances.** The Capital is roughly 13 days from each of the three hubs. The hubs are roughly 21 days from each other *(Drew, 2026-12-22)*. The Kings Road runs as three spokes, hub to centre — so the Turnroot spoke runs **northeast** from the Weald toward Eclipseria, and the Glasslight spoke runs **south** from the Reach.
 
-**Past the hubs is further than the hubs.** The Abyssal Ruins are **roughly 15 days' walk from the Capital** (set 2026-09-19), and that number is the sum of two legs rather than a fact on its own: 8 days Capital to Vulture's Nest on the Nest spoke, then **roughly 7 days south from the Nest to the Ruins** off the road. *Worth seeing plainly, because it is the part that is easy to get wrong: the Ruins are not a hub, so the 13-day hub-to-hub figure does not apply to them. The leg past the Nest is very nearly a spoke's worth of walking in its own right, which is what makes the Ruins remote rather than merely southern — and it is walking, not road.*
+**Past the hubs is further than the hubs.** The Abyssal Ruins are **roughly 20 days' walk from the Capital** (reset 2026-12-22), and that number is the sum of two legs rather than a fact on its own: 13 days Capital to Vulture's Nest on the Nest spoke, then **roughly 7 days south from the Nest to the Ruins** off the road. *Worth seeing plainly, because it is the part that is easy to get wrong: the Ruins are not a hub, so the 21-day hub-to-hub figure does not apply to them. The leg past the Nest is another week of walking after the road has already ended, which is what makes the Ruins remote rather than merely southern — and it is walking, not road.*
 
 **Or it is a river, most of the way** *(Drew, 2026-10-03)*. **A river runs south from the Nest toward the Ruins**, and a boat can sail most of that leg, leaving a short walk at the end to the rim. The seven days are the figure on foot. *It is the same water that makes Gharial a swamp island south of the Nest* (`places/gharial.md`), and it is how the Holly Mint took Kevin to the University and brought him and Chris back (`campaign/kevin.md`, From session 0). Ashfall sits the same way below Turnroot Weald and has no figure written; it should get one from the same arithmetic when somebody needs it.
 
@@ -136,7 +136,7 @@ Not an oversight — these have no established position and a file that gives th
 
 ### Resolved — Briarwatch
 
-`places/briarwatch.md` used to open with Briarwatch **a day's travel west of Vulture's Nest** *and* cut into Turnroot Weald's edge. Those couldn't both hold: the hubs are ~13 days apart, so one day west of the Nest is nowhere near the Weald.
+`places/briarwatch.md` used to open with Briarwatch **a day's travel west of Vulture's Nest** *and* cut into Turnroot Weald's edge. Those couldn't both hold: the hubs are ~21 days apart, so one day west of the Nest is nowhere near the Weald.
 
 **The Weald adjacency won**, because everything load-bearing about Briarwatch hangs off it — the Masons' fence, the Weald's encroachment, the Root Heart's redirected growth, and Aege's own "a forest that presses right up against Briarwatch's own western edge." The Vulture's Nest day count was doing nothing but placing it, and placing it wrong.
 
@@ -151,7 +151,7 @@ Briarwatch is now described by what it touches: the Weald's eastern edge, two da
 | Turnroot Weald | Southwest | Sentient forest; wraps Ashfall's northeastern edge |
 | Ashfall Wastes | South of the Weald | Ash-buried ruins; strange heat |
 | Vulture's Nest | Southeast | Heart of the river web; trade centre |
-| Abyssal Ruins | South of the Nest | Vast warped ancient site; ~7 days south of the Nest, ~15 from the Capital |
+| Abyssal Ruins | South of the Nest | Vast warped ancient site; ~7 days south of the Nest, ~20 from the Capital |
 | Briarwatch | The Weald's eastern edge | Farmland claim; two days inland from the shoreline |
 | Quillet | Kings Road, Nest spoke, capital side | Farm village struck from the register eleven years ago |
 | The Roadhouse | (0, −7) on the Session 1 grid | Regency waypoint between shoreline and Briarwatch |

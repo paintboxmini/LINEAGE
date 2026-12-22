@@ -91,7 +91,7 @@
 
 ## The session of 2026-12-18 — voyage done *(Drew, 2026-12-18)*
 
-**The voyage took 13 days** *(Drew, 2026-12-22)*.
+**The voyage took 13 days, with a few stops and no dawdling** *(Drew, 2026-12-22)* — *which is now the standard distance from the Nest to the capital* (`world/geography-overview.md`, Distances).
 
 **It opens with the fleet at the capital, approaching from the southeast, away from any main entry.** **Nothing came to a head on the way, so every thread arrives with them** — *subject to change at the table.* **If the party chooses more days at sea**, *the fallback is the Drowned Temple and settling the mutiny* (`places/the-drowned-temple.md`).
 

@@ -26,7 +26,7 @@
 
 **A capture is not a prize until a court says so.** **Lady Isabella, the Panther**, Supreme Magistrate, presides over the Temple of Justice (`world/the-regency.md`; `places/capital/capital.md`, Temple of Justice), and **prize cases are hers.**
 
-**The prize courts sit in Vulture's Nest** *(Drew, 2026-10-15)*. Different people run them, **and every one is under Isabella's jurisdiction** — a capture is condemned where it lands, not eight days away in the capital. *Who sits a given bench is worth naming once the party is standing in front of one.*
+**The prize courts sit in Vulture's Nest** *(Drew, 2026-10-15)*. Different people run them, **and every one is under Isabella's jurisdiction** — a capture is condemned where it lands, not thirteen days away in the capital. *Who sits a given bench is worth naming once the party is standing in front of one.*
 
 1. **Take the ship and bring it in.** Crew, cargo and hull, to port.
 2. **Do not open the hold.** Breaking into cargo before the court has ruled is the oldest way to lose a prize — *the court wants to see what was taken, not what is left.*

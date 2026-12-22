@@ -45,7 +45,7 @@ compass word isn't a claim ("the northernmost water", a card's flavour text).
 What this does NOT do, stated plainly because the limits matter more than the
 coverage: distances, travel times, and whether a route is walkable in the days
 a file gives it. Building the table is what exposed the Briarwatch conflict —
-a day west of Vulture's Nest and also on the Weald's edge, ~13 days apart —
+a day west of Vulture's Nest and also on the Weald's edge, ~21 days apart —
 but a person had to read the two claims together to see it; no bearing row
 contradicted another. And it only sees claims written as
 `<bearing> of|from <Place>`. The sentence that prompted this tool —
