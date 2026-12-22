@@ -97,6 +97,8 @@ No obligation, no summons, no debt, no shipment. He was not asked, he is not owe
 
 Ossian wants his son in the liturgy and has never once said so as an instruction (`characters/ossian.md`). **The pressure is worse for being affectionate.** He loves the boy, he assumes *he'll get it* eventually, he thinks he will find God in his own time — and he also thinks Kevin is not standing up to the responsibility, and does not hide it well.
 
+**Flint sent a letter ahead to tell his father he was coming to the capital** *(Drew, 2026-12-22)*. *What else it said is not set* (`characters/ossian.md`, Not Yet Set).
+
 Kevin's own summary, and it is the most useful line anyone said about the two of them: ***"He treats me bad, but he treats me good."***
 
 ### What he learned at the shady end of the route
