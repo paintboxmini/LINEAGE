@@ -11,9 +11,11 @@ Three segments: a spoke from each corner in to the Capital at the center. All th
 Where the roads are the Regency's arteries, the rivers and paths are everyone else's.
 
 The three roads:
-- Glasslight Reach ↔ Eclipseria
+- Glasslight Reach ↔ Eclipseria — its official inn isn't named yet
 - Turnroot Weald ↔ Eclipseria — the Milestone sits on this one, roughly at the midpoint
 - Vulture's Nest ↔ Eclipseria — the Kings Road Inn sits on this one, roughly at the midpoint
+
+**Each road also has two smaller stops, about three days in from either end** *(added 2026-12-22, with the longer distances)*: **Spokeshave** and **Applegate** on the Nest road, **Cordpost** and **Longwait** on the Turnroot road, **Plumb** and **Bellwether** on the Glasslight road (`places/kings-road-stops.md`). *Private places, not Regency ones: no guards, no register.*
 
 Turnroot Weald
 wrapping the northeastern edge of the Ashfall Wastes, a sentient forest that insulates the rest of the continent from the barren lands beyond.
@@ -101,6 +103,12 @@ Bearings are rough compass sense, not survey lines. "Northeast" means *that gene
 | The sandstone high country | north | Vulture's Nest | `places/vultures-nest.md`, The Shape of the Ground — cliffs directly north, rising into mountains; no road goes that way |
 | Briarwatch | east | Turnroot Weald | `places/briarwatch.md` — on the Weald's eastern edge |
 | Quillet | southeast | Eclipseria | `places/quillet.md` — on the Vulture's Nest spoke, a day inside the Kings Road Inn |
+| Spokeshave | northwest | Vulture's Nest | `places/kings-road-stops.md` — on the Nest spoke, about 3 days from the Nest |
+| Applegate | southeast | Eclipseria | `places/kings-road-stops.md` — on the Nest spoke, about 3 days from the capital |
+| Cordpost | northeast | Turnroot Weald | `places/kings-road-stops.md` — on the Turnroot spoke, about 3 days from the Weald |
+| Longwait | southwest | Eclipseria | `places/kings-road-stops.md` — on the Turnroot spoke, about 3 days from the capital |
+| Plumb | south | Glasslight Reach | `places/kings-road-stops.md` — on the Glasslight spoke, about 3 days from the Reach |
+| Bellwether | north | Eclipseria | `places/kings-road-stops.md` — on the Glasslight spoke, about 3 days from the capital |
 | Shunka island | north | Eclipseria | `factions-and-races/races-shunka.md` — a river-web island in the web's northernmost reaches, slightly west of true north |
 | Shunka island | south | Glasslight Reach | `factions-and-races/races-shunka.md` |
 | Lizardkin island | southeast | Shunka island | `factions-and-races/races-lizardkin.md` — off the Shunka island's lower east coast; the Vessk |
@@ -154,6 +162,7 @@ Briarwatch is now described by what it touches: the Weald's eastern edge, two da
 | Abyssal Ruins | South of the Nest | Vast warped ancient site; ~7 days south of the Nest, ~20 from the Capital |
 | Briarwatch | The Weald's eastern edge | Farmland claim; two days inland from the shoreline |
 | Quillet | Kings Road, Nest spoke, capital side | Farm village struck from the register eleven years ago |
+| Spokeshave, Applegate, Cordpost, Longwait, Plumb, Bellwether | Kings Road, two to a spoke | Small unofficial stops (`places/kings-road-stops.md`) |
 | The Roadhouse | (0, −7) on the Session 1 grid | Regency waypoint between shoreline and Briarwatch |
 | Canille | Lake northeast of the Nest | Island village; still water |
 | Pneum | Lake northeast of the Nest | Sleeping village |

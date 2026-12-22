@@ -2,6 +2,8 @@
 
 *Lights on the water and the banks around Vulture's Nest, at night. Mostly nothing. Occasionally salvage. Rarely a problem.*
 
+*The name stays* (Drew, 2026-12-22)*: it's a nod to a local Missouri legend. They haven't come up at the table yet.*
+
 **A spooklight is not a species.** It is a thing people see, and most of the time there is nothing there to see — which is the entire design, and a GM who resolves that ambiguity early has thrown away the good part.
 
 ---
