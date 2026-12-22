@@ -24,7 +24,7 @@
 - **Whether word got ahead of them.** *Mercer and Lusk know Flint's father is Ossian, head of the Temple of Unity, and anyone with a ship could send word upriver* (`campaign/back-in-the-nest.md`, Mercer and Lusk compare notes). **Does Ossian know his son is coming, and does anyone else?** (`characters/ossian.md`)
 - **Whether the University has eyes in the capital.** *Whether it hunts Code publicly or quietly — a notice would be a drawn likeness* (`campaign/chris.md`).
 - **What the crews know about the cargo.** *They asked what they were carrying* (`campaign/session-4-log.md`); *a tunnel delivery is when they find out.*
-- **Whether the four Muirn turn** — *they're aboard the Red Fisher, anchored a mile off the Run with the Fancy* (`characters/the-four-muirn.md`).
+- **Whether Tristan's mutiny comes to a head.** *Tristan, Blemer and Borager are aboard the Red Fisher, anchored a mile off the Run with the Fancy. So is Barracuda's old crew, and Code, Caine and Flint are below ground.* **Caine's offer is due too: anyone may leave at the capital, with 5 gold** (`characters/the-four-muirn.md`, GM only). *Belder is at Reedmark, out of it.*
 
 ## 3. Settled — cleared 2026-12-11
 

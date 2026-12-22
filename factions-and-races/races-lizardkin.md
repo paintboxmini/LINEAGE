@@ -113,7 +113,7 @@ So her descendants inherited a skill from a person their own family cannot descr
 ## Open
 
 - What they call themselves as one people. The tribes are the Vessk and the Muirn; *Lizardkin* is an outsiders' word and *Tithebound* is what Shunka history calls them, and neither is necessarily theirs.
-- Whether any Lizardkin live off the two islands beyond Osha and Sael, the Speaker of Pneum — Muirn by birth (`places/pneum.md`)
+- How many Lizardkin live off the two islands. *Known so far: Osha; Sael, the Speaker of Pneum, Muirn by birth (`places/pneum.md`); Freta on Elowen (`characters/freta.md`); Preet and a few other Vessk in the Nest (`characters/preet.md`); and the four Muirn with the party (`characters/the-four-muirn.md`)*
 - Whether the cursegiver family is honoured, feared, or quietly avoided among the Muirn. A people still have to live next door to the ones who can erase somebody.
 - Whether anyone in that family has ever refused at the end.
 - Whether the Tithe survived the war intact, or whether a people preparing for a second one still believes in giving back.

@@ -18,6 +18,8 @@ What actually sets them apart from an ordinary utility guild is the reason the j
 
 **The Head Custodian.** Public-facing, publicly accountable, in charge of the ordinary water supply. Cedric, the Bear.
 
+**So the guild is a branch of the Regency, and Cedric's two titles are one job.** *The council members run their own branches directly, with no guildmaster in between* (`places/capital/capital.md`, The Inner Precinct), *and the Custodians are his, alongside the walls and the gates* (`world/the-regency.md`). **No Station Chief can overrule another**: *their authority stops at their own door* (above).
+
 ## Culture
 
 Custodians talk about their work — the near-misses, the kill counts, the station rivalries.

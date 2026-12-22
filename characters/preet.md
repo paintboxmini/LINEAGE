@@ -16,7 +16,7 @@
 
 ## What comes next
 
-- **The hire failed.** *No raiders came back, and four of them crew the ship they were sent after* (`characters/the-four-muirn.md`). **Preet will hear it** — *the four know who hired them, and the Strays' eyes are everywhere.*
+- **The hire failed.** *No raiders came back, and the last four joined the party they were sent after* (`characters/the-four-muirn.md`). **Preet will hear it** — *the four know who hired them, and the Strays' eyes are everywhere.*
 - **The Strays and Lusk now owe Caine a debt they meant to collect in blood** — *and Code is Lusk's customer* (`campaign/chris.md`).
 
 ## Not Yet Set

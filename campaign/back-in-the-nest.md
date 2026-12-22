@@ -37,14 +37,13 @@
 - **Code's name, his stolen papers, his Red Scarf, and the church** — *and the church sits over the Scarves' entrance* (`places/vultures-nest.md`, The Ribs). **Lusk sold it to him.**
 - **Caine for the fire**, and **that he is asking after the Muirn** (`characters/preet.md`).
 - **Flint's family: Ossian, head of the Temple of Unity** (`campaign/kevin.md`; `characters/ossian.md`). *The party is sailing to the capital, where his father is. **Anyone in the Nest with a ship going that way can send word ahead.***
-- **The deal:** *when the hunters bring them back, Code goes to Mercer.* **They don't know yet the hunters failed** — *or that four of them crew the Fancy* (`characters/the-four-muirn.md`).
+- **The deal:** *when the hunters bring them back, Code goes to Mercer.* **They don't know yet the hunters failed** — *or that the last four joined the party* (`characters/the-four-muirn.md`).
 
 **Mercer's last order is the dangerous one: the Red Scarves pay too, and so does anyone the party has spoken to.** *Who that reaches, with the party a river away:*
 
 | | Why they're exposed |
 |---|---|
-| **The Scarves — Kino, Bean, the Ribs** | *Code's people. **Lusk gives them the Ribs and can take it back*** (`places/vultures-nest.md`, The Strays, and Lusk) |
-| **Barb and her two sailors** | *In the Nest, stood up — and she was waiting when the Strays came looking for Caine* (`characters/barb.md`) |
+| **The Scarves in the Ribs** | *Code's people. **Kino and Bean are out of reach, sailing with the party** (`campaign/session-4-log.md`, Leaving the Nest); the rest aren't.* ***Lusk gives them the Ribs and can take it back*** (`places/vultures-nest.md`, The Strays, and Lusk) |
 | **Hojan** | *Feeds the Scarves through Marta with the party's money; wants Saint Adollo's* (`characters/hojan.md`) |
 | **Marta** | *Feeds the Scarves quietly* (`places/vultures-nest.md`, The Market) |
 | **The Ashbys** | *Hojan asked the party to escort them to Mercer's* (`characters/hojan.md`, The Ashbys — Hojan's ask) |
@@ -52,6 +51,8 @@
 | **Ashen** | *Made Caine's gauntlets* |
 
 *Whoever gets hurt while the party is away is the reason they come back.*
+
+*Barb was on this list and came off it (2026-12-22): she's captaining the Holly Mint, inside the capital* (`characters/barb.md`; `campaign/session-7-log.md`, Where things stand).
 
 ## Harlock looks the other way
 
@@ -69,7 +70,7 @@
 
 **Still waiting for them:**
 
-- **Harwick Sundries** — **Dess Harwick** (`places/vultures-nest.md`, Harwick Sundries — Counter Items). *The Tuning Fork Sword, the Ticking Box.*
+- **Harwick Sundries** — **Dess Harwick**, *for Code and Caine; Flint has been in, just before his ambush* (`campaign/session-4-log.md`, Flint's week) (`places/vultures-nest.md`, Harwick Sundries — Counter Items). *The Tuning Fork Sword, the Ticking Box.*
 - **The jeweller** — *Drew's, planned; **the Vells clean their money through the shop**.*
 
 *The return is a chance to show what kind of town the Nest is, and the town doesn't have to wait for them to ask.*

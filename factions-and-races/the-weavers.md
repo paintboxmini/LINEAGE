@@ -27,6 +27,8 @@ The gilded lampposts lining every major city thoroughfare. Lifts running between
 
 ## Ranks
 
+**The Weavers are a branch of the Regency, run directly by Lady Eveline, the Elephant** (`world/the-regency.md`; `places/capital/capital.md`, The Inner Precinct). *The ranks below are everyone under her.*
+
 Line Hands. The largest rank by far — street-level and waterworks electrical maintenance. Most accept it.
 
 Line Keepers. Senior technicians. They decide when a district needs throttling. Experts in their field, They guide the line hands every step of the way. A minority carry a low-grade unease they've learned to keep to themselves.

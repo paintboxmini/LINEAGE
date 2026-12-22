@@ -4,7 +4,7 @@
 
 **Where they are** *(session 5)*: **halfway to the capital**, *the Fancy painted in Gowra blood with meat drying in the rigging, a ram on her bow — the Bowsprit Lance — and full crews on both ships* (`campaign/session-5-log.md`).
 
-**Aboard:** Code, Caine, Kino and Bean, the retired master sailor (Kylian Kross), Samuel and Xander *(if they sailed)*, the hired pirates, and **four pressed Muirn** (`campaign/session-4-log.md`). **The Holly Mint sails with the fleet, and Barb captains her** *(Flint's appointment; `campaign/text-scenes.md`, Barb in the galley, 2026-12-18)* — *this replaces the earlier note that Barb stayed in the Nest.*
+**Aboard:** Code, Caine, Kino and Bean, the retired master sailor (Kylian Kross), Samuel and Xander *(if they sailed)*, the hired pirates, and **four pressed Muirn** (`campaign/session-4-log.md`) — *that's how they set out. **By the capital, Tristan, Blemer and Borager are on the Red Fisher, and Belder is at Reedmark*** (`characters/the-four-muirn.md`, Where they are now). **The Holly Mint sails with the fleet, and Barb captains her** *(Flint's appointment; `campaign/text-scenes.md`, Barb in the galley, 2026-12-18)* — *this replaces the earlier note that Barb stayed in the Nest.*
 
 ---
 
@@ -102,5 +102,5 @@
 ## Open
 
 - ~~**The route** — *which islands, and how many days*~~ *Settled: 13 days* (Drew, 2026-12-22)*; the islands are moot (2026-12-11).*
-- **Whether the four Muirn turn** — and when
+- **Whether Tristan's mutiny comes to a head** — and when, and which way his brothers go (`characters/the-four-muirn.md`, GM only)
 - **Who meets the crates in the tunnel**, and who is paid not to look — *suggested (2026-12-18): **Ansel Grieve**, Station Chief of Low Sluice Station, is paid not to look; **Giblets' porters** meet the crates, and two have gone missing in the Run (`places/capital/the-sunken-run.md`). Drew to confirm.*

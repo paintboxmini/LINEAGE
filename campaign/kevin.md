@@ -41,7 +41,7 @@
 
 | Stat | Value | Drives |
 |------|-------|--------|
-| Body | 4 | Red card damage; HP weighted 4× |
+| Body | 5 | Red card damage; HP weighted 4× |
 | Mind | 3 | Blue card damage; hand size 3 |
 | Soul | 2 | Green card damage; Initiative 1d6 + 2 |
 

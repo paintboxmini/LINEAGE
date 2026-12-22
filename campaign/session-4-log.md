@@ -83,7 +83,7 @@
 
 **It happens at the same time as the warehouse rescue** *(Drew, 2026-11-14)* — Flint at the Den while Code and Caine are at Mercer's. **At some point, Barracuda's men try to grab Flint and take him to Barracuda** (`characters/barracuda.md`). **Made challenging and thorough on purpose** — *it is how Flint earns the stat point and the card the others got tonight.*
 
-**Now a solo session at Kevin's** *(Drew, 2026-11-23; played 2026-11-24)* — *the text week never happened, so this is where it lands.* **Flint is at the re-established Den hiring his crew while Code and Caine are at Mercer's. Barracuda's men walk in, draw on sight, and yell "We finally found him, boys!"**
+**The plan, not what was played** *(marked 2026-12-22; what happened is the next list down)*: **a solo session at Kevin's** *(Drew, 2026-11-23, meant for 2026-11-24)* — *the text week never happened, so this is where it was going to land.* **Flint is at the re-established Den hiring his crew while Code and Caine are at Mercer's. Barracuda's men walk in, draw on sight, and yell "We finally found him, boys!"**
 
 **Played by text, then at the table before session 6** *(Drew, 2026-11-27)*:
 
