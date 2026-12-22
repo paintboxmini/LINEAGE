@@ -46,7 +46,7 @@ Muirn, of Gharial (`places/gharial.md`). A Lizardkin of the southern tribe (`fac
 
 ## The Scrap
 
-**Caine carries a scrap of her ancestor's cloth, and it still smells of her** (`campaign/pat.md`, The scrap). *It is the only trace of that woman anywhere, and it is the one thing Osha has left home to find.* **A meeting between them is a trade before it is anything else**, and it does not have to become a fight at all.
+**Caine carries a scrap of her ancestor's cloth, and it still smells of her** (`campaign/pat.md`, The scrap). *It is the only trace of that woman outside her own hut, and Osha left home to find exactly that.* *The Shunka recovered it after the curse was cast* (`campaign/pat.md`, Where he got it — settled). **A meeting between them is a trade before it is anything else**, and it does not have to become a fight at all.
 
 ## Not Yet Set
 

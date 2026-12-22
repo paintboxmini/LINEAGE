@@ -10,7 +10,7 @@
 |---|---|---|---|
 | **Vulture's Nest** | **Spokeshave** | The Kings Road Inn, *with Quillet a day further in* (`places/quillet.md`) | **Applegate** |
 | **Turnroot Weald** | **Cordpost** | The Milestone (`bestiary/the-patient-host.md`) | **Longwait** |
-| **Glasslight Reach** | **Plumb** | The official inn, *not named yet* | **Bellwether** |
+| **Glasslight Reach** | **Plumb** | The Lantern House | **Bellwether** |
 
 ---
 
@@ -88,7 +88,7 @@
 
 ## Not Yet Set
 
-- **The name of the official inn on the Glasslight road.** *The Turnroot and Nest roads have theirs*
+- **The Lantern House**, beyond its name *(Drew, 2026-12-22)*. *It's a Regency inn like the other two: guards and a register*
 - **Who's staying at any of them** when the party arrives
 
 ## Related Documents

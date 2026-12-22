@@ -11,7 +11,7 @@ Three segments: a spoke from each corner in to the Capital at the center. All th
 Where the roads are the Regency's arteries, the rivers and paths are everyone else's.
 
 The three roads:
-- Glasslight Reach ↔ Eclipseria — its official inn isn't named yet
+- Glasslight Reach ↔ Eclipseria — the Lantern House sits on this one, roughly at the midpoint *(named 2026-12-22)*
 - Turnroot Weald ↔ Eclipseria — the Milestone sits on this one, roughly at the midpoint
 - Vulture's Nest ↔ Eclipseria — the Kings Road Inn sits on this one, roughly at the midpoint
 
