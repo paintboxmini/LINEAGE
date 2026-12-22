@@ -34,6 +34,6 @@
   card-print-signatures           15 cards  df3b1b214c4f
   card-print-washed-ashore        12 cards  e283d0331e64
   character-sheets                4 sheets  39b0a7b322a9
-  packet                       14 sections  fa72e96f07cf
-  play-reference               44 sections  41b029f55550
-  turn-guide                    4 sections  65198f09fa79
+  packet                       14 sections  b832317818bc
+  play-reference               45 sections  1377754db289
+  turn-guide                    4 sections  9eb31ec671e1

@@ -12,7 +12,7 @@ Fiction is unrestricted. A character can carry, wear, and wield anything the sto
 
 **The slots exist because the tier curve is superlinear on purpose.** A point of power costs 200 gold at Tier 1, 400 at Tier 2 and 667 at Tier 3 (below), which prices concentration at a premium — and that premium only means anything if breadth is capped. Without the slots, two Tier 1 armors would out-perform a Tier 2 at half the price, and the whole ladder would invert.
 
-Carried items (potions, tools, one-use consumables) are a separate category entirely — used via the Interact action, see `rules/items.md` for where those live.
+Carried items (potions, tools, one-use consumables) are a separate category entirely; see `rules/items.md` for where those live. **Using a consumable is a free action unless the item says otherwise** (`rules/combat.md`, Free Actions).
 
 ---
 
@@ -128,7 +128,7 @@ The anchor is already in the world: Luminova Leaves heal 4 HP for ~10 gold, and 
 
 **Free-action use adds nothing to a price, because it is the default.** A consumable is used with a free action unless the item says otherwise (`rules/combat.md`, Free Actions).
 
-**Luminova Leaves cost a free action** *(Drew, 2026-12-22)*, **and ~10 gold is the right price for that**: healing 4 is one point, and a one-point consumable used as a free action is ~10 gold. *Checked when the cost was corrected; the price didn't move.*
+**Luminova Leaves and Luminova Powder both cost a free action** *(Drew, 2026-12-22)*, **and ~10 and ~20 gold are the right prices for that**: healing 4 is one point and healing 8 is two, at ~10 gold a point. *Checked when the cost was corrected; neither price moved.*
 
 **Why ten and not fifteen.** Consumables are meant to be a restock, not a rival to saving. At Tier 1 pacing a character earns about 40 gold a session (Pacing, above) — at fifteen a point, that bought two or three simple items, and a single good two-point item cost most of a session's income, which quietly made the correct play *never buy anything*. At ten, a session's earnings cover a handful of small items and a good one, and gear money is still gear money.
 
@@ -272,7 +272,7 @@ When building out a location, NPC, or bestiary entry, treat at least one real it
 
 ### Pricing Consumables
 
-**Luminova Leaves used to print a full Action, which was an error** *(Drew, 2026-12-22)*. *This file had noticed that the anchor cost an Action for the same price as a free one, and had left open whether the leaf or the anchor should move. Neither had to: the leaf was always meant to be free.*
+**Luminova Leaves and Luminova Powder used to print a full Action, which was an error** *(Drew, 2026-12-22)*. *This file had noticed that the anchor cost an Action for the same price as a free one, and had left open whether the leaf or the anchor should move. Neither had to: they were always meant to be free.*
 
 *The earlier account of the premium:* **Free-action use is not a premium, because it is the default.** A consumable is used with a free action unless the item says otherwise (`rules/combat.md`, Free Actions), so it buys nothing and adds nothing to a price. Two items used to pay a point for it — the Universal Pin and the Turnroot Charm — and both were repriced down on 2026-09-21 when the default flipped. *Worth knowing how that happened: they each cited this section for a premium this section never described. A citation is supposed to be read, not just written.*
 <!-- print:skip-end -->

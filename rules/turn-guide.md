@@ -31,7 +31,7 @@
 - **The defender wins:** no damage, and the defender's Defense Effect.
 - **Same colour:** you still hit, and the defender's Defense Effect fires too.
 
-**Range:** Melee needs you both Frontline; Ranged, not both; Both, anywhere. **Damage:** Immunity → Armour → Resist (half) or Vulnerable (×1.5); **unpreventable** skips it.
+**Range:** Melee needs you both Frontline; Ranged, not both; Both, anywhere. **Damage:** Immunity → Armour → Resist (half) or Vulnerable (×1.5); **unpreventable** skips all of it. **Temporary HP** soaks up what's left, then your HP.
 
 **At 0 HP you're Down:** no attacking or moving, but you still defend and keep your free action. Healing lifts you above 0; **standing costs your Action**. At **minus half your max HP**, you die.
 

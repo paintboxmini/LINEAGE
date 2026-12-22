@@ -136,7 +136,7 @@ Deal X damage to any enemy that successfully hits you with a melee attack. Appli
 **Thorns stacks additively into a single value**, the same way Armour does — Thorns 2 and Thorns 1 held at once are Thorns 3, dealt to every melee attacker for the rest of the fight. Not consumed, so stacks add rather than queue.
 
 **(5) Unpreventable**
-Damage that cannot be defended against. It ignores every defense that applies to attack damage — Armour, Resist, and reassignment (Protect) — because those defend only against attacks. Thorns, status damage, and HP costs are unpreventable: they land on their target in full and cannot be reduced, reassigned, or capped.
+Damage that cannot be defended against. It ignores every defense that applies to attack damage — Armour, Resist, and reassignment (Protect) — because those defend only against attacks. Thorns, status damage, and HP costs are unpreventable: they land on their target in full and cannot be reduced, reassigned, or capped. Temporary HP still absorbs it (Temporary HP, below).
 
 **(9) Ward**
 Prevent the next Debuff (above) applied to you. Triggers automatically the instant a qualifying Debuff would apply — no declaration required. Expires on use.
@@ -181,6 +181,17 @@ Not a keyword — a shared mechanic. Some cards change one of your stats for a c
 **All three stats touch max HP** *(changed 2026-08-06 to match the HP formula's own three-stat shape — Body at 4×, Mind and Soul at 1× each; previously Body was the only stat that did. Body's multiplier went from 3× to 4× on 2026-09-06, widening the HP spread so Body carries more of it.)*. If a loss puts your current HP above the new maximum, current HP falls to the maximum; if your maximum reaches 0 you Collapse. Increasing max HP does not increase current HP.
 
 A stat change lasts for the combat unless a card says otherwise, then the stat — and any max HP, hand size, or initiative it moved — returns to normal. This applies to every current and future stat-changing card; the card only states the stat and amount.
+
+---
+
+## Temporary HP
+
+**Temporary HP absorbs damage before your regular HP does** *(Drew, 2026-12-22)*. Not a keyword — a shared mechanic, granted by things like Rusted Armor (`items/turnroot-weald-items.md`).
+
+- **Armour comes first.** Armour and every other reduction apply to an attack before the damage reaches temporary HP (`rules/combat.md`, Damage Pipeline).
+- **Unpreventable damage uses it up** like any other damage: Thorns, status damage and HP costs included.
+- **Once it's gone, it's gone.** It can't be healed or replenished.
+- **It stacks.** 5 temporary HP and 1 more is 6.
 
 ---
 
