@@ -531,18 +531,30 @@ SETS = {
 
 # ---------------------------------------------------------------------------
 
+# Turned up 2026-12-22: players had trouble telling a card's colour in dim
+# light (Drew). The old values were #2C5F9E / #9E2C2C / #2A7A3E. Keep these
+# in step with COLOURS in make-grain.py, which tints the stock.
 COLOR_HEX = {
-    'BLUE':      '#2C5F9E',
-    'RED':       '#9E2C2C',
-    'GREEN':     '#2A7A3E',
+    'BLUE':      '#1250C8',
+    'RED':       '#D0141E',
+    'GREEN':     '#0F9A32',
     'COLORLESS': '#5A5A5A',
 }
 
+# Small coloured type (the Mind / Body / Soul line) uses a darker shade of the
+# same hue, so it stays readable on the stronger tint.
+COLOR_INK = {
+    'BLUE':      '#0B2F7E',
+    'RED':       '#7E0A12',
+    'GREEN':     '#065019',
+    'COLORLESS': '#3A3A3A',
+}
+
 COLOR_BG = {
-    'BLUE':      '#F0F4FA',
-    'RED':       '#FAF0F0',
-    'GREEN':     '#F0F7F2',
-    'COLORLESS': '#F2F2F2',
+    'BLUE':      '#E2EBFB',
+    'RED':       '#FCE4E4',
+    'GREEN':     '#E1F5E5',
+    'COLORLESS': '#F0F0F0',
 }
 
 COLOR_LABEL = {
@@ -753,6 +765,7 @@ def h(text):
 def card_to_html(card):
     color = card.get('color', 'BLUE')
     hex_color = COLOR_HEX[color]
+    ink_color = COLOR_INK[color]
     bg_color = COLOR_BG[color]
     stat_label = COLOR_LABEL[color]
 
@@ -802,15 +815,16 @@ def card_to_html(card):
     # title steps down rather than wrapping into the rules block.
     chars = len(card['name'])
     name_fit = ' longer' if chars > 18 else (' long' if chars > 14 else '')
-    return f'''<div class="card{density}" style="background:{bg_color};border-color:{hex_color}99">
+    return f'''<div class="card{density}" style="background:{bg_color};border-color:{hex_color}">
   <div class="stock" style="background-image:url('assets/grain-{stock}.png')"></div>
-  <div class="inset" style="border-color:{hex_color}55"></div>
+  <div class="edge" style="border-color:{hex_color}"></div>
+  <div class="inset" style="border-color:{hex_color}77"></div>
   <div class="card-top">
     <div class="card-name{name_fit}">{h(card["name"])}</div>
     <div class="dot" style="background:{hex_color}"></div>
   </div>
-  <div class="card-sub" style="color:{hex_color}">{h(stat_label)}</div>
-  <div class="divider" style="background:{hex_color}44"></div>
+  <div class="card-sub" style="color:{ink_color}">{h(stat_label)}</div>
+  <div class="divider" style="background:{hex_color}88"></div>
   <table class="tbl">{rows}</table>
   {flavor}
 </div>'''
@@ -886,6 +900,12 @@ body {{
   position: absolute; inset: 0; pointer-events: none;
   background-size: 100% 100%;
   background-repeat: no-repeat;
+}}
+/* The solid coloured frame. It sits in the card's own margin, over the
+   stock and outside the hairline, so it moves no text. */
+.edge {{
+  position: absolute; inset: 0; pointer-events: none;
+  border: 1.1mm solid; border-radius: 5.5px;
 }}
 .inset {{
   position: absolute; inset: 1.6mm; pointer-events: none;
@@ -990,7 +1010,7 @@ body {{
   font-family: 'CardCaps', Georgia, serif;
   font-size: 7pt;
   letter-spacing: 0.06em;
-  color: #555;
+  color: #2E2E2E;
   white-space: nowrap;
   padding-right: 4px;
   width: 1px;
@@ -1017,7 +1037,7 @@ body {{
   font-family: 'CardQuote', Georgia, serif;
   font-style: italic;
   font-size: 8.8pt;
-  color: #555;
+  color: #2E2E2E;
   line-height: 1.3;
   margin-top: auto;
   padding-top: 3px;

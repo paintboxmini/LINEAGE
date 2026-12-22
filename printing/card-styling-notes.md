@@ -9,6 +9,21 @@ a 63-card deck** — provided the texture is done one specific way.
 
 ---
 
+## Colour strength — turned up 2026-12-22
+
+**A card's colour has to read across a dim table** *(Drew, 2026-12-22)*. Players had trouble telling the colours apart in low light, so every card printed from here on is stronger:
+
+- **Brighter hues**: red `#D0141E`, blue `#1250C8`, green `#0F9A32`. *They were `#9E2C2C`, `#2C5F9E` and `#2A7A3E`.*
+- **A solid 1.1 mm frame** in the card's colour. *It was a hairline at about 60% strength.*
+- **A light tint over the whole card**, bottom included. *It used to fade to plain paper toward the bottom.*
+- **Darker small type** — the stat line, the row labels and the flavour text — so it stays readable on the tint.
+
+*Measured on a rendered page under a simulated dim, warm lamp: the three colours sit about three to four times further apart than before, and the small type has more contrast, not less.* **A screen can't settle it; a printed page under the table's own light can.** If it needs to go further, raise `FLOOR` in `make-grain.py` first. The title sits on the darkest part of the card, so `WASH` is the one that costs readability.
+
+**Cards already printed keep the old look**, and mix with new ones without trouble: the backs and the layout are the same.
+
+---
+
 ## Is PDF the right format?
 
 Yes, and for a reason worth knowing: a Chrome-printed PDF is **mixed**. Text

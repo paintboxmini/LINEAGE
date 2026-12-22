@@ -16,7 +16,7 @@
 
 **And the Run has gone bad.** *Something has moved into an old cistern beside the route: the Wrack Mother* (`bestiary/wrack-mother.md`). **Giblets' last two porters went in and didn't come out, and nobody has carried a crate through in a month.** *That's what the party walks into: **their crates, their carry.***
 
-**Suggested, not yet set: the Quiet Arm comes into the city from the southeast.** *Which is why a run from the Nest uses it. The Waterworks file gives the other rivers bearings but not this one* (`places/capital/the-waterworks.md`, The Rivers).
+**The Quiet Arm comes into the city from the southeast** *(settled, Drew, 2026-12-22)*. *Which is why a run from the Nest uses it* (`places/capital/the-waterworks.md`, The Rivers).
 
 ---
 
@@ -34,7 +34,7 @@
 - **Rusty's hire**, **word ahead to Ossian**, **University eyes** — all in the city, not on the Arm (`campaign/next-session-decisions.md`).
 - **What the crews know about the cargo** — *a tunnel delivery is when they'd find out.* **Caine stays in the dark** (Pat's wish, `campaign/session-3-log.md`).
 
-**Who goes in, and with how much.** *The crates are Drew's number — **four is the suggestion**, each a two-handed carry for one person, set down to fight.* **Every extra body costs at the gate**, and every extra body is a pair of hands.
+**Who goes in, and with how much.** **The party is carrying five crates** *(Drew, 2026-12-22)*, *set down to fight.* *Written as a two-handed carry each; as played, Caine was carrying more than one* (`campaign/session-7-log.md`, The Run). **Every extra body costs at the gate**, and every extra body is a pair of hands.
 
 ---
 
@@ -84,7 +84,7 @@
 
 ### Runners' hooks
 
-**A fishhook scratched on a door jamb at lantern height, on every doorway along the runners' route.** *Harlock's sign* — **suggested, not set.**
+**A fishhook scratched on a door jamb at lantern height, on every doorway along the runners' route.** *Harlock's sign* *(settled, Drew, 2026-12-22)*.
 
 - **The barb points home** — *back toward the sluice.* **Runners mark the way out, so a new porter can always get back.** *A party that follows the barb walks straight back to the station.*
 - **Notches on the shank count doorways from the sluice.** *Going in, the count climbs. Fewer notches than the last one means you've turned around.*
@@ -424,7 +424,7 @@
 
 **Where the swarm stores what it catches** — *bundles in web along the walls, some old, some not.*
 
-**Nettle, alive** — *Giblets' other porter, a ghoul, webbed to the wall for nine days and cheerful about it in a way that isn't quite right.* **Nettle knows the Run, the hooks and the Bazaar door**, *and will carry a crate if someone carries them first.* **Their crate is here.** *Plus **about 30 gold** in mixed coin from older bundles* — **and two SANCTUARY GREENS** *off a porter from a run that went wrong* (Crates from failed runs, below).
+**Nettle, alive** *(settled, Drew, 2026-12-22)* — *Giblets' other porter, a ghoul, webbed to the wall for nine days and cheerful about it in a way that isn't quite right.* **Nettle knows the Run, the hooks and the Bazaar door**, *and will carry a crate if someone carries them first.* **Their crate is here.** *Plus **about 30 gold** in mixed coin from older bundles* — **and two SANCTUARY GREENS** *off a porter from a run that went wrong* (Crates from failed runs, below).
 
 **Nettle's satchel hangs on a spur of wall just out of their reach: two RUNNER'S VINEGAR.** *"If I could've reached it, I wouldn't still be here."* (`items/sunken-run-items.md`)
 
@@ -482,9 +482,6 @@
 ## Open
 
 - **The name of the Run, its rooms and its creatures** — all placeholders.
-- **Whether the Quiet Arm comes in from the southeast** (What it is, above).
-- **Whether Harlock's sign is a fishhook.**
-- **How many crates** — four is the suggestion.
 - **The tolls** — scaled to the party's purse.
 - **What Giblets pays for a recovered crate.** ~~**What the flood lance does**~~ *— set: a Tier 1 weapon this party will sell rather than wield (Drew, 2026-12-20; `items/sunken-run-items.md`).*
 - **Where the Weaver hatch in the Spinner Loft goes**, and **who the repair crew were.**

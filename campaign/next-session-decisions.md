@@ -16,7 +16,7 @@
 
 - ~~**Session 7's Open list**~~ *Answered (Drew, 2026-12-19) — all of it* (`campaign/session-7-log.md`, Open).
 - ~~**How Flint rejoins when Kevin's back**~~ *Moot: Flint is in the Run with them, unplayed for the night (session 7).*
-- **The Sunken Run's suggestions, still to confirm**: *Nettle (alive in Zone 3); Harlock's sign a fishhook; the Quiet Arm coming in from the southeast — **played that way**; four crates* (`places/capital/the-sunken-run.md`, Open).
+- ~~**The Sunken Run's suggestions, still to confirm**~~ *Settled (Drew, 2026-12-22): Nettle is alive in Zone 3; Harlock's sign is a fishhook; the Quiet Arm comes in from the southeast; **five crates**, not four* (`places/capital/the-sunken-run.md`).
 - **Who meets Harlock's crates at the far end** (`campaign/voyage-to-the-capital.md`, How the FourthEye gets in). *Suggested: Giblets' porters — one is alive in the Larder.*
 - ~~**Who goes in by the gate, and what it costs.**~~ *Played (session 7): Rusty's Anchor and the Holly Mint went in by the main southern gate; the party went by the Run. The gate fee isn't recorded.*
 - ~~**What name each of them gives at the gate.**~~ *Moot for the party (session 7): they went in by the Run, so there's no slate with their names on it.*

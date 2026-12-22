@@ -20,19 +20,19 @@
 # The HTML is build output and is not tracked. A changed hash
 # means that sheet moved and its PDF is stale.
 
-  card-print-briarwatch           20 cards  4127f2e86ceb
-  card-print-core                169 cards  a3b9fc18825c
-  card-print-items-field           3 cards  cf2682d5260f
-  card-print-items                15 cards  534d2b23116a
-  card-print-mason                 6 cards  c6964790d2d6
-  card-print-nest                 53 cards  e17f88f7c09c
-  card-print-oracle-1             21 cards  7deb625b82e9
-  card-print-oracle-2             21 cards  cbd6a9fd3c95
-  card-print-oracle-3             21 cards  1e0cf32c3630
-  card-print-oracle-expansion     21 cards  c6350a642d46
-  card-print-oracle               63 cards  d6f4a090a025
-  card-print-signatures           15 cards  7b19df7d4628
-  card-print-washed-ashore        12 cards  e3989ec1d177
+  card-print-briarwatch           20 cards  6207a36c44b0
+  card-print-core                169 cards  ace4ee4ff632
+  card-print-items-field           3 cards  3b7a61ee1237
+  card-print-items                15 cards  28b4c9c585c6
+  card-print-mason                 6 cards  c34e16ee7f6b
+  card-print-nest                 53 cards  a7c70f06e1c6
+  card-print-oracle-1             21 cards  76af82a637d8
+  card-print-oracle-2             21 cards  dff38503c902
+  card-print-oracle-3             21 cards  4c636f088c0b
+  card-print-oracle-expansion     21 cards  89517acf2443
+  card-print-oracle               63 cards  cda708448934
+  card-print-signatures           15 cards  df3b1b214c4f
+  card-print-washed-ashore        12 cards  e283d0331e64
   character-sheets                4 sheets  39b0a7b322a9
   packet                       15 sections  a6f6fae8e65a
   play-reference               44 sections  1ce2732ecca1
