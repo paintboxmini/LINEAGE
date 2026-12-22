@@ -12,7 +12,7 @@ Fiction is unrestricted. A character can carry, wear, and wield anything the sto
 
 **The slots exist because the tier curve is superlinear on purpose.** A point of power costs 200 gold at Tier 1, 400 at Tier 2 and 667 at Tier 3 (below), which prices concentration at a premium — and that premium only means anything if breadth is capped. Without the slots, two Tier 1 armors would out-perform a Tier 2 at half the price, and the whole ladder would invert.
 
-Carried items (potions, tools, one-use consumables) are a separate category entirely — used via the Interact action, see `rules/items.md` for where those live.
+Carried items (potions, tools, one-use consumables) are a separate category entirely; see `rules/items.md` for where those live. **A consumable is gone once it's used, and using one is a free action, unless its own text says otherwise** (`rules/combat.md`, Free Actions).
 
 ---
 
@@ -32,7 +32,7 @@ Weapons and Armor both scale on the same three-tier system. Each tier is a **pow
 
 The gold values are a reference point for pricing at market or as loot, not a hard rule — a GM can move a specific item up or down for scarcity, condition, or story reasons the same way any priced object can.
 
-**A Tier 3 item (Weapon or Armor) may instead grant +1 to a single stat — Mind, Body, or Soul — with no other bonuses attached.** The entire tier's budget goes into the stat point alone; nothing gets stacked on top of it. Priced at the top tier on purpose: a stat point isn't just a bigger number, it moves other things too (Mind sets hand size 1:1, Body sets max HP, Soul sets the initiative roll), so it's worth more than any single flat bonus or keyword stack at the same tier.
+**A Tier 3 item (Weapon or Armor) may instead grant +1 to a single stat — Mind, Body, or Soul — with no other bonuses attached.** The entire tier's budget goes into the stat point alone; nothing gets stacked on top of it. Priced at the top tier on purpose: a stat point isn't just a bigger number, it moves other things too. **Every stat raises max HP** (Body by 4, Mind and Soul by 1 each) and the damage of its own colour; Mind also adds 1 to hand size, and Soul adds 1 to the initiative roll (`rules/character-creation.md`, What Stats Do). So it's worth more than any single flat bonus or keyword stack at the same tier.
 
 **The budget doesn't have to go entirely into the flat number.** A tier is a total, not a minimum floor on the stat bonus — spend it instead, in whole or in part, on other effects, calibrated against the same 1-point-per-tier-level scale:
 
@@ -118,15 +118,17 @@ The Gilded Tusk's menu (`places/capital/gilded-tusk.md`) shows the whole range i
 
 ## Pricing Consumables
 
+**A single-use item costs about 10 gold per point.**
+
 Equipment uses the tier system above: a **permanent, always-on** point costs ~200 gold, because it works in every fight for the rest of the campaign.
 
 A consumable spends the same point once. **Price single-use items at roughly 10 gold per point**, using the same 1-point scale the tiers use — +1 flat damage or reduction, one stack of a Positive Status Effect, one debuff stack.
 
 The anchor is already in the world: Luminova Leaves heal 4 HP for ~10 gold, and Luminova Powder heals 8 for ~20 (`items/hollow-and-weald-items.md`, `items/turnroot-weald-items.md`). One point, two points. Everything else is priced against those two.
 
-**Free-action use is not a premium, because it is the default.** A consumable is used with a free action unless the item says otherwise (`rules/combat.md`, Free Actions), so it buys nothing and adds nothing to a price. Two items used to pay a point for it — the Universal Pin and the Turnroot Charm — and both were repriced down on 2026-09-21 when the default flipped. *Worth knowing how that happened: they each cited this section for a premium this section never described. A citation is supposed to be read, not just written.*
+**Free-action use adds nothing to a price, because it is the default.** A consumable is used with a free action unless the item says otherwise (`rules/combat.md`, Free Actions).
 
-**What is now unusual is an item that costs your Action**, and that is a downside rather than a feature. It does not raise a price and, all else equal, should lower one. **The anchors have not been re-cut for that** — Luminova Leaves heal 4 for ~10 gold and cost an Action, which is the same price as a one-point consumable that is free. Whether the anchor moves or the Luminova items get cheaper is a call nobody has made.
+**Luminova Leaves and Luminova Powder both cost a free action** *(Drew, 2026-12-22)*, **and ~10 and ~20 gold are the right prices for that**: healing 4 is one point and healing 8 is two, at ~10 gold a point. *Checked when the cost was corrected; neither price moved.*
 
 **Why ten and not fifteen.** Consumables are meant to be a restock, not a rival to saving. At Tier 1 pacing a character earns about 40 gold a session (Pacing, above) — at fifteen a point, that bought two or three simple items, and a single good two-point item cost most of a session's income, which quietly made the correct play *never buy anything*. At ten, a session's earnings cover a handful of small items and a good one, and gear money is still gear money.
 
@@ -261,4 +263,16 @@ See `world/resonant-items.md` for what makes an object Resonant in the first pla
 ## Building Items As Standard Practice
 
 When building out a location, NPC, or bestiary entry, treat at least one real item as part of the standard deliverable set, the same as its cards: does this place, this creature, this person leave something behind worth carrying? Not every entry needs one — but the question should get asked every time, not just when it happens to come up. New items go in `rules/items.md`'s catalog once built, sorted by where they actually come from.
+<!-- print:skip-end -->
+
+<!-- print:skip-start -->
+---
+
+## Design notes
+
+### Pricing Consumables
+
+**Luminova Leaves and Luminova Powder used to print a full Action, which was an error** *(Drew, 2026-12-22)*. *This file had noticed that the anchor cost an Action for the same price as a free one, and had left open whether the leaf or the anchor should move. Neither had to: they were always meant to be free.*
+
+*The earlier account of the premium:* **Free-action use is not a premium, because it is the default.** A consumable is used with a free action unless the item says otherwise (`rules/combat.md`, Free Actions), so it buys nothing and adds nothing to a price. Two items used to pay a point for it — the Universal Pin and the Turnroot Charm — and both were repriced down on 2026-09-21 when the default flipped. *Worth knowing how that happened: they each cited this section for a premium this section never described. A citation is supposed to be read, not just written.*
 <!-- print:skip-end -->

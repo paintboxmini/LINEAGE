@@ -10,7 +10,7 @@ The table has said what it wants: **small villages with their own strange custom
 
 Vulture's Nest sits where the river web is densest (`world/geography-overview.md`, River system). The villages the party is describing are already written and they are all within reach of that one port: **Canille**, an island village in a lake northeast with masks and a Founding Hall; **Pneum**, a sleeping village on another lake island; **Apnea**, a hospice island southwest with its own Out There; **Windfall**, which causes no death and eats its own dead, and is the one place on this list with nothing wrong with it; **Gambol**, where a life ends on the day the others decide you have become afraid; **the Coil**, east, which doesn't appear on charts at all. Six strange small places, six different logics, one dock to leave from.
 
-Nowhere else does that. From the Capital you're eight days from anything. From Glasslight you're on a cliff. The Nest is the only starting point where "let's go see what that village does" is a morning decision rather than a fortnight.
+Nowhere else does that. From the Capital you're thirteen days from the nearest hub. From Glasslight you're on a cliff. The Nest is the only starting point where "let's go see what that village does" is a morning decision rather than a fortnight.
 
 **The town also teaches the game's posture in its first hour.** Official authority exists, for a price. Everyone has two names. Outsiders are welcomed loudly and watched quietly (`places/vultures-nest.md`). A party that learns to read *this* place will read Canille and Pneum correctly when they get there.
 
@@ -39,7 +39,7 @@ Nowhere else does that. From the Capital you're eight days from anything. From G
 
 ## Pat — chasing one living person
 
-**The catalyst, as Drew has it:** the curse was never dormant. It was crossing a spiritual distance, and it is only now beginning to reach the Shunka common folk — a thing aimed at one royal line generations ago, arriving late and arriving wide. The three cursed royals wake at the royal cemetery and show him something.
+**The catalyst, as Drew has it:** the curse was never dormant. It was crossing a spiritual distance, and it is only now beginning to reach the Shunka common folk — a thing aimed at one royal line generations ago, arriving late and arriving wide. *The distance is kinship, not miles* (`factions-and-races/races-shunka.md`, The War, and the Curse). The three cursed royals wake at the royal cemetery and show him something.
 
 **What the vision gives him is a person, not a people.** Cursegiving is one Lizardkin family's technique, held inside a bloodline and taught to nobody else, and the woman who used it on his queen left descendants (`factions-and-races/races-lizardkin.md`, The Cursegivers). One of them is alive, **somewhere near Vulture's Nest** — **Osha**, of the Muirn on Gharial, south of the Nest, and out on her own (`characters/osha.md`). That's the whole brief. It is a direction and a person and nothing else, which is the right amount for a man to leave home on.
 
@@ -69,7 +69,7 @@ Pat hears that word in the first hour, in the first place he looks, and it is ex
 
 **The trail has three ends** *(Drew, 2026-09-30; this used to send the search north to the Lizardkin island first)*. **Osha is out alone** across the islands near Gharial, looking for what is left of her ancestor. **Her family is looking for her** — some to kill her, some to shelter her — and they are the obstacles the party meets first, out on the water, because **Gharial itself is hard to find and mostly unknown** (`places/gharial.md`). **And the Vessk** — the northern tribe, on the island off the Shunka island's lower east coast (`world/geography-overview.md`, Bearing Table) — are why the family is split: they have promised to kill the whole family if Osha breaks their plan.
 
-**That northern leg is a river journey, not a sea crossing.** The Nest sits at the densest point of the same web those islands sit at the far end of, so the search has a spine and the spine is the water.
+**That northern leg is a river journey, not a sea crossing.** The Nest sits at the densest point of the same web those islands sit at the far northern edge of, so the search has a spine and the spine is the water.
 
 **The spine is not a corridor.** The table has already seen the map and already been handed one-line teasers about half the continent — the singing cliffs, the Weald's customs, the ash desert, the crystal abyss, the Nest as the trade hub, Briarwatch farmed out to feed the capital. Players go where the teasers are. They will find a reason to go inland, and the reason does not have to be good.
 
@@ -87,7 +87,7 @@ So: **the water is where the campaign returns, not where it is confined.** A GM 
 
 **Settled 2026-09-19.** Chris has the strongest reason of the three, and Kevin is inside it.
 
-**What happened.** Chris came through the rift at the bottom of the Abyssal Ruins as living silver and lay dormant in the stone, until **Rynmori Raines** broke it open and a boy came out (`campaign/chris.md`, Where He Landed). Rynmori — an archmage of Changement and a scholar at **Gemstone University**, studying what the rift does to what grows near it — raised him in secret, and chose to be a father rather than a discoverer. Kevin was at the same University, reading culinary arts and barely attending, and the two of them were friends.
+**What happened.** Chris came through the rift at the bottom of the Abyssal Ruins as living silver and lay dormant in the stone, until **Rynmori Raines** broke it open and a boy came out (`campaign/chris.md`, Where He Landed). Rynmori — an archmage of Changement and a scholar at **Gemstone University**, studying what the rift does to what grows near it — raised him in secret, and chose to be a father rather than a discoverer. Kevin was at that University, reading culinary arts and barely attending, and the two of them were friends. *Kevin understands them as schoolmates; what Code was there is Chris's to say* (`campaign/chris.md`, The man who found him).
 
 **The University found him again** — it had experimented on him once already, as a child, before his father hid him — **and sent men to take Chris by force** — to make a weapon of the thing that came through the largest rift in the world. There was a fight. **Kevin was in it.** Chris's father put himself between his son and the men and told him to run, and **Kevin is the one who physically tore Chris away from that moment** and got him out. What became of the father is unknown and stays unknown (`places/abyssal-ruins.md`, It is an antagonist now).
 

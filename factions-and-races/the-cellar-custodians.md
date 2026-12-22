@@ -4,7 +4,7 @@ The guild that runs the Waterworks, and the first line the city has against what
 
 ## What They Are
 
-Everyone who's ever filled a bucket at a public cistern in Eclipseria owes it to the Custodians, and almost nobody thinks about them for longer than it takes to notice the well's run dry. The Custodians catch the inland pulse at exactly the right moment, gate it through channels cut into the bedrock, and seal it into elevated holding cisterns before the outflow can pull it back out. Gravity does the rest, feeding wells, public fountains, and bathhouses across every district on a schedule the tide sets, not the guild. It's real, unglamorous, essential work, and they take open pride in it.
+Everyone who's ever filled a bucket at a public cistern in Eclipseria owes it to the Custodians, and almost nobody thinks about them for longer than it takes to notice the well's run dry. When the river runs fast, the Custodians work the sluice gates to force the water uphill through channels cut into the bedrock, and seal it into elevated holding cisterns before it can run back down (`places/capital/the-waterworks.md`, What It Is). Gravity does the rest, feeding wells, public fountains, and bathhouses across every district on a schedule the tide sets, not the guild. It's real, unglamorous, essential work, and they take open pride in it.
 
 What actually sets them apart from an ordinary utility guild is the reason the job exists at all. The Waterworks is the one layer of the capital open to threats from two sides — the river channels feeding it from outside the walls, and whatever the deep tunnels let up from below. A Line Hand can die defending a gate the same as a soldier can die on patrol. The Custodians organize around that fact, and the discipline shows. Drilled response procedures, standing patrols, weapons issued alongside gate hooks. Heavy boots, stained canvas, tool belts, oiled gloves.
 
@@ -17,6 +17,8 @@ What actually sets them apart from an ordinary utility guild is the reason the j
 **The Sluicewrights.** The guild's technical core — the people who read the tide precisely enough to know exactly when a gate opens and when it seals, to the minute, every cycle, without fail. Few in number, disproportionately respected.
 
 **The Head Custodian.** Public-facing, publicly accountable, in charge of the ordinary water supply. Cedric, the Bear.
+
+**So the guild is a branch of the Regency, and Cedric's two titles are one job.** *The council members run their own branches directly, with no guildmaster in between* (`places/capital/capital.md`, The Inner Precinct), *and the Custodians are his, alongside the walls and the gates* (`world/the-regency.md`). **No Station Chief can overrule another**: *their authority stops at their own door* (above).
 
 ## Culture
 

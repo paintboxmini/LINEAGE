@@ -441,7 +441,8 @@ class Combatant:
             drawn += 1
         return drawn
 
-    def playable(self, opponent, passives=True, position=None):
+    def playable(self, opponent, passives=True, position=None,
+                 defending=False):
         """Cards whose Range is legal for the current positions.
 
         Hand, plus the Passives in their own zone — a Passive is a legal
@@ -454,6 +455,10 @@ class Combatant:
         is what an agent has to know to decide whether moving is worth a
         turn, and asking it by shuffling the combatant back and forth would
         leave the table wrong if anything raised in between.
+
+        An attack whose line asks for HP you don't have is not legal
+        (`rules/card-glossary.md`, Paying HP). Blocking never pays the
+        Attack line, so `defending` skips that.
         """
         banned = {p.data.get('color') for p in self.pending if p.kind == NO_COLOR}
         pool = list(self.hand)
@@ -462,6 +467,7 @@ class Combatant:
         where = position or self.position
         return [c for c in pool
                 if c.is_playable()
+                and (defending or self.hp >= c.attack_hp_cost())
                 and c.color not in banned
                 and c.range_ok(where, opponent.position)]
 
@@ -741,6 +747,10 @@ def resolve_attack(attacker, defender, atk_card, def_card, rng=random,
             if def_card is not None and not defender.is_passive(def_card):
                 defender.discard.append(def_card)
             return Outcome.MUTUAL_MISS
+
+    # REPAY: "Pay 3 HP", up front, whether or not the attack lands.
+    if atk_card is not None and atk_card.attack_hp_cost():
+        attacker.take(atk_card.attack_hp_cost(), unpreventable=True, log=log)
 
     atk_traits = fx.traits(atk_card, 'attack')
     def_traits = fx.traits(def_card, 'defense')
@@ -1106,6 +1116,10 @@ def _begin(card, half, actor, opponent, outcome, log, rng, wheel,
         log(f'  {label}: {text}')
     ops = compiled(card, half)
     if ops is None:
+        return None, None
+    cost = fx.hp_cost(ops)
+    if cost > actor.hp:
+        log(f'  {actor.name} cannot pay {cost} HP — no effect.')
         return None, None
     ctx = fx.Context(actor, opponent,
                      allies=[c for c in _TABLE if c.team == actor.team and c is not actor],

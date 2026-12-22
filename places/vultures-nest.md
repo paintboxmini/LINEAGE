@@ -107,15 +107,13 @@ They are People of Promise (`places/pneum.md`). The Promise holds that everythin
 
 ## The Tide
 
-The rivers keep time with the Unheld, but the Nest sits near the coastal end of the web, so it runs **slow tide when the capital runs fast** and the other way round (`world/geography-overview.md`, River system). Level barely changes; speed does. A slow-tide stretch here goes sluggish and heavy, and a slow tide that runs deeper and longer than it should is the one everybody watches for. When it does:
+The rivers keep time with the Unheld, but the Nest sits on the outer rivers, near the coast, so it runs **slow tide when the capital runs fast** and the other way round (`world/geography-overview.md`, River system). Level barely changes; speed does. A slow-tide stretch here goes sluggish and heavy, and the water hardly drops at all.
 
-- Wrecks appear along the banks, many showing signs of apparent violence
-- Old foundations surface
-- Glyphs carved into stone reappear
+**What slow tide changes is how well you can see into it.** The water slows, the waves abate, and **glyphs carved into the old dock stone, under the water, are easier to spot** *(Drew, 2026-12-22)*. Now and then a slow tide runs longer than it should, and that is the one the working town watches for (What Grows Here, below).
 
-**The glyphs are Mason work, and they are the party's first brush with the order** *(Drew, 2026-09-30)*. **GM only, and it matters: they are not holding a seam** *(Drew, 2026-10-01)*. **Vulture's Nest asked for them.** Long ago the Nest requested Mason glyphs to make its docks last as long as possible, and these are **Time glyphs** — the Seat of continuity and persistence — cut into the old dock stone for exactly that. *Nothing here is pressing on anything. The Nest simply wanted its foundations to outlast everybody standing on them* (`factions-and-races/the-masons.md`, Known Works). They show only when the water settles on a deep slow tide, and the rest of the time they are under moving water and nobody thinks about them. **This one does not get an answer.** No Mason turns up, nobody in the Nest knows who cut them or what they hold, and a guess of *Masons* is as far as anyone local gets. *It is a question planted early for the campaign to answer much later* (`factions-and-races/the-masons.md`, How the party meets them).
+**The glyphs are Mason work, and they are the party's first brush with the order** *(Drew, 2026-09-30)*. **GM only, and it matters: they are not holding a seam** *(Drew, 2026-10-01)*. **Vulture's Nest asked for them.** Long ago the Nest requested Mason glyphs to make its docks last as long as possible, and these are **Time glyphs** — the Seat of continuity and persistence — cut into the old dock stone for exactly that. *Nothing here is pressing on anything. The Nest simply wanted its foundations to outlast everybody standing on them* (`factions-and-races/the-masons.md`, Known Works). They are always under the water. On a slow tide the surface is calm enough to see them, and the rest of the time nobody thinks about them. **This one does not get an answer.** No Mason turns up, nobody in the Nest knows who cut them or what they hold, and a guess of *Masons* is as far as anyone local gets. *It is a question planted early for the campaign to answer much later* (`factions-and-races/the-masons.md`, How the party meets them).
 
-**And there are more lights on the water those nights**, which everybody in the Nest has noticed and nobody has ever connected to the rest of this list (`bestiary/spooklight.md`). The town's position on spooklights is a prohibition rather than a theory: **they are trying to lead you off, so you do not answer a light.** That is the whole of the local knowledge. It is wrong about the mechanism, roughly right about the outcome, and consequently impossible to argue anyone out of.
+**And people see more lights on slow-tide nights**, which everybody in the Nest has noticed and nobody has ever explained (`bestiary/spooklight.md`). The town's position on spooklights is a prohibition rather than a theory: **they are trying to lead you off, so you do not answer a light.** That is the whole of the local knowledge. It is wrong about the mechanism, roughly right about the outcome, and consequently impossible to argue anyone out of.
 
 **The Nest loses a couple of people a year to it**, and not the people you would expect. A steady low light on dark mud does not read as *strange* — it reads as somebody down there in trouble, at two in the morning, and people go. What is on that bank is usually a **Foulhaul** family (`bestiary/foulhaul.md`), living there for the same reason the light is there: the river has been leaving things on that mud for years.
 
@@ -131,9 +129,9 @@ The rivers keep time with the Unheld, but the Nest sits near the coastal end of 
 
 **Which is why the town eats the way it eats.** Salted strip, dock broth, chewfat — meat, fish and fat, and very little green on any plate (`items/vultures-nest-items.md`). It is not a preference and nobody thinks of it as a hardship. There is simply nothing growing within a day of here that a person would choose to make a meal out of, and there never has been. A party that arrives expecting a market stall of vegetables is going to be the first people in the room to find that strange.
 
-**Two plants matter to the working town.** **Stiltwood** (`flora/stiltwood.md`) is the tree the boats are made of, and only the third of the trunk that stands below the waterline is any good, which ties the whole cutting trade to the deep slow tide above. **Dock beard** (`flora/dock-beard.md`) is the rot in the pilings, and boiled with pitch it is the seal that keeps the hulls dry — the town's decay problem and the town's waterproofing are the same organism, and the only thing anybody finds worth remarking on is the price.
+**Two plants matter to the working town.** **Stiltwood** (`flora/stiltwood.md`) is the tree the boats are made of, and only the third of the trunk that stands below the waterline is any good, which ties the whole cutting trade to the long slow tide above. **Dock beard** (`flora/dock-beard.md`) is the rot in the pilings, and boiled with pitch it is the seal that keeps the hulls dry — the town's decay problem and the town's waterproofing are the same organism, and the only thing anybody finds worth remarking on is the price.
 
-**And three plants in the water.** **Hardrun** (`flora/hardrun.md`) is the ribbon weed the town's cordage is made of, only worth cutting while the water runs hard enough that nobody wants to be out in it. **Siftreed** (`flora/siftreed.md`) grows on long-settled deposit and comes up holding whatever the river put there first — which is also why Foulhaul families are on the same banks. And **daycress** (`flora/daycress.md`) is the one green thing anybody here eats: crisp, peppery, free, and dead by noon. In a port that moves more cargo than anywhere on the continent, it is the single good that has never left.
+**And three plants in the water.** **Hardrun** (`flora/hardrun.md`) is the ribbon weed the town's cordage is made of, only worth cutting while the water runs hard enough that nobody wants to be out in it. **Siftreed** (`flora/siftreed.md`) is a seaweed-like plant anchored at both ends, rooted in long-settled riverbed and holding floating wood at the top, and its roots come up holding whatever the river put there first — which is also why Foulhaul families are on the same banks. And **daycress** (`flora/daycress.md`) is the one green thing anybody here eats: crisp, peppery, free, and dead by noon. In a port that moves more cargo than anywhere on the continent, it is the single good that has never left.
 
 *The beard has two names, the nuisance one and the trade one, which in this town is what happens to anything worth knowing.*
 
@@ -293,7 +291,7 @@ Bean thinks the telegraphing is the problem and works harder every job to fix it
 
 **Lusk leads them** *(Drew, 2026-10-08)*, and he is also their **Knot** — the family's voice among the five. **He runs a small black-market shop** off the back of the dock, where stolen things go to become merchandise, and **he is the kids' fence.** Everything sellable the chain lifts in the market reaches his counter within the hour (The operation, above).
 
-**The Strays hired Muirn raiders to chase Fortune's Fancy out of the Nest** *(Drew, 2026-11-16; `campaign/session-4-log.md`)*, **through Preet, the Vessk on their dice table, with orders to bring Caine back dead or alive** (`characters/preet.md`) — *over the Den fire, once Caine had sailed before they could reach him. Four of those raiders now crew the Fancy* (`characters/the-four-muirn.md`). **The Strays will learn how that went.** **Mercer's men saw them send it, and the Bellows and the Strays are allied against the party now** (`campaign/back-in-the-nest.md`).
+**The Strays hired Muirn raiders to chase Fortune's Fancy out of the Nest** *(Drew, 2026-11-16; `campaign/session-4-log.md`)*, **through Preet, the Vessk on their dice table, with orders to bring Caine back dead or alive** (`characters/preet.md`) — *over the Den fire, once Caine had sailed before they could reach him. The last four of those raiders joined the party* (`characters/the-four-muirn.md`). **The Strays will learn how that went.** **Mercer's men saw them send it, and the Bellows and the Strays are allied against the party now** (`campaign/back-in-the-nest.md`).
 
 **He gives them the Ribs.** *The Ribs is Strays ground*, and the kids hold it **for as long as they keep bringing him goods.** *Nobody has ever said what happens if they stop, and nobody has needed to.*
 
@@ -381,7 +379,7 @@ Bean thinks the telegraphing is the problem and works harder every job to fix it
 
 **It is warm and it is dry.** In a river port that is not a small thing; it is most of what the scarf is worth. A kid earning one is being given a floor out of the wet, and a GM who plays the Ribs as squalid has missed what these children built.
 
-**The tide decides the water doors.** On a deep slow tide — the long, low one the whole town watches the banks for (The Tide, above) — the water drops far enough to put the underside of the docks in plain sight, and the Scarves' water-side ways in are briefly *visible to anybody looking*. On a fast tide they are invisible and the water outside them runs hard enough to be a genuine risk to a small body. **Their door is either hidden or safe, never both**, and every kid in the operation can tell you which it is today without looking.
+**The tide decides the water doors.** On a slow tide the water under the docks goes calm (The Tide, above), a boat can drift in close and stay there, and the Scarves' water-side ways in are *visible to anybody looking*. On a fast tide nobody can hold a boat there long enough to look, and the water outside them runs hard enough to be a genuine risk to a small body. **Their door is either hidden or safe, never both**, and every kid in the operation can tell you which it is today without looking.
 
 **Who knows.** Bartho knows, and has never done anything about it, which is the most Bartho fact in this file. Marta knows (she does not mention it and there is always more bread than she sold). Salla probably knows and has never had cause to care. Jonas does not know, and would have to write it down if he did, which is exactly why nobody has told him.
 
@@ -498,7 +496,7 @@ It is doing three things at once and none of them announce themselves: it puts A
 
 ## Plot Hooks
 
-- A Glasslight lens shows a color that only appears here at low tide.
+- A Glasslight lens shows a color that only appears here on a slow tide.
 - The held Promise barge — written up in full above, The Quarantined Barge.
 - An atlas arrives from Glasslight showing a door into the Unheld — traditional survey work, not light-cartography, instrument-precise in exactly the way that's only ever supposed to stay at the edge and never touch the water. That precision is why anyone who looks at it dreams of the door.
 
@@ -577,7 +575,7 @@ This is the scene's exposition and it should be delivered as a man managing a pr
 
 ### Beat three and a half — what the crash put in the water
 
-**The spill is the dinner bell.** Timber, crates and a season's worth of somebody's freight go over the edge on a slow tide — sluggish, heavy water that carries a smell a long way and does not carry it off (The Tide, above). **Wrackclaws come up the stones for it** (`bestiary/wrackclaw.md`). They are riverbank wreck-scavengers and this is the largest wreck on the river today.
+**The spill is the dinner bell.** Timber, crates and a season's worth of somebody's freight go over the edge into the water in under the dock, where the pilings break the current — still, heavy water that carries a smell a long way and does not carry it off. **Wrackclaws come up the stones for it** (`bestiary/wrackclaw.md`). They are riverbank wreck-scavengers and this is the largest wreck on the river today.
 
 **Nobody else on the dock will touch it, and that is the lockdown's doing.** Every hand on that frontage works for the Compact and is under an order not to go near loose cargo off an impounded berth — putting hands on it is the precise thing they have been forbidden. Bartho is occupied with Harlock. **The party are the only people standing there with no rule stopping them**, which is the same reason Bartho was talking to them in the first place.
 
@@ -591,11 +589,11 @@ This is the scene's exposition and it should be delivered as a man managing a pr
 
 **Three things it deliberately does not do:**
 
-- **Nobody drowns.** The tide is slow and the water over the spoil at the dock edge is waist-deep — going in is cold, filthy and undignified, and you can stand up. No rescue, no swim check, no party doubling back for somebody.
+- **Nobody drowns.** The pilings break the current and the water over the spoil at the dock edge is waist-deep — going in is cold, filthy and undignified, and you can stand up. No rescue, no swim check, no party doubling back for somebody.
 - **Nothing disarms anyone.** Wrackclaws pull at what is already in the water. They do not take your cards, your kit or your turn.
 - **They die on the stones.** What they have dragged up stays where the party can reach it. A dead scavenger does not slide into the river with the loot still on it.
 
-**Losing is a loss, not a wound.** Break off and the wrackclaws take what they can drag and the tide takes the rest — and it is **Harlock's freight**, in front of Harlock, who has just watched three people decide it was not their problem. *That is the audition failing rather than a fight being lost, which is a better consequence than damage and costs the party nothing they own.*
+**Losing is a loss, not a wound.** Break off and the wrackclaws take what they can drag and the river takes the rest — and it is **Harlock's freight**, in front of Harlock, who has just watched three people decide it was not their problem. *That is the audition failing rather than a fight being lost, which is a better consequence than damage and costs the party nothing they own.*
 
 *This paragraph used to say the party lost a portion of Kevin's temple wine. **Kevin is not running wine** — settled 2026-09-19 and stated outright in `campaign/kevin.md` and `campaign/session-1-convergence.md`: he is carrying nothing, and the wine is his history with this port rather than his errand in it. The spill in the water is off the Arcadia, which is whose it should have been all along.*
 
@@ -665,6 +663,8 @@ Jonas keeps the official port record, and the official port record is cross-refe
 **Harlock carries the Ocelli.** The Arcadia is how the animals that make FourthEye move on and off the river web (`bestiary/ocellus.md`, `items/fourtheye.md`). The crate sitting in the market right now came off her on an earlier run and has been working ever since (The Market, The Moving Crate). What is in her hold today is the trade in both directions: **the next animal coming in, and a season of scraped film going out.**
 
 **He does not know what it is for.** He knows the crate is alive, he knows it has to be landed somewhere crowded and left there, and he knows the fee is very good for a box that walks off his ship and sits in a market. He decided a while ago that the rest was not his business. That is the same posture the Custodians take at the far end of the same chain (`factions-and-races/the-cellar-custodians.md`) — cargo somebody's paid to not ask about, and everyone in the middle has agreed to be incurious for money.
+
+**Amelia knows there are crates that aren't in her logs, and doesn't like it. She doesn't know what's in them** (`characters/amelia.md`, The Crates).
 
 **So Harlock is a link, not the answer.** Who pays him, and who at the Nest is actually running the animals, is still unwritten and should stay that way — it is the thing Erubeth is here to find out (`characters/erubeth.md`, `bestiary/ocellus.md`, Not Yet Set). A party that cracks the Arcadia gets the route. They do not get the source.
 

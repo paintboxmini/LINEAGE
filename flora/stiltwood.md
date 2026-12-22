@@ -16,9 +16,9 @@ Slow. A trunk wide enough to plank a small craft has been standing about forty y
 
 ## Harvesting
 
-**The good wood is underwater, and the deep slow tide is the only way to it.** On the long, low slow tide the whole town watches the banks for (`places/vultures-nest.md`, The Tide), the water drops far enough to put the root cage and the dense lower trunk in the open air. Cutting crews work those hours and only those hours. Everyone knows the window is coming, everyone is trying to use it, and a crew that misses it waits for the next one.
+**The good wood is underwater, and a long slow tide is the only time to cut it.** The water never drops off it. What a slow tide gives a crew is water still enough to stand in, see down through and work a saw in, and an ordinary one turns before a trunk is through — so they wait for the long one the whole town watches for (`places/vultures-nest.md`, The Tide). Cutting crews work those hours and only those hours. Everyone knows the window is coming, everyone is trying to use it, and a crew that misses it waits for the next one.
 
-Cut above the line and the buyer can tell instantly — the colour is wrong and it floats too high. Cut below and the stump is underwater again by evening, which is also how you hide having cut somebody else's tree.
+Cut above the line and the buyer can tell instantly — the colour is wrong and it floats too high. Cut below and the stump never shows, which is also how you hide having cut somebody else's tree.
 
 Green stiltwood has to be worked wet. Let it dry before it is shaped and it goes hard enough to blunt tools and stays that way.
 

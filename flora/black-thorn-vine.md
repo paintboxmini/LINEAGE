@@ -40,5 +40,5 @@ As the **Echothorn Seed** it is sold whole and used raw: +2 to the next damage o
 
 - `places/turnroot-weald.md` — the forest, and what else grows in it
 - `quests/turnroot-weald-adventure.md` — the reciprocal gesture, and what a second violation costs
-- `world/seats.md` — Change, and Elias the Thorne Whip
+- `world/seats.md` — Trust and Change, and Elias, whose whip became the Throne
 - `items/turnroot-weald-items.md`, `rules/items.md` — the seed as a purchasable item

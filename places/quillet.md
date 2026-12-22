@@ -121,6 +121,7 @@ Quillet's people know this and do not make a thing of it. Ask directly and you'l
 ## Related Documents
 
 - `places/capital/capital.md` — the levy, the deficit behind it, and the register as the Regency's actual instrument
+- `places/kings-road-stops.md` — the other small places on the same road
 - `places/vultures-nest.md` — the only market that will take them
 - `places/capital/underground-bazaar.md` — where some of the hundred went
 - `factions-and-races/the-cartographers-guild.md` — why the road is falling out of the atlases

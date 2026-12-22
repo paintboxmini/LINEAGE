@@ -27,7 +27,7 @@ Small, translucent, roughly the size of a thumbnail, and never once seen alone â
 
 **Which makes it predictable, and by a skill the water already has.** Reading which tide a stretch is on and when it will turn is its own discipline (`world/geography-overview.md`) â€” and a sailor who has that discipline can tell you roughly how long a bloom is going to sit on them. **Nobody needs a new kind of knowledge to handle Driftfire. They need the knowledge they already brag about.**
 
-*And the two ends of the web are always on opposite tides.* A bloom stalled near the coast means the inner web is running hard, which is worth knowing to anybody deciding whether to wait it out or go the long way round.
+*And the rivers near the coast are always on the opposite tide to the ones around the capital.* A bloom stalled near the coast means the inner web is running hard, which is worth knowing to anybody deciding whether to wait it out or go the long way round.
 
 ## How It Holds You
 

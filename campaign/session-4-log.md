@@ -26,7 +26,7 @@
 - **Kino and Bean came too** — *"Wait, you mean us too?!"* — *"The Red Scarves are safely hidden away and they've got enough gold to hold them over. We're always coming back; we just need to leave now."*
 - **They got out of Vulture's Nest.**
 
-**Caine left without a word to Barb.** *He'd agreed to a date that night, and ditched town instead. Chris tried to make time for a goodbye; Pat said no — he's playing the long game and will wait until he's back.* **So Barb is in the Nest, stood up, on the night the Strays planned to come for Caine at that date.**
+**Caine left without a word to Barb.** *He'd agreed to a date that night, and ditched town instead. Chris tried to make time for a goodbye; Pat said no — he's playing the long game and will wait until he's back.* **So the date never happened, on the night the Strays planned to come for Caine at it.** *(Corrected 2026-12-22: this said Barb was left in the Nest. The Holly Mint left together with the Fancy, and Barb was aboard her —* `characters/barb.md`*.)*
 
 **The table nearly didn't leave** — *time, resources and story invested in the Nest against a shiny new city with no enemies breathing down their necks (yet).*
 
@@ -83,7 +83,7 @@
 
 **It happens at the same time as the warehouse rescue** *(Drew, 2026-11-14)* — Flint at the Den while Code and Caine are at Mercer's. **At some point, Barracuda's men try to grab Flint and take him to Barracuda** (`characters/barracuda.md`). **Made challenging and thorough on purpose** — *it is how Flint earns the stat point and the card the others got tonight.*
 
-**Now a solo session at Kevin's** *(Drew, 2026-11-23; played 2026-11-24)* — *the text week never happened, so this is where it lands.* **Flint is at the re-established Den hiring his crew while Code and Caine are at Mercer's. Barracuda's men walk in, draw on sight, and yell "We finally found him, boys!"**
+**The plan, not what was played** *(marked 2026-12-22; what happened is the next list down)*: **a solo session at Kevin's** *(Drew, 2026-11-23, meant for 2026-11-24)* — *the text week never happened, so this is where it was going to land.* **Flint is at the re-established Den hiring his crew while Code and Caine are at Mercer's. Barracuda's men walk in, draw on sight, and yell "We finally found him, boys!"**
 
 **Played by text, then at the table before session 6** *(Drew, 2026-11-27)*:
 
@@ -108,7 +108,7 @@
 
 **This is where the party meets Wounds first** — *JAGGED RAPIER shuffles one into Flint's deck when it lands* (`rules/card-glossary.md`, WOUND).
 
-**Where he ends up is Kevin's call:** **most likely aboard Fortune's Fancy with the party when she sails** — **or he stays behind, readies the Holly Mint, and sails her out to catch up.**
+~~**Where he ends up is Kevin's call:** **most likely aboard Fortune's Fancy with the party when she sails** — **or he stays behind, readies the Holly Mint, and sails her out to catch up.**~~ *Settled: Flint rejoined the party in time to leave* (`campaign/session-5-log.md`, Before they sailed), *and both ships left the Nest together* (Drew, 2026-12-22).
 
 ## Open
 

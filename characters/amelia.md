@@ -22,9 +22,9 @@
 
 **She and Harlock are not friends, and they are very good together.** He trusts her with the ship, which from a man who calls loyalty a transaction is the largest thing he has. *She has never asked what happened before the Nest. That is most of why he trusts her.*
 
-## The Crates — a proposal
+## The Crates
 
-**The Ocellus crates are not on the charter** (`places/vultures-nest.md`, The Arcadia's hold). They are Harlock's private arrangement, outside the Guild's licence and outside her logs. **Proposed: she knows the crates exist and does not like them** — not because she knows what is in them, but because they are the one thing aboard that is not on paper, and on her ship *that* is the crime. *Whether that is true, and what she would do about it, is Drew's call.*
+**She knows about the Ocellus crates, and she doesn't like them** *(settled with Drew, 2026-12-22)*. **She doesn't know what's in them.** They're Harlock's private arrangement, outside the Guild's licence and outside her logs (`places/vultures-nest.md`, The Arcadia's hold). *They're the one thing aboard that isn't on paper, and on her ship* that *is the crime.*
 
 ## At the Table
 
@@ -79,7 +79,7 @@
 
 - **The Rasha** — who they are and where they are from
 - **Age, voice, and how long she has sailed with Harlock**
-- **Whether she knows about the crates**, and what she thinks (The Crates, above)
+- **What she'd do about the crates**, if anything (The Crates, above)
 
 ## Related Documents
 

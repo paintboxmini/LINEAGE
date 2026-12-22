@@ -32,7 +32,7 @@ Son of a Shunka military Captain and a woman his father met and left pregnant du
 
 ## The Call
 
-**The curse was never dormant.** It was crossing a spiritual distance — cast from a hut on an island near Gharial, not at the queen's feet (`places/forget-me-not-island.md`) — and it is only now beginning to reach the Shunka common folk — laid on one royal line generations ago, arriving late and arriving wide. The three cursed royals wake because of it, and they send Pat out.
+**The curse was never dormant.** It was crossing a spiritual distance, and it is only now beginning to reach the Shunka common folk — laid on one royal line generations ago, arriving late and arriving wide. **The distance is kinship** *(settled with Drew, 2026-12-22)*: the royal line ended, so the curse has been creeping outward through their relatives, closest first (`factions-and-races/races-shunka.md`, The War, and the Curse). The three cursed royals wake because of it, and they send Pat out.
 
 **The vision at the royal cemetery gives him something specific to chase.** Not a destination and not an instruction — the spirits show him that the woman who laid it had a family, that the technique is theirs and always was, and that **a descendant of hers is alive now and somewhere near Vulture's Nest** (`factions-and-races/races-lizardkin.md`, The Cursegivers). The exact content of the vision is Drew's to set; what it has to leave him with is a direction and a person.
 
@@ -139,7 +139,7 @@ What's summoned: the spirits of the three Shunka royals born cursed — the last
 
 **A smell is not legible.** It is not a name, not a face, not a symbol — it is residue, and the unmaking had no grip on it. **That is why one scrap of cloth outlasted a woman the world deleted**, and why it is faint: it is the last of something reality no longer keeps a slot for.
 
-*Which makes this the only physical trace of her that exists anywhere, held by the one person hunting her line.*
+*Which makes this the only trace of her outside the hut she lived in* (`places/forget-me-not-island.md`, The Hut)*, held by the one person hunting her line.*
 
 **It carries a family emblem** *(granted to Pat at the table, session one — `campaign/session-1-log.md`)*. Lusk could not place it; Flint knew it for Lizardkin. **The emblem is the family's, not hers**, which is why the unmaking left it: it names a line, not the woman the world deleted (above). **And the scrap's fibre matches the cloth in one of the crates the party pulled out of the river** — the same plant, woven coarse and sturdy, off a Muirn boat Harlock took. *So the scrap is Muirn work.*
 
@@ -165,9 +165,11 @@ What's summoned: the spirits of the three Shunka royals born cursed — the last
 
 **His mother's line.** *Confirmed 2026-09-21 — Pat had already said so, and it was the reading this file arrived at independently.*
 
-Generations of Shunka who turned to wild magic trying to break the curse, and failed (`factions-and-races/races-shunka.md`). **A failed research tradition keeps its samples.** They had a piece of her, they kept it, and it came down matrilineally with everything else he carries.
+Generations of Shunka who turned to wild magic trying to break the curse, and failed (`factions-and-races/races-shunka.md`). **The curse was laid in person, at the Shunka queen's mountain fortress, and the Shunka recovered the scrap there afterwards** *(Drew, 2026-12-22;* `factions-and-races/races-shunka.md`*, The War, and the Curse)*, **and a failed research tradition keeps its samples.** The wild-magic line held on to it, and it came down matrilineally with everything else he carries.
 
 *Which ties the object to the hook this file already calls the real one — his mother's side, not royal blood. **The cemetery gave him a direction. His mother's people gave him the only thing that can tell him when he has arrived.** The vision is what sent him; the scrap is what his own family had been holding the whole time, against the day somebody could use it.*
+
+*Drew is running the fortress past Pat, who can change it* (2026-12-22).
 
 **Still open beyond the scrap:** what he carries out of Shunka service, and whether anything else of his mother's came with him. **He has asked for one item and one item is an answer**, not a gap — a man who left with a single object is a clearer character than a man with a packing list.
 

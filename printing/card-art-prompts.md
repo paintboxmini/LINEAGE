@@ -25,6 +25,8 @@ other three.
 | Green | `#2A7A3E` deep forest | flexibility and support — healing, allies, movement |
 | Neutral | `#5A5A5A` slate grey | the colourless cards |
 
+**The printed cards went brighter on 2026-12-22** (`printing/card-styling-notes.md`, Colour strength): red `#D0141E`, blue `#1250C8`, green `#0F9A32`. *These prompts still carry the older, deeper shades; use the bright ones for any new render.*
+
 **Canvas:** 5:7 portrait, which is the printed card exactly (60 × 84 mm).
 Render at least 1000 × 1400.
 

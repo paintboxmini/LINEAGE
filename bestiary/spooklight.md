@@ -2,6 +2,8 @@
 
 *Lights on the water and the banks around Vulture's Nest, at night. Mostly nothing. Occasionally salvage. Rarely a problem.*
 
+*The name stays* (Drew, 2026-12-22)*: it's a nod to a local Missouri legend. They haven't come up at the table yet.*
+
 **A spooklight is not a species.** It is a thing people see, and most of the time there is nothing there to see — which is the entire design, and a GM who resolves that ambiguity early has thrown away the good part.
 
 ---
@@ -39,7 +41,7 @@ They come low over the mud on the wrong side of the channel and they wait to be 
 - *"My grandfather's brother dug where one of them had been sitting and came up with a box of something. Wouldn't say what. Bought a boat."*
 - *"They don't all run. There's ones that just stay put and let you come, and those are the bad ones."*
 - *"One came at a man. Walked at him, out of the shallows. He's still at the Keel if you want to hear it, and he'll tell it different every time."*
-- *"You see more of them the year the tide runs long and low. Everybody knows that."* — said dismissively, by someone who has not thought about why.
+- *"You see more of them the year the slow tide runs long. Everybody knows that."* — said dismissively, by someone who has not thought about why.
 - *"There's blue ones."* — this is as far as the rumour ever gets.
 
 **The last two are the thread**, and nobody at the Nest has put them next to each other in two hundred years.
@@ -54,7 +56,9 @@ They come low over the mud on the wrong side of the channel and they wait to be 
 
 **Some are sitting on something, and those are the ones that do not retreat.** The light is attached rather than wandering — nearly always a chip of quartz that came up the trade web from Glasslight Reach, where the stone keeps the colour of the last light that reached it (`places/glasslight-reach.md`, The Soft Edge). A fragment of it in a riverbank is quietly showing an evening that happened somewhere else, years ago.
 
-**Which means waiting lights mark ground the river has been depositing things on for a long time** — and the Nest already has the mechanism that proves it, if anyone ever bothers to look. On a deep slow tide the water drops and wrecks appear along the banks, old foundations surface, and carved glyphs reappear (`places/vultures-nest.md`, The Tide). **The lights are on those sites before the tide uncovers them.**
+**Which means waiting lights mark ground the river has been depositing things on for a long time** — and the Nest already has what would prove it, if anyone ever bothers to look. Siftreed grows only on that same long-settled ground and comes up holding whatever is in it (`flora/siftreed.md`). **The waiting lights are on the same ground as the old stands.**
+
+**And they sit over shipwrecks** *(Drew, 2026-12-22)*. A hull on the bottom is ground the river has been putting things on ever since it went down — and sometimes siftreed is what held the ship there in the first place (`flora/siftreed.md`, What It Does to a Ship). *The wrecks stay under; no tide uncovers them.* *People see more of them on a slow tide because the water is calm enough to see down to the stone — the same reason the dock glyphs are easier to spot* (`places/vultures-nest.md`, The Tide).
 
 **Nobody has noticed the correlation.** It is sitting in plain sight in two pieces of common knowledge that nobody has ever set side by side. A party that works it out has found something real, first, and should be allowed to feel that — do not have an NPC get there ahead of them.
 
@@ -93,7 +97,7 @@ All core cards. It has no technique — it is a heavy animal that pushes.
 
 **Trait — Carrying the Light:** It cannot hide, ever, in any darkness, and it cannot be ambushed for the same reason — there is nowhere for it to be that isn't lit. Both sides always know exactly where the other one is.
 
-**Measured** *(three starting characters, 700 fights per row, `combat-simulations/encounter_budget.py`; Effects not executed)*: one is a formality at 100%, two is a warm-up at 100% with the odd casualty, **three is the fight at 56%**, four is 12% and kills somebody. They are not social and do not travel in families, so **three is already a strange night** and wants a reason — a gravel bar that has just been exposed by a deep slow tide will do it.
+**Measured** *(three starting characters, 700 fights per row, `combat-simulations/encounter_budget.py`; Effects not executed)*: one is a formality at 100%, two is a warm-up at 100% with the odd casualty, **three is the fight at 56%**, four is 12% and kills somebody. They are not social and do not travel in families, so **three is already a strange night** and wants a reason — a gravel bar in still water, on a long slow tide, will do it.
 
 ---
 
@@ -102,7 +106,7 @@ All core cards. It has no technique — it is a heavy animal that pushes.
 - **Never roll to see what a light is.** Decide in advance what tonight's light is, and let the party's own behaviour be the only thing that resolves it.
 - **Keep the ratio brutal.** Four or five nothings for every waiting one. One Glassgut in a campaign, maybe.
 - **Never let an NPC explain them.** There is no expert, no old salt with the answer, no wise woman who knows. The Nest has a prohibition and a handful of stories that contradict each other, and that is all it has ever had. Anyone who offers a clean explanation is guessing.
-- **The players are the first people to ever look properly.** That is not flattery, it is the situation: the locals have a rule that works well enough to keep most of them alive and no reason to examine it. Let the party be the ones who notice that the lights come out when the tide runs long, and that something is always underneath.
+- **The players are the first people to ever look properly.** That is not flattery, it is the situation: the locals have a rule that works well enough to keep most of them alive and no reason to examine it. Let the party be the ones who notice that the lights come out when the tide runs slow, and that something is always underneath the ones that wait.
 
 ---
 
@@ -118,5 +122,6 @@ All core cards. It has no technique — it is a heavy animal that pushes.
 
 - `bestiary/foulhaul.md` — the other thing on that bank, and why a waiting light is dangerous
 - `bestiary/gowra.md` — the fast-tide half of the same shore, and the word the Nest uses for a lie
-- `places/vultures-nest.md` — the signal-lantern maze, and the slow tide that uncovers what the lights are sitting on
+- `flora/siftreed.md` — the plant that marks the same ground, and what it does to a ship
+- `places/vultures-nest.md` — the signal-lantern maze, and the slow tide that makes the lights easier to see
 - `places/glasslight-reach.md` — where the stone comes from and why it holds light at all

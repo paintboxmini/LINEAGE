@@ -41,7 +41,7 @@ python3 agent-tools/list-open.py --count          # one line per file
 
 `check-references.py` proves a name points at something. It cannot prove the thing it points at says what the citing line claims. `check-geography.py` closes one slice of that — direction — because direction is the one class of claim with a single owning file to check against.
 
-Worth knowing: building the bearing table caught more than running it did. Briarwatch was described as a day west of Vulture's Nest *and* on Turnroot Weald's edge, ~13 days apart, and nothing flagged it until somebody had to write both facts into the same table.
+Worth knowing: building the bearing table caught more than running it did. Briarwatch was described as a day west of Vulture's Nest *and* on Turnroot Weald's edge, ~21 days apart, and nothing flagged it until somebody had to write both facts into the same table.
 
 `check-card-drift.py` closes a second slice, and it exists because `cards/chris.md` and `cards/pat.md` created the gap on the day they were written: a signature card is now in two files on purpose, the reasoning in `campaign/` and the card in `cards/`, and `check-references.py` cannot see a disagreement between them — it loads `cards/` only, so one copy in each directory is not a duplicate to it. It caught a real one on its first run, inside the file that had just been added.
 

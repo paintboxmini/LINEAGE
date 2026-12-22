@@ -14,7 +14,7 @@
 
 ## The Hut
 
-**Forget-Me-Not hut is hers** *(Drew, 2026-10-05; `places/forget-me-not-island.md`, The Hut)*. **It was her ancestor's first** — the cursegiver, who cast the curse from it and was unmade there. **Freta found it, lived in it, and never told her family.** *They have spent generations unable to find the one place that would answer their question, and one of their own was living in it.*
+**Forget-Me-Not hut is hers** *(Drew, 2026-10-05; `places/forget-me-not-island.md`, The Hut)*. **It was her ancestor's first** — the cursegiver, who lived there alone and agreed there to lay the curse. **Freta found it, lived in it, and never told her family.** *They have spent generations unable to find the one place that would answer their question, and one of their own was living in it.*
 
 **Her scent is what is in it now.** If Caine tries to smell out the ancestor there, the scrap finds Freta instead, and to him she reads as the woman he is looking for (`places/forget-me-not-island.md`, The scent). *So if he ever stands near her, he knows her.*
 

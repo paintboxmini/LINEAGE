@@ -89,7 +89,14 @@ Comic influences, for tone: Silver Surfer and Galactus (a herald built by a devo
 
 *This is what was reserved and is now written.* `places/abyssal-ruins.md` held "who the man was" on its not-to-be-written list specifically so its owner could answer it. He has.
 
-**He named the University himself on the same day**, and the Ruins keep their own name — Gemstone University is the school in the rim, not a second name for the crater it looks into. Chris grew up in its shadow without being of it, and is a student there now, which is where Kevin met him (`campaign/kevin.md`).
+**He named the University himself on the same day**, and the Ruins keep their own name — Gemstone University is the school in the rim, not a second name for the crater it looks into. Chris grew up in its shadow without being of it.
+
+**What Code was there is open, and Chris's to say** *(Drew, 2026-12-22)*. **Two understandings are at the table:**
+
+- **Kevin's:** *he and Code were schoolmates. Flint takes Code for a fellow student* (`campaign/kevin.md`, Gemstone University).
+- **Chris's:** *Code was a captive.* **Whether he was ever formally a student is doubtful.** *His packet gives Code's background as **Prisoner*** (Chris's packet, above).
+
+*This file used to say he was a student there. That was Kevin's understanding written down as fact, and Chris never committed to it.* **Chris may be leaving it undefined on purpose, so he can define it later. Don't settle it for him, and don't write either version as what happened.**
 
 ### The child shape, and the moults
 
@@ -189,7 +196,7 @@ What the kit delivers so far:
 
 **And it is worth more than it looks, because stats are not just stats here.** Deck size is Body + Mind + Soul, and for a creature each colour's count *equals* its matching stat — that one is a build rule, not a guideline (`rules/cards.md`, Deck Building, Enemy decks). So against a creature the reveal is usually also **the colour composition of its deck**: how much Red is still to come, and therefore what his own next colour should be. On a game whose core mechanic is a colour triangle, that is close to the most useful single thing he could learn, and he gets it by playing the rotation the card already wanted him to play.
 
-**"Usually" is doing work there as of 2026-09-24.** The colour match is a heuristic rather than a law (`rules/cards.md`, Deck Building), and off-ratio creatures paid for by a mechanic are now a design space the repo intends to explore (`rules/cards.md`, Paying for an off-ratio deck). Every creature written so far matches, so the inference holds today — *and the first off-ratio creature is the moment MEASURE stops being able to promise it.* **That is a good thing for the card rather than a problem**: a read that is right almost always and occasionally wrong is a more interesting card than a guarantee, and Code finding out the hard way that something is not built like everything else is a scene.
+**"Usually" is doing work there as of 2026-09-24.** The colour match is a heuristic rather than a law (`rules/cards.md`, Deck Building), and off-ratio creatures paid for by a mechanic are now a design space the repo intends to explore (`rules/cards.md`, Design notes). Every creature written so far matches, so the inference holds today — *and the first off-ratio creature is the moment MEASURE stops being able to promise it.* **That is a good thing for the card rather than a problem**: a read that is right almost always and occasionally wrong is a more interesting card than a guarantee, and Code finding out the hard way that something is not built like everything else is a scene.
 
 *Against another player it's a strong read rather than a certainty — colour-matching is explicitly a heuristic for player decks and drafting bends it (`rules/cards.md`, Deck Building, Player decks). Worth knowing before anyone claims the card reads any deck exactly.*
 
@@ -763,6 +770,7 @@ Range: Melee
 - **FOLLOW THROUGH** — held back as a later reward; when and how it arrives is open
 - Whether Mimicry takes a Price on top of its restrictions, or whether the restrictions are the cost. **The touch rung, added 2026-09-26, pushes hard toward the second** — the Trait now has a three-step ladder where the good end costs a scene, and that is a real price paid in fiction instead of on the sheet
 - **Whether the University hunts him publicly or quietly.** A notice would be a drawn likeness (The papers describe somebody, above). Whether they would post one depends on what they want him for and how far their reach goes, both of which are open. **The favoured shape, if they go public, is a cover story: Code wanted for the disappearance of his father** *(Drew, 2026-09-28: "diabolical")*. It recruits the whole kingdom without saying what he is, the one man who could clear him is the man he is accused of, and **anybody who saw that night from outside saw a son flee while his father went down — dragged off by a friend.** *That last part lands on Kevin too* (`campaign/kevin.md`, And then it ended badly). Still a hook, not a decision
+- **Whether he was a student, a captive, or both, and what he was doing there when Flint met him — Chris's to write** (The man who found him, above). *It may be open on purpose*
 - **What the University's experiments on him were — Chris's to write, not to be drafted for him.** When he does, it may belong among the twelve moments in `experimental/code-concept-cards.md`, whose Act I is currently the imprint, the moults and his father teaching him to look
 
 ## Related Documents

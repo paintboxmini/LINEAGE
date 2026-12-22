@@ -12,9 +12,9 @@
 
 ### The Vessk — the northern tribe
 
-The main one, and the one Shunka history means by *the Tithebound*. An island off the **lower east coast of the Shunka island**, both of them in the **northernmost reaches of the river web** rather than out at sea (`world/geography-overview.md`, Bearing Table). A river people on a river island, at the far end of the same network Vulture's Nest sits at the middle of.
+The main one, and the one Shunka history means by *the Tithebound*. An island off the **lower east coast of the Shunka island**, both of them in the **northernmost reaches of the river web** rather than out at sea (`world/geography-overview.md`, Bearing Table). A river people on a river island, at the far northern edge of the same network Vulture's Nest is the busiest port on.
 
-That proximity is the whole history. The Lizardkin island was small, the river's catch ran thin, and a people this at home in water needed ground that wasn't theirs — so they invaded the nearest ground there was. The Shunka repelled them cleanly in the field and the land problem was never solved, which is why it isn't over (`factions-and-races/races-shunka.md`, The War, and the Curse).
+That proximity is the whole history. The Lizardkin island was small, the river's catch ran thin, and a people this at home in water needed ground that wasn't theirs — so they invaded the nearest ground there was. They pushed the Shunka back into their mountains and couldn't beat them there *(Drew, 2026-12-22)*, and the land problem was never solved, which is why it isn't over (`factions-and-races/races-shunka.md`, The War, and the Curse).
 
 **Why they invaded, precisely.** Their ground was thin *literally* — physically small — not metaphysically unstable. Price isn't a foregrounded, actively-managed risk in this world; it's paid constantly and automatically just by being alive, and day-to-day stability comes from the Seats rather than from anyone keeping a ledger on whether the world is about to blink out. A small island was never in danger of ceasing to exist. It was just small, and got smaller — a natural disaster, or the river reshaping the land over generations, accounts for it easily. Not glory, not tribute. They needed somewhere else to stand, and the Shunka had ground worth taking.
 
@@ -22,7 +22,7 @@ That proximity is the whole history. The Lizardkin island was small, the river's
 
 **Smaller, and a long way from the war.** The Muirn live on **Gharial**, a swamp island south of Vulture's Nest (`places/gharial.md`), and they are not a people rebuilding an army. **They have a shamanic culture, and they have been fostering it for longer than anyone outside counts** — and **cursegiving came out of it.** The technique is theirs, not the Vessk's (The Cursegivers, below).
 
-**The Vessk forced them into the war** *(Drew, 2026-10-01)*. When the invasion failed and the Vessk learned there was a shaman on Gharial who could reach past a lost battle, **they came to Gharial, attacked the Muirn and ransacked them, and threatened worse.** The northern tribe had the numbers and the grievance; the southern tribe had the one thing they wanted.
+**The Vessk forced them into the war** *(Drew, 2026-10-01)*. When the invasion stalled in the Shunka mountains and the Vessk learned there was a shaman on Gharial who could reach past a battle they couldn't win, **they came to Gharial, attacked the Muirn and ransacked them, and threatened worse.** The northern tribe had the numbers and the grievance; the southern tribe had the one thing they wanted.
 
 **They hunt boats** *(Drew, 2026-10-12)*. **The Muirn take vessels that sail close to their territory**, and the privateers of Vulture's Nest return the favour — Muirn boats are lawful prizes under the Pirate Guild's commissions (`factions-and-races/the-pirate-guild.md`, The Muirn). *To the Nest they are the southern Lizardkin; the name Muirn and the island stay off the dock* (`places/gharial.md`).
 
@@ -64,13 +64,13 @@ It rhymes with the Masons' Price (`factions-and-races/the-masons-three-cuts.md`,
 
 So a family that holds this holds a weapon they can fire exactly as many times as they are willing to lose someone. **That is not a thing a people spends lightly, and it is the reason the Shunka curse is the only one anyone can name.**
 
-**The one who cursed the Shunka queen was one of theirs.** When the Vessk invasion failed in the field and there was no army left to press it, the weapon that defeat hadn't touched was this. **She was forced into it** *(Drew, 2026-10-01)*. After the Vessk ransacked Gharial and threatened worse, **she complied to protect her family and the Muirn.** She did not lay the curse because she believed in the war. She laid it because the alternative was what the Vessk had promised to do to everyone she had.
+**The one who cursed the Shunka queen was one of theirs.** When the Vessk couldn't beat the Shunka in the mountains, this was the weapon they had left. **The last of their army fought its way into the Shunka queen's fortress, knowing it was a suicide mission, and the curse was laid there in person** *(Drew, 2026-12-22;* `factions-and-races/races-shunka.md`*, The War, and the Curse)*. **She was forced into it** *(Drew, 2026-10-01)*. After the Vessk ransacked Gharial and threatened worse, **she complied to protect her family and the Muirn.** She did not lay the curse because she believed in the war. She laid it because the alternative was what the Vessk had promised to do to everyone she had.
 
-**The family tells it differently.** Their account is that she walked into it willingly — that the queen deserved it, and that a people who needed ground would thrive on the Shunka's. *It is the version it has always been safe to say out loud with the Vessk listening*, and after generations of saying it, much of the family believes it. **The truth is only in one place: the spot where she did it** (`places/forget-me-not-island.md`, The relic is the place).
+**The family tells it differently.** Their account is that she walked into it willingly — that the queen deserved it, and that a people who needed ground would thrive on the Shunka's. *It is the version it has always been safe to say out loud with the Vessk listening*, and after generations of saying it, much of the family believes it. **The truth is only in one place: a spot inside her hut** (`places/forget-me-not-island.md`, The relic is the place).
 
 **And it is happening again.** The Vessk forced the first cursegiver by threatening her family; they keep the curse standing by threatening her descendants (The family now, below). *Osha is standing exactly where her ancestor stood, and she does not know it yet.*
 
-**She cast it from her own hut, on a small island near Gharial, and was unmade there** *(Drew, 2026-10-01)*. The hole she left is a seam now, ringed with forget-me-nots (`places/forget-me-not-island.md`). *Her family has never found it* — **except Freta, who found it, lived in it, and told nobody** *(Drew, 2026-10-05; `characters/freta.md`)*.
+**She lived and practised alone, in a hut on a small island near Gharial.** **It's where she agreed to lay the curse, and when she was unmade at the fortress, the one place that was entirely hers came apart with her** *(settled with Drew, 2026-12-22)*. The hole that left is a seam now, ringed with forget-me-nots (`places/forget-me-not-island.md`, What It Is — GM Only). *Her family has never found it* — **except Freta, who found it, lived in it, and told nobody** *(Drew, 2026-10-05; `characters/freta.md`)*.
 
 **The family knows exactly what happened.** The war, the defeat, the curse, what it cost and who it was aimed at — none of it is hidden from them and none of it could be, because the Vessk lost badly and a loss that size is not swept anywhere. *What they cannot do is name her or picture her* (The gap in the line, below).
 
@@ -94,6 +94,8 @@ So a family that holds this holds a weapon they can fire exactly as many times a
 
 **Freta**, Osha's great-grandmother, is a holder too, and is not with the family. She is on Elowen, killing people in their dreams (`characters/freta.md`, `places/elowen.md`).
 
+**What the rest of the Muirn know** *(settled with Drew, 2026-12-22)*: **that the family exists and what it can do, and that the Vessk once ransacked Gharial.** **They don't know the family is under threat now, or that Osha has left.** *So any Muirn could lead somebody home, and none of them could say what's wrong there. Sael is the exception, because Osha went to Pneum in person* (`places/pneum.md`, The Speaker — and why a Lizardkin leads this island).
+
 **Named, 2026-10-01:** **Vaun**, her uncle, leads the hunters (`characters/vaun.md`); **Neshi**, her older cousin, leads the shelterers and wants to bring her home (`characters/neshi.md`); **Tamm**, a young cousin, is out with Vaun and will not be able to go through with it (`characters/tamm.md`). **Draksa** is the Vessk watcher who keeps the threat in front of them (`characters/draksa.md`).
 
 **Both halves are hostile to outsiders**, and a Shunka asking after the line is the threat every one of them has been raised to expect. *Which half the party meets first changes what the family is to them.*
@@ -113,7 +115,7 @@ So her descendants inherited a skill from a person their own family cannot descr
 ## Open
 
 - What they call themselves as one people. The tribes are the Vessk and the Muirn; *Lizardkin* is an outsiders' word and *Tithebound* is what Shunka history calls them, and neither is necessarily theirs.
-- Whether any Lizardkin live off the two islands beyond Osha and Sael, the Speaker of Pneum — Muirn by birth (`places/pneum.md`)
+- How many Lizardkin live off the two islands. *Known so far: Osha; Sael, the Speaker of Pneum, Muirn by birth (`places/pneum.md`); Freta on Elowen (`characters/freta.md`); Preet and a few other Vessk in the Nest (`characters/preet.md`); and the four Muirn with the party (`characters/the-four-muirn.md`)*
 - Whether the cursegiver family is honoured, feared, or quietly avoided among the Muirn. A people still have to live next door to the ones who can erase somebody.
 - Whether anyone in that family has ever refused at the end.
 - Whether the Tithe survived the war intact, or whether a people preparing for a second one still believes in giving back.

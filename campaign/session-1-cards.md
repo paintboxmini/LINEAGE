@@ -193,7 +193,7 @@ With three players that is **9 cards revealed, 3 taken, 6 set aside**.
 | Card | What was wrong | Fixed to | Goes to |
 |---|---|---|---|
 | **PULL** → **REEL IN** | Blank against anyone already on the Frontline, which is most fights | **Pull them in; if they were already there, +2 damage (attack) or Resist (defence)** | **Chris** — *Code's tentacles* |
-| **SHARED BURDEN** | The defence half had no limit | **Heals an ally up to 5; you lose that much** | **Pat** |
+| **SHARED BURDEN** | The defence half had no limit | **Heals an ally up to 5; you pay that much HP** | **Pat** |
 | **NAILED** | Rooted only bites when the target wants to move | **d4; Rooted *and* Vulnerable** | **Pat** — *his pick (Drew, 2026-11-15)* |
 | **FORESEE** | Plain, and the commonest keyword; the flavour is a dodge | **Evade instead of Resist** | *Not seated — Pat took NAILED* |
 | **STUDY** → **SIZE UP** | A mid-fight roll, weak in combat | **Discard up to 2, draw that many; the defence reveals stats with no roll** — *a Measured page* (`binder/README.md`) | **Kevin** |

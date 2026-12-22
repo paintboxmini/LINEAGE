@@ -16,7 +16,7 @@
 
 **And the Run has gone bad.** *Something has moved into an old cistern beside the route: the Wrack Mother* (`bestiary/wrack-mother.md`). **Giblets' last two porters went in and didn't come out, and nobody has carried a crate through in a month.** *That's what the party walks into: **their crates, their carry.***
 
-**Suggested, not yet set: the Quiet Arm comes into the city from the southeast.** *Which is why a run from the Nest uses it. The Waterworks file gives the other rivers bearings but not this one* (`places/capital/the-waterworks.md`, The Rivers).
+**The Quiet Arm comes into the city from the southeast** *(settled, Drew, 2026-12-22)*. *Which is why a run from the Nest uses it* (`places/capital/the-waterworks.md`, The Rivers).
 
 ---
 
@@ -34,7 +34,7 @@
 - **Rusty's hire**, **word ahead to Ossian**, **University eyes** — all in the city, not on the Arm (`campaign/next-session-decisions.md`).
 - **What the crews know about the cargo** — *a tunnel delivery is when they'd find out.* **Caine stays in the dark** (Pat's wish, `campaign/session-3-log.md`).
 
-**Who goes in, and with how much.** *The crates are Drew's number — **four is the suggestion**, each a two-handed carry for one person, set down to fight.* **Every extra body costs at the gate**, and every extra body is a pair of hands.
+**Who goes in, and with how much.** **The party is carrying five crates** *(Drew, 2026-12-22)*, *set down to fight.* *Written as a two-handed carry each; as played, Caine was carrying more than one* (`campaign/session-7-log.md`, The Run). **Every extra body costs at the gate**, and every extra body is a pair of hands.
 
 ---
 
@@ -84,7 +84,7 @@
 
 ### Runners' hooks
 
-**A fishhook scratched on a door jamb at lantern height, on every doorway along the runners' route.** *Harlock's sign* — **suggested, not set.**
+**A fishhook scratched on a door jamb at lantern height, on every doorway along the runners' route.** *Harlock's sign* *(settled, Drew, 2026-12-22)*.
 
 - **The barb points home** — *back toward the sluice.* **Runners mark the way out, so a new porter can always get back.** *A party that follows the barb walks straight back to the station.*
 - **Notches on the shank count doorways from the sluice.** *Going in, the count climbs. Fewer notches than the last one means you've turned around.*
@@ -93,9 +93,9 @@
 
 **The tell:** *the very first hook, at the Sluice Mouth, points back out of the gate they just came in by.*
 
-### Custodian tide paint
+### Custodian paint lines
 
-**A painted line on the wall at the height the water reaches at Flood.**
+**A painted line on the wall at the height the water reaches at Flood.** *The party knows what the lines mean, and knows the Custodians control the water level down here* (Drew, 2026-12-22).
 
 - **Every room is one of three kinds:** **Low** *(the line is overhead — it floods)*, **Line** *(the line is at the knee — wading at Flood)*, **High** *(no line — dry)*.
 - **A key sigil on a door is a restricted station** — *a Sluicewright's door. Opening it without a Sealed Sluice Key is a firing offence, enforced without exception* (`factions-and-races/the-cellar-custodians.md`).
@@ -113,6 +113,12 @@
 
 **The key is the frieze in Room 8** — *until then the party can work it out from what's behind each arch.* **Crown appears nowhere in Zone 1, and the frieze is where they learn it.** *That's what opens the hidden rooms in Zone 2.*
 
+### The stone itself *(Drew, 2026-12-22)*
+
+**The old kingdom's tunnels are built of granite triangles. The current city builds in squares and rectangles.** *The party has been told this, so the stone tells them whose tunnel they're in.* **Close to the way out, the triangles give way to rectangles** (Rooms 19 and 20).
+
+*What they have wrong is the white marble up in the city* (`places/capital/capital.md`, Old Stone and New).
+
 ### Weaver cable *(2026-12-20)*
 
 **A thick black cable wrapped in crude rubber, pinned along the vault on iron brackets far newer than the stone.** *Put a hand on a bracket and it hums.* **It isn't anyone's mark, and it's the only thing in the Run that goes somewhere on purpose.** *The Weavers' lines run inside and alongside the Custodians' tunnels* (`factions-and-races/the-weavers.md`, Relationship to Other Factions).
@@ -123,16 +129,18 @@
 
 ---
 
-## The tide
+## The water
 
-**The Run breathes with the tide, and the tide is the clock.** *Six steps, about two hours each, a full cycle in half a day.* **Keep a die on the table for it.**
+**The water in the Run rises and falls, and it's the clock.** *Six steps, about two hours each, a full cycle in half a day — one Flood for every fast tide* (`world/geography-overview.md`, River system)*.* **Keep a die on the table for it.**
 
-| Step | Tide | What it does |
+**This isn't a tide. The river outside only changes speed; the rise and fall in here is the Custodians' doing** *(Drew, 2026-12-22)* — *they work the sluice gates on the fast tide to force the water uphill into the city* (`places/capital/the-waterworks.md`, What It Is). *It backs up past the Threshold too, into halls they've never mapped.* **So the water answers to people:** *a gate opened early or held shut changes the water in the Run, whatever the river is doing.*
+
+| Step | Water | What it does |
 |---|---|---|
 | **1–2** | **Ebb** | Low rooms walkable, floors wet. **The party goes in at step 1** — *Grieve only opens at Ebb.* |
 | **3** | **Rising** | Low rooms knee-deep. *A sound like breathing in the walls.* **Custodian patrol walks Room 6.** |
-| **4** | **Flood** | **The sluice opens.** Low rooms are under water; Line rooms are wading. **Wrackclaws come in with it.** The tide-lock door (Room 10) opens. |
-| **5** | **Slack** | Still water. *Quiet enough to hear a crab across a cistern.* The tide-lock door stays open. |
+| **4** | **Flood** | **The sluice opens.** Low rooms are under water; Line rooms are wading. **Wrackclaws come in with it.** The float-lock door (Room 10) opens. |
+| **5** | **Slack** | Still water. *Quiet enough to hear a crab across a cistern.* The float-lock door stays open. |
 | **6** | **Falling** | Water draining, floors slick, things left behind by it. **Patrol walks Room 6.** |
 
 **Move the clock one step after every fight, and after every second room explored.** **A long rest is four steps.**
@@ -158,7 +166,7 @@
 
 ## Wanderers
 
-**Roll a d6 each time the tide moves.** **On a 1 or 2, something comes** — *1 to 3 at Flood.*
+**Roll a d6 each time the water moves a step.** **On a 1 or 2, something comes** — *1 to 3 at Flood.*
 
 | d6 | What comes |
 |---|---|
@@ -192,7 +200,7 @@
 
 ## Zone 1 — the Runners' Stretch *(tonight)*
 
-**The part the Custodians still half-use.** *Cut stone, iron rings in the walls, tide paint on every surface. The hooks are thick here.*
+**The part the Custodians still half-use.** *Cut stone, iron rings in the walls, paint lines on every wall. The hooks are thick here.*
 
 **The runners' route:** 1 → 2 → 3 → 5 → 6 → 7 → 8.
 
@@ -220,7 +228,7 @@
 
 ### 3a. The Outflow — *Low, dead end*
 
-**A sloping tunnel to a great rusted grate**, *the Quiet Arm on the other side of it.* **This is where the river comes in, and the crabs with it.** *Anyone here when the tide reaches Flood is under water at once* — **Body, DC 13, or 2d6 and swept back to Room 3.**
+**A sloping tunnel to a great rusted grate**, *the Quiet Arm on the other side of it.* **This is where the river comes in, and the crabs with it.** *Anyone here when the water reaches Flood is under it at once* — **Body, DC 13, or 2d6 and swept back to Room 3.**
 
 **The old drain from the riverbank comes in here** (The gate, Other ways through).
 
@@ -245,15 +253,15 @@
 
 **A broad stair climbing in shallow steps**, *dry, the old kingdom's handrail cut into the wall.* **Hook: three notches.**
 
-**A hook in a ring on the fourth step's riser — a loose stone.** **The runners' cache:** two flasks of lamp oil, fifty feet of rope, four days of hard rations, a tin with **12 gold** in it, and **a tide-table card** — *a runner's rhythm, in Harlock's hand:* **"Stair at Flood. Line at Slack. Never at Rising."** *It makes sense in Zone 2.*
+**A hook in a ring on the fourth step's riser — a loose stone.** **The runners' cache:** two flasks of lamp oil, fifty feet of rope, four days of hard rations, a tin with **12 gold** in it, and **a card of water times** — *a runner's rhythm, in Harlock's hand:* **"Stair at Flood. Line at Slack. Never at Rising."** *It makes sense in Zone 2.*
 
 **Exits:** Room 3 · Room 6.
 
 ### 6. Custodian Crossing — *Line*
 
-**A plank bridge across a deep channel, tide paint thick on every pillar.** **A door with a key sigil** at one end, *a cold blue-white glow showing under it* — **a restricted conditioning station.** *The water behind it "behaves strangely before any treatment is applied to it at all"* (`places/capital/the-waterworks.md`, The Quiet Arm). **Locked to anyone below Sluicewright rank.** *A GM hook, not a room tonight.*
+**A plank bridge across a deep channel, paint lines thick on every pillar.** **A door with a key sigil** at one end, *a cold blue-white glow showing under it* — **a restricted conditioning station.** *The water behind it "behaves strangely before any treatment is applied to it at all"* (`places/capital/the-waterworks.md`, The Quiet Arm). **Locked to anyone below Sluicewright rank.** *A GM hook, not a room tonight.*
 
-**At Rising and Falling, a Custodian patrol walks the crossing** — *three, checking the tide paint.* **They are not in on Grieve's deal.**
+**At Rising and Falling, a Custodian patrol walks the crossing** — *three, checking the paint lines.* **They are not in on Grieve's deal.**
 
 - **A chit** (5 gold at the gate): they don't look twice.
 - **Talk**: *"Grieve sent us to look at the intake line"* — **Mind, DC 13.**
@@ -295,9 +303,9 @@
 
 ## Zone 2 — the Old Halls
 
-**The old kingdom's own work.** *No tide paint past the Threshold — the Custodians don't come here. Pillars, carved arches, dry dust in places the water hasn't reached in a long time.*
+**The old kingdom's own work.** *No paint lines past the Threshold — the Custodians don't come here. Pillars, carved arches, dry dust in places the water hasn't reached in a long time.*
 
-**The runners' route:** 9 → 10 → *(the tide-lock door)* → 16.
+**The runners' route:** 9 → 10 → *(the float-lock door)* → 16.
 
 ### 9. Hall of Pillars — *High*
 
@@ -311,15 +319,15 @@
 
 **A stair spiralling down, every step carved with a number.** **At the bottom, a stone door with no handle.** *Behind a grille beside it, a stone float in a dry sump.*
 
-**The tide-lock: at Flood, water fills the sump, the float rises and lifts the bar.** **The door opens at Flood and Slack, and closes at Falling.** *Runners waited here for the water* — **"Stair at Flood"** (Room 5's card). **Forcing it: Body, DC 19, loud — roll for a wanderer.**
+**The float-lock: at Flood, water fills the sump, the float rises and lifts the bar.** **The door opens at Flood and Slack, and closes at Falling.** *Runners waited here for the water* — **"Stair at Flood"** (Room 5's card). **Forcing it: Body, DC 19, loud — roll for a wanderer.**
 
 **The runners' waiting cache** *(2026-12-20)*: **a hook in a ring on the fortieth step** — *a loose riser.* **Two LONG BREATH, a RUNNER'S VINEGAR and a SANCTUARY GREEN** (`items/sunken-run-items.md`), *a few candle stubs, and a cup with five dice in it — somebody played liar's dice here, waiting for the water.*
 
 **One of the five is a piece of the Mangy Dog's set — and it's magic** *(Drew, 2026-12-20: "for Flint's collection")*. **The tell:** *bone-white and worn smooth among four plain wooden ones; it comes up six a little more often than it should, and it's warm in the hand.* **What it does is still Drew's call** (`items/the-mangy-dogs-dice.md`, What they do). **How it got onto a runners' stair is open.**
 
-**The cable runs down the stair beside the numbers** *and goes through the stone beside the tide-lock door, in its own bored hole.*
+**The cable runs down the stair beside the numbers** *and goes through the stone beside the float-lock door, in its own bored hole.*
 
-**Exits:** Room 9 · the tide-lock door → Room 16.
+**Exits:** Room 9 · the float-lock door → Room 16.
 
 ### 11. The Wardroom — *hidden, High, sealable*
 
@@ -335,7 +343,7 @@
 
 **A round shaft dropping into the dark, a carved lip, an iron ring for a rope.** *Anything said here comes back from below.* **Any loud noise — a fight, a fall, a shout — rings through the halls: the next wanderer roll is automatic.**
 
-**A rope down reaches the Wrack Line** (Room 16) — *a shortcut past the tide-lock, arriving loud, in the middle of the Brood.*
+**A rope down reaches the Wrack Line** (Room 16) — *a shortcut past the float-lock, arriving loud, in the middle of the Brood.*
 
 **Exits:** Room 9 · the shaft → Room 16.
 
@@ -348,7 +356,7 @@
 
 **Three Weaver cables run the length of the gallery** *and join at an iron splice box by the far door, purple-edged at the seams with the lanterns out. From there one thick line goes on into the Spinner Loft.* **The levers are the old kingdom's, and nothing to do with the cables.**
 
-**The puzzle is the order.** **Fish, then Bowl: the Brood Cistern drains** — *for the rest of the Run, the Mother spawns one Wrackclaw a turn whatever the tide, and her water is a mud floor* (`bestiary/wrack-mother.md`, Traits). **Bowl first: the water has nowhere to go but back up into the gallery** — **Body, DC 13 each, or 2d6 and swept down to Room 16, alone.** *The levers settle back; try again next tide.*
+**The puzzle is the order.** **Fish, then Bowl: the Brood Cistern drains** — *for the rest of the Run, the Mother spawns one Wrackclaw a turn whatever the water is doing, and her water is a mud floor* (`bestiary/wrack-mother.md`, Traits). **Bowl first: the water has nowhere to go but back up into the gallery** — **Body, DC 13 each, or 2d6 and swept down to Room 16, alone.** *The levers settle back; try again the next time the water comes to Flood.*
 
 **Exits:** Room 9 · Room 14.
 
@@ -390,15 +398,15 @@
 
 ## Zone 3 — the Brood
 
-**Where the swarm lives.** *Weed and web on everything, the smell of low tide, things moving under the water.*
+**Where the swarm lives.** *Weed and web on everything, the smell of wet mud and rot, things moving under the water.*
 
 ### 16. The Wrack Line — *Line*
 
 **A long flooded gallery where the swarm hauls what it catches.** **At Ebb, two Wrackclaws. At Flood, a Wrack Hauler, a Wrack Spinner and two Wrackclaws.** *Runners crossed it at Slack* — **"Line at Slack."**
 
-**The Weaver cable runs the length of it on brackets above the waterline** — *in from the tide-lock door, out up the Climb.*
+**The Weaver cable runs the length of it on brackets above the waterline** — *in from the float-lock door, out up the Climb.*
 
-**Exits:** Room 10 (tide-lock) · Room 12 (shaft) · **Bowl** → Room 17 · Room 18 · **Open Hand** → Room 19.
+**Exits:** Room 10 (float-lock) · Room 12 (shaft) · **Bowl** → Room 17 · Room 18 · **Open Hand** → Room 19.
 
 ### 17. The Brood Cistern — *Low* — **the Wrack Mother**
 
@@ -416,7 +424,7 @@
 
 **Where the swarm stores what it catches** — *bundles in web along the walls, some old, some not.*
 
-**Nettle, alive** — *Giblets' other porter, a ghoul, webbed to the wall for nine days and cheerful about it in a way that isn't quite right.* **Nettle knows the Run, the hooks and the Bazaar door**, *and will carry a crate if someone carries them first.* **Their crate is here.** *Plus **about 30 gold** in mixed coin from older bundles* — **and two SANCTUARY GREENS** *off a porter from a run that went wrong* (Crates from failed runs, below).
+**Nettle, alive** *(settled, Drew, 2026-12-22)* — *Giblets' other porter, a ghoul, webbed to the wall for nine days and cheerful about it in a way that isn't quite right.* **Nettle knows the Run, the hooks and the Bazaar door**, *and will carry a crate if someone carries them first.* **Their crate is here.** *Plus **about 30 gold** in mixed coin from older bundles* — **and two SANCTUARY GREENS** *off a porter from a run that went wrong* (Crates from failed runs, below).
 
 **Nettle's satchel hangs on a spur of wall just out of their reach: two RUNNER'S VINEGAR.** *"If I could've reached it, I wouldn't still be here."* (`items/sunken-run-items.md`)
 
@@ -426,20 +434,20 @@
 
 ### 19. The Climb — *High*
 
-**A stair shaft going up**, *iron rungs where the stone has worn smooth, the first warmth since the station.* **Hook: the first one in a long while** — *the runners' route resumes.* **The Weaver cable climbs the shaft beside the rungs**, *on up toward the Bazaar junction and the city.*
+**A stair shaft going up**, *iron rungs where the stone has worn smooth, the first warmth since the station.* **The stone changes on the way up: granite triangles at the bottom, squared blocks by the top** *(Drew, 2026-12-22)*. **Hook: the first one in a long while** — *the runners' route resumes.* **The Weaver cable climbs the shaft beside the rungs**, *on up toward the Bazaar junction and the city.*
 
 **Exits:** Room 16 · Room 15 *(the Crown Way)* · Room 20.
 
 ### 20. The Bazaar Junction
 
-**"A service junction like a hundred others"** (`places/capital/the-waterworks.md`, The Hidden Pocket). **A door with an eye-shaped peephole.** *Nettle opens it; knocking gets a long look through the hole.* *Giblets' token was in Room 4's satchel, which isn't there as played — if Drew wants a token, the porter who carried it is still missing.* **Beyond it, the Underground Bazaar** (`places/capital/underground-bazaar.md`).
+**"A service junction like a hundred others"** (`places/capital/the-waterworks.md`, The Hidden Pocket). **Rectangular stone, all of it: this is the current city's work.** **A door with an eye-shaped peephole.** *Nettle opens it; knocking gets a long look through the hole.* *Giblets' token was in Room 4's satchel, which isn't there as played — if Drew wants a token, the porter who carried it is still missing.* **Beyond it, the Underground Bazaar** (`places/capital/underground-bazaar.md`).
 
 ---
 
 ## What it pays
 
 - **Harlock's fee** for the run — *already arranged* (`characters/harlock.md`, Threads — The capital runs).
-- **Giblets**, for the crates and for Nettle: *a meal on the house, the line skipped, and a FourthEye as a tip — which he thinks of as generous* (`places/capital/underground-bazaar.md`). **Gold for the recovered crates is Drew's number.**
+- **Giblets**, for the crates and for Nettle: *a meal on the house, the line skipped, and a FourthEye as a tip — which he thinks of as generous* (`places/capital/underground-bazaar.md`). **50 gold a crate** *(Drew, 2026-12-22)* — *250 for the party's five, and 50 more for each one they find on the way* (Crates from failed runs, below).
 - **Grieve**, if the Mother dies: **the toll waived for good**, *and a Station Chief who owes them.*
 - **Loot along the way:** 12 gold and supplies (Room 5) · 40 gold in old coin (Room 11) · ~25 gold and a flood lance (Room 14) · ~30 gold (Room 18).
 - **Potions and gear** *(Drew asked for them, 2026-12-20 — full entries in `items/sunken-run-items.md`)*:
@@ -474,11 +482,8 @@
 ## Open
 
 - **The name of the Run, its rooms and its creatures** — all placeholders.
-- **Whether the Quiet Arm comes in from the southeast** (What it is, above).
-- **Whether Harlock's sign is a fishhook.**
-- **How many crates** — four is the suggestion.
 - **The tolls** — scaled to the party's purse.
-- **What Giblets pays for a recovered crate.** ~~**What the flood lance does**~~ *— set: a Tier 1 weapon this party will sell rather than wield (Drew, 2026-12-20; `items/sunken-run-items.md`).*
+- ~~**What Giblets pays for a recovered crate**~~ *— set: 50 gold apiece (Drew, 2026-12-22).* ~~**What the flood lance does**~~ *— set: a Tier 1 weapon this party will sell rather than wield (Drew, 2026-12-20; `items/sunken-run-items.md`).*
 - **Where the Weaver hatch in the Spinner Loft goes**, and **who the repair crew were.**
 - **Where the Wrack Mother came from** (`bestiary/wrack-mother.md`).
 

@@ -82,7 +82,7 @@
 
 ## Open
 
-- **The pay** — 30 suggested
+- ~~**The pay** — 30 suggested~~ *Settled at the table: 275 gold, split evenly* (`campaign/session-2-log.md`, Harlock's crate).
 - ~~**Whether Amelia lets it off the deck**, and what she says to Harlock afterwards~~ *Settled (2026-12-11): the crate moved smoothly and sits at Buttons and Such.*
 - **Who sets the crate up**, and whether the party sees them
 - **Whose stall Buttons and Such is**

@@ -2,7 +2,7 @@
 
 Glasslight Reach, Turnroot Weald, and Vulture's Nest form a rough triangle — Glasslight Reach to the north, Turnroot Weald to the southwest, Vulture's Nest to the southeast. Eclipseria sits at the center of that triangle. Ashfall Wastes sits below Turnroot Weald; the Abyssal Ruins sit below Vulture's Nest.
 
-The Capital is roughly 8 days of travel from each major hub. Major hubs are roughly 13 days of travel apart from each other, extrapolated from that same measurement. The Regency maintains the roads and halfway-inns between them.
+The Capital is roughly **13 days** of travel from each major hub. Major hubs are roughly **21 days** of travel apart from each other, extrapolated from that same measurement *(Drew, 2026-12-22 — the players wanted a larger world; these were 8 and 13)*. The Regency maintains the roads and halfway-inns between them. *The party's own voyage from Vulture's Nest to the capital, by river, took 13 days with a few stops and no dawdling* (`campaign/voyage-to-the-capital.md`), *and Harlock's freight takes two weeks each way* (`characters/harlock.md`).
 
 ## The Kings Road
 
@@ -11,9 +11,11 @@ Three segments: a spoke from each corner in to the Capital at the center. All th
 Where the roads are the Regency's arteries, the rivers and paths are everyone else's.
 
 The three roads:
-- Glasslight Reach ↔ Eclipseria
+- Glasslight Reach ↔ Eclipseria — the Lantern House sits on this one, roughly at the midpoint *(named 2026-12-22)*
 - Turnroot Weald ↔ Eclipseria — the Milestone sits on this one, roughly at the midpoint
 - Vulture's Nest ↔ Eclipseria — the Kings Road Inn sits on this one, roughly at the midpoint
+
+**Each road also has two smaller stops, about three days in from either end** *(added 2026-12-22, with the longer distances)*: **Spokeshave** and **Applegate** on the Nest road, **Cordpost** and **Longwait** on the Turnroot road, **Plumb** and **Bellwether** on the Glasslight road (`places/kings-road-stops.md`). *Private places, not Regency ones: no guards, no register.*
 
 Turnroot Weald
 wrapping the northeastern edge of the Ashfall Wastes, a sentient forest that insulates the rest of the continent from the barren lands beyond.
@@ -33,9 +35,11 @@ Waterfalls drive the circuit itself — climbing and falling, the push that keep
 
 **It touches the Unheld in exactly one place.** A narrow river runs down through the Glasslight cliffs to a quay at the bottom, and there the water turns to threshold. Nothing sails past that point (`places/glasslight-reach.md`). That single meeting is why the Masons, the Cartographers' Guild and the People of Promise are all stacked on the same cliff, and it is the only way anything has ever come the other way (`places/the-coil.md`).
 
-**Fast tide and slow tide.** The river tide is not a rise and fall. The water level barely moves; what changes is **how fast the water is going**. A stretch on **fast tide** runs hard and quick, and a stretch on **slow tide** goes sluggish and heavy. Every sailor on the continent talks in those two words and nobody talks about depth.
+**Fast tide and slow tide.** The river tide is not a rise and fall. The water level barely moves; what changes is **how fast the water is going**. A stretch on **fast tide** runs hard and quick, and a stretch on **slow tide** goes sluggish and heavy. Every sailor on the continent talks in those two words and nobody talks about depth. **High tide and low tide belong to the Unheld and nowhere else** *(Drew, 2026-12-22)*. *Where water inland rises and falls on a rhythm, something local is moving it, and that isn't a tide: the Custodians' gates under the capital* (`places/capital/the-waterworks.md`, What It Is), *and the halls of the Drowned Temple* (`places/the-drowned-temple.md`, 3. The breathing halls).
 
-**The two ends of the web are always on opposite tides.** When it is slow tide near the coast, it is fast tide near the capital. When the coast runs fast, the capital goes slow. The same network is doing two different things at the same hour, and which one a given stretch is doing depends entirely on where it sits between those ends.
+**The rivers near the coast and the rivers around Eclipseria are always on opposite tides** *(Drew, 2026-12-22)*. When the coastal rivers run fast, the central ones go slow, and the other way round. **The web has no ends** — it is circular and enclosed, and what it has instead is a middle and an outer edge. The same network is doing two different things at the same hour, and which one a given stretch is doing depends on how far out from the middle it sits.
+
+**A tide lasts about six hours** *(Drew, 2026-12-22)*: six fast, six slow, twice a day, turning at the coast and the centre at the same time in opposite directions. *Now and then a slow tide runs long, and that is the one the stiltwood cutters wait for* (`flora/stiltwood.md`, Harvesting).
 
 **The Unheld sets the clock.** Fast tide at the capital matches the timing of the Unheld's own high tide at the coast — the grey water is what the whole web is keeping time with, whatever the local stretch happens to be doing about it. That is the one fixed correspondence, and it is why a Vulture's Nest sailor can tell you what the capital's water is doing without having been there.
 
@@ -99,6 +103,12 @@ Bearings are rough compass sense, not survey lines. "Northeast" means *that gene
 | The sandstone high country | north | Vulture's Nest | `places/vultures-nest.md`, The Shape of the Ground — cliffs directly north, rising into mountains; no road goes that way |
 | Briarwatch | east | Turnroot Weald | `places/briarwatch.md` — on the Weald's eastern edge |
 | Quillet | southeast | Eclipseria | `places/quillet.md` — on the Vulture's Nest spoke, a day inside the Kings Road Inn |
+| Spokeshave | northwest | Vulture's Nest | `places/kings-road-stops.md` — on the Nest spoke, about 3 days from the Nest |
+| Applegate | southeast | Eclipseria | `places/kings-road-stops.md` — on the Nest spoke, about 3 days from the capital |
+| Cordpost | northeast | Turnroot Weald | `places/kings-road-stops.md` — on the Turnroot spoke, about 3 days from the Weald |
+| Longwait | southwest | Eclipseria | `places/kings-road-stops.md` — on the Turnroot spoke, about 3 days from the capital |
+| Plumb | south | Glasslight Reach | `places/kings-road-stops.md` — on the Glasslight spoke, about 3 days from the Reach |
+| Bellwether | north | Eclipseria | `places/kings-road-stops.md` — on the Glasslight spoke, about 3 days from the capital |
 | Shunka island | north | Eclipseria | `factions-and-races/races-shunka.md` — a river-web island in the web's northernmost reaches, slightly west of true north |
 | Shunka island | south | Glasslight Reach | `factions-and-races/races-shunka.md` |
 | Lizardkin island | southeast | Shunka island | `factions-and-races/races-lizardkin.md` — off the Shunka island's lower east coast; the Vessk |
@@ -111,15 +121,15 @@ Bearings are rough compass sense, not survey lines. "Northeast" means *that gene
 - Briarwatch is cut into **Turnroot Weald's own eastern edge**, and its western fence is the boundary against the Weald.
 - Forget-Me-Not Island lies **near Gharial** (`places/forget-me-not-island.md`); no bearing set.
 
-**Distances.** The Capital is roughly 8 days from each of the three hubs. The hubs are roughly 13 days from each other. The Kings Road runs as three spokes, hub to centre — so the Turnroot spoke runs **northeast** from the Weald toward Eclipseria, and the Glasslight spoke runs **south** from the Reach.
+**Distances.** The Capital is roughly 13 days from each of the three hubs. The hubs are roughly 21 days from each other *(Drew, 2026-12-22)*. The Kings Road runs as three spokes, hub to centre — so the Turnroot spoke runs **northeast** from the Weald toward Eclipseria, and the Glasslight spoke runs **south** from the Reach.
 
-**Past the hubs is further than the hubs.** The Abyssal Ruins are **roughly 15 days' walk from the Capital** (set 2026-09-19), and that number is the sum of two legs rather than a fact on its own: 8 days Capital to Vulture's Nest on the Nest spoke, then **roughly 7 days south from the Nest to the Ruins** off the road. *Worth seeing plainly, because it is the part that is easy to get wrong: the Ruins are not a hub, so the 13-day hub-to-hub figure does not apply to them. The leg past the Nest is very nearly a spoke's worth of walking in its own right, which is what makes the Ruins remote rather than merely southern — and it is walking, not road.*
+**Past the hubs is further than the hubs.** The Abyssal Ruins are **roughly 20 days' walk from the Capital** (reset 2026-12-22), and that number is the sum of two legs rather than a fact on its own: 13 days Capital to Vulture's Nest on the Nest spoke, then **roughly 7 days south from the Nest to the Ruins** off the road. *Worth seeing plainly, because it is the part that is easy to get wrong: the Ruins are not a hub, so the 21-day hub-to-hub figure does not apply to them. The leg past the Nest is another week of walking after the road has already ended, which is what makes the Ruins remote rather than merely southern — and it is walking, not road.*
 
 **Or it is a river, most of the way** *(Drew, 2026-10-03)*. **A river runs south from the Nest toward the Ruins**, and a boat can sail most of that leg, leaving a short walk at the end to the rim. The seven days are the figure on foot. *It is the same water that makes Gharial a swamp island south of the Nest* (`places/gharial.md`), and it is how the Holly Mint took Kevin to the University and brought him and Chris back (`campaign/kevin.md`, From session 0). Ashfall sits the same way below Turnroot Weald and has no figure written; it should get one from the same arithmetic when somebody needs it.
 
 **Both northern islands are river-web islands, not sea islands.** The Shunka hold one in the **northernmost reaches of the river web** — slightly west of true north, and south of Glasslight Reach, which keeps the Reach's claim to the northernmost edge of the known world and the Soft Edge's claim to the northernmost water. The Lizardkin hold a smaller island off the Shunka island's lower east coast.
 
-That they are both on the web matters more than where they sit. It is why the Lizardkin are a **river** people rather than a coastal one, why two peoples on separate islands were ever in each other's way, and why reaching either of them from Vulture's Nest is a long haul up the web rather than a sea crossing — the Nest being the densest point of the same network they live at the far end of.
+That they are both on the web matters more than where they sit. It is why the Lizardkin are a **river** people rather than a coastal one, why two peoples on separate islands were ever in each other's way, and why reaching either of them from Vulture's Nest is a long haul up the web rather than a sea crossing — the Nest being the densest point of the same network they live at the far northern edge of.
 
 **Coordinates** exist only on the Session 1 stretch, on a relative grid: the Unheld shoreline at roughly (0, −11), the Roadhouse at (0, −7) (`quests/washed-ashore.md`, `places/roadhouse.md`). Nothing else in the world is gridded and nothing needs to be.
 
@@ -134,7 +144,7 @@ Not an oversight — these have no established position and a file that gives th
 
 ### Resolved — Briarwatch
 
-`places/briarwatch.md` used to open with Briarwatch **a day's travel west of Vulture's Nest** *and* cut into Turnroot Weald's edge. Those couldn't both hold: the hubs are ~13 days apart, so one day west of the Nest is nowhere near the Weald.
+`places/briarwatch.md` used to open with Briarwatch **a day's travel west of Vulture's Nest** *and* cut into Turnroot Weald's edge. Those couldn't both hold: the hubs are ~21 days apart, so one day west of the Nest is nowhere near the Weald.
 
 **The Weald adjacency won**, because everything load-bearing about Briarwatch hangs off it — the Masons' fence, the Weald's encroachment, the Root Heart's redirected growth, and Aege's own "a forest that presses right up against Briarwatch's own western edge." The Vulture's Nest day count was doing nothing but placing it, and placing it wrong.
 
@@ -149,14 +159,15 @@ Briarwatch is now described by what it touches: the Weald's eastern edge, two da
 | Turnroot Weald | Southwest | Sentient forest; wraps Ashfall's northeastern edge |
 | Ashfall Wastes | South of the Weald | Ash-buried ruins; strange heat |
 | Vulture's Nest | Southeast | Heart of the river web; trade centre |
-| Abyssal Ruins | South of the Nest | Vast warped ancient site; ~7 days south of the Nest, ~15 from the Capital |
+| Abyssal Ruins | South of the Nest | Vast warped ancient site; ~7 days south of the Nest, ~20 from the Capital |
 | Briarwatch | The Weald's eastern edge | Farmland claim; two days inland from the shoreline |
 | Quillet | Kings Road, Nest spoke, capital side | Farm village struck from the register eleven years ago |
+| Spokeshave, Applegate, Cordpost, Longwait, Plumb, Bellwether | Kings Road, two to a spoke | Small unofficial stops (`places/kings-road-stops.md`) |
 | The Roadhouse | (0, −7) on the Session 1 grid | Regency waypoint between shoreline and Briarwatch |
 | Canille | Lake northeast of the Nest | Island village; still water |
 | Pneum | Lake northeast of the Nest | Sleeping village |
 | Apnea | Own lake southwest of the Nest | Hospice island; the dreaming layer |
-| Shunka island | Northernmost reaches of the river web, south of Glasslight | Homeland of the Shunka; slightly west of true north |
+| Shunka island | Northernmost reaches of the river web, south of Glasslight | Homeland of the Shunka; slightly west of true north. Rolling grassland, with mountains where the centre of power sits |
 | Lizardkin island | River web, off the Shunka island's lower east coast | Homeland of the Lizardkin, called the Tithebound |
 | The Coil | Deep lake east of the Nest | Doesn't appear on charts; the Ferryman knows where to look |
 

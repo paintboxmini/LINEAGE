@@ -42,7 +42,7 @@ Filled doesn't mean one bearer. Living beings, Resonant Items, and Resonant Plac
 References continuity and persistence. Identity across moments.
 
 ### Trust and Change
-**Named Archons:** Elias, the Thorne Whip, Turnroot Weald.
+**Named Archons:** Elias, the Thorne Throne *(once Elias's whip — `quests/turnroot-weald-adventure.md`, The Thorne Throne)*. *Turnroot Weald is aligned here too, but stops one stage short of Archon* (Drew, 2026-12-22) *— Elias never holds still long enough for the place to catch up* (`world/resonant-places.md`, Known Resonant Places).
 
 **Nothing changes unless something moves toward what it doesn't understand yet, and that takes trust.** Not trust in a person — trust as the willingness to go on toward ground you cannot see from here. Uncertainty isn't the other half of this Seat, it's the ground the whole domain stands on: where there is nothing to be uncertain about, there is nothing to trust and nothing changes.
 
@@ -90,7 +90,13 @@ Doesn't offer the destination. Doesn't promise the destination is good. Only tha
 
 *"That's all I know"* is not modesty. It's the entire domain, spoken honestly.
 
-### Hope and Possibilities 
+### Hope and Possibilities
 
+*No bearer is written.*
 
+---
 
+## Not Yet Set
+
+- **Silas, Lysander and Mira are names and nothing else.** Silas (Grief and Memory), Lysander (Fear and Time) and Mira (Harvest / Fertility) have no page, and no other file mentions them.
+- **Aege's Seat isn't on this list.** `world/resonant-people.md` aligns her with **Life and Death**, and no Seat above carries that name.

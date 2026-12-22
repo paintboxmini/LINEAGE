@@ -9,6 +9,8 @@ The Unheld does not behave randomly. The changes it imparts follow patterns that
 
 Whatever the Unheld really is, it does not travel upstream, and it cannot be carried. Grey water scooped at the coast and walked inland arrives as ordinary water. Everyone knows this — it is the single most widely held piece of common knowledge about the Unheld, which is precisely what makes it useful to a man with a resonant ring and a congregation (`characters/wade.md`, The Communion).
 
+**It has a high tide and a low one, like any sea**, about six hours each, twice a day — the only tide in the world that rises and falls (`world/geography-overview.md`, Fast tide and slow tide). At low tide it bares rock for a few hours at a stretch (`characters/wade.md`), and that is when Wade's people walk down to fill their vessels. **Its high tide sets the rivers' clock:** when it stands high at the coast, the water runs fast at the capital.
+
 ## How People Understand It
 
 To the masses: It is grey water. Mysterious and a fact of life. You don't sail it. You don't fish it. You don't speak of it often. It is simply there, at the edges, as it has always been. The edge of the world.

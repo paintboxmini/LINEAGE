@@ -18,7 +18,7 @@
 
 **Lush, close forest over old stone.** Through the trees, **a temple roof broken open to the sky**, green to the eaves. **One way up: a stair from the beach, choked in vine.** *There is nothing else on the island to wander toward, and the stair is obvious.*
 
-**It was a temple of the Rivers** — *far older than the one in the capital* (`places/capital/capital.md`, The Temple District). **The tide comes into its lower halls and goes out again**, the way the capital's temple teaches that the rivers breathe.
+**It was a temple of the Rivers** — *far older than the one in the capital* (`places/capital/capital.md`, The Temple District). **The water in its lower halls runs out and comes back**, and it isn't the river tide doing it (Why the halls breathe, below).
 
 ---
 
@@ -44,22 +44,26 @@
 
 **The nave is open to the sky, the floor carved with a river running from the door to a wide stone basin at the far end.** **Stairs beside the basin go down into the lower halls.** *Wet stone, the smell of a riverbank, a line of weed on every wall at the same height.*
 
-### 3. The tide halls — puzzle
+### 3. The breathing halls — puzzle
 
 **The lower halls breathe.** **The water runs out for three rounds, then comes back in for two** — *a pulse and a pause, over and over.*
 
 **The clue is on the walls, not in anybody's mouth:** *the weed line, and a carved frieze of a river drawn as three long strokes and two short ones* — **out, out, out, in, in.** *A party that counts it walks the halls dry.*
 
+**Why the halls breathe — GM only** *(Drew, 2026-12-22)*. **The water learned it from the worshippers.** For centuries the faithful sang here, three beats of song and two of silence, and the water still keeps time after they're gone. **The frieze is that song, written down** — *the long strokes are sung, the short ones are kept silent.* A place takes on whatever is repeated in it for long enough, which makes this a Resonant Place of **Song and Silence** (`world/resonant-places.md`). *The Silent Choir opens off the pool because it belongs to the same Seat.*
+
+*It has nothing to do with the river tide, which changes speed and not height* (`world/geography-overview.md`, Fast tide and slow tide), *and nobody works it. The pool in the capital's temple rises and falls too, but that is the Custodians' gates* (`places/capital/capital.md`, Temple of the Rivers).
+
 - **Caught by the water coming in:** Body Save DC 13, **or 1d6 and swept back to the stair.**
-- **At low water, the offering pool at the bottom drains** — *and its floor is the plunder* (below).
+- **While the water is out, the offering pool at the bottom drains** — *and its floor is the plunder* (below).
 
 ### 4. The drowned faithful — combat
 
 **When someone takes from the offering pool, the faithful rise out of it** — *three of them, people who went into the temple's water a long time ago and did not come out the same.* **Run them on the Corrupted Bather sheet** (`bestiary/corrupted-bather.md`): **Mind 2 / Body 3 / Soul 3, HP 17**, *the Unraveling State trait as written — they change from turn to turn.*
 
-**The tide is the clock.** **When the water comes back in, anyone still in the pool takes 1d6 and is swept to its edge** — *the faithful are not.*
+**The water is the clock.** **When it comes back in, anyone still in the pool takes 1d6 and is swept to its edge** — *the faithful are not.*
 
-*Measured* — **three: about 93% on paper; four: about 67%.** **Three, with the tide running, is the fight.**
+*Measured* — **three: about 93% on paper; four: about 67%.** **Three, with the water moving, is the fight.**
 
 ### 5. The Silent Choir — puzzle
 
@@ -74,7 +78,7 @@
 
 ## The plunder — about 600 gold
 
-**The offering pool's floor, at low water** — *centuries of offerings to the river, sunk and kept.*
+**The offering pool's floor, while the water is out** — *centuries of offerings to the river, sunk and kept.*
 
 | | |
 |---|---|
@@ -89,13 +93,14 @@
 
 ## Running it in one night
 
-**Storm → beach → vine arch → snakes → nave → tide halls → pool and the faithful → (the Choir, if they want it) → back to the ships.** *About one fight an hour, with a puzzle either side of each.* **If time runs short, skip the Choir; if it runs long, skip the snakes** *and let them climb.*
+**Storm → beach → vine arch → snakes → nave → breathing halls → pool and the faithful → (the Choir, if they want it) → back to the ships.** *About one fight an hour, with a puzzle either side of each.* **If time runs short, skip the Choir; if it runs long, skip the snakes** *and let them climb.*
 
 ## Open
 
+- ~~**Why the lower halls breathe**~~ *— set (Drew, 2026-12-22): the water learned it from centuries of singing (3. The breathing halls).*
 - **The island's name, and the temple's**
 - **Whether the faithful were the temple's own priests**
-- **Anything the party can bring back to the capital's Temple of the Rivers** — *Fenn, the pool-keeper, would want to hear about a temple where the water still breathes* (`places/capital/capital.md`)
+- **Anything the party can bring back to the capital's Temple of the Rivers** — *Fenn, the pool-keeper, would want to hear about a temple where the water still breathes and nobody works it* (`places/capital/capital.md`)
 
 ## Related Documents
 

@@ -136,7 +136,7 @@ Deal X damage to any enemy that successfully hits you with a melee attack. Appli
 **Thorns stacks additively into a single value**, the same way Armour does — Thorns 2 and Thorns 1 held at once are Thorns 3, dealt to every melee attacker for the rest of the fight. Not consumed, so stacks add rather than queue.
 
 **(5) Unpreventable**
-Damage that cannot be defended against. It ignores every defense that applies to attack damage — Armour, Resist, and reassignment (Protect) — because those defend only against attacks. Thorns, status damage, and HP costs are unpreventable: they land on their target in full and cannot be reduced, reassigned, or capped.
+Damage that cannot be defended against. It ignores every defense that applies to attack damage — Armour, Resist, and reassignment (Protect) — because those defend only against attacks. Thorns, status damage, and HP costs are unpreventable: they land on their target in full and cannot be reduced or reassigned. The one limit is that nothing takes a standing combatant below 0 HP (`rules/combat.md`, Collapse & Death). Temporary HP still absorbs it, except for HP costs (Temporary HP, below).
 
 **(9) Ward**
 Prevent the next Debuff (above) applied to you. Triggers automatically the instant a qualifying Debuff would apply — no declaration required. Expires on use.
@@ -181,6 +181,29 @@ Not a keyword — a shared mechanic. Some cards change one of your stats for a c
 **All three stats touch max HP** *(changed 2026-08-06 to match the HP formula's own three-stat shape — Body at 4×, Mind and Soul at 1× each; previously Body was the only stat that did. Body's multiplier went from 3× to 4× on 2026-09-06, widening the HP spread so Body carries more of it.)*. If a loss puts your current HP above the new maximum, current HP falls to the maximum; if your maximum reaches 0 you Collapse. Increasing max HP does not increase current HP.
 
 A stat change lasts for the combat unless a card says otherwise, then the stat — and any max HP, hand size, or initiative it moved — returns to normal. This applies to every current and future stat-changing card; the card only states the stat and amount.
+
+---
+
+## Temporary HP
+
+**Temporary HP absorbs damage before your regular HP does** *(Drew, 2026-12-22)*. Not a keyword — a shared mechanic, granted by things like Rusted Armor (`items/turnroot-weald-items.md`).
+
+- **Armour comes first.** Armour and every other reduction apply to an attack before the damage reaches temporary HP (`rules/combat.md`, Damage Pipeline).
+- **Unpreventable damage uses it up** like any other damage: Thorns and status damage included.
+- **It can't pay an HP cost.** Those come out of your regular HP (Paying HP, below).
+- **Once it's gone, it's gone.** It can't be healed or replenished.
+- **It stacks.** 5 temporary HP and 1 more is 6.
+
+---
+
+## Paying HP
+
+**You can't pay HP you don't have** *(Drew, 2026-12-22)*. With 2 HP, you can't pay 3. Not a keyword — a shared mechanic, for anything that says *Pay X HP*.
+
+- **If you can't pay, you don't get what it buys.** A card with the cost on its Attack line can't be played as an attack, and an Effect or Defense Effect that starts with one does nothing.
+- **If you choose the amount**, as on SHARED BURDEN, you can only choose what you have.
+- **It comes out of regular HP**, never temporary HP.
+- **Paying your last HP is allowed**, and you Collapse (`rules/combat.md`, Collapse & Death).
 
 ---
 

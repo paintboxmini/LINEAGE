@@ -22,7 +22,7 @@ Three questions the table actually needs to answer, in this order:
 
 **This is already how Senshi works.** The Naturalist Collection (`places/capital/gilded-tusk.md`) isn't a menu he wrote in advance — it's built dish by dish from whatever creature the party actually brought him, worked out at the counter each time. Any other crafter in the world runs on the same principle: react to what's in hand, don't roll a formula.
 
-**How many of these effects stack at once isn't this file's rule to state — it's `rules/combat.md`, One drink at a time.** Kevin's Gluttony (`campaign/kevin.md`) is the one named exception to it.
+**How many of these effects stack at once isn't this file's rule to state — it's `rules/combat.md`, One consumable effect at a time.** Kevin's Gluttony (`campaign/kevin.md`) is the one named exception to it.
 
 ---
 
@@ -254,7 +254,7 @@ The Gilded Tusk runs a Naturalist Collection and the kitchen buys (`places/capit
 
 *Full entries: `items/accessories.md`*
 
-Every accessory names a **Skill tag** and grants +1, +2 or +3 to it, and none of them do anything in a fight. They sit on the equipment ladder at half rate — Tier 1 ~100 gold, Tier 2 ~400, Tier 3 ~1,000 — with a one-tier surcharge for anything that buffs a whole Perception mode rather than a trained action (`rules/equipment.md`, Pricing Accessories).
+Every accessory names a **Skill tag** and grants +1, +2 or +3 to it, and none of them do anything in a fight. They sit on the equipment ladder at half rate — Tier 1 ~100 gold, Tier 2 ~400, Tier 3 ~1,000 — with a one-tier surcharge for anything that buffs a whole Perception mode rather than a trained action, which stops at +2 (`rules/equipment.md`, Pricing Accessories).
 
 **Tier 1** — Gripwax Block (Climbing), The Honest Coat (Negotiation), Tallow-Line Spool (Lockpicking), Drover's Whistle (Animal Handling), Riverman's Knotbook (Sailing), Smoked Lens (Forgery), Weighted Hem (Stealth), Salt-Cured Gloves (Fishing).
 

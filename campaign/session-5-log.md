@@ -6,7 +6,7 @@
 
 ## Before they sailed
 
-**Kevin never got with Drew for his text week** (`campaign/session-4-log.md`, Flint's week). **So Flint spent his last time in the Nest hiring full crews for both of the party's ships** — *Fortune's Fancy and the Holly Mint* *(corrected 2026-12-19: this read "Fortune's Fancy and the Water Wing", but the Fancy **is** the Water Wing, renamed in session three — `campaign/session-3-log.md`)* — **and rejoined the party in time to leave.** *The Den, and Barracuda's men trying to grab him, did not happen.*
+**Kevin never got with Drew for his text week** (`campaign/session-4-log.md`, Flint's week). **So Flint spent his last time in the Nest hiring full crews for both of the party's ships** — *Fortune's Fancy and the Holly Mint* *(corrected 2026-12-19: this read "Fortune's Fancy and the Water Wing", but the Fancy **is** the Water Wing, renamed in session three — `campaign/session-3-log.md`)* — **and rejoined the party in time to leave.** **Both ships left the Nest together** *(Drew, 2026-12-22)*. *The Den, and Barracuda's men trying to grab him, did not happen.* **True when this was written, and changed since** *(corrected 2026-12-22)*: **the ambush was played afterwards, outside Dess's shop instead of at the Den, by text and then at the table before session 6. It happened before they sailed** (`campaign/session-4-log.md`, Flint's week; `campaign/fight-record.md`, fight 7).
 
 ## On the water
 

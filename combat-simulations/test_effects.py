@@ -1684,13 +1684,36 @@ def test_shared_burden_is_capped_and_survivable():
     set_table([a, mate, b])
     mate.hp = 1
     a.hp = 18
-    run('Target ally heals up to 5. You lose that much HP.', a, b, allies=[mate])
+    run('Target ally heals up to 5. You pay that much HP.', a, b, allies=[mate])
     check('the ally gained what the caster lost, and no more than 5',
           (mate.hp - 1) == (18 - a.hp) and 0 < mate.hp - 1 <= 5, (a.hp, mate.hp))
     a.hp = 2
     mate.hp = 1
-    run('Target ally heals up to 5. You lose that much HP.', a, b, allies=[mate])
+    run('Target ally heals up to 5. You pay that much HP.', a, b, allies=[mate])
     check('the caster is still standing', a.hp >= 1, a.hp)
+
+
+def test_cannot_pay_hp_you_do_not_have():
+    import engine
+    print('\nPaying HP: not HP you do not have')
+    pool = cardlib.by_name(cardlib.load())
+    repay, tithe = pool['REPAY'], pool['BLOOD TITHE']
+    a, b = duo()
+    a.hand = [repay]
+    a.hp = 2
+    check('at 2 HP, REPAY is not a legal attack', a.playable(b) == [])
+    check('but it can still block', a.playable(b, defending=True) == [repay])
+    a.hp = 3
+    check('at 3 HP it is', a.playable(b) == [repay])
+    a.hp, b.hp = 10, 400
+    engine.resolve_attack(a, b, repay, None, rng=random.Random(0), log=QUIET)
+    check('and attacking with it costs 3', a.hp == 7, a.hp)
+    mate = Combatant('M', 3, 3, 3, deck=[], position=FRONT, team='party')
+    set_table([a, mate, b])
+    a.hp = mate.hp = 1
+    engine.resolve_attack(a, b, tithe, None, rng=random.Random(0), log=QUIET)
+    check('BLOOD TITHE at 1 HP: nothing paid, nobody healed',
+          a.hp == 1 and mate.hp == 1, (a.hp, mate.hp))
 
 
 def test_pull_or_the_rider():
@@ -1915,6 +1938,7 @@ if __name__ == '__main__':
     test_study_reveals_without_a_roll()
     test_study_cycles_up_to_two()
     test_shared_burden_is_capped_and_survivable()
+    test_cannot_pay_hp_you_do_not_have()
     test_pull_or_the_rider()
     test_wounds_shuffled_and_in_hand()
     test_slipstream_is_the_ring_motion()

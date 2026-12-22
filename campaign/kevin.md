@@ -41,7 +41,7 @@
 
 | Stat | Value | Drives |
 |------|-------|--------|
-| Body | 4 | Red card damage; HP weighted 4× |
+| Body | 5 | Red card damage; HP weighted 4× |
 | Mind | 3 | Blue card damage; hand size 3 |
 | Soul | 2 | Green card damage; Initiative 1d6 + 2 |
 
@@ -61,7 +61,7 @@ Chronically shirked his actual studies and rituals to cook instead — and the c
 
 ## Gemstone University
 
-**He reads culinary arts at Gemstone University** — the institution cut into the rim of the Abyssal Ruins (`places/abyssal-ruins.md`, Gemstone University), named by Chris's player, who is a student there for entirely different reasons. **That is where Kevin met Chris** (`campaign/chris.md`).
+**He reads culinary arts at Gemstone University** — the institution cut into the rim of the Abyssal Ruins (`places/abyssal-ruins.md`, Gemstone University), named by Chris's player. **That is how Flint knows Code, and he understands him to be a fellow student** *(Drew, 2026-12-22)*. *That's Flint's understanding, not a fact about Code: what Code was there is Chris's to say* (`campaign/chris.md`, The man who found him).
 
 **He is not a good student and he is barely a student.** He attends. He does not really attend. Nobody is checking, the fees are his father's problem, and *right now they probably don't even know he is gone.* The reference the table reached for was Mugen and Jin — the two of them are not the same kind of person and were never going to be, and that is the fun of it.
 
@@ -96,6 +96,8 @@ No obligation, no summons, no debt, no shipment. He was not asked, he is not owe
 ### His father, and the shape of leaving
 
 Ossian wants his son in the liturgy and has never once said so as an instruction (`characters/ossian.md`). **The pressure is worse for being affectionate.** He loves the boy, he assumes *he'll get it* eventually, he thinks he will find God in his own time — and he also thinks Kevin is not standing up to the responsibility, and does not hide it well.
+
+**Flint sent a letter ahead to tell his father he was coming to the capital** *(Drew, 2026-12-22)*. **It says he left the University as a graduate, which is a fib; that he's been at Vulture's Nest setting up new trade for the family business, and that he's coming home to stock the Holly Mint and send her out on his father's established routes** (`characters/ossian.md`, Not Yet Set).
 
 Kevin's own summary, and it is the most useful line anyone said about the two of them: ***"He treats me bad, but he treats me good."***
 
@@ -169,7 +171,7 @@ Look at what has accumulated: **a ranged d8**, carrying **the most powerful moda
 - **Restocking is a quest, not a shopping trip**, for everything except sapphire crystal. Four of the five loads have to be taken off something that did not want to give them up.
 - **The drinks compete with the rounds** for the same measures of the same rare seasonings (Supply and restocking, above). Three rounds *or* two drinks per session of work — he cannot have both.
 - **The oranges do not compete — they are scarcer instead.** They come off Burnrind (`flora/burnrind.md`), its own supply and a smaller one, so the grenade is genuinely finite rather than a cheap trade off the seasoning budget.
-- **The free action caps how much of it he can spend per turn anyway** (One free action, three things that want it, below). Carrying more does not mean using more.
+- **His turn caps how much of it he can spend anyway**: one with his free action, and a second only by giving up his Action (One free action, three things that want it, below). Carrying more does not mean using more.
 - **And a plain round is genuinely blank** (The Ingredients, below). The floor of this character is low, deliberately.
 
 ---
@@ -291,7 +293,7 @@ His real exchange rate is already written above under Supply and restocking: **o
 
 *What that adds up to is five good shots, three grenades, two drinks and two sessions of prep sitting in a bag* *(Drew, 2026-09-21)* — **and since 2026-10-04, four more grenades in the raw Burnrind** once he makes them up. **He runs dry around the fourth fight**, not the second — a first session where the interesting character is empty by the second encounter is its own kind of failure.
 
-**And the free action is still the actual ceiling.** One a turn, whatever is in the bag (One free action, three things that want it, below). More stock does not mean more per turn; it means more turns before the answer to *load, drink or throw* stops being a choice and starts being whatever is left.
+**And the free action is still the practical ceiling.** One a turn, whatever is in the bag, or two if he gives up his Action (One free action, three things that want it, below). More stock does not mean more per turn; it means more turns before the answer to *load, drink or throw* stops being a choice and starts being whatever is left.
 
 ---
 
@@ -341,7 +343,7 @@ unpreventable damage to every enemy in that position. Single-use.
 
 ### One free action, three things that want it
 
-**This is the interesting cost.** A turn gives one free action and one only, capped regardless of how many you have banked (`rules/combat.md`, Free Actions). Kevin's competes three ways:
+**This is the interesting cost.** A turn gives one free action, and **a second one costs his Action** *(Drew, 2026-12-22;* `rules/combat.md`*, Free Actions)* — *so he can load and drink in the same turn, but he doesn't fire.* Kevin's competes three ways:
 
 - **Chamber a special round** — or GRIND SHOT fires plain. *Plain never costs a free action; the hopper does it.*
 - **Eat or drink** — his own prepared drinks included.
@@ -434,7 +436,7 @@ Range: Both
 "Don't wait for me to finish. Nothing ever finishes."
 ```
 
-**It is the only card in the game that unsticks his actual bottleneck.** Kevin is the one character whose free action is contested — reload, eat or drink, throw an orange, one per turn, every turn — and Chris's and Pat's sit idle. Nothing else relieves that: no card anywhere grants an extra free action, and `rules/combat.md` caps it at one per turn in as many words. That line now names this card as its exception, because **a card may break a rule when it says so on its face and may not break one quietly.**
+**It is the only card in the game that unsticks his actual bottleneck.** Kevin is the one character whose free action is contested — reload, eat or drink, throw an orange, one per turn, every turn — and Chris's and Pat's sit idle. Nothing else relieves that without costing him his Action: no other card grants an extra free action, and `rules/combat.md` caps it at one per turn in as many words. That line now names this card as its exception, because **a card may break a rule when it says so on its face and may not break one quietly.**
 
 **The Defense Effect is the interesting half.** A free action otherwise exists only on your own turn, so ON THE FLY is the one way anybody takes one while being attacked — drinking Still Water for Ward and 3 HP *as the swing comes in*. Measured in the simulator: he blocks with it on a tie and drinks mid-exchange, which nothing else in the corpus can do.
 
@@ -513,7 +515,7 @@ Range: Ranged
 
 - **His ship is the Holly Mint** *(Kevin, 2026-10-03)* — **a temple ship**, one of the family's boats (`characters/ossian.md`, the wine travels). **It took him to the University, and it is how he and Chris got away to the Nest** — up the river that runs south from the Nest toward the Ruins (`world/geography-overview.md`, Past the hubs). At session one it is **docked in the Nest with nothing aboard** — no wine, no pepper, no cargo at all — and it is the boat the Compact's sweep locks down (`campaign/session-1-convergence.md`, And the lockdown is what traps them).
 - **Leadfoot**, renamed from hush petal at his ask (The Ingredients, above).
-- **His ambition** *(after session two)*: **relationships with pirates, a pirate ship of his own, and the Holly Mint kept as the legitimate trader** (`campaign/session-2-log.md`, Between sessions). *Open — and Drew's pitch is that the honest trade runs itself so Flint can go on the raids.*
+- **His ambition** *(after session two)*: **relationships with pirates, a pirate ship of his own, and the Holly Mint kept as the legitimate trader** (`campaign/session-2-log.md`, Between sessions). *Drew's pitch was that the honest trade runs itself so Flint can go on the raids.* **That's now the plan** *(Drew, 2026-12-22)*: **stock the Holly Mint in the capital, send her out on Ossian's trade routes, and let her earn a passive income.** **She pays Flint 20 gold a session, after the crew's wages, and it doesn't start until he has set it all up in person with his father** *(Drew, 2026-12-22)*. *A session with no payment means something happened to the ship. Suggested, not set: it stays at a quarter of what a session pays, so 40 from session 13* (`rules/equipment.md`, Pacing).
 - **Downtime after session three** *(2026-11-10)*: **his pirate crew is hired and out on a run for Harlock — FourthEye to the capital, every other shipment, two weeks each way** (`campaign/session-3-log.md`, Downtime after session three).
 - **After session two, at the Thieves Den** *(2026-11-05)*: **he has a captain, the Mangy Dog, and a first mate, Xander** (`characters/samuel-gullis.md`, `characters/xander.md`) — **and no ship yet.** *He wants to collect the Mangy Dog's legendary loaded dice, piece by piece* (`items/the-mangy-dogs-dice.md`).
 - **His money is one pile** *(Drew)*: gold is not tracked by where it came from. It can grow from trade, quests and favours, selling ingredients, piracy, or whatever comes up. **The grace he has been handing out will run low** (The process, above) — *and Marta is now a buyer for it.*
@@ -523,7 +525,7 @@ Range: Ranged
 - **His six drafted cards:** RETALIATE, CERTAIN STRIKE and SECOND WIND (Red), FOCUS and STILL POINT (Blue), RELEASE (Green). **With his customs that is 4 Red / 3 Blue / 2 Green — exactly his stats**, the one player at the table who took the matching spread. All six printed as written in `cards/`.
 - **Age 20.** Off his sheet.
 - **Price, off his sheet: "Never stop growing."** *What it costs him at the table is still to set* (Not Yet Set, below).
-- **Trait — Gluttony** *(Drew, 2026-10-05)*: **he can have two consumable drink effects active at the same time.** Written "+1 consumable" on his sheet. Everybody else gets one at a time, and a second drink replaces the first (`rules/combat.md`, One drink at a time); **Kevin keeps two going**, and a third replaces whichever he chooses.
+- **Trait — Gluttony** *(Drew, 2026-10-05)*: **he can have two consumables' effects active at the same time** *(drinks only until 2026-12-22, when Drew ruled that drinks and other consumables work the same way)*. Written "+1 consumable" on his sheet. Everybody else gets one at a time, and a second replaces the first (`rules/combat.md`, One consumable effect at a time); *a round in the grinder doesn't count, since it hasn't given him anything until it fires;* **Kevin keeps two going**, and a third replaces whichever he chooses.
 - **FOCUS** — **His copy keeps the old version** *(Drew, 2026-10-04)*: its block is **Initiative Shift +2 to yourself**, as printed when he drafted it. The card changed to +1 the day after the draft (`cards/blue-mind.md`); **every other FOCUS is +1, and Kevin's is the exception.** *It does nothing in a one-on-one either way* (`rules/combat.md`, Two on the wheel).
 
 ## Not Yet Set

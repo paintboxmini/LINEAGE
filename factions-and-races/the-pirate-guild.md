@@ -26,7 +26,7 @@
 
 **A capture is not a prize until a court says so.** **Lady Isabella, the Panther**, Supreme Magistrate, presides over the Temple of Justice (`world/the-regency.md`; `places/capital/capital.md`, Temple of Justice), and **prize cases are hers.**
 
-**The prize courts sit in Vulture's Nest** *(Drew, 2026-10-15)*. Different people run them, **and every one is under Isabella's jurisdiction** — a capture is condemned where it lands, not eight days away in the capital. *Who sits a given bench is worth naming once the party is standing in front of one.*
+**The prize courts sit in Vulture's Nest** *(Drew, 2026-10-15)*. Different people run them, **and every one is under Isabella's jurisdiction** — a capture is condemned where it lands, not thirteen days away in the capital. *Who sits a given bench is worth naming once the party is standing in front of one.*
 
 1. **Take the ship and bring it in.** Crew, cargo and hull, to port.
 2. **Do not open the hold.** Breaking into cargo before the court has ruled is the oldest way to lose a prize — *the court wants to see what was taken, not what is left.*
@@ -35,6 +35,14 @@
 5. **A bad capture is released.** If the court finds against the captain, the prize goes back and the captain can be made to pay for the trouble.
 
 **And it is Isabella's court, which means it is for sale** (`world/the-regency.md`: the law serves whoever's paying). *A doubtful prize can be condemned for a price, and a sound one can be released for a bigger one.* **Every capture has a second fight in it, and it is fought with paper.**
+
+## When a captain brings a complaint
+
+*Settled with Drew, 2026-12-22.* **A complaint is official when a Guild captain makes it to the head's face, with two other captains present.** *Anything short of that is dock talk, and the head can choose not to hear it.*
+
+**Once it's official, he has to act:** get the ship back, make whoever took it pay for it, or risk his seat.
+
+**It matters now because of Barracuda.** *The party has taken two ships off him: the Water Wing, and the Black Death, which is the Red Fisher now* (`characters/barracuda.md`). **Harlock has heard about the Water Wing and is looking the other way** (`characters/harlock.md`, Threads). *Barracuda was left in the water in session six* (`campaign/session-6-log.md`), *so nobody has stood in front of Harlock and said it.*
 
 ## The Muirn
 

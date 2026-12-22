@@ -20,12 +20,15 @@
 
 **They're magic** *(Drew, 2026-12-20)*. *Suggested, not set: that's how the set passes the Den's inspection — there are no weights in it to find.*
 
+- **Flint may already have one** *(Drew, 2026-12-22 — from memory, and he's checking with Kevin)*. *No session log mentions it.*
+
 ## What they do — Drew's call
 
 **Nothing is written for what the dice do at the table**, on purpose. *Some shapes it could take, for when it comes up:*
 
 - **Each die is a reroll** — at the Den's table, a loaded die lets the holder re-roll one die of their own per game
 - **Each die is a step** — a gambling check gets **+1 for every piece Flint holds**, and the full set wins against anybody playing honest
+- **Each die is a six** *(2026-12-22)* — once per session for each piece he holds, when Flint rolls a d6 he may turn it to a 6. *Five pieces is five sixes, the hand that won the Dog's ship*
 - **Only the full set does anything** — the pieces are worth nothing apart, and the point is the collecting, and winning the Dog's ship back with them
 
 ## Not Yet Set

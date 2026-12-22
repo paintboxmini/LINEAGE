@@ -306,11 +306,17 @@ class PayHP(Op):
     """An HP cost. `rules/card-glossary.md`, Unpreventable: HP costs land in
     full and cannot be reduced or reassigned."""
 
-    def __init__(self, amount):
-        self.amount = amount
+    def __init__(self, amount, is_cost=True):
+        self.amount, self.is_cost = amount, is_cost
 
     def apply(self, ctx):
         ctx.actor.take(self.amount, unpreventable=True, log=ctx.log)
+
+
+def hp_cost(ops):
+    """What a half asks its owner to pay, before any of it resolves. "Lose
+    N HP" is a loss rather than a price, so it does not count."""
+    return sum(op.amount for op in ops if isinstance(op, PayHP) and op.is_cost)
 
 
 class Lifesteal(Op):
@@ -976,7 +982,7 @@ def _r_pay(m):
 
 @rule(r'^lose\s+(\d+)\s*HP')
 def _r_lose(m):
-    return [PayHP(int(m.group(1)))]
+    return [PayHP(int(m.group(1)), is_cost=False)]
 
 
 @rule(r'^lifesteal')
@@ -2045,7 +2051,7 @@ def _r_shared_burden(m):
     return [TransferHP()]
 
 
-@menu(r'^target ally heals up to (\d+)\. you lose that much HP')
+@menu(r'^target ally heals up to (\d+)\. you (?:pay|lose) that much HP')
 def _r_shared_burden_capped(m):
     return [TransferHP(cap=int(m.group(1)))]
 
@@ -2612,6 +2618,9 @@ class PlantSeed(Op):
         if any(c.is_object and c.summoner is who and c.is_seed
                for c in table()):
             ctx.log(f'  {who.name} already has a seed planted.')
+            return
+        if who.hp < self.COST:
+            ctx.log(f'  {who.name} cannot pay {self.COST} HP — nothing planted.')
             return
         who.take(self.COST, unpreventable=True, log=ctx.log)
         # The roll goes into Soul for the same reason a spirit's does:

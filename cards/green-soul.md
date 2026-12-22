@@ -68,7 +68,7 @@ Range: Ranged
 GREEN — SOUL
 Attack: Soul + d6
 Effect: Discard a card, gain +2 damage with that color the rest of combat
-Defense Effect: Lose 2 HP. Draw 2 cards, then discard 1.
+Defense Effect: Pay 2 HP. Draw 2 cards, then discard 1.
 Range: Both
 *"Give up the card. Keep what it taught you."*
 
@@ -188,7 +188,7 @@ Range: Both
 GREEN — SOUL
 Attack: Soul + d4
 Effect: Gain Protect and Evade
-Defense Effect: Target ally heals up to 5. You lose that much HP.
+Defense Effect: Target ally heals up to 5. You pay that much HP.
 Range: Both
 *"What I cannot bear alone, we endure together."*
 

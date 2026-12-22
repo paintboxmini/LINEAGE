@@ -8,6 +8,14 @@ After dark, the streets are enveloped in a soft purple glow. Gilded lampposts li
 
 Once the lamps are lit, the whole character of the place changes. The crowd thins, the smoke settles, and the lamps take over. one at nearly every stall corner and post, their purple light catching in glassware, on dew-damp canvas, in the eyes of whatever's still awake in a cage somewhere nearby. Duskwicks will start appearing. Small, quiet, working the edge between light and shadow. For a while, before the sun rises again, it is eerily beautiful.
 
+## Old Stone and New
+
+*Drew, 2026-12-22.* **The city walls and the white marble are both the old kingdom's** (`places/capital/the-waterworks.md`, What It Is). **The current city didn't build the walls.** **Most of the old marble buildings were torn down, and their stone was reused in the Citadel**, *so the Citadel is newer than what it's made of.* *Some of the old marble still shows in the Marketplace (below) and in the Gilded Tusk* (`places/capital/gilded-tusk.md`, Architecture).
+
+**What the party has wrong:** *they know the old tunnels by their granite triangles, and they take the white marble of the walls and the Citadel for the current city's work.* **It's as old as the tunnels' builders.**
+
+**The clue is in the walls** *(settled with Drew, 2026-12-22)*. **The walls are marble triangles, still as the old kingdom laid them. The Citadel's marble was recut into rectangles when it was reused.** *The party already knows what triangles mean, so anyone who looks closely at the wall can work it out. Describe the shape if they look, and let them get there themselves.*
+
 ## Vertical layout
 
 topside
@@ -30,7 +38,7 @@ Three concentric rings, walled off from each other, rather than one undifferenti
 
 **The main gate is on the south side** *(session 7, 2026-12-18 — Rusty's Anchor and the Holly Mint went in by "the main southern gate"; `campaign/session-7-log.md`)*.
 
-The road out of the Fog Basin climbs and the city wall rises ahead.
+The road out of the Fog Basin climbs and the city wall rises ahead. *White marble; up close, the blocks are triangles* (Old Stone and New, above).
 
 The gate itself is enormous. Wrought iron, black and cold, wide enough for three wagons abreast. Gargoyles line the arch and the flanking towers: stone creatures mid-snarl, mid-crouch, mid-leap. Some look purely ornamental. Others look like they might decide otherwise if the wrong person walks under them.
 
@@ -129,7 +137,7 @@ Iron & Twine (tools, rope, travel gear), The Salt Pot (hot food, rations), Quill
 
 ### Why the taxes are what they are
 
-**The shortfall is paid for in coin, and the coin comes from the city.** Rates in Eclipseria are high, and high in a way people notice and complain about without being able to name a cause, because the cause is eight days away in every direction and nobody in the capital connects a tax bill to a tired field.
+**The shortfall is paid for in coin, and the coin comes from the city.** Rates in Eclipseria are high, and high in a way people notice and complain about without being able to name a cause, because the cause is thirteen days away in every direction and nobody in the capital connects a tax bill to a tired field.
 
 It is Lady Elara's sphere throughout — trade and business, every coin in the capital (`world/the-regency.md`) — which makes the food supply a commercial arrangement rather than a policy. Priced, contracted, and enforced by the Marketplace Wardens like anything else.
 
@@ -158,7 +166,7 @@ Past the Marketplace's noise, closer to the Citadel, the chaos gives way to some
 
 **Traders' Hall.** Closest to the Marketplace edge and the most publicly accessible of the four — a broad, low building of pale stone, arches and long counters open to the day, a constant low murmur of voices and shifting paper. Licenses, Wardens, disputes, the daily commercial paperwork. Lady Elara works here.
 
-**Custodians' Hall.** Sunk half a storey into the ground, darker stone, iron-bound doors. The air leaking out smells of wet rock and standing water — no smoke, no chimneys, nothing burning; whatever this building is breathing, it's tidal, not industrial. Shift boards, tool storage, the public face of the water system. Controlled entry. Lord Cedric's infrastructure arm — the same military portfolio that holds the walls and the gates, extended down into the tunnels.
+**Custodians' Hall.** Sunk half a storey into the ground, darker stone, iron-bound doors. The air leaking out smells of wet rock and standing water — no smoke, no chimneys, nothing burning; whatever this building is breathing, it's water, not industry. Shift boards, tool storage, the public face of the water system. Controlled entry. Lord Cedric's infrastructure arm — the same military portfolio that holds the walls and the gates, extended down into the tunnels.
 
 **Weavers' Hall.** Narrower and taller, close-fitted stone, high thin windows that let in light but little sound. A single carved lintel shows a simplified loom. The upper rooms are ordered and quiet — bolt racks, pattern tables, soft-footed clerks handling surface textile and lighting contracts. The lower levels are restricted and colder. The building feels tightly held together, as if the stones were under the same tension as the work done within. Also Eveline's.
 
@@ -222,7 +230,7 @@ None of these are secrets, exactly. They're just never explained to anyone who h
 
 **Magistrate Ambrose** sits a lower bench under her and believes impartiality only means something if it costs the powerful something too — a ruling that never once inconveniences someone with real power isn't impartial, it's just quiet favor with better paperwork. He knows exactly what the court actually is. He keeps ruling like it isn't anyway, on his own bench, in the cases small enough that nobody above him has already decided the outcome. Ruled against Isabella once, on a contract technicality she clearly hadn't expected to lose on — a real risk, given whose court it actually is — and has watched her come back more often since rather than less. Whether that's respect, curiosity, or her own quiet audit of exactly how far a subordinate will go is a question he's decided isn't his to answer from a lower bench. He's also, privately, ruled *for* power under real pressure exactly once, years before that, and has been trying to prove to himself he isn't that judge anymore ever since.
 
-**Temple of the Rivers** — a low stone hall built around a wide reflective pool, fed by a narrow channel bled off the city's own intake, the water rising and falling on a rhythm. Sailors and fishermen come here before a long haul, not after — the pool doesn't promise safe return, only shows anyone patient enough to sit with it what kind of crossing they're actually in for. The core teaching, repeated at every gathering: the rivers are the blood of Eclipseria, and the city lives because they move. It's the wrong word for what they're actually circling — but the shape lands close enough that the pool still works, the same way every other guess in this district lands somewhere without landing right. What the temple is actually echoing, is Song and Silence — the pulse and the pause, read as sound in Glasslight's cliffs, as one sustained note in Fermata, and here, in the capital, as water going in and going still and going out again. Made of the same breath, whichever shape it's wearing.
+**Temple of the Rivers** — a low stone hall built around a wide reflective pool, fed by a narrow channel bled off the city's own intake, the water rising and falling on a rhythm the Custodians' gates set (`places/capital/the-waterworks.md`, What It Is). Sailors and fishermen come here before a long haul, not after — the pool doesn't promise safe return, only shows anyone patient enough to sit with it what kind of crossing they're actually in for. The core teaching, repeated at every gathering: the rivers are the blood of Eclipseria, and the city lives because they move. (In the river ports the same line is said of the world — `characters/hojan.md`, His Faith.) It's the wrong word for what they're actually circling — but the shape lands close enough that the pool still works, the same way every other guess in this district lands somewhere without landing right. What the temple is actually echoing, is Song and Silence — the pulse and the pause, read as sound in Glasslight's cliffs, as one sustained note in Fermata, and here, in the capital, as water going in and going still and going out again. Made of the same breath, whichever shape it's wearing.
 
 **Fenn**, the pool-keeper, believes the water tells the truth to anyone patient enough to actually watch it — not fortune-telling, just attention, the same discipline any sailor already needs to read a current. She lost her brother to the fastest water in the whole system, the reach nearest the capital's own heart, and has never once told a grieving family the pool showed her something it didn't. She's also never once told them it showed nothing. What she actually sees, sitting at that pool at dawn, she keeps for herself — the one silence in a temple built entirely on the idea that everything worth knowing moves.
 

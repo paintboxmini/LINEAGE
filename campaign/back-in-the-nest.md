@@ -4,6 +4,14 @@
 
 ---
 
+## On the way home — the shipwreck *(Drew, 2026-12-22)*
+
+**After the party leaves the capital: a shipwreck scene with the spooklights and siftreed.** *Noted, not built.*
+
+- **What the party knows about siftreed:** it's seaweed-like and anchors at both ends, in the riverbed and on floating wood.
+- **What they don't:** a ship that sits still too long can be trapped by it (`flora/siftreed.md`, What It Does to a Ship), and the lights sit over wrecks (`bestiary/spooklight.md`). *Spooklights haven't come up at the table at all yet* (Drew, 2026-12-22)*, so this scene would be their first.*
+- **Worth knowing when it's built:** the Fancy and the Red Fisher have been at anchor a mile off the Run since session 7 (`campaign/session-7-log.md`, Where things stand). The storm and the Drowned Temple are still available for the same trip (`campaign/voyage-to-the-capital.md`, The order, roughly).
+
 ## Who is after them
 
 **Almost everyone** *(Drew, 2026-11-17)*. **The Tideward Compact is the only major faction in the Nest not after the party.**
@@ -28,15 +36,14 @@
 
 - **Code's name, his stolen papers, his Red Scarf, and the church** — *and the church sits over the Scarves' entrance* (`places/vultures-nest.md`, The Ribs). **Lusk sold it to him.**
 - **Caine for the fire**, and **that he is asking after the Muirn** (`characters/preet.md`).
-- **Flint's family: Ossian, head of the Temple of Unity** (`campaign/kevin.md`; `characters/ossian.md`). *The party is sailing to the capital, where his father is. **Anyone in the Nest with a ship going that way can send word ahead.***
-- **The deal:** *when the hunters bring them back, Code goes to Mercer.* **They don't know yet the hunters failed** — *or that four of them crew the Fancy* (`characters/the-four-muirn.md`).
+- **Flint's family: Ossian, head of the Temple of Unity** (`campaign/kevin.md`; `characters/ossian.md`). *The party is sailing to the capital, where his father is. **Anyone in the Nest with a ship going that way can send word ahead.*** **Mercer did** *(settled with Drew, 2026-12-22;* `characters/mercer.md`*, The letter to Ossian)*.
+- **The deal:** *when the hunters bring them back, Code goes to Mercer.* **They don't know yet the hunters failed** — *or that the last four joined the party* (`characters/the-four-muirn.md`).
 
 **Mercer's last order is the dangerous one: the Red Scarves pay too, and so does anyone the party has spoken to.** *Who that reaches, with the party a river away:*
 
 | | Why they're exposed |
 |---|---|
-| **The Scarves — Kino, Bean, the Ribs** | *Code's people. **Lusk gives them the Ribs and can take it back*** (`places/vultures-nest.md`, The Strays, and Lusk) |
-| **Barb and her two sailors** | *In the Nest, stood up — and she was waiting when the Strays came looking for Caine* (`characters/barb.md`) |
+| **The Scarves in the Ribs** | *Code's people. **Kino and Bean are out of reach, sailing with the party** (`campaign/session-4-log.md`, Leaving the Nest); the rest aren't.* ***Lusk gives them the Ribs and can take it back*** (`places/vultures-nest.md`, The Strays, and Lusk) |
 | **Hojan** | *Feeds the Scarves through Marta with the party's money; wants Saint Adollo's* (`characters/hojan.md`) |
 | **Marta** | *Feeds the Scarves quietly* (`places/vultures-nest.md`, The Market) |
 | **The Ashbys** | *Hojan asked the party to escort them to Mercer's* (`characters/hojan.md`, The Ashbys — Hojan's ask) |
@@ -45,9 +52,13 @@
 
 *Whoever gets hurt while the party is away is the reason they come back.*
 
+*Barb was on this list and came off it (2026-12-22): she's captaining the Holly Mint, inside the capital* (`characters/barb.md`; `campaign/session-7-log.md`, Where things stand).
+
 ## Harlock looks the other way
 
 **He has heard the party took the Water Wing out from under Barracuda** *(Drew, 2026-11-17)*. **As head of the Guild he would normally owe Barracuda support in this** (`factions-and-races/the-pirate-guild.md`). **But he likes the party, and nobody has told him officially — so he looks the other way, for now.** *"For now" is the hook: the day somebody brings it to him formally, he has to choose* (`characters/harlock.md`).
+
+**What "formally" takes** *(settled with Drew, 2026-12-22)*: **a Guild captain says it to Harlock's face with two other captains present.** *Then he gets the ship back, makes the party pay for it, or risks his seat* (`factions-and-races/the-pirate-guild.md`, When a captain brings a complaint).
 
 ## A new family to meet
 
@@ -61,7 +72,7 @@
 
 **Still waiting for them:**
 
-- **Harwick Sundries** — **Dess Harwick** (`places/vultures-nest.md`, Harwick Sundries — Counter Items). *The Tuning Fork Sword, the Ticking Box.*
+- **Harwick Sundries** — **Dess Harwick**, *for Code and Caine; Flint has been in, just before his ambush* (`campaign/session-4-log.md`, Flint's week) (`places/vultures-nest.md`, Harwick Sundries — Counter Items). *The Tuning Fork Sword, the Ticking Box.*
 - **The jeweller** — *Drew's, planned; **the Vells clean their money through the shop**.*
 
 *The return is a chance to show what kind of town the Nest is, and the town doesn't have to wait for them to ask.*

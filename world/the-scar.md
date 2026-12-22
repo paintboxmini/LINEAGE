@@ -52,15 +52,15 @@ Between rungs, months of nothing. The rungs are not a countdown and should never
 
 ## GM Secret — Not Player-Facing
 
-**The Scar is King Pendragon.** See `world/the-regency.md`, Council Members.
+**The Scar is King Bradley Pendragon**, the last king. See `world/the-regency.md`, The Last King.
 
-He and five companions tried to claim the Seat of Love/Binding. They failed. The five survivors lost their internal contradiction and became archetypes — the file describes their animal titles as *"scar tissue, not heraldry,"* and says the attempt *"left marks on everyone in the room."* Pendragon went the whole distance. Nuance did not burn away from him; **he** burned away, and what stayed was the marks.
+He and six companions tried to claim the Seat of Love and Binding. They failed. Two companions died, and the four survivors — Oswald, Cedric, Elara and Isabella — lost their internal contradiction and became archetypes. Their animal titles are scar tissue, not heraldry, and the attempt left marks on everyone in the room. Pendragon went the whole distance. Nuance did not burn away from him; **he** burned away, and what stayed was the marks.
 
 The council believes he died. He did not. That is true, and it is worse.
 
 It also explains where he is. A thing with no interior cannot be held anywhere that requires holding, so he is in the only ground nobody pays to hold.
 
-**He is a failed Seat-taker, by the definition already written.** `world/resonant-people.md` defines the category plainly: a being who attempts to claim a Seat and fails, survives the contact, and carries the mark of it permanently — often *"the most powerful and the least stable."* That is Pendragon in one sentence, and `world/the-regency.md` already classes his five companions the same way, which is worth holding next to a thing that has never once done anything.
+**He is a failed Seat-taker** — a being who attempts to claim a Seat and fails, survives the contact, and carries the mark of it permanently, often the most powerful of the Resonant and the least stable (`world/resonant-people.md`, What Makes a Resonant Person). That is Pendragon in one sentence, and his four surviving companions are the same kind of thing (`world/the-regency.md`, Council Members), which is worth holding next to a thing that has never once done anything.
 
 What it wants. Whether it wants. Whether anything of Pendragon is in there, or whether the hollow is the whole answer. Why it attends this party. What happens at the end of the ladder, or whether there is an end.
 
@@ -79,5 +79,5 @@ One resonance: he failed at the Seat of Love and Binding, and what he does now i
 - `world/eclipseria-overview.md` — the In-Between, where it is
 - `factions-and-races/the-masons-three-cuts.md` — Mason doctrine: wounds that cannot be allowed to close, and why the order reads the far edge as thin
 - `world/the-unheld.md` — the other thing at the edge, and the unfamiliar scars
-- `world/the-regency.md` — the Pendragon Attempt, and who this is
-- `world/resonant-people.md` — Failed Seat-Takers, his own entry under Known Resonant People, and the three Degrees of Alignment he may be off the end of
+- `world/the-regency.md` — Council Members: who was in the room, and who lived
+- `world/resonant-people.md` — a failed attempt on a Seat as a way to become Resonant, his own entry under Known Resonant People, and the three Degrees of Alignment he may be off the end of

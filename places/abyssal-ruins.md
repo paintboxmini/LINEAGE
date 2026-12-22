@@ -49,7 +49,7 @@ A partially intact dome overlooking the central rift. The best vantage point in 
 **Gemstone University** *(the Academy)*
 Cut into the inside face of the rim, looking in. Not a camp and not an expedition — a permanent building in the rock, put there by people who decided the way to study what is in the abyss was to live at the edge of it and keep looking. It is the last standing structure before the descent and the only easy way into it (The Descent, above), which is either the whole point or the whole problem depending on who is asked.
 
-**Named by Chris's player on 2026-09-19**, which was his to name. It is a real university with real students: Kevin reads culinary arts there, which is where the two of them met (`campaign/kevin.md`). *The Abyssal Ruins keep their own name — the University is the institution in the rim, not a name for the place it stands in.*
+**Named by Chris's player on 2026-09-19**, which was his to name. It is a real university with real students: Kevin reads culinary arts there, and knows Code from it (`campaign/kevin.md`). *Kevin understands the two of them as schoolmates; whether Code was ever a student is open, and Chris's to say* (`campaign/chris.md`, The man who found him). *The Abyssal Ruins keep their own name — the University is the institution in the rim, not a name for the place it stands in.*
 
 Everything else about it is open on purpose. **See Gemstone University — Reserved, below.**
 
@@ -97,7 +97,7 @@ A depression twenty feet below the ruins floor. The violet haze pools here over 
 - **The risk is real and it is not consistent** (above). An institution that has chosen to be permanent next to that has made a decision about it — one it presumably has a position on, and possibly a wrong one.
 - **The ground is aimed at.** Something in Ashfall has the ruins targeted again (`quests/war-engine.md`). Whether the Academy knows that, and what a body of scholars at the rim would be to either side of that, is a live question and not a settled one.
 
-**A third thing: it is not only Chris's door in.** Kevin studied there, met him there, and was in the fight when the University came for him (`campaign/kevin.md`), so this is a place two player characters share a history with — and share having fled. That does not move who owns it; it does mean anyone writing into it is writing into two backstories at once.
+**A third thing: it is not only Chris's door in.** Kevin studied there, knows him from there, and was in the fight when the University came for him (`campaign/kevin.md`), so this is a place two player characters share a history with — and share having fled. That does not move who owns it; it does mean anyone writing into it is writing into two backstories at once.
 
 *Filed here rather than in `campaign/` because the University is a place in the world and will outlast any one character's use of it. The person who gets to say what it is, is still Chris.*
 
@@ -116,10 +116,10 @@ Undead and constructs twisted by prolonged rift exposure. Faster and more errati
 
 ## Quest Seeds
 
-*NPCs referenced below — Lord Percival, Sitrump the Scribe, Big Marcus — are not yet in the repo.*
+*Lord Percival is on the council (`world/the-regency.md`); Sitrump the Scribe and Big Marcus are at the Gilded Tusk (`places/capital/gilded-tusk.md`).*
 
 - **The Owl's Request:** Lord Percival has hired a party to retrieve a Rift-Core from the Obsidian Observatory, intended to power a ward protecting Eclipseria's Marketplace.
-- **A Ghostly Lead:** Sitrump the Scribe found a scroll suggesting the late King Bradley didn't die in the North — he was brought here in secret fifteen years ago.
+- **A Ghostly Lead:** Sitrump the Scribe found a scroll suggesting the late King Bradley didn't die in the North — he was brought here in secret a hundred years ago (`world/the-regency.md`, The Last King).
 - **The Missing Link:** A merchant from the Secret Underground Market was last seen heading toward the ruins with a chest of forbidden artifacts that need to be recovered or contained.
 
 ---

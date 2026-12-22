@@ -104,22 +104,22 @@ On your turn, you may take one Action, plus one free action if you have one avai
 |--------|-------------|
 | Play a Card | Make an attack using a card from your hand |
 | Move Position | Shift between Frontline and Backline — or, if you're already Frontline, close the distance on a Backline enemy yourself instead (Rushdown: you move to them, not the reverse). See Positioning → Rushdown. |
-| Use an Item | Activate an equipped or held item, or use a consumable that says it costs your Action — see Free Actions, below |
+| Use an Item | Use a consumable or your own gear with your Action. Anything you could do with your free action, you can do with your Action instead — see Free Actions, below |
 | Take Cover | Backline only; the fiction must justify it. Gain Cover Evade — a dodge roll that persists instead of being spent. See Positioning → Cover. |
 | Interact | Any noncombat action — talk, examine, activate, manipulate, or anything the fiction allows |
 | Flee | Attempt to exit combat — 2d10 + Soul vs DC 10 + highest enemy Soul, GM-adjusted. See Fleeing Combat above. |
 
 **Free Actions.** Once per turn, on top of your Action above, you get one free action — it costs nothing from your turn, so you still take your normal Action as well. Spending a banked Quick to Move Position (Rushdown included), activating a piece of your own gear (turning something on, and similar minor personal gestures — not the world around you; that's still Interact), and eating or drinking all count. Capped at one per turn regardless of how many you'd otherwise have available — a second banked Quick just waits for next turn.
 
+**Anything that uses a free action can be done with your Action instead** *(Drew, 2026-12-22)*. So a turn can hold two of them, one with each, if you give up everything else your Action could have done.
+
 **One card breaks that cap and says so on its face:** ON THE FLY (`cards/kevin.md`) grants a free action *in addition* to the one for the turn. A card is allowed to be an exception to a rule when it states the exception; what it is not allowed to do is be a quiet one. On a Defense Effect it is more than an extra — a free action otherwise exists only on your own turn, so taking one while somebody else is attacking you is a thing no other card does.
 
-**Using a consumable is a free action unless the item says otherwise.** Ruled 2026-09-21. Eating, drinking, loading a round, throwing one of Kevin's oranges, taking back one of Chris's seeds — all the same one free action, and all competing for it.
+**Using a consumable is a free action, every consumable, unless the item's own text says otherwise.** **A consumable is gone once it's used, unless its own text says otherwise** *(both Drew, 2026-12-22)*. Eating, drinking, loading a round, throwing one of Kevin's oranges, taking back one of Chris's seeds — all the same one free action, and all competing for it.
 
-**One drink at a time** *(Drew, 2026-10-05)*. A combatant can have **one drink's effect active** at once. A drink is active while anything it gave you is still unspent — a held Quick, a Ward, a stack of Resist; healing, a draw or an Initiative Shift happen on the spot and leave nothing behind. **Drinking another replaces it:** whatever the old drink left you that is still unspent is gone, and the new one takes its place. *Kevin's Trait, Gluttony, is the exception that says so: he can have two active at once* (`campaign/kevin.md`, From session 0).
+**One consumable effect at a time** *(Drew, 2026-10-05 for drinks; every consumable since 2026-12-22)*. A combatant can have **one consumable's effect active** at once. **A drink is a kind of consumable and follows the same rules as the rest.** A consumable is active while anything it gave you is still unspent — a held Quick, a Ward, a stack of Resist; healing, a draw or an Initiative Shift happen on the spot and leave nothing behind. **Using another that leaves something behind replaces it:** whatever the old one left you that is still unspent is gone, and the new one takes its place. **Replacing one ends its benefit, never its drawback** *(Drew, 2026-12-22)*: a Terrormite Capsule still puts its two Wounds in your deck after the fight, and a Chewfat Ration still has you discarding (`items/consumables.md`, `items/vultures-nest-items.md`). *Kevin's Trait, Gluttony, is the exception that says so: he can have two active at once* (`campaign/kevin.md`, From session 0).
 
-**An item that costs an Action says so on itself**, and several do: Luminova Leaves and Luminova Powder both print *Use an Item — costs your Action* (`items/hollow-and-weald-items.md`, `items/turnroot-weald-items.md`). That is the exception written where somebody using the item will actually read it, rather than a category they have to remember.
-
-*The earlier wording said the reverse — that using a consumable for its mechanical effect is never free, with the orange named as the example. It was written before Kevin's kit existed and did not survive it: a character whose whole build is prepared consumables cannot be charged an Action for each one and still have a turn. The cap is what balances them, not the price of admission — one per turn, so his reload, his drink and his grenade are all bidding for the same slot.*
+**An item that costs an Action says so on itself.** Nothing does today. That is the exception written where somebody using the item will actually read it, rather than a category they have to remember.
 
 ---
 
@@ -243,11 +243,11 @@ The base roll is **Stat + die, with Deadly/Weak folded in** — a Deadly stack a
 
 When *attack* damage is dealt, it passes through this pipeline in fixed order:
 
-**reassignment** (the damage lands on someone else instead, in full, before anything reduces it — Protect volunteers you for an ally's hit; TURN sends an attack you're defending against at a target of your choice) → **Immunity** (held by whoever is actually receiving the damage — reduces it to 0, leaving the rest of the pipeline nothing to act on) → **Armour** (flat reduction) → **Resist / Vulnerable** (one stack of each cancels the other first; otherwise Resist halves or Vulnerable multiplies by 1.5, rounded down) → apply to HP.
+**reassignment** (the damage lands on someone else instead, in full, before anything reduces it — Protect volunteers you for an ally's hit; TURN sends an attack you're defending against at a target of your choice) → **Immunity** (held by whoever is actually receiving the damage — reduces it to 0, leaving the rest of the pipeline nothing to act on) → **Armour** (flat reduction) → **Resist / Vulnerable** (one stack of each cancels the other first; otherwise Resist halves or Vulnerable multiplies by 1.5, rounded down) → **temporary HP**, which absorbs what's left until it runs out (`rules/card-glossary.md`, Temporary HP) → apply to HP.
 
-A single attack cannot push a *standing* combatant below 0 HP (clamped to 0 = Collapse; see Collapse & Death below).
+Nothing pushes a *standing* combatant below 0 HP, attack or not (clamped to 0 = Collapse; see Collapse & Death below).
 
-**Unpreventable damage bypasses this pipeline entirely** — not as an exception carved out of it, but because the pipeline only ever governed *attack* damage in the first place. Thorns, status damage, and HP costs are not attacks, so none of the steps above apply: they cannot be reduced (Resist) or reassigned (Protect). They land on the original target, in full. Thorns specifically retaliates against a melee attacker after the hit lands, and is itself unpreventable.
+**Unpreventable damage bypasses this pipeline entirely** — not as an exception carved out of it, but because the pipeline only ever governed *attack* damage in the first place. Thorns, status damage, and HP costs are not attacks, so none of the steps above apply: they cannot be reduced (Resist) or reassigned (Protect). They land on the original target, in full. **Temporary HP is not a reduction, so it still absorbs them** before regular HP does — **except an HP cost, which is always paid from regular HP** (`rules/card-glossary.md`, Temporary HP). Thorns specifically retaliates against a melee attacker after the hit lands, and is itself unpreventable.
 
 ---
 
@@ -379,9 +379,10 @@ Card effects that say "allies" or "enemies" never include yourself. You can't ta
 
 ## Collapse & Death
 
-If an attack reduces you to **0 HP**, you Collapse.
+**If you reach 0 HP, you Collapse, whatever took you there** *(Drew, 2026-12-22)*: an attack, Thorns, status damage, or an HP cost you paid yourself.
 
-- A single attack cannot push you below 0.
+- **While you're standing, nothing takes you below 0** *(Drew, 2026-12-22)*. An attack, Thorns and status damage all stop there.
+- **You can't pay HP you don't have** *(Drew, 2026-12-22)*. With 2 HP, you can't pay 3 (`rules/card-glossary.md`, Paying HP).
 - Additional damage taken while Collapsed *can* reduce you below 0.
 - If you reach **negative half your Max HP (rounded up)**, you die.
 
@@ -416,3 +417,17 @@ The world does not guarantee fairness. It only guarantees consequence.
 ### GM Override
 
 The GM may declare instant death at any point if the fiction demands it — a beheading, a fall into the void, a creature that does not leave survivors. The collapse rules exist to create dramatic space, not to protect players from a world that can genuinely kill them. Use this power with intention, not frequency.
+
+<!-- print:skip-start -->
+---
+
+## Design notes
+
+### Turn Structure — consumables as a free action
+
+*The earlier wording said the reverse — that using a consumable for its mechanical effect is never free, with the orange named as the example. It was written before Kevin's kit existed and did not survive it: a character whose whole build is prepared consumables cannot be charged an Action for each one and still have a turn. The cap is what balances them, not the price of admission — one per turn, so his reload, his drink and his grenade are all bidding for the same slot.*
+
+*Luminova Leaves and Luminova Powder were named here as items that cost an Action until 2026-12-22. That was an error; both cost a free action* (Drew; `items/hollow-and-weald-items.md`, `items/turnroot-weald-items.md`). *A dose of FourthEye was the last one left, and Drew made it free the same day* (`items/fourtheye.md`).
+
+*Until 2026-12-22 the cap was absolute: one free action a turn and no way to buy a second. Now the second costs your Action. The one-at-a-time rule was also written for drinks only, which left open whether an eaten or applied consumable counted. It does.*
+<!-- print:skip-end -->

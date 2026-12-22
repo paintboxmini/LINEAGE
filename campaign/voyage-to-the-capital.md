@@ -4,7 +4,7 @@
 
 **Where they are** *(session 5)*: **halfway to the capital**, *the Fancy painted in Gowra blood with meat drying in the rigging, a ram on her bow — the Bowsprit Lance — and full crews on both ships* (`campaign/session-5-log.md`).
 
-**Aboard:** Code, Caine, Kino and Bean, the retired master sailor (Kylian Kross), Samuel and Xander *(if they sailed)*, the hired pirates, and **four pressed Muirn** (`campaign/session-4-log.md`). **The Holly Mint sails with the fleet, and Barb captains her** *(Flint's appointment; `campaign/text-scenes.md`, Barb in the galley, 2026-12-18)* — *this replaces the earlier note that Barb stayed in the Nest.*
+**Aboard:** Code, Caine, Kino and Bean, the retired master sailor (Kylian Kross), Samuel and Xander *(if they sailed)*, the hired pirates, and **four pressed Muirn** (`campaign/session-4-log.md`) — *that's how they set out. **By the capital, Tristan, Blemer and Borager are on the Red Fisher, and Belder is at Reedmark*** (`characters/the-four-muirn.md`, Where they are now). **The Holly Mint sails with the fleet, and Barb captains her** *(Flint's appointment; `campaign/text-scenes.md`, Barb in the galley, 2026-12-18)* — *this replaces the earlier note that Barb stayed in the Nest.* **The two ships left the Nest together** *(Drew, 2026-12-22)*.
 
 ---
 
@@ -91,6 +91,8 @@
 
 ## The session of 2026-12-18 — voyage done *(Drew, 2026-12-18)*
 
+**The voyage took 13 days, with a few stops and no dawdling** *(Drew, 2026-12-22)* — *which is now the standard distance from the Nest to the capital* (`world/geography-overview.md`, Distances).
+
 **It opens with the fleet at the capital, approaching from the southeast, away from any main entry.** **Nothing came to a head on the way, so every thread arrives with them** — *subject to change at the table.* **If the party chooses more days at sea**, *the fallback is the Drowned Temple and settling the mutiny* (`places/the-drowned-temple.md`).
 
 **The way in is the Sunken Run** (`places/capital/the-sunken-run.md`): **a Custodian station on the Quiet Arm whose Station Chief takes Harlock's money, then a long, grinding maze of old-kingdom tunnels to the Bazaar.** *It's built not to be finished in one session.*
@@ -99,6 +101,6 @@
 
 ## Open
 
-- ~~**The route** — *which islands, and how many days*~~ *Settled (2026-12-11): moot if the next session opens in the capital.*
-- **Whether the four Muirn turn** — and when
+- ~~**The route** — *which islands, and how many days*~~ *Settled: 13 days* (Drew, 2026-12-22)*; the islands are moot (2026-12-11).*
+- **Whether Tristan's mutiny comes to a head** — and when, and which way his brothers go (`characters/the-four-muirn.md`, GM only)
 - **Who meets the crates in the tunnel**, and who is paid not to look — *suggested (2026-12-18): **Ansel Grieve**, Station Chief of Low Sluice Station, is paid not to look; **Giblets' porters** meet the crates, and two have gone missing in the Run (`places/capital/the-sunken-run.md`). Drew to confirm.*

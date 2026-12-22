@@ -24,13 +24,13 @@ Muirn, of Gharial (`places/gharial.md`). A Lizardkin of the southern tribe (`fac
 
 **She will not decide anything until she knows why the first one was done.** Undo it or let it stand — either one depends on a question her family answers too easily: *did her ancestor choose it, or was she put to it?* The family says she walked in willingly, for the queen's guilt and for ground the Lizardkin could thrive on. **Osha wants to find that out for herself.**
 
-**The answer, GM only: she was forced** *(Drew, 2026-10-01)*. The Vessk ransacked Gharial and threatened worse, and she complied to protect her family and the Muirn (`factions-and-races/races-lizardkin.md`, The Cursegivers). *Which is Osha's own position, one generation on* — and she finds that out standing where her ancestor stood.
+**The answer, GM only: she was forced** *(Drew, 2026-10-01)*. The Vessk ransacked Gharial and threatened worse, and she complied to protect her family and the Muirn (`factions-and-races/races-lizardkin.md`, The Cursegivers). *Which is Osha's own position, generations on* — and she finds that out standing where her ancestor stood.
 
 ## What She Is Looking For
 
 **What is left of her ancestor** — the place the woman lived and practised, apart from the tribe. *A thing that can erase a person was never going to be practised in the middle of the village.* Somewhere on the islands near Gharial there is a shack, or a ritual ground, or both, and whatever the unmaking did not take is still there: things she made, things she kept, marks she left. **Nothing there can have her name on it. Everything there is still hers.**
 
-**It is Forget-Me-Not Island** (`places/forget-me-not-island.md`, set 2026-10-01): a hut at the centre of a small unnamed island, ringed by forget-me-nots, **and, inside the hut, the spot where the curse was performed.** *Freta found it long before Osha went looking, lived there, and never told the family* (`characters/freta.md`). When Osha stands there, she receives her ancestor's last thoughts and feelings — the answer to her question. *She has not found it yet. The island resists being remembered, and the party gets there first, on Harlock's errand.*
+**It is Forget-Me-Not Island** (`places/forget-me-not-island.md`, set 2026-10-01): a hut at the centre of a small unnamed island, ringed by forget-me-nots, **and, inside the hut, the spot where her ancestor agreed to lay the curse.** *Freta found it long before Osha went looking, lived there, and never told the family* (`characters/freta.md`). When Osha stands there, she receives what her ancestor thought and felt the night she said yes — the answer to her question. *She has not found it yet. The island resists being remembered, and the party gets there first, on Harlock's errand.*
 
 ## Who Is Looking For Her
 
@@ -46,7 +46,7 @@ Muirn, of Gharial (`places/gharial.md`). A Lizardkin of the southern tribe (`fac
 
 ## The Scrap
 
-**Caine carries a scrap of her ancestor's cloth, and it still smells of her** (`campaign/pat.md`, The scrap). *It is the only trace of that woman anywhere, and it is the one thing Osha has left home to find.* **A meeting between them is a trade before it is anything else**, and it does not have to become a fight at all.
+**Caine carries a scrap of her ancestor's cloth, and it still smells of her** (`campaign/pat.md`, The scrap). *It is the only trace of that woman outside her own hut, and Osha left home to find exactly that.* *The Shunka recovered it from the queen's fortress after the curse was cast* (`campaign/pat.md`, Where he got it — settled). **A meeting between them is a trade before it is anything else**, and it does not have to become a fight at all.
 
 ## Not Yet Set
 
