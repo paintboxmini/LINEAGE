@@ -4,7 +4,7 @@
 
 Finding the pockets of In-Between and charting the ground around them.
 
-The fact that four to five days travel time between major locations is even possible, is the Guild's work. A pocket is small and it drifts at its edges, so knowing where one sat last season is not the same as knowing where it sits now — which is why the labor is a rotation and not a finished map. Their maps show people what paths are the most reliable.
+The fact that a journey between major places takes a known number of days, and not twice that, is the Guild's work (`world/geography-overview.md`, Distances). A pocket is small and it drifts at its edges, so knowing where one sat last season is not the same as knowing where it sits now — which is why the labor is a rotation and not a finished map. Their maps show people what paths are the most reliable.
 
 ## Methods
 
@@ -44,7 +44,7 @@ Some traditional surveying equipment, but mainly the roads need light-cartograph
 
 ## The Pockets Are Drifting More
 
-**The Guild is the first to notice, because it is the only one measuring.** The posts that slow the pockets are Mason work, and there is only one Mason left walking them (`factions-and-races/the-masons.md`, The Order Now). **So the ledgers show more drift every season than the season before**, routes need correcting more often, and the four-to-five-day journeys between major places are starting to run long. *Nobody outside the Guild has connected it to anything yet. Inside it, somebody is beginning to wonder why.* *(2026-10-01.)*
+**The Guild is the first to notice, because it is the only one measuring.** The posts that slow the pockets are Mason work, and there is only one Mason left walking them (`factions-and-races/the-masons.md`, The Order Now). **So the ledgers show more drift every season than the season before**, routes need correcting more often, and the journeys between major places are starting to run longer than the maps say. *Nobody outside the Guild has connected it to anything yet. Inside it, somebody is beginning to wonder why.* *(2026-10-01.)*
 
 **Sett and Aria are the road surveyors the party is most likely to meet** (`characters/sett-and-aria.md`) — married, short of money with a baby coming, and walking right into the drift.
 

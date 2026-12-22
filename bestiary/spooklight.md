@@ -54,7 +54,9 @@ They come low over the mud on the wrong side of the channel and they wait to be 
 
 **Some are sitting on something, and those are the ones that do not retreat.** The light is attached rather than wandering — nearly always a chip of quartz that came up the trade web from Glasslight Reach, where the stone keeps the colour of the last light that reached it (`places/glasslight-reach.md`, The Soft Edge). A fragment of it in a riverbank is quietly showing an evening that happened somewhere else, years ago.
 
-**Which means waiting lights mark ground the river has been depositing things on for a long time** — and the Nest already has what would prove it, if anyone ever bothers to look. Siftreed grows only on that same long-settled ground and comes up holding whatever is in it (`flora/siftreed.md`). **The waiting lights are on the same banks as the old stands.** *People see more of them on a slow tide because the water is calm enough to see down to the stone — the same reason the dock glyphs are easier to spot* (`places/vultures-nest.md`, The Tide).
+**Which means waiting lights mark ground the river has been depositing things on for a long time** — and the Nest already has what would prove it, if anyone ever bothers to look. Siftreed grows only on that same long-settled ground and comes up holding whatever is in it (`flora/siftreed.md`). **The waiting lights are on the same ground as the old stands.**
+
+**And they sit over shipwrecks** *(Drew, 2026-12-22)*. A hull on the bottom is ground the river has been putting things on ever since it went down — and sometimes siftreed is what held the ship there in the first place (`flora/siftreed.md`, What It Does to a Ship). *The wrecks stay under; no tide uncovers them.* *People see more of them on a slow tide because the water is calm enough to see down to the stone — the same reason the dock glyphs are easier to spot* (`places/vultures-nest.md`, The Tide).
 
 **Nobody has noticed the correlation.** It is sitting in plain sight in two pieces of common knowledge that nobody has ever set side by side. A party that works it out has found something real, first, and should be allowed to feel that — do not have an NPC get there ahead of them.
 
@@ -118,6 +120,6 @@ All core cards. It has no technique — it is a heavy animal that pushes.
 
 - `bestiary/foulhaul.md` — the other thing on that bank, and why a waiting light is dangerous
 - `bestiary/gowra.md` — the fast-tide half of the same shore, and the word the Nest uses for a lie
-- `flora/siftreed.md` — the plant that marks the same ground
+- `flora/siftreed.md` — the plant that marks the same ground, and what it does to a ship
 - `places/vultures-nest.md` — the signal-lantern maze, and the slow tide that makes the lights easier to see
 - `places/glasslight-reach.md` — where the stone comes from and why it holds light at all

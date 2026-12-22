@@ -52,7 +52,7 @@ Between rungs, months of nothing. The rungs are not a countdown and should never
 
 ## GM Secret — Not Player-Facing
 
-**The Scar is King Pendragon.** See `world/the-regency.md`, Council Members.
+**The Scar is King Bradley Pendragon**, the last king. See `world/the-regency.md`, The Last King.
 
 He and six companions tried to claim the Seat of Love and Binding. They failed. Two companions died, and the four survivors — Oswald, Cedric, Elara and Isabella — lost their internal contradiction and became archetypes. Their animal titles are scar tissue, not heraldry, and the attempt left marks on everyone in the room. Pendragon went the whole distance. Nuance did not burn away from him; **he** burned away, and what stayed was the marks.
 

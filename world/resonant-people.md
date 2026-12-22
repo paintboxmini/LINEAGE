@@ -74,7 +74,7 @@ This is the highest stable form a Resonant Person can reach.
 
 **Aege, the Carrion Guide** *(Life and Death)*.
 
-**King Pendragon, the Scar** *(Love / Binding — failed Seat-taker)* — GM-facing only. His stage is genuinely unclear and deliberately unresolved.
+**King Bradley Pendragon, the Scar** *(Love / Binding — failed Seat-taker)* — GM-facing only. His stage is genuinely unclear and deliberately unresolved.
 
 **Elias** *(Trust and Change, Stage III — Archon)* — and he doesn't know it (`characters/elias.md`).
 

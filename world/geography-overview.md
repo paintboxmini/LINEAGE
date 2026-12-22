@@ -2,7 +2,7 @@
 
 Glasslight Reach, Turnroot Weald, and Vulture's Nest form a rough triangle — Glasslight Reach to the north, Turnroot Weald to the southwest, Vulture's Nest to the southeast. Eclipseria sits at the center of that triangle. Ashfall Wastes sits below Turnroot Weald; the Abyssal Ruins sit below Vulture's Nest.
 
-The Capital is roughly 8 days of travel from each major hub. Major hubs are roughly 13 days of travel apart from each other, extrapolated from that same measurement. The Regency maintains the roads and halfway-inns between them.
+The Capital is roughly 8 days of travel from each major hub. Major hubs are roughly 13 days of travel apart from each other, extrapolated from that same measurement. The Regency maintains the roads and halfway-inns between them. *The party's own voyage from Vulture's Nest to the capital, by river, took **13 days*** (Drew, 2026-12-22).
 
 ## The Kings Road
 
@@ -36,6 +36,8 @@ Waterfalls drive the circuit itself — climbing and falling, the push that keep
 **Fast tide and slow tide.** The river tide is not a rise and fall. The water level barely moves; what changes is **how fast the water is going**. A stretch on **fast tide** runs hard and quick, and a stretch on **slow tide** goes sluggish and heavy. Every sailor on the continent talks in those two words and nobody talks about depth. **High tide and low tide belong to the Unheld and nowhere else** *(Drew, 2026-12-22)*. *Where water inland rises and falls on a rhythm, something local is moving it, and that isn't a tide: the Custodians' gates under the capital* (`places/capital/the-waterworks.md`, What It Is), *and the halls of the Drowned Temple* (`places/the-drowned-temple.md`, 3. The breathing halls).
 
 **The rivers near the coast and the rivers around Eclipseria are always on opposite tides** *(Drew, 2026-12-22)*. When the coastal rivers run fast, the central ones go slow, and the other way round. **The web has no ends** — it is circular and enclosed, and what it has instead is a middle and an outer edge. The same network is doing two different things at the same hour, and which one a given stretch is doing depends on how far out from the middle it sits.
+
+**A tide lasts about six hours** *(Drew, 2026-12-22)*: six fast, six slow, twice a day, turning at the coast and the centre at the same time in opposite directions. *Now and then a slow tide runs long, and that is the one the stiltwood cutters wait for* (`flora/stiltwood.md`, Harvesting).
 
 **The Unheld sets the clock.** Fast tide at the capital matches the timing of the Unheld's own high tide at the coast — the grey water is what the whole web is keeping time with, whatever the local stretch happens to be doing about it. That is the one fixed correspondence, and it is why a Vulture's Nest sailor can tell you what the capital's water is doing without having been there.
 

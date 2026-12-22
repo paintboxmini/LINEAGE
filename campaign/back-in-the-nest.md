@@ -4,6 +4,14 @@
 
 ---
 
+## On the way home — the shipwreck *(Drew, 2026-12-22)*
+
+**After the party leaves the capital: a shipwreck scene with the spooklights and siftreed.** *Noted, not built.*
+
+- **What the party knows about siftreed:** it's seaweed-like and anchors at both ends, in the riverbed and on floating wood.
+- **What they don't:** a ship that sits still too long can be trapped by it (`flora/siftreed.md`, What It Does to a Ship), and the lights sit over wrecks (`bestiary/spooklight.md`).
+- **Worth knowing when it's built:** the Fancy and the Red Fisher have been at anchor a mile off the Run since session 7 (`campaign/session-7-log.md`, Where things stand). The storm and the Drowned Temple are still available for the same trip (`campaign/voyage-to-the-capital.md`, The order, roughly).
+
 ## Who is after them
 
 **Almost everyone** *(Drew, 2026-11-17)*. **The Tideward Compact is the only major faction in the Nest not after the party.**

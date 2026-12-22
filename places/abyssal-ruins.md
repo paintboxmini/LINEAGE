@@ -119,7 +119,7 @@ Undead and constructs twisted by prolonged rift exposure. Faster and more errati
 *Lord Percival is on the council (`world/the-regency.md`); Sitrump the Scribe and Big Marcus are at the Gilded Tusk (`places/capital/gilded-tusk.md`).*
 
 - **The Owl's Request:** Lord Percival has hired a party to retrieve a Rift-Core from the Obsidian Observatory, intended to power a ward protecting Eclipseria's Marketplace.
-- **A Ghostly Lead:** Sitrump the Scribe found a scroll suggesting the late King Bradley didn't die in the North — he was brought here in secret fifteen years ago.
+- **A Ghostly Lead:** Sitrump the Scribe found a scroll suggesting the late King Bradley didn't die in the North — he was brought here in secret a hundred years ago (`world/the-regency.md`, The Last King).
 - **The Missing Link:** A merchant from the Secret Underground Market was last seen heading toward the ruins with a chest of forbidden artifacts that need to be recovered or contained.
 
 ---

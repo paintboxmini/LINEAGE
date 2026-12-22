@@ -22,6 +22,15 @@ Percival holds the Owl now — but he isn't the first replacement. The position 
 | Lady Elara | The Fox | Trade and business. Every coin in the capital. |
 | Lord Percival | The Owl | silent, observant, keeps records. |
 | Lady Eveline | The Elephant | **The Weavers.** Critical infrastructure's political half — the Grid. |
+| Lord Archibald | The Boar — *"the Pig" to everybody who owes him* | **The secret seventh** *(Drew, 2026-12-22)*. The Wallows, through the Demon Court (`factions-and-races/demon-court.md`), and the Underground Bazaar's debts (`places/capital/underground-bazaar.md`, The Pig's Debt). *The city counts seven masks. It doesn't know what the seventh one does, and the council doesn't say.* |
+
+*Archibald wasn't in the room for the attempt on the Seat. How he came by the seventh mask isn't written.*
+
+## The Last King
+
+**King Bradley Pendragon** *(Drew, 2026-12-22)*. **The story everyone knows:** a hundred years ago he went to war in the North and died there. His heir, the Prince, was killed the night before his coronation (`places/capital/gilded-tusk.md`, The Secret Hook — Table #9), the line ended, and Lord Oswald has been Regent ever since.
+
+**GM only: the North is the cover-up.** He was lost in the attempt on the Seat, with the council in the room (Council Members, above; `world/the-scar.md`, GM Secret).
 
 ## The Turnroot Standing Order
 

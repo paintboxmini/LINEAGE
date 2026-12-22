@@ -125,7 +125,7 @@
 
 ## The water
 
-**The water in the Run rises and falls, and it's the clock.** *Six steps, about two hours each, a full cycle in half a day.* **Keep a die on the table for it.**
+**The water in the Run rises and falls, and it's the clock.** *Six steps, about two hours each, a full cycle in half a day — one Flood for every fast tide* (`world/geography-overview.md`, River system)*.* **Keep a die on the table for it.**
 
 **This isn't a tide. The river outside only changes speed; the rise and fall in here is the Custodians' doing** *(Drew, 2026-12-22)* — *they work the sluice gates on the fast tide to force the water uphill into the city* (`places/capital/the-waterworks.md`, What It Is). *It backs up past the Threshold too, into halls they've never mapped.* **So the water answers to people:** *a gate opened early or held shut changes the water in the Run, whatever the river is doing.*
 

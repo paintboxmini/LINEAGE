@@ -70,7 +70,7 @@ Always at the same corner table, surrounded by scrolls from the Library of Arcan
 
 > *"Lower your voice! Do you want the Pig to hear? He has ears in the walls, I tell you. Actual ears. I've seen the masonry twitch when Lady Eveline walks by..."*
 
-Hook: Sitrump found a scroll suggesting the late King Bradley didn't die in the North — see `places/abyssal-ruins.md` (Ghostly Lead).
+Hook: Sitrump found a scroll suggesting King Bradley Pendragon didn't die in the North a hundred years ago — see `places/abyssal-ruins.md` (Ghostly Lead).
 
 ---
 
