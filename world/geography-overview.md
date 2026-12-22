@@ -167,7 +167,7 @@ Briarwatch is now described by what it touches: the Weald's eastern edge, two da
 | Canille | Lake northeast of the Nest | Island village; still water |
 | Pneum | Lake northeast of the Nest | Sleeping village |
 | Apnea | Own lake southwest of the Nest | Hospice island; the dreaming layer |
-| Shunka island | Northernmost reaches of the river web, south of Glasslight | Homeland of the Shunka; slightly west of true north |
+| Shunka island | Northernmost reaches of the river web, south of Glasslight | Homeland of the Shunka; slightly west of true north. Rolling grassland, with mountains where the centre of power sits |
 | Lizardkin island | River web, off the Shunka island's lower east coast | Homeland of the Lizardkin, called the Tithebound |
 | The Coil | Deep lake east of the Nest | Doesn't appear on charts; the Ferryman knows where to look |
 

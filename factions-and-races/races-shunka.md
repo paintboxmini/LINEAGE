@@ -10,21 +10,23 @@
 
 An island in the **northernmost reaches of the river web**, slightly west of true north and south of Glasslight Reach (`world/geography-overview.md`, Bearing Table). A river-web island rather than a sea island — which is why they were ever neighbours to the Lizardkin, who hold a smaller island off their own lower east coast and are a river people in a way the Shunka are not.
 
+**Mostly rolling grassland, with a mountain region where the centre of power sits** *(Drew, 2026-12-22)*. *These files call that seat **the castle** for now. What it really is, and its name, is Pat's to choose; he may not want a castle.*
+
 ## Older Than the War
 
 **The Shunka and the Riverdogs were one people, long ago** *(Drew, 2026-10-16)* — **before anything written below**, the war and the curse included (`factions-and-races/races-riverdogs.md`, Shared Ancestry). *Today the Shunka know them as the nomadic Riverdogs who come to barter, and that is all.*
 
 ## The War, and the Curse
 
-They were at war, at some point in their past, with **the Tithebound** — the Lizardkin (`factions-and-races/races-lizardkin.md`). The Tithebound invaded Shunka land and were repelled: routed cleanly, no contest in the field. The Shunka couldn't be beaten with a blade, so the Tithebound didn't try to win that way twice.
+They were at war, at some point in their past, with **the Tithebound** — the Lizardkin (`factions-and-races/races-lizardkin.md`). **The Tithebound invaded, and pushed the Shunka back off the grassland into the mountains** *(Drew, 2026-12-22)*. **That's where it stopped.** *The mountains gave the Shunka the advantage over a cold-blooded people, and the Lizardkin couldn't beat them there.* **So they made a plan to curse the queen instead.**
 
 **What made them dangerous wasn't the field.** Where the Shunka's whole culture runs on the body — earned strength, honest contest — what beat them ran on the Second Cut itself: Price, forced onto someone who never spoke it, rather than the ordinary voluntary kind (`rules/character-creation.md`, Declaring a Price).
 
-When the invasion failed and there was no army left to press it, their curse-worker turned to the one weapon defeat hadn't touched — a woman of the one Lizardkin family that has held the technique inside its own bloodline for generations (`factions-and-races/races-lizardkin.md`, The Cursegivers). She would have believed the queen deserved it, and her family would have had generations of reasons ready for why. **She laid an unspoken Price on the Shunka queen directly: from that moment on, every child born of her line would come into the world on four legs, as an ordinary dog, instead of in the kinfolk's normal form.**
+**The last of the Lizardkin army fought its way into the castle, knowing it was a suicide mission** *(Drew, 2026-12-22)*, **and the curse was laid there, in person.** The one who laid it was a woman of the one Lizardkin family that has held the technique inside its own bloodline for generations (`factions-and-races/races-lizardkin.md`, The Cursegivers). *Her family says she believed the queen deserved it. She was forced* (same file). **She laid an unspoken Price on the Shunka queen directly: from that moment on, every child born of her line would come into the world on four legs, as an ordinary dog, instead of in the kinfolk's normal form.**
 
 **Nothing here is free, and forcing a cost onto someone else is not an exception.** She didn't conjure it from nowhere — she paid it herself, all of it, at once. Whatever it is that an existing thing keeps spending simply to go on existing came off her and landed on the queen's line instead. *The Masons would call that the Second Cut inverted, and would be able to say exactly why it worked (`factions-and-races/the-masons-three-cuts.md`). The Shunka have never asked them and would not care for the answer.* The instant the curse took, she stopped being real. Not killed — unmade. The Unheld didn't press close. It was simply, immediately, as if she had never been Cut at all.
 
-Whoever was left of the invasion didn't find a body. There wasn't one to find.
+Nobody found a body. There wasn't one to find. **There was a scrap of her cloth, and the Shunka recovered it there, in the castle** *(Drew, 2026-12-22)*. *The wild-magic line kept it, and Caine carries it now* (`campaign/pat.md`, The scrap).
 
 **Why this is the wound it is, to a Spartan-coded people:** losing a battle is a cost the Shunka understand and can live inside — that's just the field. Having something taken from you that you never agreed to pay, that no strength of arms could have stopped, is a different order of violation entirely, and the one kind of loss their whole culture has no framework for absorbing. That's why it still defines the royal line, whether it happened a hundred years ago or a thousand.
 
@@ -32,9 +34,7 @@ Whoever was left of the invasion didn't find a body. There wasn't one to find.
 
 ## The Wild-Magic Line
 
-**Many attempts were made to break it**, back when it first took. Some turned to wild magic — a distinct tradition from whatever counts as ordinary magic among the Shunka, unruly and unreliable where the Second Cut's normal workings are dependable. Every attempt failed. Nothing broke it, the same way nothing broke the Tithebound in the field: a Price paid in full, forced or not, doesn't undo on request. **It undoes only when it is paid again** — by another cursegiver giving up her own existence, which is a coin no Shunka has ever had to spend (`factions-and-races/races-lizardkin.md`, It can be undone, once, on the same terms).
-
-**The Shunka recovered a scrap of the cursegiver's cloth after the curse was cast** *(Drew, 2026-12-22)*, and the wild-magic line kept it. *Caine carries it now* (`campaign/pat.md`, The scrap).
+**Many attempts were made to break it**, back when it first took. Some turned to wild magic — a distinct tradition from whatever counts as ordinary magic among the Shunka, unruly and unreliable where the Second Cut's normal workings are dependable. Every attempt failed. Nothing broke it: a Price paid in full, forced or not, doesn't undo on request. **It undoes only when it is paid again** — by another cursegiver giving up her own existence, which is a coin no Shunka has ever had to spend (`factions-and-races/races-lizardkin.md`, It can be undone, once, on the same terms).
 
 That failed tradition survived anyway, passed down matrilineally, and it is what Pat actually carries — not royal blood, wild magic (`campaign/pat.md`). **His magical expression calls on the spirits of those three cursed royals.** It works because they're gone, not because they're still walking anywhere.
 

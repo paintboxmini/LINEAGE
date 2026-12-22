@@ -78,6 +78,8 @@
 
 ## What It Is — GM Only
 
+**Waiting on Drew** *(2026-12-22)*: **the curse was laid in person at the Shunka queen's castle** (`factions-and-races/races-shunka.md`, The War, and the Curse), **so she wasn't unmade here.** *This page still says she was, and so do* `characters/osha.md`*,* `characters/freta.md` *and* `characters/sebastian.md`*. What the hut and the seam are instead is his call.*
+
 **A Memory seam, and a young one to the Masons' eyes.** It presses on Memory, the domain of what remains afterward (`world/seats.md`, Grief and Memory), and **everything it does is Memory's**: names and faces that will not stay, a route that does not come home with you. *None of that is what seams do in general — every seam does what its own domain does* (`factions-and-races/the-masons.md`, Methods).
 
 **The seam is the hole she left** *(Drew, 2026-10-01)*. **She cast the curse from this hut, not at the queen's feet** — which is why it spent generations *crossing a spiritual distance* before it arrived (`campaign/pat.md`, The Call). **She was unmade here, and the unmaking left a thin place behind** where names and faces stop holding: the same thing that happened to her, leaking out. *It is also why nobody found it for so long, the Masons included — it is a place that resists being remembered.*
