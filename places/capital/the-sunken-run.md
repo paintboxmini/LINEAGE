@@ -113,6 +113,12 @@
 
 **The key is the frieze in Room 8** — *until then the party can work it out from what's behind each arch.* **Crown appears nowhere in Zone 1, and the frieze is where they learn it.** *That's what opens the hidden rooms in Zone 2.*
 
+### The stone itself *(Drew, 2026-12-22)*
+
+**The old kingdom's tunnels are built of granite triangles. The current city builds in squares and rectangles.** *The party has been told this, so the stone tells them whose tunnel they're in.* **Close to the way out, the triangles give way to rectangles** (Rooms 19 and 20).
+
+*What they have wrong is the white marble up in the city* (`places/capital/capital.md`, Old Stone and New).
+
 ### Weaver cable *(2026-12-20)*
 
 **A thick black cable wrapped in crude rubber, pinned along the vault on iron brackets far newer than the stone.** *Put a hand on a bracket and it hums.* **It isn't anyone's mark, and it's the only thing in the Run that goes somewhere on purpose.** *The Weavers' lines run inside and alongside the Custodians' tunnels* (`factions-and-races/the-weavers.md`, Relationship to Other Factions).
@@ -428,13 +434,13 @@
 
 ### 19. The Climb — *High*
 
-**A stair shaft going up**, *iron rungs where the stone has worn smooth, the first warmth since the station.* **Hook: the first one in a long while** — *the runners' route resumes.* **The Weaver cable climbs the shaft beside the rungs**, *on up toward the Bazaar junction and the city.*
+**A stair shaft going up**, *iron rungs where the stone has worn smooth, the first warmth since the station.* **The stone changes on the way up: granite triangles at the bottom, squared blocks by the top** *(Drew, 2026-12-22)*. **Hook: the first one in a long while** — *the runners' route resumes.* **The Weaver cable climbs the shaft beside the rungs**, *on up toward the Bazaar junction and the city.*
 
 **Exits:** Room 16 · Room 15 *(the Crown Way)* · Room 20.
 
 ### 20. The Bazaar Junction
 
-**"A service junction like a hundred others"** (`places/capital/the-waterworks.md`, The Hidden Pocket). **A door with an eye-shaped peephole.** *Nettle opens it; knocking gets a long look through the hole.* *Giblets' token was in Room 4's satchel, which isn't there as played — if Drew wants a token, the porter who carried it is still missing.* **Beyond it, the Underground Bazaar** (`places/capital/underground-bazaar.md`).
+**"A service junction like a hundred others"** (`places/capital/the-waterworks.md`, The Hidden Pocket). **Rectangular stone, all of it: this is the current city's work.** **A door with an eye-shaped peephole.** *Nettle opens it; knocking gets a long look through the hole.* *Giblets' token was in Room 4's satchel, which isn't there as played — if Drew wants a token, the porter who carried it is still missing.* **Beyond it, the Underground Bazaar** (`places/capital/underground-bazaar.md`).
 
 ---
 

@@ -39,7 +39,7 @@ Nowhere else does that. From the Capital you're thirteen days from the nearest h
 
 ## Pat — chasing one living person
 
-**The catalyst, as Drew has it:** the curse was never dormant. It was crossing a spiritual distance, and it is only now beginning to reach the Shunka common folk — a thing aimed at one royal line generations ago, arriving late and arriving wide. The three cursed royals wake at the royal cemetery and show him something.
+**The catalyst, as Drew has it:** the curse was never dormant. It was crossing a spiritual distance, and it is only now beginning to reach the Shunka common folk — a thing aimed at one royal line generations ago, arriving late and arriving wide. *The distance is kinship, not miles* (`factions-and-races/races-shunka.md`, The War, and the Curse). The three cursed royals wake at the royal cemetery and show him something.
 
 **What the vision gives him is a person, not a people.** Cursegiving is one Lizardkin family's technique, held inside a bloodline and taught to nobody else, and the woman who used it on his queen left descendants (`factions-and-races/races-lizardkin.md`, The Cursegivers). One of them is alive, **somewhere near Vulture's Nest** — **Osha**, of the Muirn on Gharial, south of the Nest, and out on her own (`characters/osha.md`). That's the whole brief. It is a direction and a person and nothing else, which is the right amount for a man to leave home on.
 

@@ -28,7 +28,7 @@
 
 **Small, old, and still standing.** Somebody lived here alone, for a long time, and practised something apart from everybody else. *A thing that can erase a person was never going to be practised in the middle of a village.*
 
-**Two women lived here, generations apart.** The first was the cursegiver. **She lived and practised here, and this is where she agreed to lay the curse** *(settled with Drew, 2026-12-22;* `factions-and-races/races-lizardkin.md`*, The Cursegivers)*. *She laid it, and was unmade, at the Shunka queen's castle* (`factions-and-races/races-shunka.md`, The War, and the Curse). **The second was Freta**, Osha's great-grandmother, **and the hut is hers now** *(Drew, 2026-10-05; `characters/freta.md`)*. She found it, moved in, and told her family nothing. *A woman who lives alone needs no names and no faces, which is the one kind of person the ring cannot take much from.*
+**Two women lived here, generations apart.** The first was the cursegiver. **She lived and practised here, and this is where she agreed to lay the curse** *(settled with Drew, 2026-12-22;* `factions-and-races/races-lizardkin.md`*, The Cursegivers)*. *She laid it, and was unmade, at the Shunka queen's fortress* (`factions-and-races/races-shunka.md`, The War, and the Curse). **The second was Freta**, Osha's great-grandmother, **and the hut is hers now** *(Drew, 2026-10-05; `characters/freta.md`)*. She found it, moved in, and told her family nothing. *A woman who lives alone needs no names and no faces, which is the one kind of person the ring cannot take much from.*
 
 **Nothing in it carries a name that holds.** Most of what is in it is Freta's — what she made, kept, and left. **Underneath, some of it is older**, and that is all that is left here of the first woman: things she made and marks she left, none of which tells you who she was.
 
@@ -80,7 +80,7 @@
 
 **A Memory seam, and a young one to the Masons' eyes.** It presses on Memory, the domain of what remains afterward (`world/seats.md`, Grief and Memory), and **everything it does is Memory's**: names and faces that will not stay, a route that does not come home with you. *None of that is what seams do in general — every seam does what its own domain does* (`factions-and-races/the-masons.md`, Methods).
 
-**The seam is the hole she left** *(Drew, 2026-10-01)*. **She was unmade at the queen's castle, and the one place that was entirely hers came apart with her** *(settled with Drew, 2026-12-22)*. **What it left here is a thin place** where names and faces stop holding: the same thing that happened to her, leaking out. *It is also why nobody found it for so long, the Masons included — it is a place that resists being remembered.*
+**The seam is the hole she left** *(Drew, 2026-10-01)*. **She was unmade at the queen's fortress, and the one place that was entirely hers came apart with her** *(settled with Drew, 2026-12-22)*. **What it left here is a thin place** where names and faces stop holding: the same thing that happened to her, leaking out. *It is also why nobody found it for so long, the Masons included — it is a place that resists being remembered.*
 
 **Sebastian does not know that.** To him it is a young Memory seam, and he binds it the way he binds any Memory seam. *Whose hut it was is nothing a Mason would ask.*
 
@@ -90,7 +90,7 @@
 
 - Its bearing and distance from Gharial and from the Nest — *near Gharial* is set, the rest is not
 - Where Harlock looks next for forget-me-nots
-- **Whether anything was left at the castle**, where she was actually unmade
+- **Whether anything was left at the fortress**, where she was actually unmade
 - The University's men — who, how many, how they found him (Chris's)
 - **Whether Freta is coming back to the hut.** *She left about a month before the party reaches Elowen, which is when the dying started there* (Drew, 2026-10-05; `places/elowen.md`)
 

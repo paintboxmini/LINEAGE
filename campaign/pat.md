@@ -32,7 +32,7 @@ Son of a Shunka military Captain and a woman his father met and left pregnant du
 
 ## The Call
 
-**The curse was never dormant.** It was crossing a spiritual distance, and it is only now beginning to reach the Shunka common folk — laid on one royal line generations ago, arriving late and arriving wide. The three cursed royals wake because of it, and they send Pat out.
+**The curse was never dormant.** It was crossing a spiritual distance, and it is only now beginning to reach the Shunka common folk — laid on one royal line generations ago, arriving late and arriving wide. **The distance is kinship** *(settled with Drew, 2026-12-22)*: the royal line ended, so the curse has been creeping outward through their relatives, closest first (`factions-and-races/races-shunka.md`, The War, and the Curse). The three cursed royals wake because of it, and they send Pat out.
 
 **The vision at the royal cemetery gives him something specific to chase.** Not a destination and not an instruction — the spirits show him that the woman who laid it had a family, that the technique is theirs and always was, and that **a descendant of hers is alive now and somewhere near Vulture's Nest** (`factions-and-races/races-lizardkin.md`, The Cursegivers). The exact content of the vision is Drew's to set; what it has to leave him with is a direction and a person.
 
@@ -165,11 +165,11 @@ What's summoned: the spirits of the three Shunka royals born cursed — the last
 
 **His mother's line.** *Confirmed 2026-09-21 — Pat had already said so, and it was the reading this file arrived at independently.*
 
-Generations of Shunka who turned to wild magic trying to break the curse, and failed (`factions-and-races/races-shunka.md`). **The curse was laid in person, at the seat of the Shunka queen, and the Shunka recovered the scrap there afterwards** *(Drew, 2026-12-22;* `factions-and-races/races-shunka.md`*, The War, and the Curse)*, **and a failed research tradition keeps its samples.** The wild-magic line held on to it, and it came down matrilineally with everything else he carries.
+Generations of Shunka who turned to wild magic trying to break the curse, and failed (`factions-and-races/races-shunka.md`). **The curse was laid in person, at the Shunka queen's mountain fortress, and the Shunka recovered the scrap there afterwards** *(Drew, 2026-12-22;* `factions-and-races/races-shunka.md`*, The War, and the Curse)*, **and a failed research tradition keeps its samples.** The wild-magic line held on to it, and it came down matrilineally with everything else he carries.
 
 *Which ties the object to the hook this file already calls the real one — his mother's side, not royal blood. **The cemetery gave him a direction. His mother's people gave him the only thing that can tell him when he has arrived.** The vision is what sent him; the scrap is what his own family had been holding the whole time, against the day somebody could use it.*
 
-**Pat's to choose: what that seat was.** *The files say castle for now, and he may not want one* (Drew, 2026-12-22).
+*Drew is running the fortress past Pat, who can change it* (2026-12-22).
 
 **Still open beyond the scrap:** what he carries out of Shunka service, and whether anything else of his mother's came with him. **He has asked for one item and one item is an answer**, not a gap — a man who left with a single object is a clearer character than a man with a packing list.
 

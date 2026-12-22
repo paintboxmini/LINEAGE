@@ -9,7 +9,7 @@ The split against `experimental/`: experimental holds world lore that isn't sett
 | | |
 |---|---|
 | **Chris** | **Loves writing out his character's specifics.** Leave his blanks as blanks, name them as open, and don't draft into them. The world around him is fair game; his past is his |
-| **Pat and Kevin** | **Table-focused, and not likely to send more backstory.** Filling in their blanks is what they expect and want — propose it, write it in, and let the table correct it |
+| **Pat and Kevin** | **Table-focused, and not likely to send more backstory.** Filling in their blanks is what they expect and want — propose it, write it in, and let the table correct it. *Pat has given Drew permission to fill his in, and Drew still likes to check with him (2026-12-22)* |
 
 *The ownership doesn't change — anything filled in for Pat or Kevin is still theirs to overrule. What changes is whether a blank is a space being kept for someone or just a gap nobody is coming to fill.*
 

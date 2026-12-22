@@ -8,6 +8,14 @@ After dark, the streets are enveloped in a soft purple glow. Gilded lampposts li
 
 Once the lamps are lit, the whole character of the place changes. The crowd thins, the smoke settles, and the lamps take over. one at nearly every stall corner and post, their purple light catching in glassware, on dew-damp canvas, in the eyes of whatever's still awake in a cage somewhere nearby. Duskwicks will start appearing. Small, quiet, working the edge between light and shadow. For a while, before the sun rises again, it is eerily beautiful.
 
+## Old Stone and New
+
+*Drew, 2026-12-22.* **The city walls and the white marble are both the old kingdom's** (`places/capital/the-waterworks.md`, What It Is). **The current city didn't build the walls.** **Most of the old marble buildings were torn down, and their stone was reused in the Citadel**, *so the Citadel is newer than what it's made of.* *Some of the old marble still shows in the Marketplace (below) and in the Gilded Tusk* (`places/capital/gilded-tusk.md`, Architecture).
+
+**What the party has wrong:** *they know the old tunnels by their granite triangles, and they take the white marble of the walls and the Citadel for the current city's work.* **It's as old as the tunnels' builders.**
+
+**Not set:** whether the marble in the walls is cut in triangles too.
+
 ## Vertical layout
 
 topside
