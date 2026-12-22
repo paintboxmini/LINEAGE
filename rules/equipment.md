@@ -12,7 +12,7 @@ Fiction is unrestricted. A character can carry, wear, and wield anything the sto
 
 **The slots exist because the tier curve is superlinear on purpose.** A point of power costs 200 gold at Tier 1, 400 at Tier 2 and 667 at Tier 3 (below), which prices concentration at a premium — and that premium only means anything if breadth is capped. Without the slots, two Tier 1 armors would out-perform a Tier 2 at half the price, and the whole ladder would invert.
 
-Carried items (potions, tools, one-use consumables) are a separate category entirely; see `rules/items.md` for where those live. **Using a consumable is a free action unless the item says otherwise** (`rules/combat.md`, Free Actions).
+Carried items (potions, tools, one-use consumables) are a separate category entirely; see `rules/items.md` for where those live. **A consumable is gone once it's used, and using one is a free action, unless its own text says otherwise** (`rules/combat.md`, Free Actions).
 
 ---
 
@@ -32,7 +32,7 @@ Weapons and Armor both scale on the same three-tier system. Each tier is a **pow
 
 The gold values are a reference point for pricing at market or as loot, not a hard rule — a GM can move a specific item up or down for scarcity, condition, or story reasons the same way any priced object can.
 
-**A Tier 3 item (Weapon or Armor) may instead grant +1 to a single stat — Mind, Body, or Soul — with no other bonuses attached.** The entire tier's budget goes into the stat point alone; nothing gets stacked on top of it. Priced at the top tier on purpose: a stat point isn't just a bigger number, it moves other things too (Mind sets hand size 1:1, Body sets max HP, Soul sets the initiative roll), so it's worth more than any single flat bonus or keyword stack at the same tier.
+**A Tier 3 item (Weapon or Armor) may instead grant +1 to a single stat — Mind, Body, or Soul — with no other bonuses attached.** The entire tier's budget goes into the stat point alone; nothing gets stacked on top of it. Priced at the top tier on purpose: a stat point isn't just a bigger number, it moves other things too. **Every stat raises max HP** (Body by 4, Mind and Soul by 1 each) and the damage of its own colour; Mind also adds 1 to hand size, and Soul adds 1 to the initiative roll (`rules/character-creation.md`, What Stats Do). So it's worth more than any single flat bonus or keyword stack at the same tier.
 
 **The budget doesn't have to go entirely into the flat number.** A tier is a total, not a minimum floor on the stat bonus — spend it instead, in whole or in part, on other effects, calibrated against the same 1-point-per-tier-level scale:
 

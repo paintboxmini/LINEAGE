@@ -14,10 +14,10 @@
 
 - **Play a card** — attack (below)
 - **Move** — Frontline ↔ Backline, or from the Frontline **Rushdown** onto a Backline enemy
-- **Use an item**, **Take Cover** (Backline), or **Interact** with anything the scene allows
+- **Take Cover** (Backline), **use an item**, or **Interact** with the scene
 - **Flee** — 2d10 + Soul against 10 + the highest enemy Soul
 
-**Plus one free action** — eat, drink, use a consumable, spend a Quick to move, switch on your gear. **One per turn.**
+**Plus one free action** — use a consumable, spend a Quick to move, switch on your gear. A second one costs your Action.
 
 ## Attacking
 
@@ -31,7 +31,7 @@
 - **The defender wins:** no damage, and the defender's Defense Effect.
 - **Same colour:** you still hit, and the defender's Defense Effect fires too.
 
-**Range:** Melee needs you both Frontline; Ranged, not both; Both, anywhere. **Damage:** Immunity → Armour → Resist (half) or Vulnerable (×1.5); **unpreventable** skips all of it. **Temporary HP** soaks up what's left, then your HP.
+**Range:** Melee needs you both Frontline; Ranged, not both; Both, anywhere. **Damage:** Immunity → Armour → Resist (half) or Vulnerable (×1.5); **unpreventable** skips these. **Temporary HP** goes before HP.
 
 **At 0 HP you're Down:** no attacking or moving, but you still defend and keep your free action. Healing lifts you above 0; **standing costs your Action**. At **minus half your max HP**, you die.
 

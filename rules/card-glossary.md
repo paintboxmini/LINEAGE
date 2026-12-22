@@ -136,7 +136,7 @@ Deal X damage to any enemy that successfully hits you with a melee attack. Appli
 **Thorns stacks additively into a single value**, the same way Armour does — Thorns 2 and Thorns 1 held at once are Thorns 3, dealt to every melee attacker for the rest of the fight. Not consumed, so stacks add rather than queue.
 
 **(5) Unpreventable**
-Damage that cannot be defended against. It ignores every defense that applies to attack damage — Armour, Resist, and reassignment (Protect) — because those defend only against attacks. Thorns, status damage, and HP costs are unpreventable: they land on their target in full and cannot be reduced, reassigned, or capped. Temporary HP still absorbs it (Temporary HP, below).
+Damage that cannot be defended against. It ignores every defense that applies to attack damage — Armour, Resist, and reassignment (Protect) — because those defend only against attacks. Thorns, status damage, and HP costs are unpreventable: they land on their target in full and cannot be reduced, reassigned, or capped. Temporary HP still absorbs it, except for HP costs (Temporary HP, below).
 
 **(9) Ward**
 Prevent the next Debuff (above) applied to you. Triggers automatically the instant a qualifying Debuff would apply — no declaration required. Expires on use.
@@ -189,7 +189,8 @@ A stat change lasts for the combat unless a card says otherwise, then the stat �
 **Temporary HP absorbs damage before your regular HP does** *(Drew, 2026-12-22)*. Not a keyword — a shared mechanic, granted by things like Rusted Armor (`items/turnroot-weald-items.md`).
 
 - **Armour comes first.** Armour and every other reduction apply to an attack before the damage reaches temporary HP (`rules/combat.md`, Damage Pipeline).
-- **Unpreventable damage uses it up** like any other damage: Thorns, status damage and HP costs included.
+- **Unpreventable damage uses it up** like any other damage: Thorns and status damage included.
+- **It can't pay an HP cost.** When a card or ability has you pay HP, it comes out of your regular HP.
 - **Once it's gone, it's gone.** It can't be healed or replenished.
 - **It stacks.** 5 temporary HP and 1 more is 6.
 

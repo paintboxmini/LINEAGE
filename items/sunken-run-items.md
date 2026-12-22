@@ -6,7 +6,7 @@
 
 ## Potions
 
-*Priced on the flat rate of 10 gold a point (`rules/equipment.md`, Pricing Consumables). **A drink is one drink** — one active at a time (`rules/combat.md`, One drink at a time).*
+*Priced on the flat rate of 10 gold a point (`rules/equipment.md`, Pricing Consumables). **One consumable's effect is active at a time**, drinks included (`rules/combat.md`, One consumable effect at a time).*
 
 **SANCTUARY GREEN**
 *Consumable — a drink*
@@ -14,7 +14,7 @@
 *Price: ~20 gold*
 Heal 8 HP.
 
-*A green glass bottle, waxed shut. Grown in the capital's own hard dirt, and it tastes like it.* **Healing happens on the spot and leaves nothing behind**, so it never displaces another drink.
+*A green glass bottle, waxed shut. Grown in the capital's own hard dirt, and it tastes like it.* **Healing happens on the spot and leaves nothing behind**, so it never displaces anything you already have active.
 
 ---
 
@@ -24,7 +24,7 @@ Heal 8 HP.
 *Price: ~20 gold*
 For about two hours — **in the Run, until the water next moves a step** — you don't need to breathe. Swim an under-water room without a roll, and the Wrack Mother's water doesn't hurt you.
 
-*Grey, thick, and cold all the way down.* **It's active the whole time, so drinking something else ends it.** *The Mother's water is Her Water (`bestiary/wrack-mother.md`, Traits) — being held under is what does the damage, and a drinker who doesn't need air can't be drowned. **One person, one fight** — a real lever against her, and it costs the drinker their drink slot for the fight.*
+*Grey, thick, and cold all the way down.* **It's active the whole time, so using another consumable that leaves an effect ends it.** *The Mother's water is Her Water (`bestiary/wrack-mother.md`, Traits) — being held under is what does the damage, and a drinker who doesn't need air can't be drowned. **One person, one fight** — a real lever against her, and it costs the drinker their one active consumable for the fight.*
 
 ---
 
@@ -34,7 +34,7 @@ For about two hours — **in the Run, until the water next moves a step** — yo
 *Price: ~10 gold*
 Splash it on web: you or an ally loses all Rooted.
 
-*It smells like a pickling shed, and Spinner silk lets go of anything it touches.* **Not a drink**, so it doesn't count against one. *Cheap because it is one Debuff removed; worth a great deal more than that in the Run, where Rooted is how the swarm feeds — SWADDLE before HELD UNDER, and a Grid Spinner's Live Web* (`bestiary/wrack-mother.md`, How She Fights; `bestiary/grid-spinner.md`).
+*It smells like a pickling shed, and Spinner silk lets go of anything it touches.* **It works on the spot and leaves nothing behind**, so it doesn't displace anything. *Cheap because it is one Debuff removed; worth a great deal more than that in the Run, where Rooted is how the swarm feeds — SWADDLE before HELD UNDER, and a Grid Spinner's Live Web* (`bestiary/wrack-mother.md`, How She Fights; `bestiary/grid-spinner.md`).
 
 ---
 

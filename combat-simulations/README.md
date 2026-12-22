@@ -115,6 +115,7 @@ to damage inside the pipeline, Cover Evade as a persistent dodge distinct
 from the Evade keyword, and Down combatants defending normally.
 
 Not yet implemented: free actions (the engine gives one Action per turn),
+using the Action for a second consumable (`rules/combat.md`, Free Actions),
 Anchored's start-of-turn triggers, Ongoing Effects, summoning mid-fight
 (`wheel.add_after` exists but nothing calls it), and multi-target Effects.
 

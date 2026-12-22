@@ -66,7 +66,7 @@ Be generous with the detail and stingy with the frame. It always tells the truth
 
 **No people in it.** One dose, one vision, no reroll, and nobody in frame. That holds even when the vision was aimed at somebody — *especially* then (GM Secret, below). The rule exists so that breaking it means something.
 
-**In combat — the flash.** Using a dose is an action: **Scry 3** on any one deck in the fight, including an enemy's (`rules/card-glossary.md`). The keyword is the right one on purpose — Scry looks at what is *coming*, never at what is happening. Then take a **FOURTHEYE** curse card into your deck.
+**In combat — the flash.** Using a dose is a free action, like any consumable *(Drew, 2026-12-22)*: **Scry 3** on any one deck in the fight, including an enemy's (`rules/card-glossary.md`). The keyword is the right one on purpose — Scry looks at what is *coming*, never at what is happening. Then take a **FOURTHEYE** curse card into your deck.
 
 **The curse.** FOURTHEYE is a Status — Curse card (`rules/card-glossary.md`). Like every curse it sits outside the deck-size cap (`rules/character-creation.md`), and like every curse it comes off by story, not by resting. It is not a straight penalty, and that is the point of it — at the table the card will occasionally be the best thing that happens to you that turn, which is a more honest model of a drug than a card that only ever hurts.
 
