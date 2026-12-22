@@ -14,7 +14,7 @@ Once the lamps are lit, the whole character of the place changes. The crowd thin
 
 **What the party has wrong:** *they know the old tunnels by their granite triangles, and they take the white marble of the walls and the Citadel for the current city's work.* **It's as old as the tunnels' builders.**
 
-**Not set:** whether the marble in the walls is cut in triangles too.
+**The clue is in the walls** *(settled with Drew, 2026-12-22)*. **The walls are marble triangles, still as the old kingdom laid them. The Citadel's marble was recut into rectangles when it was reused.** *The party already knows what triangles mean, so anyone who looks closely at the wall can work it out. Describe the shape if they look, and let them get there themselves.*
 
 ## Vertical layout
 
@@ -38,7 +38,7 @@ Three concentric rings, walled off from each other, rather than one undifferenti
 
 **The main gate is on the south side** *(session 7, 2026-12-18 — Rusty's Anchor and the Holly Mint went in by "the main southern gate"; `campaign/session-7-log.md`)*.
 
-The road out of the Fog Basin climbs and the city wall rises ahead.
+The road out of the Fog Basin climbs and the city wall rises ahead. *White marble; up close, the blocks are triangles* (Old Stone and New, above).
 
 The gate itself is enormous. Wrought iron, black and cold, wide enough for three wagons abreast. Gargoyles line the arch and the flanking towers: stone creatures mid-snarl, mid-crouch, mid-leap. Some look purely ornamental. Others look like they might decide otherwise if the wrong person walks under them.
 
