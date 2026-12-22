@@ -36,6 +36,8 @@ Four rivers feed the capital's intake, part of the same continent-wide network d
 
 Low, vaulted chambers with heavy stone walls, sluice gates set into channels cut straight through old stone. The air is cold and damp, thick with wet rock and standing water. The gates themselves are massive, iron-bound, some ancient, some newer, none idle at the turn of a tide — they groan, thud, and hold against the full weight of an inland pulse the moment they're sealed. A crew that mistimes a gate by even a few minutes either loses the surge entirely or takes on more pressure than the seal was built for.
 
+**Conditioning stations stay very rare** *(Drew, 2026-12-20)* — a handful in the whole Waterworks, and so is the gear worn to work them, like the glyph-worked aprons (`items/sunken-run-items.md`, The Glyphed Apron).
+
 In the coldest or stillest cisterns, the water carries a faint, cold blue-white glow — the same phenomenon as the Weavers' purple shimmer, subdued and diluted by the medium it's traveling through, but unmistakably related to anyone who's seen both.
 
 ---
@@ -53,6 +55,7 @@ The Bazaar predates most of the current Waterworks infrastructure and was simply
 - `places/capital/underground-bazaar.md` — the hidden pocket
 - `places/capital/underground-tavern.md` — the hidden pocket's other half, and the mine's upper mouth
 - `places/capital/the-wallows.md` — the mine shaft descending through this layer
+- `places/capital/the-sunken-run.md` — Harlock's smuggling route, from a sluice on the Quiet Arm to the Bazaar's junction *(2026-12-18)*
 - `places/capital/capital.md` — the city above
 - `factions-and-races/the-cellar-custodians.md` — who runs this level
 - `factions-and-races/the-weavers.md` — the guild sharing these tunnels

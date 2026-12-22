@@ -99,6 +99,7 @@ What's summoned: the spirits of the three Shunka royals born cursed — the last
 
 - **Survival +2**
 - **Animal Handling +2**
+- **Perception, Body — Senses +1** — *hearing movement, feeling vibration, sudden danger, ambushes* (`rules/resolution.md`, Senses (Body) — Timing & Physical Signal). *Taken at advancement 7 (Drew, 2026-12-18).*
 
 ## Gear and coin
 
@@ -106,7 +107,9 @@ What's summoned: the spirits of the three Shunka royals born cursed — the last
 
 **Session two:** *barbed-wire gauntlets on order from Ashen at The Crossroad's Hilt — 20 gold, **Thorns 1**. Took **STRIKE** at the first advancement. Barb, a Riverdog navigator, sails for the party on his word* (`campaign/session-2-log.md`, `characters/barb.md`).
 
-**He owns nothing yet, and that is a statement about the sheet rather than about him** — gear simply has not been worked on (the note at the top of this file). Everything below is the correction for that, not a decision about who he is.
+**His weapon: the barbed-wire gauntlets, Thorns 1** — *collected from Ashen in session three* (`campaign/session-3-log.md`). **The first piece of gear the party ever got** *(Drew, 2026-12-20)*.
+
+~~**He owns nothing yet, and that is a statement about the sheet rather than about him** — gear simply has not been worked on (the note at the top of this file). Everything below is the correction for that, not a decision about who he is.~~ *Out of date since session three — the gauntlets, above.*
 
 **Starting gold: 40.** The maximum anybody starts with, and he gets it because he came out of creation with less on him than anyone at the table (`rules/equipment.md`, Starting Gold). *It is one session's pay in the first band, which means it buys supplies and cannot reach the gear ladder — a Tier 1 accessory is 100 and stays 100.*
 
@@ -115,6 +118,16 @@ What's summoned: the spirits of the three Shunka royals born cursed — the last
 **The fiction is a soldier's savings and it needs no more work than that.** Son of a Captain, years in the ranks, officer school in his twenties — a man who was paid for two decades and then left. *Of the three, his is the background where having some money on him requires no explanation at all.*
 
 **He wants one object, and it is the right one.**
+
+### The glass rose — and what's in it *(session 7)*
+
+**A hollow glass rose, commissioned at Reedmark as a perfume bottle for Barb** (`campaign/session-6-log.md`, Reedmark). **In the Sunken Run, Code filled it from a glowing pool in a sealed Custodian station** (`campaign/session-7-log.md`). **Caine keeps it tucked away.**
+
+**What the water does** *(Drew, 2026-12-19)*: **it's drawn to the threads** — *near a barrier or a Weaver's thread it brightens and pulls toward them* — **and followed all the way through, it leads to Aurora.** **GM side: the glow is Aurora's threads** (`world/seats.md`; `places/capital/the-wallows.md`). *Because he keeps it put away, nobody is likely to use it soon.*
+
+**Also possible, not set:** **an ingredient** — *Kevin's rule applies: hints, not effects, decided at the table* (`campaign/kevin.md`, The Ingredients) — **or something for binding magic.**
+
+**Barracuda's gems: 13** *(from Code, session 7)*.
 
 ### The scrap
 
@@ -178,6 +191,17 @@ Generations of Shunka who turned to wild magic trying to break the curse, and fa
 Nine cards total, same shape as any character (`rules/character-creation.md`, Starting Deck): **3 custom cards** (all 3 now written — `campaign/pat-cards.md`: HOLD THE LINE, HERE BOY, LET'S GO), drawn from a list of ideas Pat gave Drew, plus **6 from the normal Oracle draft** alongside the rest of the table.
 
 **Drafted at session 0, 2026-10-03:** CLOSE IN, PAIN IS FUEL, OPEN GUARD and SHATTER (Red), CHAIN (Blue), LEVEL THE FIELD (Green) — all six printed as written in `cards/`. **With his customs that is 5 Red / 1 Blue / 2 Green, plus HOLD THE LINE in no colour**, against the 3 Red / 2 Blue / 4 Green his stats suggest. *Body-led rather than Soul-led, and a choice rather than a mistake* — the heuristic bends at the draft, and Red is where the bigger dice are (`rules/cards.md`, Deck Building). Passives STRONGJAW and HACKLES RISE sit outside the nine.
+
+**His LEVEL THE FIELD is upgraded** *(advancement 7, Drew, 2026-12-18)*: **the die is a d6, and the Defense Effect cleans his side instead of stripping theirs.** *Caine's copy only — the core card in `cards/green-soul.md` is unchanged, because other decks may run it.*
+
+```
+LEVEL THE FIELD (Caine's, upgraded)
+GREEN — SOUL
+Attack: Soul + d6
+Effect: All enemies lose one Positive Status Effect of your choice.
+Defense Effect: Remove one Debuff from yourself and one from each ally.
+Range: Both
+```
 
 **What Pat wants to build toward** *(session 0, via Drew, 2026-10-04)*: **more summons, synergies with winning ties, and cards that buy time.**
 

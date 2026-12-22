@@ -138,6 +138,19 @@ Three questions the table actually needs to answer, in this order:
 
 ---
 
+## The Sunken Run (under the capital)
+
+*Full entries: `items/sunken-run-items.md`. Found, not sold — off bodies, out of caches and bundles in Harlock's tunnel (`places/capital/the-sunken-run.md`, What it pays).*
+
+- **Sanctuary Green** — a drink: heal 8 HP. ~20 gold. *Made by the Sanctuary of Nature.*
+- **Long Breath** — a drink: about two hours without needing to breathe; the Wrack Mother's water doesn't hurt you. ~20 gold. *Custodian issue.*
+- **Runner's Vinegar** — splashed: you or an ally loses all Rooted. ~10 gold. *The runners' own trick.*
+- **The Glyphed Apron** *(Armor, Tier 1)* — Armour 1. ~200 gold, found.
+- **The Flood Lance** *(Weapon, Tier 1)* — once a combat, a landed melee attack throws the defender into the Backline; works once dried out. ~200 gold, found. *Nobody at Drew's table will wield it — they'll sell it.*
+- **Weaver's gloves, Custodian waders** — no slot, no number; rubber stops a Grid Spinner's Live Web.
+
+---
+
 ## Wade (Vitality and Destruction Artifact)
 
 *Full entry: `items/lightning-loop.md`, `characters/wade.md`.*

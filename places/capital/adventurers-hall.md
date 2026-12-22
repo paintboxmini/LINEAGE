@@ -83,6 +83,14 @@ Lower stakes than the ruins proper, and genuinely recurring — this one's less 
 
 ---
 
+### The Coast — Hullback Blubber, Standing Contract *(Drew, 2026-12-20)*
+
+> *"Standing contract, Waterworks supply: Hullback blubber, raw or rendered, by the barrel. Contractors provide their own vessel and crew. Payment per barrel on delivery to the Custodians' Hall."*
+
+**Taken by whaling crews — outside contractors with a ship, not adventuring parties** (`bestiary/hullback.md`). *The blubber becomes crude rubber: the Custodians' waders and the Weavers' line gloves* (`factions-and-races/the-cellar-custodians.md`, Tools). **Any party with a ship and a crew can sign for it.** *A Hullback can turn on a ship whose hull is the right size for it, so the ship matters.*
+
+---
+
 ## Word of Mouth — Not on the Board
 
 Some jobs never make it to a posting, because there's nothing an official notice could actually say. These circulate at the Gilded Tusk, in the Marketplace, at the Roadhouse — never signed for, never dated, no clerk's record. A party hears about them, or doesn't.

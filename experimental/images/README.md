@@ -13,7 +13,7 @@ Reference art and maps that aren't ready for canon yet. Nothing here is official
 Five pieces of mood art for female entities. **Not tied to anything yet** — no creature, place or character uses them, and none of them decides anything.
 
 - `entity-armillary-crown.jpg` — robed, armoured figure with skeletal hands; in place of a head, brass armillary rings around a black void with purple light
-- `entity-tentacled-weaver.jpg` — many-limbed figure in purple, draped in webbing, with tentacles below. *Drew's aside: "could be a wrackclaw hive mother 😂"* — a joke, not a decision
+- ~~`entity-tentacled-weaver.jpg`~~ — **moved** to `bestiary/images/wrack-mother-art-01.jpg`: Drew made it the Wrack Mother, the Sunken Run's boss (2026-12-18)
 - `entity-red-veil.jpg` — woman veiled in dripping red strands, a spiked halo, bone spurs at the shoulder
 - `entity-pale-gold-ruin.jpg` — pale figure with a gold, branching crown in a ruined chapel, one hand ending in bone claws
 - `entity-cracked-thorn-crown.jpg` — woman with cracked, porcelain-pale skin, a thorn crown and a gold spiked halo, wrapped in chains
@@ -22,7 +22,7 @@ Five pieces of mood art for female entities. **Not tied to anything yet** — no
 
 Sent as artwork for the game, with nothing in the files they clearly depict. **Kept here until they have a home**; the guesses are only guesses.
 
-- `unassigned-spined-crab-horror.jpg` — huge black eyes, a spined shell, two big claws, a scorpion's tail and a tongue
+- ~~`unassigned-spined-crab-horror.jpg`~~ — **moved** to `bestiary/images/wrack-hauler-art-01.jpg`, as the Wrack Hauler (2026-12-18)
 - `unassigned-ship-graveyard.jpg` — wrecked ships stacked in a moonlit harbour, a few lanterns, a lone rowboat
 - `unassigned-swamp-galleon.jpg` — a galleon at anchor among giant trees in green swamp water. *Gharial is the swamp island on the map* (`places/gharial.md`)
 - `unassigned-chest-maw-horror.jpg` — a tall, slick, spined figure whose chest opens into a toothed mouth

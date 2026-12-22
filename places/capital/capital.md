@@ -28,6 +28,8 @@ Three concentric rings, walled off from each other, rather than one undifferenti
 
 ## Arrival — The Gate
 
+**The main gate is on the south side** *(session 7, 2026-12-18 — Rusty's Anchor and the Holly Mint went in by "the main southern gate"; `campaign/session-7-log.md`)*.
+
 The road out of the Fog Basin climbs and the city wall rises ahead.
 
 The gate itself is enormous. Wrought iron, black and cold, wide enough for three wagons abreast. Gargoyles line the arch and the flanking towers: stone creatures mid-snarl, mid-crouch, mid-leap. Some look purely ornamental. Others look like they might decide otherwise if the wrong person walks under them.

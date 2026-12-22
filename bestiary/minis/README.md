@@ -16,6 +16,7 @@ From Drew's description of the rest of the collection:
 - **An army of knights, with cavalry**
 - **An army of samurai, plus ninjas**
 - **Handmade minis and handmade set pieces**
+  - **A black epoxy slime** *(Drew, 2026-12-18)* — *a puddle on the floor; on a dark enough floor, not seen at all.* **No creature yet.** *Drew may freehand it at the table first; design it properly afterwards, from whatever it did there.*
 - **Flora**: model plants and terrain growth
 - **Official D&D minis**, including **a beholder** and **an adult red dragon**
 - **Flat cutouts**: printed art on clear acrylic standees, so any picture can become a mini (`flat-cutout-example.jpg`). *That makes the art in `bestiary/images/` usable as minis too.*
@@ -42,7 +43,7 @@ From Drew's description of the rest of the collection:
 | **Lizard warrior**: green, crocodile-headed, big cleaver | `woman-in-blue-and-croc-warrior.jpg` | **A Muirn hunter** (`bestiary/muirn-hunter.md`) |
 | **Ram-horned beast**: shaggy, brown, curled horns, gold shield | `shelf-right-row.jpg` | **A minotaur** (`bestiary/minotaur.md`) |
 | **Flesh hound**: raw red skin, spines, a fanged face | `flesh-hound-and-mouth-ogre.jpg` | — |
-| **Red spider**: dog-sized, yellow eye cluster, white spines and claws, on a red-rock base | `red-spider.jpg` | — |
+| **Red spider**: dog-sized, yellow eye cluster, white spines and claws, on a red-rock base | `red-spider.jpg` | **The Mutated Grid Spinner** (`bestiary/mutated-grid-spinner.md`) — *a mini boss, 2026-12-21.* *Built first for the Wrack Spinner (2026-12-18), but too big next to the party's minis to stand for an ordinary one (Drew, 2026-12-21) — the Wrack Spinner and the Grid Spinner use their art as cutouts now* |
 | **Spined lizard**: small, blue and purple scales, an orange spiked crest | `spined-lizard-front.jpg`, `spined-lizard-back.jpg` | — |
 | **Purple worm** with orange plates and red pores, a rider on its back | `purple-worm-with-rider.jpg` | — |
 | **Brain-squid**: floating on a clear stand, the brain exposed, green eyes, tentacles below | `brain-squid.jpg` | — |

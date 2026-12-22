@@ -14,6 +14,12 @@
 
 **Proposal, not set:** **a set is five dice and a cup** — the hand liar's dice is played with. **Each piece turns up somewhere different**, one adventure at a time, and **each one found is a clue to where the next went.**
 
+## Where the pieces are
+
+- **One is on the Counting Stair in the Sunken Run** *(Drew, 2026-12-20)* — **in a runners' dice cup, among four plain ones** (`places/capital/the-sunken-run.md`, 10. The Counting Stair). *Bone-white, worn smooth, warm in the hand, and it comes up six a little more often than it should.*
+
+**They're magic** *(Drew, 2026-12-20)*. *Suggested, not set: that's how the set passes the Den's inspection — there are no weights in it to find.*
+
 ## What they do — Drew's call
 
 **Nothing is written for what the dice do at the table**, on purpose. *Some shapes it could take, for when it comes up:*
@@ -27,6 +33,7 @@
 - **How many pieces**, and what makes them recognisable as *the* set
 - **Which of Barracuda's men swapped them**, and how the Red Scarves take them off him
 - **What they do** (above)
+- **How a piece got from Barracuda's hand to a runners' stair under the capital** — *Dace learned Barracuda's secret over liar's dice from one of Barracuda's old crew* (`campaign/session-7-log.md`, Open Hooks), *and nothing says that's connected*
 - **What else is "a very big deal" about dice at the Den** — who inspects them, and what happens to a cheat who is caught
 
 ## Related Documents

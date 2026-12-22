@@ -35,6 +35,8 @@ The other four are Turnroot Weald, where the framing fact is a law instead: **no
 
 **If Kevin could cook with it, describe it and stop** *(Drew, 2026-10-10)*. **Hint at what it might be good for — a smell, a burn, what it does to the hands — and do not write what it does in his grinder or a drink.** That is decided at the table between Kevin and Drew (`campaign/kevin.md`, The Ingredients).
 
+**Before giving a plant a use, check what the party already carries — and reach past cordage** *(Drew, 2026-12-06)*. **Generated plants keep defaulting to "makes good rope."** *Mortarvine was first written as cord stronger than hemp, when the party already had spider-silk rope, plain rope and the seaweed rope that has to be cut while taut* (`flora/hardrun.md`). **A use they already have is no reason to go after the plant.** *Look at what's on their sheets in `campaign/`, then pick something they can't get any other way — a smell, a light, a cure, a poison, a dye, a trade good, a thing a creature wants.*
+
 **These lived in `bestiary/` until 2026-09-18**, under a note on the Hush Bloom reading "flora rather than fauna, filed here with the other ingredient organisms." That was a workaround and it is gone; anything pointing at the old paths has been repointed.
 
 ---

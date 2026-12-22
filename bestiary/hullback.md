@@ -17,9 +17,15 @@
 
 ## Description
 
-A hermit-crab shape wearing a fragment of an actual hull as its shell — planking, a curve of rusted rail, whatever plating held together after however many years underwater. Nobody sails past the coast (`world/the-unheld.md`), so nothing has disturbed this stretch of it in longer than anyone's kept count. Hullback has had the whole beach to itself long enough to pick clean everything it's ever wrecked, gets attached to, or simply outlived.
+**A whale-like animal with a soft, vulnerable back, wearing a ship's hull over it the way a hermit crab wears a shell** *(Drew, 2026-12-20)* — planking, a curve of rusted rail, whatever plating held together after however many years underwater. **It swaps hulls when it outgrows one**, *and that's the danger to shipping:* **a Hullback can turn aggressive toward a ship whose hull is the right size for it.** *(This paragraph used to call it a hermit-crab shape; Drew corrected it, 2026-12-20.)* Nobody sails past the coast (`world/the-unheld.md`), so nothing has disturbed this stretch of it in longer than anyone's kept count. Hullback has had the whole beach to itself long enough to pick clean everything it's ever wrecked, gets attached to, or simply outlived.
 
 It doesn't hunt. It doesn't need to — prey this far out is rare enough that waiting costs it nothing, and its own shell already does most of the work a chase would. When something finally gets close enough, it moves fast for something its size, drags what it catches back toward its den among the rocks, and goes back to waiting.
+
+**Its blubber is where crude rubber comes from** *(Drew, 2026-12-20)* — *rendered and cured, it's the stuff of Custodian waders and Weaver line gloves* (`factions-and-races/the-cellar-custodians.md`, Tools; `factions-and-races/the-weavers.md`, Tools).
+
+**On land, it hauls out like a seal** *(Drew, 2026-12-20)* — *dragging itself up the rocks in its hull, which is how the one on this coast holds ground above the tideline* (Encounter Setup, below).
+
+**Who hunts them** *(Drew, 2026-12-20)*: **whaling vessels — outside contractors who take the job through the Adventurers' Hall** (`places/capital/adventurers-hall.md`, The Board). *Worth knowing: the Hall is the freelancer desk of Lord Cedric's military, and Cedric is also the Head Custodian, whose guild wears the rubber* (`factions-and-races/the-cellar-custodians.md`, Structure). **Whether that's a convenience or a racket is open.**
 
 ---
 

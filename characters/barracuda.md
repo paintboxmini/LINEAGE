@@ -14,6 +14,8 @@
 
 ## At the table
 
+**His gems, session seven** (`campaign/session-7-log.md`): **a small chest of rough, uncut gems — about 7,000 gold's worth — in a secret compartment in his cabin on the old Black Death.** *His own crew never found it.* **A Custodian at the capital's bridge checkpoint, Dace Merrow, knew where to look** — *learned from one of Barracuda's old crew over liar's dice.* **The Custodians kept 4,000 of it; the party has the rest.**
+
 **The fog ambush, session six** (`campaign/session-6-log.md`): **fire arrows, grappling hooks and a boarding party onto Fortune's Fancy — routed.** **Code climbed onto his ship, put him over the rail, took his face, and talked his own crew into leaving him in the water.** *He has lost two ships to these people now, and the second time someone wore his face to do it.* **He gets picked up — likely after some time stranded on an island** *(Drew, 2026-12-01)*. **His crew joined Code, reluctantly, and his ship — the Black Death — was renamed Kingfisher, then Red Fisher** *(Drew, 2026-12-05; 2026-12-12)*.
 
 ## Stats *(Drew, 2026-11-15)*

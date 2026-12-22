@@ -33,6 +33,7 @@ Industrial, not ceremonial — everything doubles as a weapon or looks like it c
 - **Tide Gauges** — read on sight by anyone who's done a full tour; a Sluicewright can call a gate's timing from across a chamber without checking twice.
 - **Ward Lanterns** — heavy, oil-fed lights built to survive a fall and keep burning.
 - **Sealed Sluice Keys** — used only at the conditioning stations, locked to anyone below Sluicewright rank. Opening one without clearance is a firing offense, enforced without exception.
+- **Waders** — chest-high, of a crude rubber, and common issue for anyone working below the line *(Drew, describing Custodians at the table; recorded 2026-12-20)*. **The Weavers' arm-length gloves are the same stuff** (`factions-and-races/the-weavers.md`, Tools). **Rubber doesn't carry the Grid's current**, *which matters in the Sunken Run* (`bestiary/grid-spinner.md`). **It's rendered from Hullback blubber** *(Drew, 2026-12-20 — `bestiary/hullback.md`)*.
 
 ---
 

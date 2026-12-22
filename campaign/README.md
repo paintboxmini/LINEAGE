@@ -46,6 +46,7 @@ The split against `experimental/`: experimental holds world lore that isn't sett
 | `campaign/handouts/` | **Documents the players made**, saved as received — *transcribed, with page images. Chris's first three: the Red Fisher's crew, the Red Button Book, Races of the Realm* |
 | `campaign/card-picks.md` | **Every card offered at advancement, and whether it was taken** — *what the players actually value* |
 | `campaign/fight-record.md` | **Every real fight in five lines**, next to what the simulator said — *the table's calibration* |
+| `campaign/session-7-log.md` | **What actually happened in session seven** — the capital, the bridge checkpoint and Barracuda's gems, the Sunken Run's first stretch |
 | `campaign/session-6-log.md` | **What actually happened in session six** — Reedmark, Rusty's Anchor, the fog ambush, Code takes Barracuda's ship |
 | `campaign/session-4-plan.md` | **Plans for session four** — Muirn raiders on the water |
 | `campaign/session-3-log.md` | **What actually happened in session three** — the Water Wing stolen, Pneum, the Thieves Den fire |
