@@ -48,7 +48,7 @@ Heal 2 HP.
 ---
 
 **DOCK BROTH**
-*Consumable — Hot, murky, smells like low tide*
+*Consumable — Hot, murky, smells like a slow tide*
 *Price: ~7 gold*
 Remove 1 status card. Gain Weak on your next damage roll.
 

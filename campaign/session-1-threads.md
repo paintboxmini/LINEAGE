@@ -96,7 +96,7 @@ Then: **the crash needs the lockdown** (the berth is short because the barge has
 
 ## 4. The spill — wrackclaws on the stones
 
-**What it is.** A season's freight goes in the water on a slow tide, and wreck-scavengers come up the stones for it (`bestiary/wrackclaw.md`). Every hand on that frontage is under Compact orders not to touch loose cargo off an impounded berth. **The party are the only people standing there with no rule stopping them.**
+**What it is.** A season's freight goes in the still water under the dock, and wreck-scavengers come up the stones for it (`bestiary/wrackclaw.md`). Every hand on that frontage is under Compact orders not to touch loose cargo off an impounded berth. **The party are the only people standing there with no rule stopping them.**
 
 **Pulled by** — it comes to them, but they can decline. Nothing forces this fight.
 
@@ -106,7 +106,7 @@ Then: **the crash needs the lockdown** (the berth is short because the barge has
 
 **Skipped.** This is the most expensive thread on the dock in table minutes and the one whose removal costs least. **Harlock's hire does not break without it** — his stated reason is that they are strangers, and strangers are the qualification. The Range lesson can happen in any later fight.
 
-**Leaves behind.** Whatever the scavengers dragged up, on the stones where it can be reached. Nobody drowns, nothing disarms anyone, and losing is a loss rather than a wound: break off and the wrackclaws take what they can drag, the tide takes the rest, **and Harlock watches the party decide it was not their problem.** That is the audition failing, which is a real consequence and not a punishment.
+**Leaves behind.** Whatever the scavengers dragged up, on the stones where it can be reached. Nobody drowns, nothing disarms anyone, and losing is a loss rather than a wound: break off and the wrackclaws take what they can drag, the river takes the rest, **and Harlock watches the party decide it was not their problem.** That is the audition failing, which is a real consequence and not a punishment.
 
 ---
 

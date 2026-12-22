@@ -575,7 +575,7 @@ This is the scene's exposition and it should be delivered as a man managing a pr
 
 ### Beat three and a half — what the crash put in the water
 
-**The spill is the dinner bell.** Timber, crates and a season's worth of somebody's freight go over the edge on a slow tide — sluggish, heavy water that carries a smell a long way and does not carry it off (The Tide, above). **Wrackclaws come up the stones for it** (`bestiary/wrackclaw.md`). They are riverbank wreck-scavengers and this is the largest wreck on the river today.
+**The spill is the dinner bell.** Timber, crates and a season's worth of somebody's freight go over the edge into the water in under the dock, where the pilings break the current — still, heavy water that carries a smell a long way and does not carry it off. **Wrackclaws come up the stones for it** (`bestiary/wrackclaw.md`). They are riverbank wreck-scavengers and this is the largest wreck on the river today.
 
 **Nobody else on the dock will touch it, and that is the lockdown's doing.** Every hand on that frontage works for the Compact and is under an order not to go near loose cargo off an impounded berth — putting hands on it is the precise thing they have been forbidden. Bartho is occupied with Harlock. **The party are the only people standing there with no rule stopping them**, which is the same reason Bartho was talking to them in the first place.
 
@@ -589,11 +589,11 @@ This is the scene's exposition and it should be delivered as a man managing a pr
 
 **Three things it deliberately does not do:**
 
-- **Nobody drowns.** The tide is slow and the water over the spoil at the dock edge is waist-deep — going in is cold, filthy and undignified, and you can stand up. No rescue, no swim check, no party doubling back for somebody.
+- **Nobody drowns.** The pilings break the current and the water over the spoil at the dock edge is waist-deep — going in is cold, filthy and undignified, and you can stand up. No rescue, no swim check, no party doubling back for somebody.
 - **Nothing disarms anyone.** Wrackclaws pull at what is already in the water. They do not take your cards, your kit or your turn.
 - **They die on the stones.** What they have dragged up stays where the party can reach it. A dead scavenger does not slide into the river with the loot still on it.
 
-**Losing is a loss, not a wound.** Break off and the wrackclaws take what they can drag and the tide takes the rest — and it is **Harlock's freight**, in front of Harlock, who has just watched three people decide it was not their problem. *That is the audition failing rather than a fight being lost, which is a better consequence than damage and costs the party nothing they own.*
+**Losing is a loss, not a wound.** Break off and the wrackclaws take what they can drag and the river takes the rest — and it is **Harlock's freight**, in front of Harlock, who has just watched three people decide it was not their problem. *That is the audition failing rather than a fight being lost, which is a better consequence than damage and costs the party nothing they own.*
 
 *This paragraph used to say the party lost a portion of Kevin's temple wine. **Kevin is not running wine** — settled 2026-09-19 and stated outright in `campaign/kevin.md` and `campaign/session-1-convergence.md`: he is carrying nothing, and the wine is his history with this port rather than his errand in it. The spill in the water is off the Arcadia, which is whose it should have been all along.*
 

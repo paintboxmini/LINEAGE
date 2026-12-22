@@ -10,7 +10,7 @@
 
 That is the whole of it, and they hold it further than anyone the party has met. Not a dietary rule and not a prohibition on murder — **a refusal to be the reason anything stops living.**
 
-So: nothing is hunted. Nothing is fished. Nothing is farmed for slaughter. And the rule runs past animals, because a plant is alive too — **they do not pick.** What Windfall eats is what has already been let go of: fruit that has fallen, nuts on the ground, things the sea puts on the beach, animals found dead of age or accident or another animal's business.
+So: nothing is hunted. Nothing is fished. Nothing is farmed for slaughter. And the rule runs past animals, because a plant is alive too — **they do not pick.** What Windfall eats is what has already been let go of: fruit that has fallen, nuts on the ground, things the river puts on the beach, animals found dead of age or accident or another animal's business.
 
 **Take only what has already been given up.** They did not arrive at this by argument. It has been the shape of the place for as long as anyone there can tell you.
 
@@ -40,7 +40,7 @@ A Windfall glasskin and a Windfall human resemble one another more than either r
 
 **A found meal is sacred**, because it is rare and because nobody was harmed to make it. A deer discovered dead at the treeline is an event. Nobody is casual about it. There is a way it is carried in, and a way it is divided, and everybody knows both.
 
-**And they are extremely good at finding things.** This is the island's real expertise and it should not be underestimated: generations of people whose entire food supply depends on noticing what has fallen, washed up, or stopped. They know which trees drop and when. They know the tidelines and which one takes the morning's wrack. They know where a sick animal goes to lie down, which scavengers get there first and how long they take, and what the wind means for tomorrow's beach.
+**And they are extremely good at finding things.** This is the island's real expertise and it should not be underestimated: generations of people whose entire food supply depends on noticing what has fallen, washed up, or stopped. They know which trees drop and when. They know the beaches and which one takes the morning's wrack. They know where a sick animal goes to lie down, which scavengers get there first and how long they take, and what the wind means for tomorrow's beach.
 
 **A Windfaller walking through a wood is reading it constantly**, and will stop mid-sentence to pick something up that nobody else in the party saw. **They are not helpless foragers scraping by.** They are specialists, working a poor supply expertly, and the difference matters enormously for how they come across.
 

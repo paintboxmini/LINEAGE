@@ -23,7 +23,7 @@
   card-print-briarwatch           20 cards  4127f2e86ceb
   card-print-core                169 cards  a3b9fc18825c
   card-print-items-field           3 cards  cf2682d5260f
-  card-print-items                15 cards  71a08b81ce00
+  card-print-items                15 cards  534d2b23116a
   card-print-mason                 6 cards  c6964790d2d6
   card-print-nest                 53 cards  e17f88f7c09c
   card-print-oracle-1             21 cards  7deb625b82e9

@@ -64,7 +64,7 @@
 
 **They had fun working out the tide paint and the hooks.** *Clunky at first — Drew's own account: not enough prep time — then good.*
 
-**The tide was run by feel, not the die** *(Drew, 2026-12-19)*: **one moment of rising water the party had to outrun, or drown in a lower section that goes fully under at high tide** — *right before they reached the Feeding Cistern.*
+**The rising water was run by feel, not the die** *(Drew, 2026-12-19)*: **one moment of rising water the party had to outrun, or drown in a lower section that goes fully under at Flood** — *right before they reached the Feeding Cistern.*
 
 - **The Feeding Cistern (Room 4), changed at the table:** **the corpse is a dead Custodian, not Giblets' porter.** **They didn't touch it or go near it.** **The whole area was waist-deep water, and they could feel webs against their feet as they pushed through.** *They navigated it well, so no Spinners came.*
 - **The sealed station (Room 6):** **they tried to punch through the door with the blue glow under it, and once the hole was big enough, they stopped and Code slipped through.** **He filled the glass rose from a glowing pool inside** — *the hollow rose Caine had made at Reedmark, to fill with capital perfume as a gift for Barb* (`campaign/session-6-log.md`, Reedmark).
@@ -94,7 +94,7 @@
 - ~~**What Code saw through the hole in the sealed station**~~ *A glowing pool; he filled the rose from it.*
 - ~~**Whether Caine's crates were picked back up**~~ *Yes — no damage, none lost.*
 - ~~**The fight's rounds, Downs and HP lost**~~ *Five rounds; Caine to 1, Code to 6; no Downs.*
-- ~~**Where the tide die stands**~~ *Not rolled — run by feel. Next session's tide is Drew's call.*
+- ~~**Where the water die stands**~~ *Not rolled — run by feel. Where the water stands next session is Drew's call.*
 - ~~**Who holds the gems**~~ *Code (The bridge checkpoint, above).*
 - ~~**Names for the checkpoint captain and the Custodian who whispered**~~ *Captain Hollis Brack and Dace Merrow.*
 

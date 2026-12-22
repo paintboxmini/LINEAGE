@@ -22,7 +22,7 @@ Heal 8 HP.
 *Consumable — a drink*
 *Source: Custodian issue for flooded work; the runners buy it off them*
 *Price: ~20 gold*
-For about two hours — **in the Run, until the tide next moves** — you don't need to breathe. Swim an under-water room without a roll, and the Wrack Mother's water doesn't hurt you.
+For about two hours — **in the Run, until the water next moves a step** — you don't need to breathe. Swim an under-water room without a roll, and the Wrack Mother's water doesn't hurt you.
 
 *Grey, thick, and cold all the way down.* **It's active the whole time, so drinking something else ends it.** *The Mother's water is Her Water (`bestiary/wrack-mother.md`, Traits) — being held under is what does the damage, and a drinker who doesn't need air can't be drowned. **One person, one fight** — a real lever against her, and it costs the drinker their drink slot for the fight.*
 
