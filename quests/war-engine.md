@@ -1,6 +1,6 @@
 # The War Engine
 
-*Session 2 of the Ashfall arc. Can be run standalone. Inherits Pressure from `quests/ashfall-one-shot.md` if run in sequence.*
+*Session 2 of the Ashfall arc. Follows `quests/ashfall-one-shot.md`, or can be run standalone.*
 
 ---
 
@@ -34,13 +34,20 @@ Everything that happens inside feels like old instructions executing. No malice.
 
 ## Two-Session Continuity
 
-| Track | Session 1 (Ashfall Traverse) | Session 2 (Engine Interior) |
-|-------|-------------------------------|------------------------------|
-| Pressure (Firing Sequence) | Starts ticking. Never decreases. | Carries over. Mini-trials reduce it. |
-| Exposure (Environmental) | Increases from storms, digging, heat. | Increases from failing hazards, moving slowly, triggering unstable sections. Decreases from completing mini-trials. |
-| Chase Track | Not active. | Activates at Marshal trigger. Decreases when they damage or stall it. |
+**One clock per session** *(settled with Drew, 2026-12-23)*. Session 1 runs on Exposure (`quests/ashfall-one-shot.md`, Exposure Track). **Inside the Engine there is only Pressure.**
 
-Session 1 ends at approach. Players enter Session 2 already under countdown.
+### Pressure — the firing sequence
+
+**Pressure starts at 2, and the Engine fires at 6.** Players enter already under countdown.
+
+- **+1 each time they enter a new zone.**
+- **−1 for each mini-trial they pass**, one mini-trial per zone. It's one roll, DC 13, on whatever stat the player can argue for (`rules/resolution.md`).
+- **Fail a mini-trial** and Pressure stays where it is, and whoever rolled shuffles 1 Exhaust into their deck.
+- **In the Tracking Chamber, each try at the vector shift is +1.** DC 16. The trials they passed on the way are the tries they get here.
+
+**If they pass none, it fires as they reach the last room**, with no try at the shift. Pass all four and they arrive at 2, with four tries.
+
+**The Marshal has no track of its own.** Once it's triggered, it's on them. Damage it or stall it, and it falls back until the next zone.
 
 ---
 
@@ -80,7 +87,7 @@ A vertical shaft filled with interlocking gears the size of houses. Bridges cros
 
 ### 3. The Recoil Vaults
 
-Massive pistons embedded in stone and steel. Walls scarred from previous firings.
+Massive pistons embedded in stone and steel. Walls scarred from the last time it fired — once, long before anyone alive (`places/ashfall-wastes.md`).
 
 **Hazard:** Pressure build-up. Steam bursts. Sudden seismic shifts.
 
@@ -116,7 +123,7 @@ No exposition. No murals. No ancient voice explaining history.
 
 Just: this machine has done this before.
 
-**Final Mini Trial:** One vector shift. Limited window. Choose.
+**Final Mini Trial:** One vector shift, DC 16, for as many tries as Pressure leaves them (Two-Session Continuity, above). Choose.
 
 Then ignition sequence.
 

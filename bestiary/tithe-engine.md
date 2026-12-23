@@ -14,9 +14,11 @@ RED — BODY dominant. It is the Frontline. There is no going around it.
 
 **Pressure — The Ash Tax:** At the top of each turn after drawing, players must discard 1 card face-up. Players choose what they're willing to lose.
 
-**Cost:** Even if they destroy it, the engine vents on death. Everyone in Frontline makes a Body save DC 13 or drops 1 permanent Body until long rest. Ashfall doesn't let you leave clean.
+**Cost:** Even if they destroy it, the engine vents on death. Everyone in the Frontline makes a Body save, DC 13, or **loses 1 Body until a long rest** *(settled with Drew, 2026-12-23)*. *That takes 4 max HP with it* (`rules/card-glossary.md`, Stat Change). Ashfall doesn't let you leave clean.
 
 **Reveal:** The engine isn't attacking them. It's harvesting. There's a cage on its undercarriage. Someone is already inside. Alive. Deciding whether to fight changes the math on that life.
+
+**The prisoner is Dessa Marl** *(settled with Drew, 2026-12-23)* — a salvager who walks the Wastes for relics to sell, caught a day or two ago crossing this same open ground. They've had nothing to do since but count the Engine's exhaust cycle, and they know it cold (Noncombat Paths, below).
 
 ---
 
@@ -30,8 +32,8 @@ GREEN — SOUL, Backline. They circle, they redirect, they punish anyone who tri
 
 ## Noncombat Paths
 
-- **Maintenance Language** (DC 16 Mind): A Scroll-Crafter or Forge-Master can attempt to speak the engine's maintenance language and issue a shutdown command. It listens. Once.
-- **The Prisoner** (DC 13 Soul / Read): The prisoner in the cage knows the engine's exhaust cycle. Getting a message through reveals the timing to act between pulses — no Ash Tax that cycle.
+- **Maintenance Language** (DC 16 Mind): Anyone can try to work out the engine's maintenance language and issue a shutdown command. It listens. Once.
+- **The Prisoner** (DC 13 Soul / Read): Dessa Marl, in the cage, knows the engine's exhaust cycle. Getting a message through reveals the timing to act between pulses — no Ash Tax that cycle.
 
 ---
 

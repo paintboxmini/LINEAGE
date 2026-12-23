@@ -33,13 +33,20 @@ No memory bleed. No whispering madness. No symbolism pushing. The pressure here 
 
 ## Exposure Track
 
-Exposure increases when players push through storms, dig into relic sites, travel without shelter, or trigger dormant machinery. **Exposure never decreases during the one-shot.**
+**Exposure starts at 0 and goes up by 1, at most once per scene** *(settled with Drew, 2026-12-23)*, when the players:
+
+- push through a storm
+- dig into a relic site
+- travel without shelter
+- trigger dormant machinery
+
+**Exposure never decreases during the one-shot**, and it stops mattering once they're inside the Engine (`quests/war-engine.md`, Two-Session Continuity).
 
 | Level | Name | State |
 |-------|------|-------|
 | 0 | Stinging Air | Ash in the eyes. Visibility reduced at distance. |
-| 1 | Reduced Visibility | Navigation checks at +2 DC. Ranged attacks at disadvantage. |
-| 2 | Ashstorm | All outdoor movement costs double. Body save DC 13 each scene or gain 1 Exhaust. |
+| 1 | Reduced Visibility | Finding the way is one step harder — DC 13 becomes DC 16 (`rules/resolution.md`). Outdoors, Ranged attacks are made Blind (`rules/card-glossary.md`, Blind). |
+| 2 | Ashstorm | Outdoor crossings take twice as long: two scenes where it would have been one. Body save, DC 13, each scene outdoors, or shuffle 1 Exhaust into your deck. |
 | 3 | Engine Reactivation | Dormant war machines come online. Encounters escalate. |
 | 4 | Catastrophic Ignition | Something buried ignites. The session clock is now a countdown. |
 
@@ -64,7 +71,7 @@ The question is never "what does it mean?" It is always "is it still dangerous?"
 | Encounter | Location | Trigger |
 |-----------|----------|---------|
 | The Tithe Engine | Calcine Flats | Players cross open ground — it remembers what open ground is for |
-| The Pale Hunger | Cindersink | A player purges an Exhaust card |
+| The Pale Hunger | Cindersink | A player gets rid of an Exhaust card |
 
 See `bestiary/tithe-engine.md` and `bestiary/ashgrazer.md`.
 
