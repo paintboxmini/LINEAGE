@@ -8,13 +8,27 @@
 
 ## Ashgrazer Alpha
 
+**Mind 2 / Body 4 / Soul 5 — HP 23**
+**Creature Threat Rating:** 11
+
+**Deck (11 — 2 Blue / 4 Red / 5 Green):** HEAT TRACE, TRACE *(blue)* · THE PACK REMEMBERS, GORE, BRACE, DIG IN *(red)* · SENSE THE SPENT, INSTINCT, PATIENCE, HASTEN, ABIDE *(green)*
+
+*Its own deck, not blanks. Hand of 2. Stats settled with Drew, 2026-12-23.*
+
 GREEN — SOUL, Frontline. Surfaces first. Holds ground. Coordinates the Pack.
 
 ---
 
 ## Ashgrazer Pack ×3
 
-RED — BODY. No Backline — they have a perimeter.
+**Mind 1 / Body 1 / Soul 1 — HP 6**
+**Creature Threat Rating:** 3
+
+**Deck (3 — 1 Blue / 1 Red / 1 Green), run from blanks only:** SIDESTEP *(blue)* · ASHBURY *(red)* · FEEDING FRENZY *(green)*
+
+**Blank deck:** Blue — SIDESTEP *(Both)* · Red — ASHBURY *(Melee)* · Green — FEEDING FRENZY *(Melee)* (`rules/gm-guide.md`, Running simple creatures from a blank deck)
+
+No Backline — they have a perimeter. *Tiny on purpose: at Body 2, a party carrying one Exhaust each was close to a coin flip.*
 
 **Surge Rule:** Each Exhaust a player gets rid of this encounter surfaces 1 additional Packgrazer (max 2 extras) — **rested off, discarded from hand, or flushed out of the deck by HEAT TRACE, it all counts** *(settled with Drew, 2026-12-23)*. They arrive at initiative 1.
 
@@ -29,6 +43,20 @@ A player gets rid of an Exhaust card, by any of the ways above. The vibration of
 **Cost:** Get rid of Exhaust and another one surfaces. Keep it and the Alpha makes you pay for it: **SENSE THE SPENT hits 2 harder** if there's an Exhaust in your deck, and **HEAT TRACE does 3 damage** if it turns one up (`cards/ashgrazer-ashfall.md`). There is no clean option. Ashfall doesn't offer those.
 
 **Reveal:** They're not aggressive. They're hungry. Players who go still — skip their action, make no attack — are ignored for that turn. The Pale Hunger doesn't want a fight. It wants the dying.
+
+---
+
+## How Hard
+
+*Tested against Chris, Kevin and Pat at their stats as of 2026-12-23, fighting to the end, 3,000 fights a row. **A floor** — the simulator doesn't use the noncombat paths, and the party will be stronger by the time they reach Ashfall.*
+
+| Fight | Party wins | Party HP left, of 63 | Downs |
+|---|---|---|---|
+| **Alpha + 3 Packgrazers**, party carrying no Exhaust | ~90% | ~32 | 1.1 |
+| **The same, 1 Exhaust each** | ~68% | ~20 | 1.7 |
+| **The same, 2 Exhaust each** | ~45% | ~12 | 2.2 — *a wipe about half the time* |
+
+**The Exhaust they walk in with is the difficulty lever.** *With 1 Exhaust each and no extra Packgrazers surfacing, it's back to ~90%.* So a party that works out the Surge Rule and stops shedding Exhaust has most of the fight back. **A short rest before the Sink clears all of it** (`rules/card-glossary.md`, EXHAUST).
 
 ---
 

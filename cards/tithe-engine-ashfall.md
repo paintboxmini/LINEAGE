@@ -24,7 +24,7 @@ Range: Ranged
 RED — BODY — ASHFALL
 Attack: Body + d4
 Effect: If this attack wins the reveal, Rushdown the defender. If the defender cannot move positions, deal +2 damage instead.
-Defense Effect: Guarded — while Frontline, your Backline cannot be targeted.
+Defense Effect: Guarded — while Frontline, your Backline cannot be targeted until your next turn.
 Range: Ranged
 *"It was built to drag the unwilling."*
 
@@ -34,7 +34,7 @@ Range: Ranged
 RED — BODY — ASHFALL
 Attack: Body + d4
 Effect: If this attack deals damage, the Engine heals 3 HP. If the defender has 3 or fewer cards in hand, heal 5 HP instead.
-Defense Effect: Anchored — gain Armour 2 while Frontline.
+Defense Effect: Anchored — while Frontline, you have Armour 2. It doesn't build up.
 Range: Melee
 *"War machines do not stop working just because the war ended."*
 

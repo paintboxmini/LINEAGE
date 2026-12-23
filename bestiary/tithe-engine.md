@@ -8,6 +8,13 @@
 
 ## The Tithe Engine
 
+**Mind 2 / Body 8 / Soul 3 — HP 37**
+**Creature Threat Rating:** 13
+
+**Deck (13 — 2 Blue / 8 Red / 3 Green):** VENT CYCLE, PRESSURE *(blue)* · HARVEST CHAIN, TITHE COLLECTION, IRON GRIP, GORE, ENDURE, CLEAVE, GRAPPLE, CERTAIN STRIKE *(red)* · ASH EXHAUST, ABIDE, BIND *(green)*
+
+*Its own deck, not blanks. Hand of 2. Stats settled with Drew, 2026-12-23.*
+
 RED — BODY dominant. It is the Frontline. There is no going around it.
 
 **Trigger:** Players cross a stretch of open ground. Something beneath it remembers what open ground is for.
@@ -24,9 +31,30 @@ RED — BODY dominant. It is the Frontline. There is no going around it.
 
 ## Scorch Drones ×2
 
-GREEN — SOUL, Backline. They circle, they redirect, they punish anyone who tries to flank.
+**Mind 1 / Body 1 / Soul 2 — HP 7**
+**Creature Threat Rating:** 4
+
+**Deck (4 — 1 Blue / 1 Red / 2 Green), run from blanks only:** THERMAL VECTOR *(blue)* · CINDER SPIRAL *(red)* · ASH REDIRECT *(green)*
+
+**Blank deck:** Blue — THERMAL VECTOR *(Ranged)* · Red — CINDER SPIRAL *(Ranged)* · Green — ASH REDIRECT *(Ranged)* (`rules/gm-guide.md`, Running simple creatures from a blank deck)
+
+GREEN — SOUL, Backline. They circle, they redirect, they punish anyone who tries to flank. *Everything they have is Ranged, so a drone that gets Rushed down can't touch whoever is on it.*
 
 **Behavior:** Drones punish players who tunnel the engine. They coordinate — if the engine wins a reveal, drones gain Resist.
+
+---
+
+## How Hard
+
+*Tested against Chris, Kevin and Pat at their stats as of 2026-12-23, fighting to the end, 3,000 fights a row. **A floor** — the simulator doesn't use the noncombat paths, and the party will be stronger by the time they reach Ashfall.*
+
+| Fight | Party wins | Party HP left, of 63 | Downs |
+|---|---|---|---|
+| **Engine alone** | ~100% | ~49 | 0.2 |
+| **Engine + 1 Drone** | ~99% | ~42 | 0.5 |
+| **Engine + 2 Drones** | ~88% | ~30 | 1.2 — *the fight as written* |
+
+*The drones are the difficulty lever: each one is another turn that isn't the Engine's.*
 
 ---
 
