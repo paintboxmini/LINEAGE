@@ -58,18 +58,20 @@
 
 ## How Hard
 
-*Tested against Chris, Kevin and Pat at their session-one stats, 600 fights a row (2026-12-21). **A floor** — but this is a straight fight, and in a straight fight the simulator and the table have agreed (`rules/gm-guide.md`, How many of them).*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-23; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
 
 | How they play it | Party wins | Party HP left, of 63 | Downs | Hatchlings out, all told |
 |---|---|---|---|---|
-| **Break the sac at once** | ~97% | ~40 | 0.7 | ~1 |
-| **Hit the Spinner in round 1, then the sac once one hatches** — *the likely table* | ~89% | ~30 | 1.2 | ~2 |
-| **Kill the Spinner first, then the sac** | ~21% | ~7 | 2.6 | ~9 |
-| **Never touch the sac** | ~3% | ~5 | 2.7 | ~11 |
+| **Break the sac at once** | ~100% | ~49 | 0.3 | ~1 |
+| **Hit the Spinner in round 1, then the sac once one hatches** — *the likely table* | ~99% | ~42 | 0.6 | ~2 |
+| **Kill the Spinner first, then the sac** | ~79% | ~25 | 1.5 | ~5 |
+| **Never touch the sac** | ~8% | ~10 | 2.4 | ~14 |
 
-**The Spinner alone is easy** *(~100%, ~50 HP left)* — **it's a big pile of HP that mostly spits.** **The brood is the threat, and the sac is the answer.** *Make the sac obvious: describe the first hatching loudly.*
+**The Spinner alone is easy** *(~100%, ~55 HP left)* — **it's a big pile of HP that mostly spits.** **The brood is the threat, and the sac is the answer.** *Make the sac obvious: describe the first hatching loudly.*
 
-**Code and Caine alone** *(if Kevin can't come)*: **~32% breaking the sac at once, ~18% if they switch to it after the first hatch, and nothing if they don't.** *A 50-HP boss is a fight for three.*
+**Code and Caine alone** *(if Kevin can't come)*: **~77% breaking the sac at once, ~53% if they switch to it after the first hatch, ~10% if they kill the Spinner first, and nothing if they never touch it.** *A 50-HP boss is a fight for three.*
+
+*Before 2026-12-23 these were measured against three generic characters: ~97%, ~89%, ~21% and ~3%.*
 
 ## For Kevin's kitchen — hints, not effects
 

@@ -22,7 +22,7 @@ Range: Ranged
 RED — BODY — ASHFALL
 Attack: Body + d6
 Effect: For each Packgrazer currently in play, deal +1 damage.
-Defense Effect: Flanked — if the Alpha is Frontline and a Packgrazer is also in play, gain Armour 2.
+Defense Effect: Flanked — while the Alpha is Frontline and a Packgrazer is also in play, the Alpha has Armour 2. It doesn't build up.
 Range: Melee
 *"Alone it is nothing. Alone it is never."*
 
@@ -45,7 +45,7 @@ Range: Ranged
 **ASHBURY**
 RED — BODY — ASHFALL
 Attack: Body + d4
-Effect: If the defender has 2 or fewer cards in hand, Rushdown them. If they cannot move, deal +2 damage and shuffle 1 Exhaust into their deck.
+Effect: If the defender has 2 or fewer cards in hand, deal +2 damage and shuffle 1 Exhaust into their deck.
 Defense Effect: Scatter — when this card loses the reveal, move this Packgrazer to Backline.
 Range: Melee
 *"It waits for the stumble."*
@@ -55,7 +55,7 @@ Range: Melee
 **FEEDING FRENZY**
 GREEN — SOUL — ASHFALL
 Attack: Soul + d4
-Effect: If any opponent discarded a card since your last turn, this attack deals +3 damage until your next turn.
-Defense Effect: Swarm — cannot be targeted if another Packgrazer is in Frontline.
+Effect: If any opponent discarded a card since your last turn, deal +3 damage this attack. Cards they played don't count.
+Defense Effect: Swarm — if another Packgrazer is in the Frontline, this one cannot be targeted until its next turn.
 Range: Melee
 *"The discard is the wound. The Pack finds wounds."*

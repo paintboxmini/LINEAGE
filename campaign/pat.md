@@ -205,6 +205,10 @@ Defense Effect: Remove one Debuff from yourself and one from each ally.
 Range: Both
 ```
 
+**CLOSE IN is Both, not Melee** — *Melee is crossed out and Both written in on his card, and Drew confirmed it goes for the base card too (2026-12-23), so his copy and `cards/red-body.md` match.*
+
+**All sixteen of his cards** are in Drew's photo (`campaign/images/caine-cards-2026-12-23.jpg`) and listed in `campaign/card-picks.md`, What each of them holds now. *Every other card matches the files. Which ten are in the deck isn't recorded.*
+
 **What Pat wants to build toward** *(session 0, via Drew, 2026-10-04)*: **more summons, synergies with winning ties, and cards that buy time.**
 
 - **Summons have to be written for him.** Nothing in the core pool summons — HERE BOY and LET'S GO are the only summon cards in the game outside the Masons' glyphs — so more of them means more signature cards, priced the way his two are (`campaign/pat-cards.md`).

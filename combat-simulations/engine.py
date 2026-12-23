@@ -65,6 +65,88 @@ class Pending:
         return f'<Pending {self.kind or self.event}: {self.text}>'
 
 
+class Token:
+    """What a face-up card is still standing for.
+
+    `rules/card-glossary.md`, status-effect tokens: a card that grants a
+    Debuff or a Positive Status Effect *is* the token — it sits in front of
+    whoever it affects and is discarded "for real once the effect resolves,
+    triggers, or expires", so it is out of its owner's rotation the whole
+    time. A spirit's card works the same way (`rules/combat.md`, Objects)
+    and `dissipate` handles it on its own.
+
+    `lots` are [holder, status, stacks left]; `anchors` are the start-of-turn
+    triggers an Anchored card is holding up. A consumable uses the same
+    record with no card, because the one-at-a-time rule asks the same
+    question: is anything it gave you still unspent?
+    """
+
+    __slots__ = ('card', 'lots', 'anchors', 'name')
+
+    def __init__(self, card, lots, anchors=(), name=None):
+        self.card = card
+        self.lots = [list(l) for l in lots]
+        self.anchors = list(anchors)
+        self.name = name
+
+    def live(self):
+        return bool(self.lots) or bool(self.anchors)
+
+
+def _lot_left(holder, status):
+    if holder.dead:
+        return 0
+    if isinstance(status, tuple):          # ('protect', the ally covered)
+        return 1 if status[1]._protected_by is holder else 0
+    return getattr(holder, status, 0)
+
+
+def settle_tokens(log=None):
+    """Discard every face-up card whose effect is spent.
+
+    Statuses are plain counts and are spent in many places, so rather than
+    have each of those know about cards, this compares: when a holder has
+    fewer stacks than the cards in front of them account for, the oldest
+    card's stacks went first.
+    """
+    owners = [c for c in _TABLE if c.tokens]
+    if not owners:
+        return
+    claimed = {}
+    for owner in owners:
+        for tok in owner.tokens:
+            for lot in tok.lots:
+                claimed.setdefault((id(lot[0]), lot[1]), []).append(lot)
+    for (_, status), lots in claimed.items():
+        over = sum(l[2] for l in lots) - max(0, _lot_left(lots[0][0], status))
+        for lot in lots:
+            if over <= 0:
+                break
+            gone = min(over, lot[2])
+            lot[2] -= gone
+            over -= gone
+    for owner in owners:
+        for tok in list(owner.tokens):
+            tok.lots = [l for l in tok.lots if l[2] > 0]
+            tok.anchors = [(who, p) for who, p in tok.anchors
+                           if p in who.pending]
+            if tok.live():
+                continue
+            owner.tokens.remove(tok)
+            _shelve(owner, tok.card)
+
+
+def _shelve(owner, card):
+    """A face-up card goes to its owner's discard."""
+    if card is None:
+        return
+    for i, live in enumerate(owner.in_play):
+        if live is card:
+            owner.in_play.pop(i)
+            owner.discard.append(card)
+            return
+
+
 # Restriction kinds the engine knows how to ask about.
 NO_COLOR = 'no_color'            # cannot play this colour on the next reveal
 NO_MOVE = 'no_move'              # cannot change position
@@ -111,6 +193,10 @@ class Combatant:
         # status-effect tokens).
         self.in_play = []
 
+        # What each face-up card is still standing for, and what each
+        # consumable has left behind. See `Token`.
+        self.tokens = []
+
         # `rules/character-creation.md`, Passives and Traits: a Passive is
         # card-shaped and sits face up in its own zone. It is never drawn,
         # never discarded, and is not part of any pile — playing one spends
@@ -139,6 +225,12 @@ class Combatant:
         self.rounds = []
         self.drinks = []
         self.oranges = 0
+
+        # Any other consumable, as (name, effect text), and how many can be
+        # active at once: one, or two with Gluttony (`rules/combat.md`, One
+        # consumable effect at a time).
+        self.consumables = []
+        self.consumable_slots = 1
 
         # `campaign/pat.md`, Wild Magic Summoning: a summoned spirit holds
         # HP at its summoner's position and can be attacked, but it is not a
@@ -180,6 +272,7 @@ class Combatant:
         self.grows_by = 0
         self.tracker = None       # the card sitting face up for this Object
         self.tie_win_for = None   # HERE BOY: whose tie-win this spirit holds
+        self.tie_heal = 0         # STANDING WATCH: what its summoner heals on a tie
 
         # ON THE FLY: free actions beyond the one per turn everyone gets.
         # `rules/combat.md`, Free Actions — the cap names this card as its
@@ -205,6 +298,11 @@ class Combatant:
 
         self.in_cover = False     # Cover Evade: persistent, never spent
         self.down = False
+        # Healed above 0 and still on the ground: standing costs the Action
+        # (`rules/combat.md`, Standing Up). Kept apart from `down` because
+        # the two answer different questions — a side whose last member is
+        # getting up is still in the fight.
+        self.prone = False
         self.dead = False
         self.acted_last_turn = False
 
@@ -220,6 +318,10 @@ class Combatant:
         # status it can never be given (its A Hundred Eyes).
         self.actions_per_turn = 1
         self.cannot_gain = set()
+        # Something a Trait does at the top of a turn — Brood, Live Web, an egg
+        # sac hatching. A callable taking (who, wheel, log, rng), set by
+        # whoever builds the fight (`fights.py`).
+        self.at_turn_start = None
 
         # Damage modifiers that outlive the exchange that granted them —
         # CALLED SHOT against one target, ATTUNE on one colour, CLIMB while
@@ -275,6 +377,13 @@ class Combatant:
         voluntarily or by an enemy effect, it ends immediately.
         """
         if dest == self._position:
+            return False
+
+        # `rules/combat.md`, While Down: you cannot change position. Being
+        # shoved is somebody else's doing and still works.
+        if (self.down or self.prone) and not forced:
+            if log:
+                log(f'  {self.name} is Down and cannot move.')
             return False
 
         # CORNER and friends: a restriction that simply forbids it.
@@ -609,6 +718,7 @@ class Combatant:
             target.dissipate(log)
         elif target.hp <= 0 and not target.down:
             target.down = True
+            target.prone = False
             if log:
                 log(f'{target.name} Collapses.')
             target.break_anchors(log=log, reason='Collapsed')
@@ -630,6 +740,7 @@ class Combatant:
         self.hp = min(self.max_hp, self.hp + amount)
         if was_down and self.hp > 0:
             self.down = False   # healing ends the Collapse; it does not stand you up
+            self.prone = True   # that costs the Action (`play.take_turn`)
             if log:
                 log(f'{self.name} is healed above 0 — still Down until they stand.')
         return amount
@@ -824,11 +935,23 @@ def resolve_attack(attacker, defender, atk_card, def_card, rng=random,
     else:
         outcome = Outcome.TIE
 
+    # STANDING WATCH pays on the colours matching, whoever the tie then goes
+    # to. Counted before the exchange, so a spirit does not pay out on the
+    # tie that called it.
+    watched = [(who, sum(o.tie_heal for o in _TABLE
+                         if o.summoner is who and o.alive()))
+               for who in (attacker, defender)] if outcome == Outcome.TIE else []
+
     outcome = _apply_traits(outcome, atk_traits, def_traits, atk_card,
                             def_card, log)
     outcome = _held_tie_win(outcome, attacker, defender, log)
-    return _finish(outcome, attacker, defender, atk_card, def_card, log,
-                   rng, wheel)
+    result = _finish(outcome, attacker, defender, atk_card, def_card, log,
+                     rng, wheel)
+    for who, n in watched:
+        if n and who.alive():
+            who.heal(n, log=log)
+            log(f'  {who.name} heals {n} on the tie.')
+    return result
 
 
 def _apply_traits(outcome, atk_traits, def_traits, atk_card, def_card, log):
@@ -1043,17 +1166,16 @@ def _finish(outcome, attacker, defender, atk_card, def_card, log,
     if attacker.is_passive(atk_card):
         pass
     elif held_atk and not returned_atk and not gone_atk:
-        attacker.in_play.append(atk_card)
-        log(f'  {atk_card.name} stays face up in front of {attacker.name}.')
+        _face_up(attacker, atk_card, held_atk, log)
     elif not returned_atk and not gone_atk:
         attacker.discard.append(atk_card)
     if def_card is not None and not returned_def and not gone_def \
             and not defender.is_passive(def_card):
         if held_def:
-            defender.in_play.append(def_card)
-            log(f'  {def_card.name} stays face up in front of {defender.name}.')
+            _face_up(defender, def_card, held_def, log)
         else:
             defender.discard.append(def_card)
+    settle_tokens(log)
     return outcome
 
 
@@ -1135,6 +1257,8 @@ def _begin(card, half, actor, opponent, outcome, log, rng, wheel,
     ctx.return_card = False
     ctx.exiled_opponent_card = False
     ctx.stays_in_play = False
+    ctx.lots = []          # statuses this half handed out
+    ctx.anchors = []       # and the Anchored triggers it set
     return ctx, ops
 
 
@@ -1150,7 +1274,20 @@ def _settle(ctx, card, actor):
         return False, False, False
     if ctx.return_card:
         actor.hand.append(card)
-    return ctx.return_card, ctx.exiled_opponent_card, ctx.stays_in_play
+    held = ctx.stays_in_play
+    if not held and not ctx.return_card and (ctx.lots or ctx.anchors):
+        held = Token(card, ctx.lots, ctx.anchors)
+    return ctx.return_card, ctx.exiled_opponent_card, held
+
+
+def _face_up(who, card, held, log):
+    """Leave a card on the table. `held` is True for an Ongoing Effect or an
+    Object's card, which end by their own rules, and a `Token` for one that
+    is standing in for a status."""
+    who.in_play.append(card)
+    if isinstance(held, Token):
+        who.tokens.append(held)
+    log(f'  {card.name} stays face up in front of {who.name}.')
 
 
 def _run(card, half, actor, opponent, outcome, dealt, log, rng, wheel,
@@ -1227,8 +1364,7 @@ def set_up_before_the_fight(who, log=None, rng=random, opponent=None):
         # "These cards remain face up in front of the player after use"
         # (`rules/combat.md`). A stance that is up with its card already in
         # the discard cannot be discarded again when it ends.
-        who.in_play.append(card)
-        log(f'  {card.name} stays face up in front of {who.name}.')
+        _face_up(who, card, held, log)
     else:
         who.discard.append(card)
     return card

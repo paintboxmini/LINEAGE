@@ -26,6 +26,11 @@ python3 cards.py                # card counts, as a load check
 
 python3 encounter_budget.py     # how many of each creature is a fight
 python3 encounter_budget.py harlock ocellus --runs 1000
+python3 encounter_budget.py wrackclaw --ours    # against the party playing now
+
+python3 fights.py               # the mixed fights the pages quote
+python3 fights.py mother --without Flint --warned
+python3 party.py                # who holds what, and any card it can't act out
 ```
 
 ## What's here
@@ -39,8 +44,10 @@ python3 encounter_budget.py harlock ocellus --runs 1000
 | `agents.py` | Who decides: `HumanAgent` prompts at the terminal, `SimpleAI` plays to type, `RandomAgent` plays legally at random. Any mix can share a table. |
 | `play.py` | Turn loop and CLI. |
 | `encounter_budget.py` | Sweeps opponent *count* against the written party and reports where a fight stops being free and starts being lethal. Count is the balance lever, so this varies count rather than stats. Reads stat blocks straight out of `bestiary/` and `characters/`, and checks the engine's derived HP against the published one on the way past. Conclusions live in `rules/gm-guide.md`, How many of them. |
+| `party.py` | The party actually playing: stats, cards, Passives and gear, read off `campaign/`. **What each of them holds is the table in `campaign/card-picks.md`, What each of them holds now — when a player gains or swaps a card, that is the only place to change it.** Which ten are in the deck isn't recorded, so each fight deals three signatures plus a random fill from the rest. |
+| `fights.py` | Named mixed fights with the Traits their pages describe running for real — Brood, Live Web, the egg sac. The Sunken Run's numbers come from here. Takes a missing player, and one Ongoing Effect set up beforehand. |
 | `test_wheel.py` | `rules/initiative-shift-examples.md` as assertions. |
-| `test_invariants.py` | `rules/invariants.md`, Confirmed, as assertions — derived stats stay live under stat changes, and card count is conserved per combatant across 600 randomised fights, both agents. |
+| `test_invariants.py` | `rules/invariants.md`, Confirmed, as assertions — derived stats stay live under stat changes, and card count is conserved per combatant across 600 randomised fights, both agents, and across 200 more with the real party, whose cards spend the most time face up. |
 | `test_effects.py` | `rules/card-glossary.md` as assertions, through the cards that use each keyword. |
 | `test_information.py` | Reads `agents.py` and fails if any agent touches a hidden zone — a hand, a deck, HP or a stat line. Static, so it catches a leak no fight in the suite happens to exercise. |
 | `test_agents.py` | The agent properties whose failure would be silent: that an unwatched opponent scores colour-blind, that a watched one does not, that `SimpleAI` stays the plain creature baseline the encounter figures rest on, and that a Passive is never priced. |
@@ -88,9 +95,9 @@ moving, attacking, or triggering a Defense Effect. Expiry is measured
 against the turn of whoever played the card, not whoever is holding it,
 because that is what "until your next turn" says on the card.
 
-Run `python3 effects.py` for the live figure; it was 295/317 (93%) when this
-paragraph was written — 287 compiling and 8 read as traits — and
-**166/166 across the 84 cards actually seated in a printed set**.
+Run `python3 effects.py` for the live figure across the pool, and
+`python3 party.py` for whether anything the players hold still has to be
+read out at the table. *(Nothing did on 2026-12-23.)*
 
 **A half either compiles completely or narrates.** Partial execution is the
 one outcome worth avoiding: an effect that grants the buff and quietly
@@ -114,10 +121,27 @@ always-roll Blind/Evade order and the Mutual Miss outcome, Immunity scoped
 to damage inside the pipeline, Cover Evade as a persistent dodge distinct
 from the Evade keyword, and Down combatants defending normally.
 
-Not yet implemented: free actions (the engine gives one Action per turn),
-using the Action for a second consumable (`rules/combat.md`, Free Actions),
-Anchored's start-of-turn triggers, Ongoing Effects, summoning mid-fight
-(`wheel.add_after` exists but nothing calls it), and multi-target Effects.
+**Added 2026-12-23**, after Drew asked what it would take to be accurate:
+
+- **Standing up costs the Action.** Healed characters used to stand for free.
+- **Quick is spent**, on a free Move Position. It used to be banked and never
+  used.
+- **One consumable effect at a time**, two with Gluttony, and a second free
+  action can be done with the Action (`rules/combat.md`, Free Actions).
+- **A card standing in for a status, an Anchored or a spirit stays face up**
+  and out of the deck until that is spent (`rules/card-glossary.md`,
+  status-effect tokens; `rules/combat.md`, Objects). It used to go straight
+  back into rotation.
+- **Players price Anchored, healing and holding still**, and get a teammate
+  off the floor first.
+- **Creatures with Mind 3 or more go for a spirit or a seed they can reach**;
+  duller ones hit whoever they like.
+
+**What it still leaves out:** the fiction. A Passive always counts as
+fitting the moment, which is worth a few points to the party. Nobody
+retreats, uses the room, or has an idea. Kevin's bag is a guess at one
+fight's share. And a Trait that is about the place, like the Wrack Mother's
+water, is not in the fight unless somebody writes it in.
 
 ## The marker rule
 

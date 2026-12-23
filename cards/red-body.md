@@ -379,7 +379,7 @@ RED — BODY
 Attack: Body + d6
 Effect: Rushdown.
 Defense Effect: Counter Attack.
-Range: Melee
+Range: Both
 *"Distance was the only thing protecting them."*
 
 ---

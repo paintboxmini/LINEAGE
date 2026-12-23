@@ -6,9 +6,8 @@
     python3 play.py --rounds 40     # safety cap on lap count
 
 The turn loop follows `rules/combat.md`, Turn Structure: draw up, then one
-Action plus one free action. Card Effects are printed rather than executed
-(see engine.py) — this drives the structured part of a fight and reads the
-prose out to whoever is playing.
+Action plus one free action. Card Effects run where `effects.py` can
+read them, and are printed for whoever is playing where it cannot.
 """
 
 import argparse
@@ -62,7 +61,15 @@ def take_turn(who, agent, foes, allies, wheel, log, rng):
 
     # Anything measured against this combatant's next turn ends now, before
     # anything else this turn reads it.
+    if who.at_turn_start is not None:
+        who.at_turn_start(who, wheel, log, rng)
+    # An Object takes no turn (`rules/combat.md`, Objects). One only has a
+    # token at all when a fight uses it as a clock, like an egg sac.
+    if who.is_object or not who.alive():
+        return
+
     who.expire_pending(log=log)
+    engine.settle_tokens(log)
 
     who.moved_last_turn = who.moved_this_turn
     who.moved_this_turn = False
@@ -100,6 +107,14 @@ def take_turn(who, agent, foes, allies, wheel, log, rng):
     free = getattr(agent, 'choose_free_action', None)
     if free is not None:
         spend_free_action(who, free(who, foes, allies), log)
+
+    # `rules/combat.md`, Standing Up: healed above 0, it costs the Action,
+    # and they act normally from their next turn. Asked after the free
+    # action, because one of those can be what healed them.
+    if who.prone and not who.down:
+        who.prone = False
+        log(f'{who.name} spends their Action getting up.')
+        return
 
     if who.restriction(NO_ATTACK) is not None:
         log(f'{who.name} cannot attack this turn.')
@@ -168,11 +183,12 @@ def spend_free_action(who, choice, log):
     """One free action, resolved. `choice` is what the agent asked for:
     ('reload', round) to put a prepared round in the grinder, ('drink',
     name) to drink one of your own, ('orange', position) to throw one,
-    ('harvest',) to take back a seed you are standing with, or None to keep
-    it.
+    ('harvest',) to take back a seed you are standing with, ('consume',
+    name) for any other consumable, ('quick',) to spend a banked Quick on a
+    Move Position, or None to keep it.
 
     All of them are things `rules/combat.md` already names as free — gear
-    you activate, and eating or drinking. A seed is eating
+    you activate, eating or drinking, a Quick. A seed is eating
     (`campaign/chris.md`, Seeds).
     """
     if not choice:
@@ -196,16 +212,21 @@ def spend_free_action(who, choice, log):
         if name not in who.drinks:
             return
         log(f'{who.name} drinks {name}.')
-        text = fx._drinks().get(name.lower())
-        ops = fx.compile_half(text) if text else None
         who.drinks.remove(name)
-        if ops:
-            ctx = fx.Context(who, None, allies=[], enemies=[], card=None,
-                             outcome='none', rng=who.rng, log=log,
-                             agent=getattr(who, '_agent', None))
-            ctx.wheel = None
-            for op in ops:
-                op.apply(ctx)
+        use_consumable(who, name, fx._drinks().get(name.lower()), log)
+    elif kind == 'consume' and len(choice) > 1:
+        held = next((c for c in who.consumables if c[0] == choice[1]), None)
+        if held is None:
+            return
+        who.consumables.remove(held)
+        log(f'{who.name} uses the {held[0]}.')
+        use_consumable(who, held[0], held[1], log)
+    elif kind == 'quick' and who.quick > 0 and not (who.down or who.prone):
+        # `rules/card-glossary.md`, Quick. Spent whether or not a Root eats
+        # the move: the move was made.
+        who.quick -= 1
+        log(f'{who.name} spends a Quick.')
+        who.set_position(BACK if who.position == FRONT else FRONT, log=log)
     elif kind == 'orange' and who.oranges > 0:
         where = choice[1] if len(choice) > 1 else FRONT
         who.oranges -= 1
@@ -213,6 +234,42 @@ def spend_free_action(who, choice, log):
         for foe in engine.table():
             if foe.team != who.team and foe.alive() and foe.position == where:
                 foe.take(2, unpreventable=True, source=who, log=log)
+
+
+def use_consumable(who, name, text, log):
+    """Resolve a consumable on the one using it.
+
+    `rules/combat.md`, One consumable effect at a time: healing, a draw or a
+    shift happen on the spot and leave nothing behind. Anything still unspent
+    is an active effect, and using another that also leaves something replaces
+    the oldest — two can run at once for somebody with Gluttony.
+    """
+    import effects as fx
+    ops = fx.compile_half(text) if text else None
+    if not ops:
+        return
+    attrs = sorted(set(fx.STATUS_ATTR.values()))
+    before = {a: getattr(who, a) for a in attrs}
+    ctx = fx.Context(who, None, allies=[], enemies=[], card=None,
+                     outcome='none', rng=who.rng, log=log,
+                     agent=getattr(who, '_agent', None))
+    ctx.wheel = engine.wheel()
+    ctx.acting = who
+    for op in ops:
+        op.apply(ctx)
+    left = [[who, a, getattr(who, a) - before[a]] for a in attrs
+            if getattr(who, a) > before[a]]
+    if not left:
+        return
+    engine.settle_tokens(log)
+    active = [t for t in who.tokens if t.card is None]
+    while len(active) >= who.consumable_slots:
+        old = active.pop(0)
+        who.tokens.remove(old)
+        for holder, attr, n in old.lots:
+            setattr(holder, attr, max(0, getattr(holder, attr) - n))
+        log(f'  what was left of the {old.name} is gone.')
+    who.tokens.append(engine.Token(None, left, name=name))
 
 
 def _one_action(who, agent, foes, allies, wheel, log, rng):
@@ -283,6 +340,10 @@ def _one_action(who, agent, foes, allies, wheel, log, rng):
 
     if kind == 'move':
         who.set_position(BACK if who.position == FRONT else FRONT, log=log)
+    elif kind == 'free':
+        # "Anything that uses a free action can be done with your Action
+        # instead" (`rules/combat.md`, Free Actions).
+        spend_free_action(who, action[1], log)
     elif kind == 'cover':
         who.in_cover = True
         log(f'{who.name} takes cover.')

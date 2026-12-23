@@ -9,6 +9,7 @@ movement, Anchored not paying on the turn it is played.
     python3 test_effects.py
 """
 
+import copy
 import os
 import random
 
@@ -861,6 +862,249 @@ def test_lets_go_compels_the_room():
         per[soul] = hits
     check('and Soul is what resists it', per[1] > per[7], per)
 
+
+
+def test_standing_up_costs_the_action():
+    print('\nHealed off the floor, the Action goes on standing')
+    import play
+    from wheel import Wheel
+    core = cardlib.by_name(cardlib.core_pool())
+    from agents import SimpleAI
+    a, b = duo()
+    b._agent = SimpleAI(random.Random(0))
+    a.hand = [core['STRIKE']]
+    a.deck = []
+    a.hp, a.down = 0, True
+    a.heal(5)
+    check('healing ends the Collapse but not the lying down',
+          not a.down and a.prone, (a.down, a.prone))
+    a.quick = 1
+    check('and they cannot change position from the ground',
+          not a.set_position(BACK) and a.position == FRONT)
+    before = b.hp
+    w = Wheel([a, b])
+    play.take_turn(a, SimpleAI(random.Random(0)), [b], [], w, QUIET,
+                   random.Random(0))
+    check('the turn is spent getting up', not a.prone and b.hp == before,
+          (a.prone, b.hp))
+    for s in range(12):
+        a.hand = [core['STRIKE']]
+        play.take_turn(a, SimpleAI(random.Random(s)), [b], [], w, QUIET,
+                       random.Random(s))
+    check('and the next one is an ordinary turn', b.hp < before, b.hp)
+
+
+def test_a_banked_quick_moves_you():
+    print('\nQuick: a free Move Position, and it is the free action')
+    import play
+    a, _ = duo()
+    a.quick = 2
+    play.spend_free_action(a, ('quick',), QUIET)
+    check('one stack, one move', a.position == BACK and a.quick == 1,
+          (a.position, a.quick))
+    a.down = True
+    play.spend_free_action(a, ('quick',), QUIET)
+    check('a Down character cannot spend one', a.quick == 1, a.quick)
+
+
+def test_one_consumable_effect_at_a_time():
+    print('\nOne consumable effect at a time')
+    import play
+
+    def drink_two(slots):
+        a, _ = duo()
+        a.consumable_slots = slots
+        a.consumables = [('first', 'Gain Resist.'), ('second', 'Gain Deadly.'),
+                         ('salve', 'Heal 3 HP.')]
+        a.hp = 5
+        for name in ('first', 'second', 'salve'):
+            play.spend_free_action(a, ('consume', name), QUIET)
+        return a
+
+    a = drink_two(1)
+    check('the second replaces what was left of the first',
+          a.resist == 0 and a.deadly == 1, (a.resist, a.deadly))
+    check('a heal leaves nothing behind, so it replaces nothing',
+          a.hp == 8 and a.deadly == 1, (a.hp, a.deadly))
+    b = drink_two(2)
+    check('Gluttony holds two', b.resist == 1 and b.deadly == 1,
+          (b.resist, b.deadly))
+
+    c, _ = duo()
+    c.consumables = [('first', 'Gain Resist.'), ('second', 'Gain Deadly.')]
+    play.spend_free_action(c, ('consume', 'first'), QUIET)
+    c.resist = 0          # spent on a hit
+    c.resist = 1          # and a card has since granted another
+    c.tokens[0].lots = []
+    play.spend_free_action(c, ('consume', 'second'), QUIET)
+    check('what a card gave you is not the drink\'s to take',
+          c.resist == 1 and c.deadly == 1, (c.resist, c.deadly))
+
+
+def test_a_status_card_stays_out_until_it_is_spent():
+    print('\nA card that grants a status is the token for it')
+    import engine
+    core = cardlib.by_name(cardlib.core_pool())
+
+    a, b = duo()
+    a.hp = b.hp = 400
+    card = core['DEFLECT']                 # "Gain Resist."
+    engine.resolve_attack(a, b, card, None, rng=random.Random(1), log=QUIET)
+    check('it is face up while the Resist is held',
+          a.resist == 1 and card in a.in_play and card not in a.discard,
+          (a.resist, a.in_play, a.discard))
+    engine.settle_tokens()
+    check('and stays there', card in a.in_play)
+    a.resist = 0
+    engine.settle_tokens()
+    check('then goes to the discard when it is spent',
+          card in a.discard and card not in a.in_play and not a.tokens,
+          (a.discard, a.in_play))
+
+    # Two cards, one stack spent: the older one goes.
+    a, b = duo()
+    a.hp = b.hp = 400
+    first, second = core['DEFLECT'], copy.copy(core['DEFLECT'])
+    for c in (first, second):
+        engine.resolve_attack(a, b, c, None, rng=random.Random(1), log=QUIET)
+    a.resist -= 1
+    engine.settle_tokens()
+    check('the oldest card is the first one spent',
+          any(c is first for c in a.discard)
+          and any(c is second for c in a.in_play),
+          (a.discard, a.in_play))
+
+    # A card doing damage and nothing lasting goes straight to the discard.
+    a, b = duo()
+    a.hp = b.hp = 400
+    engine.resolve_attack(a, b, core['STRIKE'], None, rng=random.Random(1),
+                          log=QUIET)
+    check('a card that leaves nothing behind does not linger',
+          core['STRIKE'] in a.discard and not a.in_play)
+
+
+def test_anchored_holds_its_card_until_you_move():
+    print('\nAnchored: the card is out until the position is given up')
+    import engine
+    pool = cardlib.by_name(cardlib.load())
+    a, b = duo()
+    a.hp = b.hp = 400
+    still = pool['STILL POINT']
+    core = cardlib.by_name(cardlib.core_pool())
+    engine.resolve_attack(b, a, core['STRIKE'], still, rng=random.Random(0),
+                          log=QUIET)
+    check('blocking with it sets the Anchor',
+          len([p for p in a.pending if p.breaks_on_move]) == 1
+          and len(a.tokens) == 1, (a.pending, a.tokens))
+    engine.settle_tokens()
+    check('it is on the table while it is paying', still in a.in_play)
+    a.set_position(BACK)
+    engine.settle_tokens()
+    check('and gone the moment they walk off',
+          still in a.discard and still not in a.in_play,
+          (a.discard, a.in_play))
+
+
+def _party_cards():
+    """The cards the players hold, read off their own files."""
+    import party as real
+    return {c.name: c for n in real.NAMES
+            for c in real.sheet(n)['signatures'] + real.sheet(n)['rest']}
+
+
+def test_a_spirit_keeps_its_card():
+    print('\nA summon card is the spirit\'s, until the spirit goes')
+    import engine
+    from engine import table
+    pool = cardlib.by_name(cardlib.load())
+    pat = Combatant('Pat', 30, 2, 4, deck=[], position=FRONT, team='party')
+    foe = Combatant('Foe', 3, 3, 3, deck=[], position=FRONT, team='foes')
+    pat.hp, foe.hp = 100, 400
+    set_table([pat, foe])
+    card = _party_cards()['STANDING WATCH']
+    engine.resolve_attack(pat, foe, card, None, rng=random.Random(4), log=QUIET)
+    sp = [c for c in table() if c.is_object][0]
+    check('the card stays out with it',
+          card in pat.in_play and card not in pat.discard)
+    pat.hp = 100
+    engine.resolve_attack(foe, pat, pool['STRIKE'], pool['STRIKE'],
+                          rng=random.Random(3), log=QUIET)
+    lost = pat.hp
+    pat.hp = 100
+    sp.tie_heal = 0
+    engine.resolve_attack(foe, pat, pool['STRIKE'], pool['STRIKE'],
+                          rng=random.Random(3), log=QUIET)
+    check('STANDING WATCH heals 2 on a tie, and only while it stands',
+          lost == pat.hp + 2, (lost, pat.hp))
+    sp.take(99, source=foe, log=QUIET)
+    check('and the card follows the spirit out',
+          card in pat.discard and card not in pat.in_play,
+          (pat.discard, pat.in_play))
+
+
+def test_the_partys_own_cards():
+    print('\nThe cards the party took after session one')
+    import engine
+
+    def run_half(card, half, actor, foe, outcome, allies=()):
+        set_table([actor, foe] + list(allies))
+        engine._run(card, half, actor, foe, outcome, 0, QUIET,
+                    random.Random(2), None)
+
+    def fresh():
+        a = Combatant('A', 3, 3, 4, deck=[], position=FRONT, team='party')
+        m = Combatant('M', 4, 3, 3, deck=[], position=BACK, team='party')
+        f = Combatant('F', 3, 3, 3, deck=[], position=FRONT, team='foes')
+        for c in (a, m, f):
+            c.hp = 10
+        return a, m, f
+
+    every = _party_cards()
+    A, D, T = (engine.Outcome.ATTACKER, engine.Outcome.DEFENDER,
+               engine.Outcome.TIE)
+
+    a, m, f = fresh()
+    a.weak, m.blind = 1, 1
+    run_half(every['LEVEL THE FIELD'], 'defense_effect', a, f, D, [m])
+    check('LEVEL THE FIELD cleans one off everybody',
+          a.weak == 0 and m.blind == 0, (a.weak, m.blind))
+
+    a, m, f = fresh()
+    run_half(every['SPEAK'], 'effect', a, f, A, [m])
+    check('SPEAK with no spirits weakens the one it hit', f.weak == 1, f.weak)
+    a, m, f = fresh()
+    run_half(every['SPEAK'], 'defense_effect', a, f, D, [m])
+    check('and its defence does nothing with none out', f.weak == 0, f.weak)
+
+    a, m, f = fresh()
+    run_half(every['DRILLED'], 'defense_effect', a, f, D, [m])
+    b = fresh()
+    run_half(every['DRILLED'], 'defense_effect', b[0], b[2], T, [b[1]])
+    check('DRILLED adds its Thorns only on a tie',
+          (a.resist, a.thorns) == (1, 0) and (b[0].resist, b[0].thorns) == (1, 1),
+          ((a.resist, a.thorns), (b[0].resist, b[0].thorns)))
+
+    a, m, f = fresh()
+    m.hp, m.down = 0, True
+    from agents import KitAI
+    a._agent = KitAI(random.Random(0))
+    run_half(every['MEND'], 'effect', a, f, A, [m])
+    check('MEND reaches the one on the ground', m.hp == 8 and m.prone,
+          (m.hp, m.prone))
+
+    moved = stayed = 0
+    for s in range(60):
+        a, m, f = fresh()
+        a.set_position(BACK)
+        set_table([a, f, m])
+        engine._run(every['SLIP THROUGH'], 'effect', a, f, A, 0, QUIET,
+                    random.Random(s), None)
+        if (a.position, f.position) == (FRONT, BACK):
+            moved += 1
+        elif (a.position, f.position) == (BACK, FRONT):
+            stayed += 1
+    check('SLIP THROUGH trades places on a failed save, and only then',
+          moved and stayed and moved + stayed == 60, (moved, stayed))
 
 
 def test_kit_ai_knows_what_a_block_is_for():
@@ -1955,6 +2199,13 @@ if __name__ == '__main__':
     test_on_the_fly_is_a_second_free_action()
     test_summoned_spirits_are_objects()
     test_lets_go_compels_the_room()
+    test_standing_up_costs_the_action()
+    test_a_banked_quick_moves_you()
+    test_one_consumable_effect_at_a_time()
+    test_a_status_card_stays_out_until_it_is_spent()
+    test_anchored_holds_its_card_until_you_move()
+    test_a_spirit_keeps_its_card()
+    test_the_partys_own_cards()
     test_kit_ai_knows_what_a_block_is_for()
     test_kit_ai_spends_its_free_action()
     test_flow_counts_every_reveal()

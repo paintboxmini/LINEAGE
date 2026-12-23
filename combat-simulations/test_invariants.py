@@ -122,9 +122,44 @@ def test_conservation():
           not bad_seeds, bad_seeds[:3])
 
 
+def test_conservation_with_cards_on_the_table():
+    """The same, with the characters who leave the most cards face up: the
+    party as it is playing, spirits, seeds, Anchored and all. A card standing
+    in for a status or a spirit has to come back round exactly once."""
+    print('\nThe same, with cards standing face up for spirits and statuses')
+    import engine
+    import fights
+    import party as real
+
+    bad, stood = [], 0
+    for seed in range(200):
+        rng = random.Random(seed)
+        party = real.party(rng)
+        foes = [fights.hauler(rng, 0), fights.spinner(rng, 1),
+                fights.wrackclaw(rng, 2), fights.wrackclaw(rng, 3)]
+        everyone = party + foes
+        start = {c.name: piles(c) for c in everyone}
+        for c in everyone:
+            c.draw_up()
+        run(party, foes, Wheel(list(everyone)), lambda *a: None, rng,
+            max_rounds=25, prepared=('party',))
+        stood += sum(len(c.in_play) for c in everyone)
+        for c in everyone:
+            if piles(c) != start[c.name]:
+                bad.append((seed, c.name, start[c.name], piles(c)))
+            faces = [id(x) for x in c.in_play]
+            for tok in c.tokens:
+                if tok.card is not None and id(tok.card) not in faces:
+                    bad.append((seed, c.name, 'token without its card',
+                                tok.card.name))
+    check('200 fights lose no card and duplicate none', not bad, bad[:3])
+    check('and plenty of cards were face up at the end', stood > 200, stood)
+
+
 if __name__ == '__main__':
     test_derived_live()
     test_conservation()
+    test_conservation_with_cards_on_the_table()
     print()
     if FAILURES:
         print(f'{len(FAILURES)} failed.')

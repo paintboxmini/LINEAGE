@@ -241,10 +241,42 @@ class SimpleAI(Agent):
             return ('pass',)
         reachable = [f for f in live if me.playable(f)]
         if reachable:
-            return ('attack', self._weakest(reachable))
+            return ('attack', self._pick_target(me, reachable))
         if not me.rooted:
             return ('move',)
         return ('pass',)
+
+    # Mind at which a creature reads the table rather than the nearest body.
+    _CLEVER = 3
+
+    def _pick_target(self, me, options):
+        """Who a creature goes for.
+
+        **Anything with Mind 3 or more goes for a spirit or a seed when it
+        can reach one** (Drew, 2026-12-23) — it can see what is holding the
+        party up, and an Object is hit automatically (`rules/combat.md`,
+        Objects). Duller things hit whoever they like, which is what the
+        table has watched absorb the most.
+
+        Without this a creature swung at a spirit about one time in twelve,
+        and a card whose whole counterplay is "kill the totem" was being
+        measured as though nobody would ever try.
+        """
+        if me.mind >= self._CLEVER:
+            props = [f for f in options if f.is_object]
+            if props:
+                return self._weakest(props)
+        return self._weakest(options)
+
+    def choose_free_action(self, me, foes, allies):
+        """Spend a banked Quick rather than an Action to get within reach."""
+        if me.quick and not me.down and not me.prone and not me.rooted:
+            live = [f for f in foes if f.alive()]
+            there = BACK if me.position == FRONT else FRONT
+            if live and not any(me.playable(f) for f in live) \
+                    and any(me.playable(f, position=there) for f in live):
+                return ('quick',)
+        return None
 
     def _weakest(self, options):
         """Whoever the table has watched absorb the most, ties at random.
@@ -300,7 +332,8 @@ class SimpleAI(Agent):
         where this class once used raw HP in one method and the fraction in
         the other, one method apart.
         """
-        friends = [o for o in options if o.team == me.team]
+        # A spirit is an ally on the table and no use to help: it never acts.
+        friends = [o for o in options if o.team == me.team and not o.is_object]
         if friends and any(w in prompt.lower() for w in
                            ('heal', 'give', 'protect', 'draw', 'ally')):
             return self._weakest(friends)
@@ -551,6 +584,15 @@ class KitAI(SimpleAI):
     _BANK_TIE_WIN = 1.0
     _MATCHUP_TRUST = 0.5    # how far to trust the colour read on attack
     _MOVE_GAIN = 2.0        # how much better the other position must be
+    _QUICK_GAIN = 1.1       # the same, when a Quick makes the move free
+    _ANCHOR_TURNS = 2.0     # how many times an Anchored is expected to pay
+
+    # What one stack is worth, in damage: about half a d6 for the ones that
+    # move a roll, less for the ones that only sometimes matter.
+    _STACK = {'deadly': 3.5, 'weak': 3.5, 'vulnerable': 3.0, 'resist': 3.0,
+              'evade': 3.0, 'staggered': 4.0, 'blind': 3.0, 'armour': 3.0,
+              'immunity': 5.0, 'thorns': 1.0, 'rooted': 1.0, 'ward': 1.0,
+              'quick': 1.0}
 
     # ---- shared scoring -------------------------------------------------
 
@@ -609,12 +651,15 @@ class KitAI(SimpleAI):
         if not me.rooted:
             other = BACK if me.position == FRONT else FRONT
             there = self._reach_value(me, live, other)
+            # Moving ends anything Anchored, so what it still has to pay is
+            # part of the price of walking.
+            held = self._anchored_here(me, allies)
             # Nothing reaches from here: walking is free, since the
             # alternative is passing.
-            if here is None and there is not None:
+            if here is None and there is not None and there > held:
                 return ('move',)
             if here is not None and there is not None \
-                    and there > here * self._MOVE_GAIN:
+                    and there > here * self._MOVE_GAIN + held:
                 return ('move',)
 
         if here is not None:
@@ -631,9 +676,65 @@ class KitAI(SimpleAI):
         # Nothing reaches from either position. Backline can at least take
         # cover — a dodge that persists instead of being spent
         # (`rules/combat.md`, Cover) — which beats passing for free.
+        # An Action that has nothing to hit can still do a second free
+        # action's job (`rules/combat.md`, Free Actions).
+        spare = self.choose_free_action(me, foes, allies)
+        if spare is not None:
+            return ('free', spare)
         if me.position == BACK and not me.in_cover:
             return ('cover',)
         return ('pass',)
+
+    # ---- what holding still is worth ------------------------------------
+
+    def _worth(self, me, ops, allies=()):
+        """What running these ops once would be worth, in damage."""
+        import effects as fx
+        total = 0.0
+        for op in ops or ():
+            if isinstance(op, fx.Heal):
+                total += self._heal_worth(me, op, allies)
+            elif isinstance(op, fx.Grant):
+                total += self._STACK.get(op.status, 1.0) * op.n
+            elif isinstance(op, fx.StandingMod):
+                total += op.bonus
+            elif isinstance(op, fx.Damage):
+                total += op.amount
+            elif isinstance(op, fx.Draw):
+                total += 1.0
+            elif isinstance(op, fx.Shift):
+                total += 0.5 * abs(op.amount)
+            elif isinstance(op, fx.Gated):
+                total += 0.5 * self._worth(me, op.ops, allies)
+            else:
+                total += self._EFFECT_VALUE
+        return total
+
+    def _heal_worth(self, me, op, allies):
+        """Healing is worth what it puts back, and most of all when it puts
+        somebody back in the fight. A teammate's condition is public to the
+        party; an ally's exact HP is left out of it all the same."""
+        import effects as fx
+        missing = me.max_hp - me.hp
+        mine = 0.6 * min(op.amount, missing)
+        if op.target == fx.SELF:
+            return mine
+        mates = [a for a in allies if not a.is_object and a.alive()]
+        if op.target == fx.ALLIES_HERE:
+            mates = [a for a in mates if a.position == me.position]
+        theirs = 0.0
+        for a in mates:
+            theirs = max(theirs, 0.6 * op.amount + 3.0 if a.down
+                         else 0.6 * min(op.amount, a.seen_damage))
+        if op.target in (fx.ALLY, fx.ALL_ALLIES, fx.ALLIES_HERE):
+            return theirs
+        return max(mine, theirs)
+
+    def _anchored_here(self, me, allies=()):
+        """What walking off would throw away: every Anchored effect up, for
+        as long as it could still be expected to pay."""
+        return sum(self._ANCHOR_TURNS * self._worth(me, p.ops, allies)
+                   for p in me.pending if p.breaks_on_move and p.ops)
 
     def _reach_value(self, me, live, position):
         """What standing at `position` is worth, or None if nothing reaches.
@@ -749,13 +850,25 @@ class KitAI(SimpleAI):
                                        if op.key not in me.stances
                                        else self._STANCE_REPLAY)
 
-        # A totem that buffs the party is worth more than its own damage,
-        # and worth nothing extra once one is standing.
+        # A totem that buffs the party is worth more than its own damage.
+        # Its card is on the table while the spirit stands, so a summon in
+        # hand is always a different one — worth it until the three-spirit
+        # cap means calling one costs another.
         if any(isinstance(op, fx.Summon) for op in ops):
-            import engine
-            already = any(c.is_object and c.summoner is me
-                          for c in engine.table())
-            value += 0.0 if already else self._SETUP_BONUS * runs
+            value += self._SETUP_BONUS * runs if fx._spirits(me) < 3 else 0.0
+
+        # Anchored pays from the next turn on, for as long as this position
+        # holds. A discount, not a prize (`rules/card-glossary.md`,
+        # Anchored), so it is priced on two triggers and no more.
+        import engine
+        mates = [c for c in engine.table()
+                 if c.team == me.team and c is not me]
+        for op in ops:
+            if isinstance(op, fx.Anchored):
+                value += runs * self._ANCHOR_TURNS * self._worth(
+                    me, op.ops, mates)
+            elif isinstance(op, fx.Heal):
+                value += runs * self._heal_worth(me, op, mates)
 
         # A held tie-win is worth banking, once.
         if any(isinstance(op, fx.WinsNextTie) for op in ops) \
@@ -821,9 +934,20 @@ class KitAI(SimpleAI):
         """
         from cards import BEATS
         beat, tie = self._odds(card, attacker)
+        import engine
+        import effects as fx
         value = beat * 3.0
-        if self._ops(card, 'defense_effect'):
+        ops = self._ops(card, 'defense_effect')
+        if ops:
             value += self._EFFECT_VALUE * (beat + tie)
+        mates = [c for c in engine.table()
+                 if c.team == me.team and c is not me]
+        for op in ops:
+            if isinstance(op, fx.Anchored):
+                value += (beat + tie) * self._ANCHOR_TURNS * self._worth(
+                    me, op.ops, mates)
+            elif isinstance(op, fx.Heal):
+                value += (beat + tie) * self._heal_worth(me, op, mates)
         return value
 
     def _odds(self, card, attacker):
@@ -872,6 +996,12 @@ class KitAI(SimpleAI):
         import engine
         hurt = me.hp <= me.max_hp * 0.5
 
+        # A banked Quick is a move that costs no Action. First when nothing
+        # in hand reaches from here, last when the other side is only better.
+        step = self._quick_worth_it(me, foes, allies)
+        if step == 'needed':
+            return ('quick',)
+
         # A seed is only worth taking for what it would actually heal —
         # harvesting at full HP throws the bank away, and the whole point
         # of a bank over a tick is that it waits (`campaign/chris.md`,
@@ -894,8 +1024,9 @@ class KitAI(SimpleAI):
         # How It Works — Drew, 2026-10-07).
         special = [r for r in me.rounds if r.lower() != 'plain']
 
-        if me.drinks and hurt:
-            return ('drink', me.drinks[0])
+        dose = self._best_consumable(me, foes, allies, step)
+        if dose is not None and hurt:
+            return dose
         if me.load is None and special:
             return ('reload', self._best_round(me, special))
         if me.oranges > 0:
@@ -905,9 +1036,73 @@ class KitAI(SimpleAI):
                             key=lambda p: sum(1 for f in live if f.position == p))
                 if sum(1 for f in live if f.position == where) >= 2:
                     return ('orange', where)
-        if me.load is None and special:
-            return ('reload', self._best_round(me, special))
-        return None
+        if step == 'better':
+            return ('quick',)
+        return dose
+
+    def _quick_worth_it(self, me, foes, allies, banked=None):
+        """'needed' when nothing reaches from here and something would from
+        there, 'better' when the other side is worth crossing to for free,
+        None otherwise."""
+        if not (me.quick if banked is None else banked) \
+                or me.down or me.prone or me.rooted:
+            return None
+        live = [f for f in foes if f.alive()]
+        if not live:
+            return None
+        here = self._reach_value(me, live, me.position)
+        there = self._reach_value(me, live,
+                                  BACK if me.position == FRONT else FRONT)
+        held = self._anchored_here(me, allies)
+        if there is None:
+            return None
+        if here is None:
+            return 'needed' if there > held else None
+        return 'better' if there > here * self._QUICK_GAIN + held else None
+
+    def _best_consumable(self, me, foes, allies, step):
+        """The drink or other consumable most worth using now, or None.
+
+        Priced on what it would do this turn, so a heal waits until it would
+        not be wasted and a Quick waits until there is somewhere to go.
+        """
+        import effects as fx
+        best, worth = None, 1.0
+        held = [('drink', n, fx._drinks().get(n.lower())) for n in me.drinks]
+        held += [('consume', n, text) for n, text in me.consumables]
+        for kind, name, text in held:
+            ops = fx.compile_half(text) if text else None
+            if not ops:
+                continue
+            if any(isinstance(o, fx.Grant) and o.status == 'quick'
+                   for o in ops):
+                if step or not self._quick_worth_it(me, foes, allies, True):
+                    continue
+            got = self._worth(me, ops, allies)
+            if got >= worth:
+                best, worth = (kind, name), got
+        return best
+
+    def choose_yes_no(self, me, prompt):
+        """"You may change position" is only worth taking when the other
+        side is better, and not worth an Anchored that is still paying."""
+        if prompt.startswith(f'Move {me.name} '):
+            import engine
+            foes = [c for c in engine.table()
+                    if c.team != me.team and c.alive()]
+            mates = [c for c in engine.table()
+                     if c.team == me.team and c is not me]
+            return self._quick_worth_it(me, foes, mates, True) is not None
+        return True
+
+    def choose_target(self, me, options, prompt='Target'):
+        """Heal whoever is on the ground first."""
+        if 'heal' in prompt.lower():
+            floor = [o for o in options if o.team == me.team and o.down
+                     and not o.is_object]
+            if floor:
+                return self._weakest(floor)
+        return super().choose_target(me, options, prompt)
 
     def _my_seed(self, me):
         """How much is standing in my own seed here, or 0.

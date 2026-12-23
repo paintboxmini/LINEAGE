@@ -14,11 +14,11 @@ Each colour is 28 in the seated sets, at 16/4/8 in Red, 8/16/4 in Blue and 4/8/1
 
 ### Red — Body (28)
 
-**Melee (16).** ATTRITION · BLINDSIDE · CLOSE IN · DOUBLE DOWN* · GAMBLER'S FOLLY* · GRAPPLE* · GUARD · OFF BALANCE · OPEN GUARD · PAIN IS FUEL · PUSH · RETALIATE · SPARK OF VIOLENCE* · STRIKE · UNBROKEN · WEATHERED
+**Melee (16).** ATTRITION · BLINDSIDE · CLEAVE · DOUBLE DOWN* · GAMBLER'S FOLLY* · GRAPPLE* · GUARD · OFF BALANCE · OPEN GUARD · PAIN IS FUEL · PUSH · RETALIATE · SPARK OF VIOLENCE* · STRIKE · UNBROKEN · WEATHERED
 
 **Ranged (4).** BURN BRIGHT* · CERTAIN STRIKE · SHARPEN · SHATTER
 
-**Both (8).** BLOOD TITHE* · CHARGE · FOOTWORK · GROUNDING STANCE · PROVOKE* · PULL · SECOND WIND · SLIP THE BLADE
+**Both (8).** BLOOD TITHE* · CLOSE IN · FOOTWORK · GROUNDING STANCE · PROVOKE* · PULL · SECOND WIND · SLIP THE BLADE
 
 
 ### Blue — Mind (28)
@@ -44,11 +44,13 @@ Each colour is 28 in the seated sets, at 16/4/8 in Red, 8/16/4 in Blue and 4/8/1
 
 Beginner-legal, on the bench, no seat in a printed set. This is where a later set draws from first — the bench-first rule in `rules/cards.md` says a card that already exists has already been priced against its neighbours.
 
-**Red (23).** ANCHOR · BLEED · BRACE · CLEAVE · CLIMB · DART · DIG IN · ENDURE · EXPEND · GORE · IRON GRIP · MAUL · OVERCOMMIT · OVERDRIVE · PLANT · REPAY · REPEL · RHYTHM BREAK · SHOULDER · SKEWER · STAUNCH · WARSONG · WORN IN
+**Red (23).** ANCHOR · BLEED · BRACE · CHARGE · CLIMB · DART · DIG IN · ENDURE · EXPEND · GORE · IRON GRIP · MAUL · OVERCOMMIT · OVERDRIVE · PLANT · REPAY · REPEL · RHYTHM BREAK · SHOULDER · SKEWER · STAUNCH · WARSONG · WORN IN
 
 **Blue (6).** DECODE · DRAIN · PARE DOWN · REDIRECT · TRACE · UNMAKE
 
 **Green (16).** ABIDE · ATTUNE · AWAKEN · BOLSTER · CONSUME · DELAY · ENTREAT · FULL CIRCLE · HASTEN · PATIENCE OF STONE · RESONATE · STEAL · SUPPORT · TWIN STRIKE · UNIFY · WITNESS
+
+**CHARGE gave its seat to CLEAVE on 2026-12-23** *(Drew)*. Not failed — *doubled.* CLOSE IN went from Melee to Both that day, which made it nearly CHARGE's job on a bigger die, and Red needed a Melee card to keep its ranges even.
 
 **CORNER is gone from this tier and from the pool** *(2026-09-26)*. Not failed — *relocated.* A card whose fiction needs a wall is not a starting card, because the party never picks the room; the creature that lives in the corridor does. It is the Minotaur's now (`bestiary/minotaur.md`), and `rules/cards.md`, A card that needs terrain belongs to whoever picks it, is the bar. **THINK TWICE** *(Blue, Melee, d8)* was written for the seat — the same die, and the nearest thing to CORNER that works anywhere: you may leave, it costs you 3.
 

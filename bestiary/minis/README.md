@@ -53,7 +53,7 @@ From Drew's description of the rest of the collection:
 | **Winged imp**: red, horned, leaping off a rock | `winged-imp.jpg` | — |
 | **Flayed demon**: pink-orange, chains | `shelf-right-row.jpg` | — |
 | **Spiny yellow thrasher**: red mouth, spikes | `shelf-front.jpg` | — |
-| **Spiked hedgehog beast**: brown and red quills, low to the ground | `shelf-full.jpg` | — |
+| **Spiked hedgehog beast**: brown and red quills, low to the ground | `shelf-full.jpg` | **The Ashgrazer Alpha** (`bestiary/ashgrazer.md`) |
 | **Big green brute** | `green-brute.jpg` | — |
 
 **People**

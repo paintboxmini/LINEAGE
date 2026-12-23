@@ -10,6 +10,13 @@ lethal.
     python3 encounter_budget.py --runs 800
     python3 encounter_budget.py rootstalker ocellus
     python3 encounter_budget.py --max-count 8
+    python3 encounter_budget.py wrackclaw --ours   # the party actually playing
+
+Two parties can stand in the ring. The default is three generic characters
+on random drafts, which is what `rules/gm-guide.md` quotes and what "how hard
+is this for any table" means. `--ours` is the table that is playing, on their
+own cards, Passives and gear (`party.py`), and it is a good deal stronger.
+Mixed fights and the ones with special Traits live in `fights.py`.
 
 Caveat that governs every number below: roughly seven in eight Effect
 halves are modelled (see `effects.py`); the rest are narrated and therefore
@@ -135,8 +142,13 @@ def traits_from(path):
 
 
 def one_fight(foe_st, count, pool, rng, foe_sig=None, running_hot=False,
-              traits=None):
-    party = [make(n, st, pool, pos, 'party', rng) for n, st, pos, _ in PARTY]
+              traits=None, ours=False):
+    if ours:
+        import party as real
+        party = real.party(rng)
+    else:
+        party = [make(n, st, pool, pos, 'party', rng)
+                 for n, st, pos, _ in PARTY]
     foes = []
     for i in range(count):
         f = make(f'foe{i+1}', foe_st, pool,
@@ -161,8 +173,8 @@ def one_fight(foe_st, count, pool, rng, foe_sig=None, running_hot=False,
 
 def _arm_running_hot(c):
     """Trait — Running Hot: each time he takes damage he gains 1 Deadly
-    (`characters/harlock.md`). The engine tracks Deadly but executes no
-    Effects, so the trait is wired on by hand here."""
+    (`characters/harlock.md`). A Trait is prose on a sheet rather than a
+    card, so it is wired on by hand here."""
     original = c.take
 
     def take(amount, **kw):
@@ -174,7 +186,7 @@ def _arm_running_hot(c):
     c.take = take
 
 
-def sweep(slug, pool, runs, max_count, seed):
+def sweep(slug, pool, runs, max_count, seed, ours=False):
     st, src = find(slug)
     if st is None:
         print(f'  ?  {slug}: no stat block found')
@@ -195,7 +207,7 @@ def sweep(slug, pool, runs, max_count, seed):
         wins = hps = downs = deaths = 0
         for _ in range(runs):
             r, h, dn, dd = one_fight(st, n, pool, rng, foe_sig=sig, running_hot=hot,
-                                     traits=traits)
+                                     traits=traits, ours=ours)
             wins += (r == 'party')
             hps += h
             downs += dn
@@ -218,6 +230,8 @@ def main(argv=None):
     ap.add_argument('--runs', type=int, default=300)
     ap.add_argument('--max-count', type=int, default=6)
     ap.add_argument('--seed', type=int, default=11)
+    ap.add_argument('--ours', action='store_true',
+                    help='the party actually playing, not three random drafts')
     args = ap.parse_args(argv)
 
     pool = cardlib.core_pool()
@@ -225,11 +239,11 @@ def main(argv=None):
     print(f'Party: ' + ', '.join(
         f"{n} (M{st['mind']}/B{st['body']}/S{st['soul']})" for n, st, _, _ in PARTY))
     print(f'Total party HP {party_hp}. {args.runs} runs per row, seed {args.seed}.')
-    print('Effects are executed — 93% of halves compile or read as traits '
-          '(`effects.py`); the remaining 22 narrate and are absent.')
+    print('Their own cards, Passives and gear (`party.py`).' if args.ours
+          else 'Generic characters on random drafts.')
 
     for slug in (args.slugs or DEFAULT):
-        sweep(slug, pool, args.runs, args.max_count, args.seed)
+        sweep(slug, pool, args.runs, args.max_count, args.seed, args.ours)
 
 
 if __name__ == '__main__':
