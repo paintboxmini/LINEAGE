@@ -233,6 +233,64 @@ def moving_does_not_cost_the_focus_fire():
           f'{act[0]} {getattr(act[1], "name", "")}')
 
 
+def clever_creatures_go_for_the_spirit():
+    """Mind 3 or more goes for a spirit it can reach; anything duller hits
+    whoever it likes (Drew, 2026-12-23)."""
+    pool = cardlib.by_name(cardlib.core_pool())
+    hits = {}
+    for mind in (1, 3):
+        n = 0
+        for seed in range(40):
+            rng = random.Random(seed)
+            pc = _pc('party')
+            pc.hp = pc.max_hp // 2
+            spirit = engine.Combatant('spirit', 0, 0, 6, deck=[],
+                                      position=engine.FRONT, team='party')
+            spirit.is_object = True
+            foe = engine.Combatant('foe', 3, mind, 2, deck=[], team='foes',
+                                   position=engine.FRONT)
+            foe.hand = [pool['STRIKE']]
+            engine.set_table([pc, spirit, foe])
+            act = SimpleAI(rng).choose_action(foe, [pc, spirit], [])
+            n += act[0] == 'attack' and act[1] is spirit
+        hits[mind] = n
+    check('a clever creature goes for the spirit every time', hits[3] == 40,
+          hits)
+    check('and a dull one takes the hurt person in front of it',
+          hits[1] < 40, hits)
+
+
+def holding_still_is_worth_something():
+    """An Anchored that is still paying is part of the price of moving."""
+    pool = cardlib.by_name(cardlib.core_pool())
+    me, foe = _pc('party'), _pc('foes')
+    engine.set_table([me, foe])
+    ag = KitAI(random.Random(0))
+    check('nothing Anchored, nothing to lose', ag._anchored_here(me) == 0)
+    engine._run(pool['STILL POINT'], 'effect', me, foe,
+                engine.Outcome.ATTACKER, 0, lambda *a: None,
+                random.Random(0), None)
+    check('and something once it is', ag._anchored_here(me) > 0,
+          ag._anchored_here(me))
+
+
+def a_quick_is_spent_when_nothing_reaches():
+    pool = cardlib.by_name(cardlib.core_pool())
+    for AgentCls in (SimpleAI, KitAI):
+        me, foe = _pc('party'), _pc('foes')
+        me.passives = []
+        me.hand = [pool['STRIKE']]
+        me.set_position(engine.BACK)
+        engine.set_table([me, foe])
+        ag = AgentCls(random.Random(0))
+        without = ag.choose_free_action(me, [foe], [])
+        me.quick = 1
+        check(f'{AgentCls.__name__} walks in on a banked Quick',
+              without is None
+              and ag.choose_free_action(me, [foe], []) == ('quick',),
+              (without, ag.choose_free_action(me, [foe], [])))
+
+
 print('Agent invariants:')
 colour_read_starts_neutral()
 colour_read_moves_with_evidence()
@@ -241,6 +299,9 @@ position_is_a_decision()
 moving_does_not_cost_the_focus_fire()
 simple_ai_stays_colour_blind()
 a_passive_is_free_to_play()
+clever_creatures_go_for_the_spirit()
+holding_still_is_worth_something()
+a_quick_is_spent_when_nothing_reaches()
 
 if FAILED:
     print(f'\n{len(FAILED)} agent invariant(s) broken.')

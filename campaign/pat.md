@@ -205,6 +205,19 @@ Defense Effect: Remove one Debuff from yourself and one from each ally.
 Range: Both
 ```
 
+**His CLOSE IN is Both, not Melee** — *on his own card, Melee is crossed out and Both written in by hand (Drew's photo, 2026-12-23). When and why isn't recorded.* *Caine's copy only: the core card in `cards/red-body.md` still reads Melee, because other decks run it (`bestiary/the-descended.md`).*
+
+```
+CLOSE IN (Caine's, as marked)
+RED — BODY
+Attack: Body + d6
+Effect: Rushdown.
+Defense Effect: Counter Attack.
+Range: Both
+```
+
+**All sixteen of his cards** are in that photo (`campaign/images/caine-cards-2026-12-23.jpg`) and listed in `campaign/card-picks.md`, What each of them holds now. *Every other card matches the files. Which ten are in the deck isn't recorded.*
+
 **What Pat wants to build toward** *(session 0, via Drew, 2026-10-04)*: **more summons, synergies with winning ties, and cards that buy time.**
 
 - **Summons have to be written for him.** Nothing in the core pool summons — HERE BOY and LET'S GO are the only summon cards in the game outside the Masons' glyphs — so more of them means more signature cards, priced the way his two are (`campaign/pat-cards.md`).

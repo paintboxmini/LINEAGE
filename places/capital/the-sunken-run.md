@@ -70,7 +70,7 @@
 
 ### Other ways through
 
-- **Clear his intake.** **Five Wrackclaws** foul the intake grate every tide, and his tally's been short all month. *Clear it and he waives the toll in, once.* **(Measured: five Wrackclaws, ~100% party wins, ~50 of 63 HP left.)**
+- **Clear his intake.** **Five Wrackclaws** foul the intake grate every tide, and his tally's been short all month. *Clear it and he waives the toll in, once.* **(Measured: five Wrackclaws, ~100% party wins, ~55 of 63 HP left.)**
 - **Talk him down.** *If the Run stays bad, Harlock's crates sit in his gatehouse, and that's his neck.* **Mind or Soul, DC 16, halves the toll.**
 - **Ride the surge.** **At Flood the sluice opens and the Arm pours through.** *A boat or a swimmer can ride it straight past the station.* **Body, DC 16 each**; a failure takes **2d6** and arrives somewhere else in Room 2, alone. **They arrive at Flood**, *the worst time to be in the Run.*
 - **The old drain.** **Half a mile along the bank, an old-kingdom drain mouth with a rusted grate.** **Body, DC 16 to wrench it open — loud, so roll for a wanderer.** *It comes in at the Outflow (Room 3a), so they miss the first hooks and the clue that comes with them.*
@@ -180,21 +180,23 @@
 
 ## How hard the fights are
 
-*Tested against Chris, Kevin and Pat at their session-one stats, 600 fights a row (2026-12-18; the Loft and Grid Spinner rows 2026-12-21; the Hauler rows re-measured at Armour 1, 2026-12-21 — *Room 16's old ~93% had been measured against a smaller Hauler than the sheet's, so the fight was always harder than it said*). **A floor — the table plays well above the simulator**, and the party has grown since session one. HP left is out of 63.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-23; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.** HP left is out of 63. **The numbers before this were for three generic characters on random cards**, and read a good deal harder: the Mother was ~80% at Ebb and ~51% at Flood. Her Water isn't in the test (`bestiary/wrack-mother.md`, Traits), so she plays a little harder than her row.*
 
 | Fight | Where | Party wins | HP left | Downs |
 |---|---|---|---|---|
-| **Three Wrackclaws** | Room 2 | ~100% | ~59 | — |
-| **Five Wrackclaws** | the intake; wanderer | ~100% | ~50 | — |
-| **A Spinner + three Wrackclaws** | Room 4 | ~99% | ~45 | 0.4 |
-| **A Hauler + two Wrackclaws** | Room 8 | ~100% | ~45 | 0.3 |
-| **The Mutated Grid Spinner and its egg sac** — *turning on the sac once one hatches* | Room 14 | ~89% | ~30 | 1.2 |
-| *— breaking the sac at once · killing the Spinner first* | Room 14 | *~97% · ~21%* | *~40 · ~7* | *0.7 · 2.6* |
-| **A Hauler, a Spinner + two Wrackclaws** | Room 16 at Flood | ~85% | ~26 | 1.3 |
-| **The Wrack Mother** | Room 17 | **~80% at Ebb · ~51% at Flood** | ~25 · ~14 | 1.4 · 2.1 |
-| **The Mother + a grown Grid Spinner + two Wrackclaws** | Room 17, *the egg sac left whole* | **~38%** | ~10 | 2.3 |
+| **Three Wrackclaws** | Room 2 | ~100% | ~61 | — |
+| **Five Wrackclaws** | the intake; wanderer | ~100% | ~55 | — |
+| **A Spinner + three Wrackclaws** | Room 4 | ~100% | ~53 | 0.1 |
+| **A Hauler + two Wrackclaws** | Room 8 | ~100% | ~53 | 0.1 |
+| **The Mutated Grid Spinner and its egg sac** — *turning on the sac once one hatches* | Room 14 | ~99% | ~42 | 0.6 |
+| *— breaking the sac at once · killing the Spinner first* | Room 14 | *~100% · ~79%* | *~49 · ~25* | *0.3 · 1.5* |
+| **A Hauler, a Spinner + two Wrackclaws** | Room 16 at Flood | ~99% | ~44 | 0.5 |
+| **The Wrack Mother** | Room 17 | **~88% at Ebb · ~76% at Flood** | ~29 · ~24 | 1.2 · 1.5 |
+| **The Mother + a grown Grid Spinner**, at Ebb | Room 17, *the egg sac left whole* | **~56%** | ~18 | 1.9 |
 
-**No single fight is the threat — the run of them is.** *Each one costs a fifth of the party's HP, and there are three short rests a day.*
+**No single fight is the threat — the run of them is.** *Most cost a sixth to a third of the party's HP, and there are three short rests a day.*
+
+**A missing player is the biggest swing there is.** *Without Flint, the Loft drops to ~53%, Room 16 at Flood to ~75%, and the Mother at Ebb to ~28%. Losing Code or Caine instead is a little worse.* **The Loft and the Mother are fights for three.**
 
 ---
 
@@ -416,7 +418,7 @@
 
 **The party's levers:** *fight her at Ebb · drain the cistern first* (Room 13) · *break the egg sac in the Loft* (Room 14).
 
-**If the egg sac in the Loft was left whole, the brood gets out** *(2026-12-21)* — *how fast they grow is the GM's call.* **One grown Grid Spinner in her fight is ~38% instead of ~80%** — *her SWADDLE roots, and the web is live* (`bestiary/grid-spinner.md`, How Hard). **Two is ~10% — a wipe.** *The Mutated Grid Spinner itself never leaves its node.* **LONG BREATH and RUNNER'S VINEGAR are the answers on the shelf** — *one stops the water hurting, the other strips the Rooted before HELD UNDER* (`items/sunken-run-items.md`).
+**If the egg sac in the Loft was left whole, the brood gets out** *(2026-12-21)* — *how fast they grow is the GM's call.* **One grown Grid Spinner in her fight is ~56% instead of ~88%** — *her SWADDLE roots, and the web is live* (`bestiary/grid-spinner.md`, How Hard). **Two is ~31% — more likely a wipe than not.** *The Mutated Grid Spinner itself never leaves its node.* **LONG BREATH and RUNNER'S VINEGAR are the answers on the shelf** — *one stops the water hurting, the other strips the Rooted before HELD UNDER* (`items/sunken-run-items.md`).
 
 **Exits:** Room 16.
 

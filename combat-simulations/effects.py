@@ -48,6 +48,11 @@ POSITIVE = ('evade', 'resist', 'deadly', 'protect', 'anchored', 'quick', 'immuni
 # describing it — which is why only these two can carry that sentence.
 PERMANENT_STATUSES = {'armour', 'thorns'}
 
+# The statuses a card stands in for while they last: "a Debuff or a Positive
+# Status Effect" (`rules/card-glossary.md`, status-effect tokens). Armour,
+# Thorns and Ward are in neither list.
+TOKEN_STATUSES = DEBUFFS | (set(POSITIVE) - {'anchored', 'protect'})
+
 STATUS_WORDS = sorted(set(list(STATUS_ATTR) + ['protect']), key=len, reverse=True)
 STATUS_RE = '|'.join(STATUS_WORDS)
 
@@ -62,6 +67,7 @@ ALLIES_HERE = 'allies_here'          # allies sharing your position
 FRONT_ENEMIES = 'front_enemies'      # every enemy in the Frontline
 OTHER_ENEMY = 'other_enemy'          # a random enemy that is not the defender
 SELF_AND_ALLY = 'self_and_ally'      # "you and target ally each ..."
+SELF_OR_ALLY = 'self_or_ally'        # "you or target ally ..."
 SAME_POSITION_ENEMIES = 'enemies_here'   # enemies beside the defender
 DEFENDER_POSITION = 'defender_position'  # the defender and everyone beside them
 
@@ -149,6 +155,9 @@ class Context:
             return [rng.choice(rest)]
         if spec == SELF_AND_ALLY:
             return [self.actor] + self.resolve(ALLY, prompt)
+        if spec == SELF_OR_ALLY:
+            pool = [self.actor] + [a for a in self.allies if not a.is_object]
+            return [self._ask(spec, pool, prompt)]
         if spec == ALLY:
             # "Target ally" never means you (`rules/combat.md`, You Are Not
             # Your Own Ally). With nobody else on the side, it has no target.
@@ -229,8 +238,21 @@ class Grant(Op):
         for who in ctx.resolve(self.target, f'Give {self.status.title()} to'):
             if self.status == 'protect':
                 _grant_protect(who, ctx)
-            else:
-                grant(who, self.status, self.n, log=ctx.log)
+                if who.protect_for is not None:
+                    _note_lot(ctx, who, ('protect', who.protect_for), 1)
+                continue
+            attr = STATUS_ATTR[self.status]
+            before = getattr(who, attr)
+            grant(who, self.status, self.n, log=ctx.log)
+            if self.status in TOKEN_STATUSES:
+                _note_lot(ctx, who, attr, getattr(who, attr) - before)
+
+
+def _note_lot(ctx, who, status, n):
+    """Remember that this card handed out a status, so the card can stand in
+    for it until it is spent (`engine.Token`)."""
+    if n > 0 and not who.is_object and getattr(ctx, 'lots', None) is not None:
+        ctx.lots.append([who, status, n])
 
 
 def _grant_protect(who, ctx):
@@ -519,10 +541,12 @@ class Anchored(Op):
 
     def apply(self, ctx):
         from engine import Pending
-        ctx.actor.add_pending(Pending(
+        p = Pending(
             'turn_start', owner=ctx.actor, expires='combat', ops=self.ops,
-            text=f'Anchored — {self.text}', breaks_on_move=True),
-            log=ctx.log)
+            text=f'Anchored — {self.text}', breaks_on_move=True)
+        ctx.actor.add_pending(p, log=ctx.log)
+        if getattr(ctx, 'anchors', None) is not None:
+            ctx.anchors.append((ctx.actor, p))
 
 
 class Reaction(Op):
@@ -540,11 +564,13 @@ class Reaction(Op):
         from engine import Pending
         for who in ctx.resolve(self.target, 'Attach to'):
             data = {'position': who.position} if self.here else {}
-            who.add_pending(Pending(
+            p = Pending(
                 self.event, owner=ctx.actor, expires=self.expires,
                 ops=self.ops, uses=self.uses, data=data, text=self.text,
-                breaks_on_move=self.breaks_on_move),
-                log=ctx.log)
+                breaks_on_move=self.breaks_on_move)
+            who.add_pending(p, log=ctx.log)
+            if self.breaks_on_move and getattr(ctx, 'anchors', None) is not None:
+                ctx.anchors.append((who, p))
 
 
 class Restrict(Op):
@@ -1819,6 +1845,7 @@ class EachAllyChooses(Op):
                           ctx.card, ctx.outcome, rng=ctx.rng, log=ctx.log,
                           agent=getattr(mate, '_agent', ctx.agent))
             sub.wheel = ctx.wheel
+            sub.lots = getattr(ctx, 'lots', None)
             ctx.log(f'  {mate.name}: {self.labels[i]}')
             for op in self.branches[i]:
                 op.apply(sub)
@@ -2757,6 +2784,12 @@ class Summon(Op):
         spirit.is_object = True
         spirit.summoner = ctx.actor
         spirit._agent = getattr(ctx.actor, '_agent', None)
+        # The card that made it is what says it is there, face up until the
+        # spirit goes (`rules/combat.md`, Objects) — so it cannot come back
+        # round and call the same one twice.
+        if ctx.card is not None and not ctx.actor.is_passive(ctx.card):
+            spirit.tracker = ctx.card
+            ctx.stays_in_play = True
         set_table(table() + [spirit])
         ctx.log(f'  {ctx.actor.name} summons a spirit — {hp} HP, '
                 f'{spirit.position}.')
@@ -2838,6 +2871,142 @@ def _r_here_boy(m):
 def _r_lets_go(m):
     return [Summon(rider=_totem_damage_buff)]
 
+
+
+# ---- the party's own advancement cards ----------------------------------
+#
+# Wordings that arrived on cards the players took after session one
+# (`campaign/session-1-cards.md`, `campaign/pat-cards.md`,
+# `campaign/chris.md`, `campaign/pat.md`).
+
+def _totem_heal_on_tie(n):
+    """STANDING WATCH: "whenever you tie, heal 2", for as long as the spirit
+    stands. A tie is the colours matching, whatever happens next — HOLD THE
+    LINE "always ties" and then wins, and that is still a tie. Paid by
+    `engine.resolve_attack`."""
+    def rider(ctx, spirit):
+        spirit.tie_heal = n
+        ctx.log(f'  {ctx.actor.name} heals {n} whenever they tie, '
+                f'while the spirit stands.')
+    return rider
+
+
+@menu(r'^summon a spirit to your position\.?\s*it carries the ongoing effect: '
+      r'whenever you tie, heal (\d+)\.?')
+def _r_standing_watch(m):
+    return [Summon(rider=_totem_heal_on_tie(int(m.group(1))))]
+
+
+def _spirits(who):
+    from engine import table
+    return sum(1 for c in table() if c.is_object and not c.is_seed
+               and c.summoner is who and c.alive())
+
+
+@menu(rf"^the defender gains ({STATUS_RE})\. if you have two or more spirits "
+      rf"out, all enemies in the defender's position gain ({STATUS_RE}) instead")
+def _r_speak(m):
+    return [Gated(lambda ctx: _spirits(ctx.actor) >= 2,
+                  [Grant(DEFENDER_POSITION, m.group(2).lower())],
+                  'two or more spirits out'),
+            Gated(lambda ctx: _spirits(ctx.actor) < 2,
+                  [Grant(OPPONENT, m.group(1).lower())],
+                  'fewer than two spirits out')]
+
+
+class GrantPerSpirit(Op):
+    """SPEAK's defence half: "The attacker gains Weak for each spirit you
+    have out." Nothing with none out."""
+
+    def __init__(self, target, status):
+        self.target, self.status = target, status
+
+    def apply(self, ctx):
+        n = _spirits(ctx.actor)
+        if n:
+            Grant(self.target, self.status, n).apply(ctx)
+
+
+@menu(rf'^the attacker gains ({STATUS_RE}) for each spirit you have out')
+def _r_speak_defence(m):
+    return [GrantPerSpirit(OPPONENT, m.group(1).lower())]
+
+
+@menu(r'^if this is a tie, (.+?)(?: as well)?\.?$')
+def _r_if_a_tie(m):
+    """DRILLED, as the second sentence of a half."""
+    inner = compile_half(m.group(1))
+    return [Gated(lambda ctx: ctx.outcome == 'tie', inner, 'a tie')] \
+        if inner else None
+
+
+class ShedDebuffs(Op):
+    """Caine's LEVEL THE FIELD: "Remove one Debuff from yourself and one
+    from each ally." The one most in the way goes first."""
+
+    ORDER = ('staggered', 'vulnerable', 'weak', 'blind', 'rooted')
+
+    def apply(self, ctx):
+        for who in ctx.resolve(PARTY, 'Clean'):
+            for status in self.ORDER:
+                if getattr(who, status, 0) > 0:
+                    setattr(who, status, getattr(who, status) - 1)
+                    ctx.log(f'  {who.name} sheds {status.title()}.')
+                    break
+
+
+@menu(r'^remove one debuff from yourself and one from each ally')
+def _r_shed_debuffs(m):
+    return [ShedDebuffs()]
+
+
+@menu(r'^you or target ally, in any position, heals (\d+) HP')
+def _r_mend_either(m):
+    return [Heal(SELF_OR_ALLY, int(m.group(1)))]
+
+
+def _flowing(ctx):
+    prev = getattr(ctx.actor, 'flow_prev', None)
+    return prev is not None and ctx.card is not None and prev != ctx.card.color
+
+
+@menu(r'^apply initiative shift \+(\d+) to yourself\. flow: make it \+(\d+)')
+def _r_accelerando(m):
+    return [Gated(_flowing, [Shift(SELF, int(m.group(2)))], 'flow'),
+            Gated(lambda ctx: not _flowing(ctx),
+                  [Shift(SELF, int(m.group(1)))], 'no flow')]
+
+
+class SaveOrSwap(Op):
+    """SLIP THROUGH: "The defender makes a Body Save, DC 10 + your Mind. On
+    a failure, swap positions with them." Side by side already, there is
+    nothing to swap."""
+
+    def __init__(self, stat, base, own):
+        self.stat, self.base, self.own = stat, base, own
+
+    def apply(self, ctx):
+        who = ctx.opponent
+        if who is None or who.position == ctx.actor.position:
+            return
+        dc = self.base + ctx.actor.stat(self.own)
+        if not who.is_object:
+            rng = ctx.rng or ctx.actor.rng
+            roll = rng.randint(1, 10) + rng.randint(1, 10) + who.stat(self.stat)
+            ctx.log(f'  {who.name} rolls {roll} against DC {dc} '
+                    f'({self.stat.title()}).')
+            if roll >= dc:
+                return
+        mine, theirs = ctx.actor.position, who.position
+        who.set_position(mine, log=ctx.log, forced=True)
+        ctx.actor.set_position(theirs, log=ctx.log)
+
+
+@menu(r'^the defender makes a (mind|body|soul) save, DC (\d+) \+ your '
+      r'(mind|body|soul)\. on a failure, swap positions with them')
+def _r_slip_through(m):
+    return [SaveOrSwap(m.group(1).lower(), int(m.group(2)),
+                       m.group(3).lower())]
 
 
 class CompelAllEnemies(Op):

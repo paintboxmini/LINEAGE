@@ -46,15 +46,15 @@ GREEN — SOUL, Backline. They circle, they redirect, they punish anyone who tri
 
 ## How Hard
 
-*Tested against Chris, Kevin and Pat at their stats as of 2026-12-23, fighting to the end, 3,000 fights a row. **A floor** — the simulator doesn't use the noncombat paths, and the party will be stronger by the time they reach Ashfall.*
+*Tested against the party as it stands now — their own cards, Passives and gear — fighting to the end, 1,000 fights a row (re-measured 2026-12-23). **A floor** — the simulator doesn't use the noncombat paths, and the party will be stronger by the time they reach Ashfall.*
 
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
-| **Engine alone** | ~100% | ~49 | 0.2 |
-| **Engine + 1 Drone** | ~99% | ~42 | 0.5 |
-| **Engine + 2 Drones** | ~88% | ~30 | 1.2 — *the fight as written* |
+| **Engine alone** | ~100% | ~53 | 0.1 |
+| **Engine + 1 Drone** | ~100% | ~47 | 0.3 |
+| **Engine + 2 Drones** | ~99% | ~42 | 0.6 — *the fight as written* |
 
-*The drones are the difficulty lever: each one is another turn that isn't the Engine's.*
+*The drones are the difficulty lever: each one is another turn that isn't the Engine's. Against three generic characters the fight as written is ~88% with ~30 left.*
 
 ---
 

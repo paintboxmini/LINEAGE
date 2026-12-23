@@ -44,17 +44,21 @@
 
 ## How Hard
 
-*Tested against Chris, Kevin and Pat at their session-one stats, 600 fights a row (2026-12-18). **A floor — Drew's table plays well above the simulator.** Brood can't be run in the simulator, so it is measured as her plus a standing number of Wrackclaws.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-23; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.** Brood runs as written: she starts alone and calls them in. **Her Water isn't in the test**, so she plays a little harder than this.*
 
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
-| **Her alone** | ~93% | ~38 | 0.8 |
-| **Her + 2 Wrackclaws** — *a short fight at Ebb* | ~80% | ~25 | 1.4 |
-| **Her + 4 Wrackclaws** — *a long fight, or Flood* | ~51% | ~14 | 2.1 |
-| **Her + a Spinner + 2 Wrackclaws** | ~36% | ~9 | 2.4 |
-| **Her + a grown Grid Spinner + 2 Wrackclaws** *(2026-12-21 — the Loft's egg sac left whole; `bestiary/grid-spinner.md`)* | ~38% | ~10 | 2.3 |
+| **Her alone, no Brood** | ~100% | ~45 | 0.3 |
+| **At Ebb, or drained** — *one Wrackclaw a turn* | ~88% | ~29 | 1.2 |
+| **At Flood** — *two a turn* | ~76% | ~24 | 1.5 |
+| **At Ebb + a Spinner** | ~55% | ~17 | 2.0 |
+| **At Ebb + a grown Grid Spinner** *(the Loft's egg sac left whole; `bestiary/grid-spinner.md`)* | ~56% | ~18 | 1.9 |
+| **At Flood + a Spinner** | ~44% | ~14 | 2.1 |
+| **At Ebb, Code and Caine alone** | ~28% | ~10 | 1.4 |
 
-**The water is the dial, and it belongs to the party.** *Fight her at Ebb, fast, with the Spinners cleared from the Run first, and it's a hard fight they should win. Walk in at Flood with a Spinner still on the ceiling and it's a coin flip at best.* **Two Actions a turn would make her about 39% with two Wrackclaws** — *not recommended on top of Brood.*
+**The water is the dial, and it belongs to the party.** *Fight her at Ebb, fast, with the Spinners cleared from the Run first, and it's a hard fight they should win. Walk in at Flood with a Spinner still on the ceiling and it's a coin flip at best.* **Two Actions a turn would make her about 66% at Ebb** — *not recommended on top of Brood.*
+
+*Before 2026-12-23 she was measured against three generic characters, with two or four Wrackclaws standing in for Brood: ~80% at Ebb, ~51% at Flood.*
 
 ## Mini
 

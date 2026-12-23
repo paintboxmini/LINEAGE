@@ -48,15 +48,15 @@ A player gets rid of an Exhaust card, by any of the ways above. The vibration of
 
 ## How Hard
 
-*Tested against Chris, Kevin and Pat at their stats as of 2026-12-23, fighting to the end, 3,000 fights a row. **A floor** — the simulator doesn't use the noncombat paths, and the party will be stronger by the time they reach Ashfall.*
+*Tested against the party as it stands now — their own cards, Passives and gear — fighting to the end, 1,000 fights a row (re-measured 2026-12-23). **A floor** — the simulator doesn't use the noncombat paths, and the party will be stronger by the time they reach Ashfall.*
 
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
-| **Alpha + 3 Packgrazers**, party carrying no Exhaust | ~90% | ~32 | 1.1 |
-| **The same, 1 Exhaust each** | ~68% | ~20 | 1.7 |
-| **The same, 2 Exhaust each** | ~45% | ~12 | 2.2 — *a wipe about half the time* |
+| **Alpha + 3 Packgrazers**, party carrying no Exhaust | ~99% | ~45 | 0.4 |
+| **The same, 1 Exhaust each** | ~99% | ~44 | 0.5 |
+| **The same, 2 Exhaust each** | ~92% | ~35 | 1.0 |
 
-**The Exhaust they walk in with is the difficulty lever.** *With 1 Exhaust each and no extra Packgrazers surfacing, it's back to ~90%.* So a party that works out the Surge Rule and stops shedding Exhaust has most of the fight back. **A short rest before the Sink clears all of it** (`rules/card-glossary.md`, EXHAUST).
+**The Exhaust they walk in with is the difficulty lever.** *At 2 Exhaust each it's ~92%; with nothing extra surfacing, it's back to ~100%.* **Against three generic characters it bites much harder** — *~68% at 1 each and ~45% at 2.* So a party that works out the Surge Rule and stops shedding Exhaust has most of the fight back. **A short rest before the Sink clears all of it** (`rules/card-glossary.md`, EXHAUST).
 
 ---
 

@@ -34,6 +34,20 @@
 
 **The piles were mixed at advancement 6.** *Flint was offered REEL IN and CALCULATE — both Code's — and Code was offered SIZE UP, which is Flint's* (`campaign/session-1-cards.md`, The draft leftovers, worked). **That is how INTERRUPT reached Flint "by accident"** (`campaign/session-6-log.md`). *SENTRY'S CALL is a Gollop card* (`cards/gollop.md`) *that has found its way into Caine's pile.*
 
+## What each of them holds now
+
+**Sixteen cards for Code and Caine, thirteen for Flint, and a deck of ten each.** *The rest sit in the card bank and can be swapped in at an advancement* (`rules/character-creation.md`, One Advancement Deck Per Player). **Which ten are in each deck isn't recorded.** *Caine's list was checked against a photo of all his cards, 2026-12-23* (`campaign/images/caine-cards-2026-12-23.jpg`)*; Code's and Flint's come from the picks above.*
+
+**Add the new card here after each advancement** — *the simulator reads this table to know what the party brings to a fight* (`combat-simulations/party.py`).
+
+| Who holds it | Signatures | Drafted at session 0 | Taken since | Passives |
+|---|---|---|---|---|
+| **Code** | MEASURE, SEED, KILLSWITCH | SHARPEN, UNBROKEN, DEFLECT, LAST RESORT, MEND, FLOW | QUICKEN, WEATHERED, ACCELERANDO, MIRROR STEP, HARDEN, SILVER FLASH, SLIP THROUGH | AMALGAMOUS FORM, MIMETIC BLADE |
+| **Caine** | HOLD THE LINE, HERE BOY, LET'S GO | CLOSE IN, PAIN IS FUEL, OPEN GUARD, SHATTER, CHAIN, LEVEL THE FIELD | STIR, STRIKE, SPEAK, BRISTLE, DRILLED, SENTRY'S CALL, STANDING WATCH | STRONGJAW, HACKLES RISE |
+| **Flint** | BREAK DOWN, GRIND SHOT, ON THE FLY | RETALIATE, CERTAIN STRIKE, SECOND WIND, FOCUS, STILL POINT, RELEASE | DISSECT, SMOKESCREEN, FRESH GROUND, INTERRUPT | MISE EN PLACE, SPLIT ATTENTION |
+
+*Three are changed on the player's own copy:* **Code's MEND** (`campaign/chris.md`, Deck)*,* **Caine's LEVEL THE FIELD** *and* **Caine's CLOSE IN** (`campaign/pat.md`, Deck).
+
 ## Cards offered more than once
 
 | Card | Offered | Taken | |

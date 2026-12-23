@@ -38,6 +38,8 @@
 
 **Session 7 is the first straight fight with a big gap** *(2026-12-19)*. **About 1% on paper, won at the table** — *Drew's read: "they just kept winning the rock, paper, scissors."* *One fight, and a run of good contests can do that — but nothing outside the cards changed it, so it's the first case where the simulator itself may be low. **Worth watching, not acting on.*** **It was close all the same: five rounds, both of them nearly out — Caine on 1 HP, Code on 6.** *The simulator was right that two people shouldn't survive it; the table just did* (`campaign/session-7-log.md`).
 
+**Part of that gap was the simulator, and it's closed a little** *(2026-12-23)*. **Run with Code's and Caine's real cards, Passives and gear instead of generic characters, the same fight is about 11%, not 1%.** *Still a long shot, so most of it was the night: a run of good contests.* **The numbers in the table above are the old ones**, as measured at the time.
+
 ## What to record from now on
 
 **Five lines per fight:**

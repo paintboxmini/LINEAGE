@@ -34,21 +34,21 @@
 
 ## How Hard
 
-*Tested against Chris, Kevin and Pat at their session-one stats, 600 fights a row (re-measured at the new stats, 2026-12-21). **A floor — the table plays well above the simulator.***
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-23; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
 
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
-| **One Grid Spinner** | ~100% | ~61 | — |
-| **One Grid Spinner + 3 Wrackclaws** | ~99% | ~49 | 0.2 |
-| **Two Grid Spinners + 2 Wrackclaws** | ~89% | ~38 | 0.8 — *~92% without Live Web* |
-| **Three Grid Spinners** | ~71% | ~30 | 1.3 — *~75% without Live Web* |
-| **Four Grid Spinners** — *a brood come back* | ~37% | ~12 | 2.3 — *a lot* |
-| **The Wrack Mother + a Grid Spinner + 2 Wrackclaws** | ~38% | ~10 | 2.3 — *against ~80% for her and the two alone* |
-| *the same with two Grid Spinners* | *~10%* | *~3* | *2.8* |
+| **One Grid Spinner** | ~100% | ~62 | — |
+| **One Grid Spinner + 3 Wrackclaws** | ~100% | ~56 | — |
+| **Two Grid Spinners + 2 Wrackclaws** | ~100% | ~52 | 0.1 |
+| **Three Grid Spinners** | ~100% | ~54 | 0.1 |
+| **Four Grid Spinners** — *a brood come back* | ~99% | ~43 | 0.6 |
+| **The Wrack Mother at Ebb + a Grid Spinner** | ~56% | ~18 | 1.9 — *against ~88% for her without it* |
+| *the same with two Grid Spinners* | *~31%* | *~10* | *2.4* |
 
-**One is nothing; they get bad in numbers.** *Every one of them spits a root, and Live Web makes every root cost 2.* **A Grid Spinner at the Mother's fight is the worst thing in the Run** — *her SWADDLE roots, and the web is live.* **Two there is very likely a wipe.**
+**On their own they're nothing to this party, even four of them; they get bad behind something bigger.** *Every one of them spits a root, and Live Web makes every root cost 2.* **A Grid Spinner at the Mother's fight is the worst thing in the Run** — *her SWADDLE roots, and the web is live.* **Two there is more likely a wipe than not.**
 
-*The old stats (Mind 4 / Body 2 / Soul 2) measured ~83% for two with two Wrackclaws and ~29% at the Mother's fight; those figures are superseded.*
+*Before 2026-12-23 these were measured against three generic characters on random cards, where three were ~71% and four ~37%. **Against a party that isn't this one, those are the better guide.***
 
 ## For Kevin's kitchen — hints, not effects
 
