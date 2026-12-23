@@ -26,11 +26,11 @@
   card-print-items                15 cards  28b4c9c585c6
   card-print-mason                 6 cards  c34e16ee7f6b
   card-print-nest                 53 cards  a7c70f06e1c6
-  card-print-oracle-1             22 cards  c210e76627e3
-  card-print-oracle-2             21 cards  4e8d3de41e29
-  card-print-oracle-3             20 cards  2781f338d500
+  card-print-oracle-1             21 cards  7b5bf7f39632
+  card-print-oracle-2             21 cards  9201a784bb84
+  card-print-oracle-3             21 cards  4c636f088c0b
   card-print-oracle-expansion     21 cards  89517acf2443
-  card-print-oracle               63 cards  d3ec257591b2
+  card-print-oracle               63 cards  b183f5656d34
   card-print-signatures           15 cards  df3b1b214c4f
   card-print-washed-ashore        12 cards  e283d0331e64
   character-sheets                4 sheets  39b0a7b322a9

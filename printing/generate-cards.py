@@ -139,11 +139,11 @@ SETS = {
         # and all three colours are on it; the per-colour notes below say
         # which slots each change spent.
         'cards': [
-            # Red (21) — melee 11 / both 7 / ranged 3. One off the ideal
-            # 12/6/3 since 2026-12-23, when CLOSE IN went Melee -> Both
-            # (Drew): a Both card has to give up its seat to a Melee one,
-            # and which is his call. Until then the thirds are one card
-            # uneven. It was on the split after the 2026-09-06 pass. GORE swapped for INTERCEPT
+            # Red (21) — melee 12 / both 6 / ranged 3, on the ideal split.
+            # 2026-12-23 (Drew): CLOSE IN went Melee -> Both, so CHARGE gave
+            # up its Both seat and CLEAVE took the Melee one off the bench.
+            # CHARGE and CLOSE IN now do nearly the same job, and CLOSE IN
+            # does it on the bigger die. GORE swapped for INTERCEPT
             # 2026-08-03 — see content.py — and INTERCEPT has since been
             # folded into GUARD and cut.
             #   renamed: CLIFF SONG -> HEALING SONG (also Both -> Ranged),
@@ -170,8 +170,8 @@ SETS = {
             #        3 ranged slots HEALING SONG's departure would have cost)
             'ATTRITION', 'BLINDSIDE', 'GUARD', 'OFF BALANCE', 'OPEN GUARD',
             'PAIN IS FUEL', 'STRIKE', 'PUSH', 'UNBROKEN', 'WEATHERED',
-            'RETALIATE',
-            'CLOSE IN', 'CHARGE', 'FOOTWORK', 'GROUNDING STANCE', 'PULL', 'SECOND WIND',
+            'CLEAVE', 'RETALIATE',
+            'CLOSE IN', 'FOOTWORK', 'GROUNDING STANCE', 'PULL', 'SECOND WIND',
             'SLIP THE BLADE',
             'CERTAIN STRIKE', 'SHATTER', 'SHARPEN',
             # Blue (21) — ranged 12 / melee 6 / both 3, on the ideal split.
