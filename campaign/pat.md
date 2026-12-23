@@ -205,18 +205,9 @@ Defense Effect: Remove one Debuff from yourself and one from each ally.
 Range: Both
 ```
 
-**His CLOSE IN is Both, not Melee** — *on his own card, Melee is crossed out and Both written in by hand (Drew's photo, 2026-12-23). When and why isn't recorded.* *Caine's copy only: the core card in `cards/red-body.md` still reads Melee, because other decks run it (`bestiary/the-descended.md`).*
+**CLOSE IN is Both, not Melee** — *Melee is crossed out and Both written in on his card, and Drew confirmed it goes for the base card too (2026-12-23), so his copy and `cards/red-body.md` match.*
 
-```
-CLOSE IN (Caine's, as marked)
-RED — BODY
-Attack: Body + d6
-Effect: Rushdown.
-Defense Effect: Counter Attack.
-Range: Both
-```
-
-**All sixteen of his cards** are in that photo (`campaign/images/caine-cards-2026-12-23.jpg`) and listed in `campaign/card-picks.md`, What each of them holds now. *Every other card matches the files. Which ten are in the deck isn't recorded.*
+**All sixteen of his cards** are in Drew's photo (`campaign/images/caine-cards-2026-12-23.jpg`) and listed in `campaign/card-picks.md`, What each of them holds now. *Every other card matches the files. Which ten are in the deck isn't recorded.*
 
 **What Pat wants to build toward** *(session 0, via Drew, 2026-10-04)*: **more summons, synergies with winning ties, and cards that buy time.**
 

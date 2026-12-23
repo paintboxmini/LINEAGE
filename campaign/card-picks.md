@@ -46,7 +46,7 @@
 | **Caine** | HOLD THE LINE, HERE BOY, LET'S GO | CLOSE IN, PAIN IS FUEL, OPEN GUARD, SHATTER, CHAIN, LEVEL THE FIELD | STIR, STRIKE, SPEAK, BRISTLE, DRILLED, SENTRY'S CALL, STANDING WATCH | STRONGJAW, HACKLES RISE |
 | **Flint** | BREAK DOWN, GRIND SHOT, ON THE FLY | RETALIATE, CERTAIN STRIKE, SECOND WIND, FOCUS, STILL POINT, RELEASE | DISSECT, SMOKESCREEN, FRESH GROUND, INTERRUPT | MISE EN PLACE, SPLIT ATTENTION |
 
-*Three are changed on the player's own copy:* **Code's MEND** (`campaign/chris.md`, Deck)*,* **Caine's LEVEL THE FIELD** *and* **Caine's CLOSE IN** (`campaign/pat.md`, Deck).
+*Two are changed on the player's own copy:* **Code's MEND** (`campaign/chris.md`, Deck) *and* **Caine's LEVEL THE FIELD** (`campaign/pat.md`, Deck).
 
 ## Cards offered more than once
 
