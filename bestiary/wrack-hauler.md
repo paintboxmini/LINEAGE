@@ -31,18 +31,18 @@
 
 ## How Hard
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-23; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
 
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
 | **One Hauler** | ~100% | ~58 | — |
-| **Hauler + 2 Wrackclaws** | ~100% | ~53 | 0.1 |
-| **Two Haulers** | ~100% | ~47 | 0.4 |
-| **Two Haulers, Code and Caine alone** | ~93% | ~19 of 38 | 0.6 — *strong* |
+| **Hauler + 2 Wrackclaws** | ~100% | ~55 | — |
+| **Two Haulers** | ~100% | ~48 | 0.3 |
+| **Two Haulers, Code and Caine alone** | ~93% | ~21 of 38 | 0.5 — *strong* |
 
-*Before 2026-12-23 these were measured against three generic characters: two Haulers were ~98% with ~37 left at Armour 1, and ~94% with ~33 at the old Armour 2.*
+*Three generic characters on random cards: two Haulers are ~94%, with ~36 left.*
 
-**It doesn't win fights; it drains them.** *One Hauler costs the party about five HP, or ten with a pair of Wrackclaws around it, and in a dungeon with nowhere to rest, that's what it's for.*
+**It doesn't win fights; it drains them.** *One Hauler costs the party about five HP, or eight with a pair of Wrackclaws around it, and in a dungeon with nowhere to rest, that's what it's for.*
 
 ## Mini
 

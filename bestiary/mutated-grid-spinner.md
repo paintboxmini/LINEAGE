@@ -52,26 +52,26 @@
 
 - **It spits from the web and lets the brood do the work.** *WEB LINE roots and counts toward the water; Live Web turns every Rooted into 2 a turn.*
 - **Get it to the Frontline and it's worse, not better.** *SPINE LEG at Body 7 hits as hard as a Hauler's BREAKER CLAW* (`cards/wrack-hauler.md`), **and leaves you Vulnerable.**
-- **The sac is the fight.** **Break it first and it's a hard mini boss; leave it and it's a swarm.** *A party that goes for it once the first one hatches is in good shape. A party that goes for the big one first is in deep trouble* — **see How Hard.**
+- **The sac is the fight.** **Break it first and it's a hard mini boss; leave it and it's a swarm.** *A party that goes for it once the first one hatches is in good shape. A party that goes for the big one first, or never touches the sac, loses about one fight in three* — **see How Hard.**
 - **The current feeds it, as it does the brood** *(Drew, 2026-12-20)*. **Drag a live cable into the web and it heals 1d6** — *and so does every hatchling.*
-- **Tearing the web off the cables** *(anyone in rubber, an Action)* **stops Live Web** (`places/capital/the-sunken-run.md`, 14). *In this fight it's worth a point or two — the sac is the lever that matters.*
+- **Tearing the web off the cables** *(anyone in rubber, an Action)* **stops Live Web** (`places/capital/the-sunken-run.md`, 14). *It's worth about four points to a party that breaks the sac after the first hatch, and about twelve to one that goes for the Spinner first. The sac still matters more.*
 
 ## How Hard
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-23; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
 
 | How they play it | Party wins | Party HP left, of 63 | Downs | Hatchlings out, all told |
 |---|---|---|---|---|
-| **Break the sac at once** | ~100% | ~49 | 0.3 | ~1 |
-| **Hit the Spinner in round 1, then the sac once one hatches** — *the likely table* | ~99% | ~42 | 0.6 | ~2 |
-| **Kill the Spinner first, then the sac** | ~79% | ~25 | 1.5 | ~5 |
-| **Never touch the sac** | ~8% | ~10 | 2.4 | ~14 |
+| **Break the sac at once** | ~99% | ~45 | 0.4 | ~1 |
+| **Hit the Spinner in round 1, then the sac once one hatches** — *the likely table* | ~94% | ~37 | 0.8 | ~2 |
+| **Kill the Spinner first, then the sac** | ~70% | ~23 | 1.5 | ~5 |
+| **Never touch the sac** | ~64% | ~28 | 1.3 | ~6 |
 
-**The Spinner alone is easy** *(~100%, ~55 HP left)* — **it's a big pile of HP that mostly spits.** **The brood is the threat, and the sac is the answer.** *Make the sac obvious: describe the first hatching loudly.*
+**The Spinner alone is easy** *(~100%, ~52 HP left)* — **it's a big pile of HP that mostly spits.** **The brood is the threat, and the sac is the answer.** *Make the sac obvious: describe the first hatching loudly.*
 
-**Code and Caine alone** *(if Kevin can't come)*: **~77% breaking the sac at once, ~53% if they switch to it after the first hatch, ~10% if they kill the Spinner first, and nothing if they never touch it.** *A 50-HP boss is a fight for three.*
+**Code and Caine alone** *(if Kevin can't come)*: **~60% breaking the sac at once, ~40% if they switch to it after the first hatch, ~10% if they kill the Spinner first, and ~6% if they never touch it.** *A 50-HP boss is a fight for three.*
 
-*Before 2026-12-23 these were measured against three generic characters: ~97%, ~89%, ~21% and ~3%.*
+*Three generic characters on random cards: ~88%, ~69%, ~42% and ~37%.*
 
 ## For Kevin's kitchen — hints, not effects
 

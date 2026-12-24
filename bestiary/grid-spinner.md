@@ -34,21 +34,21 @@
 
 ## How Hard
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-23; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
 
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
 | **One Grid Spinner** | ~100% | ~62 | — |
-| **One Grid Spinner + 3 Wrackclaws** | ~100% | ~56 | — |
-| **Two Grid Spinners + 2 Wrackclaws** | ~100% | ~52 | 0.1 |
-| **Three Grid Spinners** | ~100% | ~54 | 0.1 |
-| **Four Grid Spinners** — *a brood come back* | ~99% | ~43 | 0.6 |
-| **The Wrack Mother at Ebb + a Grid Spinner** | ~56% | ~18 | 1.9 — *against ~88% for her without it* |
-| *the same with two Grid Spinners* | *~31%* | *~10* | *2.4* |
+| **One Grid Spinner + 3 Wrackclaws** | ~100% | ~59 | — |
+| **Two Grid Spinners + 2 Wrackclaws** | ~100% | ~56 | 0.1 |
+| **Three Grid Spinners** | ~100% | ~56 | 0.1 |
+| **Four Grid Spinners** — *a brood come back* | ~99% | ~50 | 0.3 |
+| **The Wrack Mother at Ebb + a Grid Spinner** | ~65% | ~21 | 1.6 — *against ~89% for her without it* |
+| *the same with two Grid Spinners* | *~44%* | *~14* | *2.0* |
 
 **On their own they're nothing to this party, even four of them; they get bad behind something bigger.** *Every one of them spits a root, and Live Web makes every root cost 2.* **A Grid Spinner at the Mother's fight is the worst thing in the Run** — *her SWADDLE roots, and the web is live.* **Two there is more likely a wipe than not.**
 
-*Before 2026-12-23 these were measured against three generic characters on random cards, where three were ~71% and four ~37%. **Against a party that isn't this one, those are the better guide.***
+*Against three generic characters on random cards, three are ~94% and four are ~68%. **For a party that isn't this one, those are the better guide.***
 
 ## For Kevin's kitchen — hints, not effects
 

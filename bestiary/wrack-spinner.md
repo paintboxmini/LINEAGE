@@ -33,16 +33,16 @@
 
 ## How Hard
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-23; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
 
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
 | **One Spinner** | ~100% | ~61 | — |
-| **Spinner + 3 Wrackclaws** | ~100% | ~53 | 0.1 |
-| **Two Spinners + 2 Wrackclaws** | ~99% | ~45 | 0.4 |
-| **Hauler + Spinner + 2 Wrackclaws** | ~99% | ~44 | 0.5 |
-| **Hauler + Spinner + 2 Wrackclaws, Code and Caine alone** | ~75% | ~15 of 38 | 0.9 — *strong* |
+| **Spinner + 3 Wrackclaws** | ~100% | ~57 | — |
+| **Two Spinners + 2 Wrackclaws** | ~99% | ~49 | 0.2 |
+| **Hauler + Spinner + 2 Wrackclaws** | ~99% | ~46 | 0.3 |
+| **Hauler + Spinner + 2 Wrackclaws, Code and Caine alone** | ~77% | ~17 of 38 | 0.7 — *strong* |
 
-*Before 2026-12-23 these were measured against three generic characters, where the last two fights for three were ~89% and ~85%.*
+*Three generic characters on random cards: the last two fights for three are ~91% and ~87%.*
 
 **A Spinner makes everything around it worse.** *Alone it's nothing; behind a line of Wrackclaws it's the reason someone goes in the water.*

@@ -70,7 +70,7 @@
 
 ### Other ways through
 
-- **Clear his intake.** **Five Wrackclaws** foul the intake grate every tide, and his tally's been short all month. *Clear it and he waives the toll in, once.* **(Measured: five Wrackclaws, ~100% party wins, ~55 of 63 HP left.)**
+- **Clear his intake.** **Five Wrackclaws** foul the intake grate every tide, and his tally's been short all month. *Clear it and he waives the toll in, once.* **(Measured: five Wrackclaws, ~100% party wins, ~59 of 63 HP left.)**
 - **Talk him down.** *If the Run stays bad, Harlock's crates sit in his gatehouse, and that's his neck.* **Mind or Soul, DC 16, halves the toll.**
 - **Ride the surge.** **At Flood the sluice opens and the Arm pours through.** *A boat or a swimmer can ride it straight past the station.* **Body, DC 16 each**; a failure takes **2d6** and arrives somewhere else in Room 2, alone. **They arrive at Flood**, *the worst time to be in the Run.*
 - **The old drain.** **Half a mile along the bank, an old-kingdom drain mouth with a rusted grate.** **Body, DC 16 to wrench it open — loud, so roll for a wanderer.** *It comes in at the Outflow (Room 3a), so they miss the first hooks and the clue that comes with them.*
@@ -180,23 +180,23 @@
 
 ## How hard the fights are
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-23; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.** HP left is out of 63. **The numbers before this were for three generic characters on random cards**, and read a good deal harder: the Mother was ~80% at Ebb and ~51% at Flood. Her Water isn't in the test (`bestiary/wrack-mother.md`, Traits), so she plays a little harder than her row.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.** HP left is out of 63. **Three generic characters on random cards do far worse**: the Mother is ~48% at Ebb and ~41% at Flood for them. Her Water isn't in the test (`bestiary/wrack-mother.md`, Traits), so she plays a little harder than her row.*
 
 | Fight | Where | Party wins | HP left | Downs |
 |---|---|---|---|---|
-| **Three Wrackclaws** | Room 2 | ~100% | ~61 | — |
-| **Five Wrackclaws** | the intake; wanderer | ~100% | ~55 | — |
-| **A Spinner + three Wrackclaws** | Room 4 | ~100% | ~53 | 0.1 |
-| **A Hauler + two Wrackclaws** | Room 8 | ~100% | ~53 | 0.1 |
-| **The Mutated Grid Spinner and its egg sac** — *turning on the sac once one hatches* | Room 14 | ~99% | ~42 | 0.6 |
-| *— breaking the sac at once · killing the Spinner first* | Room 14 | *~100% · ~79%* | *~49 · ~25* | *0.3 · 1.5* |
-| **A Hauler, a Spinner + two Wrackclaws** | Room 16 at Flood | ~99% | ~44 | 0.5 |
-| **The Wrack Mother** | Room 17 | **~88% at Ebb · ~76% at Flood** | ~29 · ~24 | 1.2 · 1.5 |
-| **The Mother + a grown Grid Spinner**, at Ebb | Room 17, *the egg sac left whole* | **~56%** | ~18 | 1.9 |
+| **Three Wrackclaws** | Room 2 | ~100% | ~62 | — |
+| **Five Wrackclaws** | the intake; wanderer | ~100% | ~59 | — |
+| **A Spinner + three Wrackclaws** | Room 4 | ~100% | ~57 | — |
+| **A Hauler + two Wrackclaws** | Room 8 | ~100% | ~55 | — |
+| **The Mutated Grid Spinner and its egg sac** — *turning on the sac once one hatches* | Room 14 | ~94% | ~37 | 0.8 |
+| *— breaking the sac at once · killing the Spinner first* | Room 14 | *~99% · ~70%* | *~45 · ~23* | *0.4 · 1.5* |
+| **A Hauler, a Spinner + two Wrackclaws** | Room 16 at Flood | ~99% | ~46 | 0.3 |
+| **The Wrack Mother** | Room 17 | **~89% at Ebb · ~81% at Flood** | ~32 · ~26 | 0.9 · 1.2 |
+| **The Mother + a grown Grid Spinner**, at Ebb | Room 17, *the egg sac left whole* | **~65%** | ~21 | 1.6 |
 
 **No single fight is the threat — the run of them is.** *Most cost a sixth to a third of the party's HP, and there are three short rests a day.*
 
-**A missing player is the biggest swing there is.** *Without Flint, the Loft drops to ~53%, Room 16 at Flood to ~75%, and the Mother at Ebb to ~28%. Losing Code or Caine instead is a little worse.* **The Loft and the Mother are fights for three.**
+**A missing player is the biggest swing there is.** *Without Flint, the Loft drops to ~40%, Room 16 at Flood to ~77%, and the Mother at Ebb to ~42%. Without Caine it's ~25%, ~65% and ~40%. Without Code it's ~21%, ~65% and ~26%.* **The Loft and the Mother are fights for three.**
 
 ---
 
@@ -366,11 +366,11 @@
 
 **A tall hall strung with web from floor to vault**, *bundles hanging in it like fruit.* **In the middle of it, a node** — *a jagged black crystal the size of a cart in an iron cradle, a soft purple glow deep inside* (`factions-and-races/the-weavers.md`, How the Grid Works). **Every cable in the Old Halls comes through the walls and ends here**, *on white ceramic bushings around the cradle.* **The web is strung along the cables, and it hums** — *purple at the edges, a note you feel in your teeth before you hear it.*
 
-**The Mutated Grid Spinner** (`bestiary/mutated-grid-spinner.md`) *(Drew, 2026-12-21)* — **one Spinner the node has changed far more than the rest**, *the size of a pony, sitting high in the web over the cradle like a hen.* **The red spider mini.** **Its egg sac hangs low at the front of the web** — **an Object in the Frontline, 20 HP, hit automatically** (`rules/combat.md`, Objects). **One hatchling is already out; another hatches at the start of every round after the first, until the sac is broken.** **Live Web: anyone Rooted takes 2 at the start of each of their turns, unpreventable — unless they're in rubber.** **A tripline across the door — anyone who walks in without looking starts the fight Rooted** *(Mind, DC 13 to spot)* — *and here that means the web bites on their first turn.* **(~89% party wins if they turn on the sac once the first one hatches, ~30 of 63 HP left; ~97% breaking it at once; ~21% if they kill the Spinner first and the sac last — a floor.)** *Describe the first hatching loudly. The sac is the fight.*
+**The Mutated Grid Spinner** (`bestiary/mutated-grid-spinner.md`) *(Drew, 2026-12-21)* — **one Spinner the node has changed far more than the rest**, *the size of a pony, sitting high in the web over the cradle like a hen.* **The red spider mini.** **Its egg sac hangs low at the front of the web** — **an Object in the Frontline, 20 HP, hit automatically** (`rules/combat.md`, Objects). **One hatchling is already out; another hatches at the start of every round after the first, until the sac is broken.** **Live Web: anyone Rooted takes 2 at the start of each of their turns, unpreventable — unless they're in rubber.** **A tripline across the door — anyone who walks in without looking starts the fight Rooted** *(Mind, DC 13 to spot)* — *and here that means the web bites on their first turn.* **(~94% party wins if they turn on the sac once the first one hatches, ~37 of 63 HP left; ~99% breaking it at once; ~70% if they kill the Spinner first and the sac last — a floor.)** *Describe the first hatching loudly. The sac is the fight.*
 
 **The current feeds them** *(Drew, 2026-12-20)*. **Drag a live cable into the web and the Spinner and every hatchling heal 1d6** — *the node made them; it isn't going to hurt them.* **Live Web never touches them either.**
 
-**The party's lever is the other way round: cut them off.** **Anyone in rubber** *(the Weaver's gloves or the Custodian's waders, below)* **can tear the web away from the cables around the cradle — an Action: the web goes dead, and Live Web stops for the rest of the fight.** *Bare-handed, whoever does it takes 1d6, unpreventable.* **Getting the gloves off the dead Weaver mid-fight is an Action.** *In this fight it's worth a point or two — the sac is the lever that matters.*
+**The party's lever is the other way round: cut them off.** **Anyone in rubber** *(the Weaver's gloves or the Custodian's waders, below)* **can tear the web away from the cables around the cradle — an Action: the web goes dead, and Live Web stops for the rest of the fight.** *Bare-handed, whoever does it takes 1d6, unpreventable.* **Getting the gloves off the dead Weaver mid-fight is an Action.** *It's worth about four points to a party that breaks the sac after the first hatch, and about twelve to one that goes for the Spinner first. The sac still matters more.*
 
 **In the bundles: the dead porter's crate** (Room 4), *and two old corpses with **about 25 gold** between them* — **a repair crew that never came out.** *Suggested, not set: the Weavers found the infestation and a Custodian came in with the Weaver as guard* (`factions-and-races/the-cellar-custodians.md`, Relationship to Other Factions).
 
@@ -418,7 +418,7 @@
 
 **The party's levers:** *fight her at Ebb · drain the cistern first* (Room 13) · *break the egg sac in the Loft* (Room 14).
 
-**If the egg sac in the Loft was left whole, the brood gets out** *(2026-12-21)* — *how fast they grow is the GM's call.* **One grown Grid Spinner in her fight is ~56% instead of ~88%** — *her SWADDLE roots, and the web is live* (`bestiary/grid-spinner.md`, How Hard). **Two is ~31% — more likely a wipe than not.** *The Mutated Grid Spinner itself never leaves its node.* **LONG BREATH and RUNNER'S VINEGAR are the answers on the shelf** — *one stops the water hurting, the other strips the Rooted before HELD UNDER* (`items/sunken-run-items.md`).
+**If the egg sac in the Loft was left whole, the brood gets out** *(2026-12-21)* — *how fast they grow is the GM's call.* **One grown Grid Spinner in her fight is ~65% instead of ~89%** — *her SWADDLE roots, and the web is live* (`bestiary/grid-spinner.md`, How Hard). **Two is ~44% — more likely a wipe than not.** *The Mutated Grid Spinner itself never leaves its node.* **LONG BREATH and RUNNER'S VINEGAR are the answers on the shelf** — *one stops the water hurting, the other strips the Rooted before HELD UNDER* (`items/sunken-run-items.md`).
 
 **Exits:** Room 16.
 
