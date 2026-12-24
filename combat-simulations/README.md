@@ -51,6 +51,8 @@ python3 party.py                # who holds what, and any card it can't act out
 | `test_effects.py` | `rules/card-glossary.md` as assertions, through the cards that use each keyword. |
 | `test_information.py` | Reads `agents.py` and fails if any agent touches a hidden zone — a hand, a deck, HP or a stat line. Static, so it catches a leak no fight in the suite happens to exercise. |
 | `test_agents.py` | The agent properties whose failure would be silent: that an unwatched opponent scores colour-blind, that a watched one does not, that `SimpleAI` stays the plain creature baseline the encounter figures rest on, and that a Passive is never priced. |
+| `test_regressions.py` | Every numbered regression test at once, with a count of what works and what is a known gap. `--gaps` lists each gap and why. See The regression tests, below. |
+| `testkit.py` | What those tests share, and **`KNOWN_GAPS`, the one list of what the simulator is known to get wrong**. |
 
 `rules/invariants.md` is the specification this is checked against.
 
@@ -143,8 +145,39 @@ retreats, uses the room, or has an idea. Kevin's bag is a guess at one
 fight's share. And a Trait that is about the place, like the Wrack Mother's
 water, is not in the fight unless somebody writes it in.
 
+### The regression tests
+
+Written 2026-12-24 from the simulator audit, before any of it was repaired.
+**They describe the right behaviour, so many fail today on purpose.** Each has
+a number: the first figure is the area, the rest is the test.
+
+| Area | File |
+|---|---|
+| 1. Who gets attacked when somebody is Down | `test_targeting.py` |
+| 2. WEB LINE and Live Web | `test_spinner_web.py` |
+| 3. Everything an Attack line can say | `test_attack_lines.py` |
+| 4. A creature in a fight is the creature on its page | `test_creature_pages.py` |
+| 5. Seeds, 6. Counting results | `test_results.py` |
+| 7. Differences from the rules | `test_rules_gaps.py` |
+
+- **A known gap is listed by number in `testkit.KNOWN_GAPS`, and nowhere
+  else.** It is expected to fail, so the suite stays green.
+- **Repairing one turns the suite red and names it.** Delete its line in the
+  same change. If the repair teaches the simulator a card that used to be read
+  out, 2.15 wants its own list shortened too.
+- **A known gap that crashes is red as well.** It has stopped testing anything.
+- **Whether a rule works and whether a creature thinks to use it are separate
+  tests.** The mechanical ones hand out orders instead of asking an agent, so
+  a poor choice can't hide a broken rule. *Rushdown is 7.1 and 7.2 for the
+  rule, 7.17 and 7.18 for the choice.*
+- **No test checks a win rate.** Every one has a single right answer.
+
+Every known gap was checked against a rough repair on a throwaway copy, to be
+sure it passes once the thing it describes is true.
+
 **Settled 2026-12-24, and not in the simulator yet.** The rules files carry
-these; the fights here still run the old way until each one is built:
+these; the fights here still run the old way until each one is built. The full list
+is `KNOWN_GAPS`; these are the ones Drew ruled on:
 
 - **Creatures move on from the Down** unless their page gives a reason to stay
   (`rules/gm-guide.md`, Who they go for when somebody is Down). Both sides
