@@ -32,7 +32,7 @@ The forest does not distinguish between one cut and forty. It is one being and t
 
 Ground to dust and mixed with reagents, the seed amplifies spells and incantations — the established magical-reagent trade out of the Weald, and the reason a forest with no road has buyers.
 
-As the **Echothorn Seed** it is sold whole and used raw: +2 to the next damage or healing roll, about 20 gold. That price is for the seed. Nothing in it is priced for the vine.
+As the **Echothorn Seed** it is sold whole and used raw, for about 20 gold: the next attack or heal you land echoes, the same number again at the start of your next turn (`items/turnroot-weald-items.md`). That price is for the seed. Nothing in it is priced for the vine.
 
 ---
 

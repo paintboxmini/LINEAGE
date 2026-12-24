@@ -99,7 +99,7 @@ Only equipped items grant mechanical effects. Carrying something unequipped mean
 
 - **An accessory modifies checks, saves and perception.** No damage, no Armour, no keywords, no card effects. The moment one of those touches a fight it is a Weapon, Armor or Artifact instead.
 - **Initiative is the one exception, and it costs full price.** An accessory may add to your initiative roll — but initiative happens inside a fight, so it does not get the half-price discount, which was only ever the combat fraction (`rules/equipment.md`, Pricing Accessories). +1 at ~200 gold, +2 at ~800, and there is no +3.
-- **Every accessory names a Skill tag and grants +1, +2 or +3 to it** — the same vocabulary as your own Skills (Skills, below): a specific trained action like Lockpicking or Negotiation, or one whole Perception mode, **which costs a tier more and stops at +2** (`rules/equipment.md`, Pricing Accessories). *Boots of +2 Climbing.* *A +1 Forgery lens.* Not "a ring that helps socially" — that is three tags in a coat.
+- **Every accessory names a Skill tag and grants +1, +2 or +3 to it** — the same vocabulary as your own Skills (Skills, below): a specific trained action like Lockpicking or Persuasion, or one whole Perception mode, **which costs a tier more and stops at +2** (`rules/equipment.md`, Pricing Accessories). *Boots of +2 Climbing.* *A +1 Forgery lens.* Not "a ring that helps socially" — that is three tags in a coat.
 - **They sit on the same tier ladder as weapons and armor, at half the price** — ~100, ~400, ~1,000 gold (`rules/equipment.md`). Half because half the table's time is a fight and an accessory is not in it. That makes a Tier 1 accessory the cheapest real purchase in the game, and usually the first.
 - **A Skill and an accessory stack. Two accessories on the same tag do not.** Training and equipment are different sources, so Lockpicking plus a +2 lockpick charm is +4 — but a +1 and a +3 stealth item is +3, take the larger.
 
@@ -229,7 +229,9 @@ At the start of your turn, draw until you reach your hand size. If your deck is 
 
 ## Skills
 
-Pick **two** at creation — either a specific trained action (Lockpicking, Negotiation, Animal Handling, and the like) or a whole Perception mode (`rules/resolution.md`, Perception).
+Pick **two** at creation — either a specific trained action (Lockpicking, Persuasion, Animal Handling, and the like) or a whole Perception mode (`rules/resolution.md`, Perception).
+
+**Persuasion covers negotiating and bartering** *(Drew, 2026-12-24)*. A sheet that says Negotiation has the same Skill.
 
 A Skill is a literal tag on the sheet, not a card. It either plainly covers what you're attempting or it doesn't — no table judgment call the way a card's name needs one. Mechanical effect: `rules/resolution.md`, Skills.
 
@@ -407,6 +409,8 @@ This is a different thing from banking a card, and the difference is whether you
 
 - **Where a permanently removed card goes.** *Out of circulation* (Permanent Removal, above). **Promotion used to say its retiring card "returns to the GM/Oracle pool, same as any card leaving a deck permanently"**; it follows the same ruling now.
 - **What pays for an off-ratio deck.** *Nothing has to. The player works it out* (`rules/cards.md`, Off-ratio decks).
+
+**Negotiation and Persuasion were two names for one Skill.** The accessories and the examples here said Negotiation, Flint's sheet said Persuasion (`campaign/kevin.md`, Skills), and nothing said whether one helped the other. *Drew made them one on 2026-12-24.*
 
 **The stat ceiling was never written down for after creation**, so the creation limit of 5 could be read as permanent. *It isn't* (Stat Increases, above).
 <!-- print:skip-end -->

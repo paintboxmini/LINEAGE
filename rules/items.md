@@ -51,9 +51,9 @@ Three questions the table actually needs to answer, in this order:
 *Full entries: `items/turnroot-weald-items.md` — the most fully built items file in the repo.*
 
 **Consumables**
-- **Echothorn Seed** — +2 to next damage/heal roll. ~20 gold. *Source: The Thorne Throne.*
+- **Echothorn Seed** — the next attack or heal you land happens again at the start of your next turn, same number, same target. ~20 gold. *Source: The Thorne Throne.*
 - **Luminova Powder** — heal 8 HP. ~20 gold. *Source: Luminova Clearing.* Ground from 1 Luminova Leaf (above) and 1 hour of processing — the more potent form of the same plant.
-- **Sap Vial** — heal 4, or +2 melee damage next attack; costs a Rooted token. ~17 gold. *Source: Rootstalker (rare).*
+- **Sap Vial** — heal 8 and you gain Rooted, or your next melee attack that lands deals +1 and the defender gains Rooted. ~20 gold. *Source: Rootstalker (rare).*
 - **Vision Shard** — Scry 3 on any deck. ~30 gold. *Source: The Mirror-Slick Pond.*
 
 **Equipment**
@@ -84,8 +84,8 @@ Three questions the table actually needs to answer, in this order:
 
 **Foodstuffs** (Marta's Jerky and Bake, general stalls)
 - **Salted Strip** — heal 2 HP.
-- **Dock Broth** — remove 1 status card, gain Weak on next damage roll.
-- **Chewfat Ration** — Resist 1 for a combat, discard 1 card at the end of each turn.
+- **Dock Broth** — remove one Wound or Exhaust. ~10 gold.
+- **Chewfat Ration** — Resist 1. ~10 gold.
 
 **Harwick Sundries — deliberately mechanics-free.** The Tuning Fork Sword, the Desire Compass, the Guard's Boots, and the Ticking Box (`places/vultures-nest.md`) are mystery objects on Dess Harwick's counter, built to be developed later if the party returns. Not part of this inventory — don't treat them as priced or mechanical until someone actually builds them out.
 
@@ -107,7 +107,7 @@ Three questions the table actually needs to answer, in this order:
 **Temple of the Forge (Harlan & Sera Vetch)**
 - **Temple Edge** — Weapon, +1 attack damage. ~200 gold.
 - **First Glance** — Weapon, Evade on first attack against you each combat. ~200 gold.
-- **Opening Mark** — Weapon, Scry 1 on your first attack each combat. ~200 gold.
+- **Opening Mark** — Weapon, on your first attack each combat, look at the defender's hand before you choose your card. ~200 gold.
 - **Holdfast Head** — Weapon, when you hit with a melee attack, the defender gains Rooted. No effect if they're already Rooted. ~250 gold.
 - **Temple Plate** — Armor, Armour 1. ~200 gold.
 - **First Blood** — Armor, start combat with Resist 1. ~200 gold.
@@ -123,14 +123,14 @@ Three questions the table actually needs to answer, in this order:
 *The four above were missing from this list until 2026-09-22, which mattered because the paragraph under Where To Buy calls this the only counter in the world that stocks the whole ladder — and the list was showing two rungs of four. **The whole ladder is the point of the Vetches**; a catalog that shows Tier 1 and half of Tier 2 undersells the one shop the gold pacing was built against.*
 
 **Marketplace — Nessa Coil (Crossroads Sundries)**
-- Regional resale at markup: Luminova Leaves/Powder, Echothorn Seed, Sap Vial, Nest dock goods, Barbed Wrap. Source files keep the lower price; she charges the capital column in `items/capital-items.md`.
-- General consumables when stocked: Universal Pin, Terrormite Capsule, Echo Shell, Blood Phial, Imprint Sigil, Phase Draught.
+- Regional resale at 5 gold over the listed price: Luminova Leaves/Powder, Echothorn Seed, Sap Vial, Nest dock goods, Barbed Wrap.
+- General consumables when stocked: Universal Pin, Terrormite Capsule (only ever one), Echo Shell, Blood Phial, Imprint Sigil, Phase Draught.
 
 **Marketplace — Brother Alden (Resonant Goods)**
 - **Mile-Marker Ring** — carried; 1/combat, Move Position may include Rushdown. ~60 gold.
 - **Ledger Weight** — carried; 1/combat, force defender re-reveal at cost of a discard. ~45 gold.
 - **The Quiet Index** *(Artifact — Knowledge)* — start-of-combat Scry 1; 1/session read an author's intent on something written/carved. ~400 gold + a true secret archived.
-- **Cord of the Held** *(Artifact — Love/Binding)* — 1/combat prevent an ally Collapse (they stay at 1 HP); then inert until long rest. ~250 gold + a real vow.
+- **Cord of the Held** *(Artifact — Love/Binding)* — once per long rest, prevent an ally's Collapse (they stay at 1 HP). ~250 gold + a real vow.
 
 **Marketplace — General Stalls** *(Layered Scarves, Iron & Twine, The Salt Pot, Quill & Measure, Odds & Ends)*
 - **Layered Scarves** — healing draughts, no formal Positive Status Effect: 4/8/12 HP at 10/20/30 gold, matching the existing Luminova rate. Unexplained colour-shift quirk, cosmetic only.
@@ -163,7 +163,7 @@ Three questions the table actually needs to answer, in this order:
 
 *Full entries: `items/consumables.md`. Sources and availability left to GM discretion.*
 
-- **Terrormite Capsule** — Armour 1 and +1d6 damage, 1 combat; costs 2 Wound cards at combat's end.
+- **Terrormite Capsule** — Armour 1 and +1d6 damage, 1 combat; costs 2 Wound cards at combat's end. ~60 gold.
 - **Echo Shell** — repeat your last action, if it's still retrievable from discard.
 - **Blood Phial** — add the target's own last-used card's effect to your attack.
 - **Imprint Sigil** — target follows a simple command, 1 turn.
@@ -241,7 +241,7 @@ The Gilded Tusk runs a Naturalist Collection and the kitchen buys (`places/capit
 |---|---|---|
 | Root Fibers | Rootstalker, common | ~15 gold a strand |
 | Rootstalker Core | Rootstalker, very rare | ~60 gold — *a crafting ingredient, not on the consumable scale* |
-| Sap Vial | Rootstalker, rare | ~17 gold *(a finished consumable rather than a material)* |
+| Sap Vial | Rootstalker, rare | ~20 gold *(a finished consumable rather than a material)* |
 | Echothorn Seed | Black Thorn Vine (`flora/black-thorn-vine.md`) | ~20 gold *(finished; the seed is priced, nothing in it is priced for the vine)* |
 
 ### Flora with a trade and no number, deliberately
@@ -256,9 +256,9 @@ The Gilded Tusk runs a Naturalist Collection and the kitchen buys (`places/capit
 
 Every accessory names a **Skill tag** and grants +1, +2 or +3 to it, and none of them do anything in a fight. They sit on the equipment ladder at half rate — Tier 1 ~100 gold, Tier 2 ~400, Tier 3 ~1,000 — with a one-tier surcharge for anything that buffs a whole Perception mode rather than a trained action, which stops at +2 (`rules/equipment.md`, Pricing Accessories).
 
-**Tier 1** — Gripwax Block (Climbing), The Honest Coat (Negotiation), Tallow-Line Spool (Lockpicking), Drover's Whistle (Animal Handling), Riverman's Knotbook (Sailing), Smoked Lens (Forgery), Weighted Hem (Stealth), Salt-Cured Gloves (Fishing).
+**Tier 1** — Gripwax Block (Climbing), The Honest Coat (Persuasion), Tallow-Line Spool (Lockpicking), Drover's Whistle (Animal Handling), Riverman's Knotbook (Sailing), Smoked Lens (Forgery), Weighted Hem (Stealth), Salt-Cured Gloves (Fishing).
 
-**Tier 2** — The Listening Ring (Negotiation +2), Quartz Eye (Reason +1), Pitchdark Cloak (Stealth +2), False-Bottom Case (Forgery +2), Coldhand Picks (Lockpicking +2), The Long Tether (Animal Handling +2).
+**Tier 2** — The Listening Ring (Persuasion +2), Quartz Eye (Reason +1), Pitchdark Cloak (Stealth +2), False-Bottom Case (Forgery +2), Coldhand Picks (Lockpicking +2), The Long Tether (Animal Handling +2).
 
 **Tier 3** — Sense of the Room (Read +2), The Patient Step (Stealth +3), True-Edge Rule (Forgery +3).
 
@@ -279,5 +279,5 @@ A quick reference for where it makes sense for a new item to surface:
 - **Aege / the Briarwatch farmer** hand over items as direct narrative rewards tied to a specific job finished, not shop stock.
 - **The Underground Bazaar** trades in cards, bought with cards, memories, or secrets — never coin. See above; its only priced item is FourthEye, and that one takes gold precisely because it isn't really the Bazaar's.
 - **Harlan & Sera Vetch (Temple of the Forge)** — capital-made weapons and armor, and **the only counter in the world that stocks the whole ladder**: Tier 1 on the wall, Tier 2 on the wall, and two Tier 3 pieces in the back that do not come out for browsers (`items/capital-items.md`). The honest first Tier 1 counter the gold pacing was built against, and now the place a party comes back to at session 14 and session 26.
-- **Nessa Coil (Marketplace)** — regional consumables at markup. Does not buy quest-reward or goodwill items.
+- **Nessa Coil (Marketplace)** — regional consumables, 5 gold over the listed price. Does not buy quest-reward or goodwill items.
 - **Brother Alden (Marketplace)** — resonant objects and Artifacts. Secrets and vows are part of the price when the object is Seat-true.

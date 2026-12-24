@@ -117,7 +117,7 @@ On your turn, you may take one Action, plus one free action if you have one avai
 
 **Using a consumable is a free action, every consumable, unless the item's own text says otherwise.** **A consumable is gone once it's used, unless its own text says otherwise** *(both Drew, 2026-12-22)*. Eating, drinking, loading a round, throwing one of Kevin's oranges, taking back one of Chris's seeds — all the same one free action, and all competing for it.
 
-**One consumable effect at a time** *(Drew, 2026-10-05 for drinks; every consumable since 2026-12-22)*. A combatant can have **one consumable's effect active** at once. **A drink is a kind of consumable and follows the same rules as the rest.** A consumable is active while anything it gave you is still unspent — a held Quick, a Ward, a stack of Resist; healing, a draw or an Initiative Shift happen on the spot and leave nothing behind. **Using another that leaves something behind replaces it:** whatever the old one left you that is still unspent is gone, and the new one takes its place. **Replacing one ends its benefit, never its drawback** *(Drew, 2026-12-22)*: a Terrormite Capsule still puts its two Wounds in your deck after the fight, and a Chewfat Ration still has you discarding (`items/consumables.md`, `items/vultures-nest-items.md`). *Kevin's Trait, Gluttony, is the exception that says so: he can have two active at once* (`campaign/kevin.md`, From session 0).
+**One consumable effect at a time** *(Drew, 2026-10-05 for drinks; every consumable since 2026-12-22)*. A combatant can have **one consumable's effect active** at once. **A drink is a kind of consumable and follows the same rules as the rest.** A consumable is active while anything it gave you is still unspent — a held Quick, a Ward, a stack of Resist; healing, a draw or an Initiative Shift happen on the spot and leave nothing behind. **Using another that leaves something behind replaces it:** whatever the old one left you that is still unspent is gone, and the new one takes its place. **Replacing one ends its benefit, never its drawback** *(Drew, 2026-12-22)*: a Terrormite Capsule still puts its two Wounds in your deck after the fight (`items/consumables.md`). *Kevin's Trait, Gluttony, is the exception that says so: he can have two active at once* (`campaign/kevin.md`, From session 0).
 
 **An item that costs an Action says so on itself.** Nothing does today. That is the exception written where somebody using the item will actually read it, rather than a category they have to remember.
 
@@ -434,6 +434,8 @@ The GM may declare instant death at any point if the fiction demands it — a be
 *Luminova Leaves and Luminova Powder were named here as items that cost an Action until 2026-12-22. That was an error; both cost a free action* (Drew; `items/hollow-and-weald-items.md`, `items/turnroot-weald-items.md`). *A dose of FourthEye was the last one left, and Drew made it free the same day* (`items/fourtheye.md`).
 
 *Until 2026-12-22 the cap was absolute: one free action a turn and no way to buy a second. Now the second costs your Action. The one-at-a-time rule was also written for drinks only, which left open whether an eaten or applied consumable counted. It does.*
+
+*The rule that replacing a consumable never ends its drawback had a second example until 2026-12-24: a Chewfat Ration, which cost a card every turn. Drew dropped that drawback* (`items/vultures-nest-items.md`)*; the rule stands.*
 
 ### Attack Resolution — why Blind and Evade wait for the reveal
 

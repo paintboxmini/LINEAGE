@@ -23,7 +23,7 @@
   card-print-briarwatch           20 cards  6207a36c44b0
   card-print-core                169 cards  b34da34de999
   card-print-items-field           3 cards  ef40ebba8753
-  card-print-items                15 cards  28b4c9c585c6
+  card-print-items                15 cards  6059bf5e6e2d
   card-print-mason                 6 cards  c34e16ee7f6b
   card-print-nest                 53 cards  376db6861a3a
   card-print-oracle-1             21 cards  7b5bf7f39632
@@ -34,6 +34,6 @@
   card-print-signatures           15 cards  df3b1b214c4f
   card-print-washed-ashore        12 cards  06031d656df4
   character-sheets                4 sheets  39b0a7b322a9
-  packet                       14 sections  a82160600adf
-  play-reference               46 sections  6198fb2fa2d7
+  packet                       14 sections  c515fcba8de9
+  play-reference               46 sections  6db6432eec87
   turn-guide                    4 sections  03b6f2924781

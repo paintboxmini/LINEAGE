@@ -157,7 +157,7 @@ Adjust from there for what actually happens at the table:
 
 ### What a tier buys: +1, +2, or +3 to one Skill tag
 
-**An accessory names a Skill tag, not a description.** Same vocabulary as a character's own Skills (`rules/character-creation.md`, Skills): a specific trained action — Lockpicking, Negotiation, Animal Handling, Climbing, Forgery, Tracking — **or** one whole Perception mode (Reason, Senses, Read).
+**An accessory names a Skill tag, not a description.** Same vocabulary as a character's own Skills (`rules/character-creation.md`, Skills): a specific trained action — Lockpicking, Persuasion, Animal Handling, Climbing, Forgery, Tracking — **or** one whole Perception mode (Reason, Senses, Read).
 
 **That is the whole fix for the hardest question in this category.** A Skill is a literal tag that either plainly covers what you are attempting or does not, with no table judgement call, and an accessory inherits that exactly. *Boots of +2 Climbing* is an accessory. *A ring that helps in social situations* is not — it is three tags in a trench coat, and it should be priced as whichever one it actually is.
 

@@ -49,12 +49,16 @@ Heal 2 HP.
 
 **DOCK BROTH**
 *Consumable — Hot, murky, smells like a slow tide*
-*Price: ~7 gold*
-Remove 1 status card. Gain Weak on your next damage roll.
+*Price: ~10 gold*
+Remove one Wound or Exhaust.
 
 ---
 
 **CHEWFAT RATION**
 *Consumable — Dense rendered fat block, travel-wrapped*
-*Price: ~8 gold*
-Gain Resist 1. Discard 1 card at the end of each of your turns, for the rest of the combat.
+*Price: ~10 gold*
+Gain Resist 1.
+
+---
+
+*Both changed 2026-12-24 (Drew).* **Dock Broth** *removed any status card for ~7 gold and left you Weak; as written it could have taken off a FOURTHEYE curse, which only comes off by story* (`items/fourtheye.md`). **Chewfat** *was ~8 gold and cost you a card at the end of every turn, which ate about two fifths of what the Resist was worth* (`items/audits/README.md`).

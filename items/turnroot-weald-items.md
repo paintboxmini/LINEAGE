@@ -12,7 +12,9 @@ Items native to or harvestable within the Turnroot Weald. For encounter context,
 
 Small, crystalline seeds that resonate with a faint, haunting echo when shaken. Ground into a fine dust and mixed with other reagents, they amplify spells and incantations.
 
-**Use:** Single-use. +2 to next card damage or healing roll.
+**Use:** Single-use. The next attack or heal you land echoes: the same number again, on the same target, at the start of your next turn. Nothing reduces the echo.
+
+*Was +2 to the next damage or healing roll until 2026-12-24 (Drew). In a rough test it is about as strong as before* (`items/audits/README.md`).
 
 ---
 
@@ -28,15 +30,15 @@ Ground from 1 Luminova Leaf (`items/hollow-and-weald-items.md`) and 1 hour of pr
 
 ### Sap Vial
 *Source: Rootstalker (rare — Hard (16) Body/Senses to collect without wasting)*
-*Price: ~17 gold*
+*Price: ~20 gold*
 
-Thick, dark-green sap that smells metallic and green.
+Thick, dark-green sap that smells metallic and green. **Whatever it touches gets stuck.**
 
 **Use (single-use, choose one):**
-- Drink: Heal 4 HP
-- Apply to weapon: +2 damage on next melee attack
+- Drink: Heal 8 HP, and you gain Rooted
+- Apply to weapon: your next melee attack that lands deals +1 damage, and the defender gains Rooted
 
-**Side effect:** After use, gain 1 "Rooted" token — cannot change position next turn.
+*Was heal 4 or +2 damage, with you Rooted either way, until 2026-12-24 (Drew).*
 
 ---
 

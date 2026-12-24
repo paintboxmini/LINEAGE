@@ -10,7 +10,7 @@
 
 ## The capital audit, checked
 
-*Checked 2026-12-24 against the item files and the rules, and with a rough comparison of gear. **Everything below is proposed and waiting on Drew.***
+*Checked 2026-12-24 against the item files and the rules, and with a rough comparison of gear. **The changes at the bottom are in, on Drew's word the same day.***
 
 **How the gear was compared:** *the party as it stands now, everybody given the same extra piece, 1,500 fights a row across three hard fights (Boss + 3 Toughs + 1 Slinger, two gowra on open ground, Barracuda + 3 officers). A rough guide, good for which of two pieces does more.*
 
@@ -29,9 +29,9 @@
 | **A Terrormite Capsule** | **~85%** |
 | A Chewfat Ration, as written | ~62% |
 | An Echothorn Seed, as written | ~60% |
-| An Echothorn Seed, as the echo proposed below | ~61% |
+| An Echothorn Seed, as the echo it is now | ~61% |
 
-*Not tested: Opening Mark, Warding Harness's Protect, Holdfast Head, Blind Edge, and the Sap Vial and Dock Broth proposals.*
+*Not tested: Opening Mark, Warding Harness's Protect, Holdfast Head, Blind Edge, the Sap Vial and Dock Broth as they are now.*
 
 ### Where the audit holds
 
@@ -50,12 +50,12 @@
 ### What it missed
 
 - **All three already have a weapon, and nobody wears armour**: the Filigree Dagger (`campaign/chris.md`, Gear), the gauntlets (`campaign/pat.md`, Gear and coin), the grinder (`campaign/kevin.md`, Gear). **Armour, accessories and carried things are what this party has room for.** *Holdfast Head would cost Caine his gauntlets.*
-- **Dock Broth can take off a curse.** It removes any status card, and FOURTHEYE is one, meant to come off *by story* (`items/fourtheye.md`).
+- **Dock Broth could take off a curse.** It removed any status card, and FOURTHEYE is one, meant to come off *by story* (`items/fourtheye.md`).
 - **No file says who in the capital buys uncut gems.** Code's 155 are worth about 2,600 gold only once somebody does (`campaign/session-7-log.md`, The bridge checkpoint).
 
-### Proposed
+### Changed *(Drew, 2026-12-24)*
 
-| Item | Now | Proposed |
+| Item | Before | Now |
 |---|---|---|
 | **Terrormite Capsule** | ~17 gold | Same effect, **~60 gold, and Nessa only ever has one** |
 | **Echothorn Seed** | +2 to the next damage or healing roll, ~20 gold | **The next attack or heal you land echoes: the same number again, on the same target, at the start of your next turn. Nothing reduces the echo.** ~20 gold |
@@ -68,6 +68,4 @@
 | **Gene-Thief Tartare** | Resistance to one damage type, no duration | **Armour 2 against one colour for your next fight; roll for the colour.** 12 gold |
 | **Negotiation and Persuasion** | Two names, never said to be one Skill | **One Skill, called Persuasion** — so the Honest Coat and the Listening Ring work for Flint |
 
-*If Chewfat changes, the example in `rules/combat.md` (One consumable effect at a time) goes with it.*
-
-**After those:** one plain line each for Echo Shell, Blood Phial, Imprint Sigil and Phase Draught, then new wares for the empty armour and accessory slots and for Brother Alden's table.
+**Still to do, not agreed yet:** one plain line each for Echo Shell, Blood Phial, Imprint Sigil and Phase Draught, then new wares for the empty armour and accessory slots and for Brother Alden's table.

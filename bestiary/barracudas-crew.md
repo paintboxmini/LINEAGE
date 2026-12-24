@@ -34,7 +34,7 @@
 
 **The three officers**, now the people Code has to win or watch — *roles offered; names are Chris's, as with the four Muirn:*
 
-- **Alice Blackwake, the quartermaster** *(Glasskin, 38 — named by Chris)* **— Negotiation +2** *(Drew, 2026-12-06)* — *keeps the shares and the ship's books, and speaks for the crew's vote. Knows exactly what the Guild commission says, and what Harlock is owed.*
+- **Alice Blackwake, the quartermaster** *(Glasskin, 38 — named by Chris)* **— Persuasion +2** *(Drew, 2026-12-06; written then as Negotiation, which is the same Skill)* — *keeps the shares and the ship's books, and speaks for the crew's vote. Knows exactly what the Guild commission says, and what Harlock is owed.*
 - **Garrick Salt, the boatswain** *(Riverdog, 35 — named by Chris)* **— Teamwork +1** *(Drew)* — *runs the deck, and led the hooks and fire arrows in the fog. The most bitter about the boarding party.*
 - **Marlow Tidewell, the helm master** *(Riverdog, 42, a former privateer — named by Chris)* **— Ship Piloting +3** *(Drew; was "sailing master")* — *steers and navigates. Kept the Black Death on the Fancy's tail through the fog; good enough to be worth keeping.*
 

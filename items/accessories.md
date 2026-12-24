@@ -14,7 +14,7 @@
 A knob of amber-coloured wax in a tin, worked into the palms. Smells strongly of pine and faintly of something that was in the pine.
 *Where: Harwick Sundries, Vulture's Nest; general markets.*
 
-**THE HONEST COAT** — *Negotiation +1*
+**THE HONEST COAT** — *Persuasion +1*
 Plain, well-made, unfashionable by a decade. It does nothing but make its wearer look like somebody who is not trying to sell you anything, which turns out to be most of the job.
 *Where: Elara's Marketplace, capital.*
 
@@ -46,7 +46,7 @@ Stiff, unpleasant, and the last pair of gloves you will ever need on a line.
 
 ## Tier 2 — ~400 gold
 
-**THE LISTENING RING** — *Negotiation +2*
+**THE LISTENING RING** — *Persuasion +2*
 A plain band that is very slightly too warm. The wearer finds themselves waiting half a beat longer before answering, and half a beat is most of it.
 *Where: Brother Alden, capital (`items/capital-items.md`) — he will want to know what it is for.*
 

@@ -25,7 +25,9 @@ The working counter, not the shrine. Harlan Vetch is the master smith — weapon
 ### Opening Mark
 *Price: ~200 gold (Tier 1 weapon)*
 
-**Equipment — Weapon (Tier 1). Effect:** Scry 1 on your first attack each combat.
+**Equipment — Weapon (Tier 1). Effect:** On your first attack each combat, look at the defender's hand before you choose your card.
+
+*Was Scry 1 until 2026-12-24 (Drew).*
 
 ---
 
@@ -131,9 +133,9 @@ Forge leather, plated at the shoulders and forearms, still soft enough to sleep 
 
 Regional consumables at capital markup, plus general-use capsules and draughts when the river brings them.
 
-**Regional resale** (source files keep the lower price; Nessa charges the capital column here): Luminova Leaves/Powder (`items/hollow-and-weald-items.md`), Echothorn Seed, Sap Vial (`items/turnroot-weald-items.md`), Nest dock goods (`items/vultures-nest-items.md`), Barbed Wrap (`items/briarwatch-items.md`).
+**Regional resale** — **5 gold over the listed price** *(Drew, 2026-12-24)*, which stays in each source file: Luminova Leaves/Powder (`items/hollow-and-weald-items.md`), Echothorn Seed, Sap Vial (`items/turnroot-weald-items.md`), Nest dock goods (`items/vultures-nest-items.md`), Barbed Wrap (`items/briarwatch-items.md`).
 
-**General consumables when stocked** (no fixed source, `rules/items.md`): Universal Pin, Terrormite Capsule, Echo Shell, Blood Phial, Imprint Sigil, Phase Draught.
+**General consumables when stocked** (no fixed source, `rules/items.md`): Universal Pin, Terrormite Capsule, Echo Shell, Blood Phial, Imprint Sigil, Phase Draught. *At their listed prices.* **She only ever has one Terrormite Capsule** *(Drew, 2026-12-24)*.
 
 ---
 
@@ -167,7 +169,7 @@ Seat-adjacent objects and the rare Artifact. Formerly Temple of Knowledge; still
 ### Cord of the Held
 *Price: ~250 gold + a real vow — Artifact, Love/Binding*
 
-**Use:** Once per combat, prevent an ally's Collapse — they remain at 1 HP instead. Inert until a long rest.
+**Use:** Once per long rest, prevent an ally's Collapse — they remain at 1 HP instead.
 
 ---
 

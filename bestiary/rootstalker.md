@@ -82,10 +82,10 @@ Thin, flexible, incredibly strong. Still faintly warm; pulse slowly when held. W
 Thick, dark-green sap. Smells metallic and green.
 
 **Uses (single-use):**
-- Drink: Heal 4 HP
-- Apply to weapon: +2 damage on next melee attack
+- Drink: Heal 8 HP, and you gain Rooted
+- Apply to weapon: your next melee attack that lands deals +1 damage, and the defender gains Rooted
 
-**Side effect:** After use, gain Rooted — the sap tries to anchor you.
+**Whatever the sap touches gets stuck** — it tries to anchor it. *Full entry and price: `items/turnroot-weald-items.md`.*
 
 ---
 

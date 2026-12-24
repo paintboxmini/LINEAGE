@@ -139,7 +139,7 @@ Small forest forager, Turnroot Weald. Famous, among the few who've caught one, f
 — Creature: `bestiary/kiwi-bird.md`
 
 **Gene-Thief Tartare** *(12 gold — Adventurer's Special)*
-Raw tardigrade, preparation method varies by specimen. Each one has consumed something different — the flavor reflects it. Temporarily grants resistance to one damage type based on what the creature absorbed. Senshi doesn't always know which type until service.
+Raw tardigrade, preparation method varies by specimen. Each one has consumed something different — the flavor reflects it. Gives Armour 2 against attacks of one colour, for your next fight — whichever colour the creature had absorbed *(Drew, 2026-12-24)*. Senshi doesn't always know which until service: roll 1d3 — 1 Blue, 2 Red, 3 Green.
 *Ask what's in season.*
 — Creature: `bestiary/gene-thief-tardigrade.md` *(baseline stat block on the sheet; a caught specimen is whatever variant its biome made it)*
 
