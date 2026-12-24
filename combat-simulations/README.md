@@ -171,7 +171,7 @@ area, the rest is the test.
 | 4. A creature in a fight is the creature on its page | `test_creature_pages.py` |
 | 5. Seeds, 6. Counting results | `test_results.py` |
 | 7. Differences from the rules | `test_rules_gaps.py` |
-| 8. Creature cards that say a familiar thing in their own words | `test_creature_wording.py` |
+| 8. Creature cards that say a familiar thing in their own words, and two Traits | `test_creature_wording.py` |
 
 - **A known gap is listed by number in `testkit.KNOWN_GAPS`, and nowhere
   else.** It is expected to fail, so the suite stays green.
@@ -194,6 +194,13 @@ changed, in the order it was done:
   written, its Armour, a boss's own HP total, and Live Web. Before, only one
   page in fifty-one got its own deck. **Armour counts if the page has it on
   from the start**; Armour that arrives later is left out (Drew).
+- **Downs are counted as they happen**, not by who is on the floor at the end.
+  Somebody healed and dropped again is two. `any` is how many fights in a
+  hundred have one. *Figures written before this change read low.*
+- **The Wrack Mother's cap counts Wrackclaws above 0 HP** (Drew), and she calls
+  nobody once she's Down.
+- **Bedded In's Armour goes the moment a Glassgut is moved**, and comes back
+  once it has ended a turn without moving.
 - **WEB LINE roots and DRAW IN pulls.** Going into the water is still read out.
 - **Both sides move on from the Down** (`rules/gm-guide.md`, Who they go for
   when somebody is Down). A page that says **It stays on the Down** is obeyed.

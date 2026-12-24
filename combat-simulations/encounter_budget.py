@@ -265,7 +265,7 @@ def one_fight(foe_st, count, pool, rng, foe_sig=None, running_hot=False,
 
     result = play.run(party, foes, wheel, lambda *a: None, rng, max_rounds=30)
     hp = sum(max(0, c.hp) for c in party)
-    return result, hp, sum(1 for c in party if c.down), sum(1 for c in party if c.dead)
+    return result, hp, sum(c.collapses for c in party), sum(1 for c in party if c.dead)
 
 
 def _arm_running_hot(c):

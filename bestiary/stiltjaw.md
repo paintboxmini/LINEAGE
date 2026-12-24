@@ -52,12 +52,12 @@
 
 | Fight | Code, Flint, Caine | Code + Caine |
 |---|---|---|
-| **Stiltjaw alone** | ~100% · 0.1 Downs | **~94% · 0.4 Downs — a solid fight** |
-| **+ 1 Wrackclaw** | ~100% · 0.2 Downs | ~89% · 0.5 Downs |
-| **+ 2 Wrackclaws** | ~100% · 0.3 Downs | **~80% · 0.7 Downs — strong** |
-| **+ 3 Wrackclaws** | ~99% · 0.4 Downs — a solid fight | — |
-| **+ 6 Wrackclaws** | **~80% · 1.3 Downs — strong** | — |
-| **Two Stiltjaws** | ~91% · 1 Down — *they are solitary; don't* | — |
+| **Stiltjaw alone** | ~100% · 0.2 Downs | **~94% · 0.6 Downs — a solid fight** |
+| **+ 1 Wrackclaw** | ~100% · 0.2 Downs | ~89% · 0.9 Downs |
+| **+ 2 Wrackclaws** | ~100% · 0.4 Downs | **~80% · 1.3 Downs — strong** |
+| **+ 3 Wrackclaws** | ~99% · 0.6 Downs — a solid fight | — |
+| **+ 6 Wrackclaws** | **~80% · 2 Downs — strong** | — |
+| **Two Stiltjaws** | ~91% · 1.5 Downs — *they are solitary; don't* | — |
 
 **For three: it takes a Stiltjaw and about six Wrackclaws to be the strong fight now.** **For two: the Stiltjaw plus two.**
 

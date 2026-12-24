@@ -53,12 +53,12 @@
 |---|---|---|---|
 | **3 Toughs** | ~100% | 0.1 | **A warm-up** |
 | **2 Toughs + 1 Slinger** | ~100% | 0.1 | Warm-up, and the Slinger teaches the range lesson |
-| **3 Toughs + 1 Slinger** | ~99% | 0.5 | Somebody gets hurt |
-| **2 Toughs + 2 Slingers** | ~98% | 0.6 | The same, and nastier for a melee party — two shooters at the back |
+| **3 Toughs + 1 Slinger** | ~99% | 0.6 | Somebody gets hurt |
+| **2 Toughs + 2 Slingers** | ~98% | 0.7 | The same, and nastier for a melee party — two shooters at the back |
 | **Boss + 1 Tough + 1 Slinger** | ~96% | 0.6 | **A solid fight** |
-| **Boss + 2 Toughs + 1 Slinger** | **~85%** | **1.1** | **The strong fight now.** Somebody goes Down; they should win, and they will feel it |
-| **Boss + 3 Toughs + 1 Slinger** | ~60% | 1.8 | **Hard.** A real chance of losing |
-| **Boss + 2 Toughs + 2 Slingers** | ~52% | 2.0 | **A coin flip** |
+| **Boss + 2 Toughs + 1 Slinger** | **~85%** | **1.4** | **The strong fight now.** Somebody goes Down; they should win, and they will feel it |
+| **Boss + 3 Toughs + 1 Slinger** | ~60% | 2.6 | **Hard.** A real chance of losing |
+| **Boss + 2 Toughs + 2 Slingers** | ~52% | 2.6 | **A coin flip** |
 
 *The party has moved up a size since session two.* **Boss + 1 Tough + 1 Slinger was the strong fight then** *(~81%, about one Down, measured 2026-10-18), and the table's own result matched it* (`campaign/fight-record.md`, fight 2).
 

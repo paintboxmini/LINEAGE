@@ -63,7 +63,7 @@
 
 **The water is the clock.** **When it comes back in, anyone still in the pool takes 1d6 and is swept to its edge** — *the faithful are not.*
 
-*Measured* — **three: about 97% on paper; four: about 75%, with one or two Downs** *(re-measured 2026-12-24; the water isn't run)*. **Three, with the water moving, is the fight.**
+*Measured* — **three: about 97% on paper; four: about 75%, with about two Downs** *(re-measured 2026-12-24; the water isn't run)*. **Three, with the water moving, is the fight.**
 
 ### 5. The Silent Choir — puzzle
 

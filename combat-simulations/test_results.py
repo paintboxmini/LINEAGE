@@ -178,6 +178,25 @@ class HowItIsReported(Regression):
         self.accounts_for_everything('fights')
 
 
+class CountingDowns(Regression):
+    """A Down is somebody dropping, not somebody still on the floor when the
+    fight stops."""
+
+    def test_6_20_healed_and_dropped_again_is_two(self):
+        def fight(side, foes, *a, **k):
+            who = side[0]
+            for _ in range(2):
+                who.take(99, unpreventable=True)
+                who.heal(5)
+            side[1].take(99, unpreventable=True)
+            return 'party'
+        self.swap(play, 'run', fight)
+        rng = random.Random(1)
+        self.assertEqual(fights.run(fights.claws(1), rng)[2], 3)
+        stats = dict(mind=1, body=1, soul=1)
+        self.assertEqual(budget.one_fight(stats, 1, POOL, rng)[2], 3)
+
+
 class InProcess:
     """Stands in for a pool of processes."""
 

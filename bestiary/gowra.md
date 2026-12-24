@@ -83,10 +83,10 @@ Under a bank, in its own dug chamber, in a collapsed hollow — the sound has no
 
 | | Party wins | Party HP left, of 63 | Downs | Three new characters win |
 |---|---|---|---|---|
-| **One gowra, open ground** (no roar) | ~94% | ~41 | 0.6 | ~83% |
-| **One, in its den** | ~93% | ~41 | 0.6 | ~85% |
-| Two, open ground | ~58% | ~19 | 1.7 | ~16% |
-| Two, in the den | ~52% | ~18 | 1.8 | |
+| **One gowra, open ground** (no roar) | ~94% | ~41 | 0.7 | ~83% |
+| **One, in its den** | ~93% | ~41 | 0.7 | ~85% |
+| Two, open ground | ~58% | ~19 | 2.6 | ~16% |
+| Two, in the den | ~52% | ~18 | 2.8 | |
 
 **Its cards all run now**, *the roar, the tail and the ground giving way included, and the den barely moves the number.* **What still isn't in there is how it starts**: somebody taken under, alone with it, and the rest coming in after them one at a time. *One gowra on open dry ground is a bad afternoon and not a disaster, and that is correct.*
 

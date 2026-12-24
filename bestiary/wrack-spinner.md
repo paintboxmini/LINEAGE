@@ -39,9 +39,9 @@
 |---|---|---|---|
 | **One Spinner** | ~100% | ~61 | — |
 | **Spinner + 3 Wrackclaws** | ~100% | ~57 | — |
-| **Two Spinners + 2 Wrackclaws** | ~99% | ~49 | 0.2 |
-| **Hauler + Spinner + 2 Wrackclaws** | ~99% | ~46 | 0.3 |
-| **Hauler + Spinner + 2 Wrackclaws, Code and Caine alone** | ~77% | ~17 of 38 | 0.7 — *strong* |
+| **Two Spinners + 2 Wrackclaws** | ~99% | ~49 | 0.3 |
+| **Hauler + Spinner + 2 Wrackclaws** | ~99% | ~46 | 0.4 |
+| **Hauler + Spinner + 2 Wrackclaws, Code and Caine alone** | ~77% | ~17 of 38 | 1.2 — *strong* |
 
 *Three generic characters on random cards: the last two fights for three are ~91% and ~87%.*
 

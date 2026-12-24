@@ -51,8 +51,8 @@ GREEN — SOUL, Backline. They circle, they redirect, they punish anyone who tri
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
 | **Engine alone** | ~100% | ~53 | 0.1 |
-| **Engine + 1 Drone** | ~100% | ~48 | 0.2 |
-| **Engine + 2 Drones** | ~99% | ~43 | 0.5 — *the fight as written* |
+| **Engine + 1 Drone** | ~100% | ~48 | 0.3 |
+| **Engine + 2 Drones** | ~99% | ~43 | 0.6 — *the fight as written* |
 
 *The drones are the difficulty lever: each one is another turn that isn't the Engine's. Against three generic characters the fight as written is ~88% with ~31 left.*
 

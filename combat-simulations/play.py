@@ -65,6 +65,8 @@ def take_turn(who, agent, foes, allies, wheel, log, rng):
         who.blind -= who.blind_ending
         who.blind_ending = 0
         log(f"{who.name}'s Blind wears off.")
+    if who.at_turn_end is not None:
+        who.at_turn_end()
 
 
 def _turn(who, agent, foes, allies, wheel, log, rng):

@@ -31,10 +31,10 @@
 | | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
 | Three hunters, dry ground | ~100% | ~53 | 0.1 |
-| Four hunters | ~99% | ~44 | 0.4 |
-| **Vaun + three hunters, dry ground** | **~93%** | ~36 | 0.8 |
-| **Vaun + three hunters, in the water** | **~78%** | ~27 | 1.3 |
-| Six hunters | ~55% | ~15 | 2.0 |
+| Four hunters | ~99% | ~44 | 0.6 |
+| **Vaun + three hunters, dry ground** | **~93%** | ~36 | 1.1 |
+| **Vaun + three hunters, in the water** | **~78%** | ~27 | 1.9 |
+| Six hunters | ~55% | ~15 | 3.3 |
 
 **Vaun is worth more than one more hunter, and the water is worth more than Vaun.** *The full group was written as a fight the party isn't meant to take head-on early. This party has grown past that on dry ground; in the water it still costs them.* Step aside, split them up, get them out of the water, or turn Tamm — any one of those still changes the sum.
 

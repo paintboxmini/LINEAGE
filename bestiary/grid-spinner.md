@@ -43,8 +43,8 @@
 | **Two Grid Spinners + 2 Wrackclaws** | ~100% | ~56 | 0.1 |
 | **Three Grid Spinners** | ~100% | ~56 | 0.1 |
 | **Four Grid Spinners** — *a brood come back* | ~99% | ~50 | 0.3 |
-| **The Wrack Mother at Ebb + a Grid Spinner** | ~65% | ~21 | 1.6 — *against ~89% for her without it* |
-| *the same with two Grid Spinners* | *~44%* | *~14* | *2.0* |
+| **The Wrack Mother at Ebb + a Grid Spinner** | ~63% | ~21 | 2.2 — *against ~86% for her without it* |
+| *the same with two Grid Spinners* | *~44%* | *~14* | *3.0* |
 
 **On their own they're nothing to this party, even four of them; they get bad behind something bigger.** *Every one of them spits a root, and Live Web makes every root cost 2.* **A Grid Spinner at the Mother's fight is the worst thing in the Run** — *her SWADDLE roots, and the web is live.* **Two there is more likely a wipe than not.**
 

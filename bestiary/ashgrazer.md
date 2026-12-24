@@ -53,8 +53,8 @@ A player gets rid of an Exhaust card, by any of the ways above. The vibration of
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
 | **Alpha + 3 Packgrazers**, party carrying no Exhaust | ~99% | ~50 | 0.2 |
-| **The same, 1 Exhaust each** | ~99% | ~50 | 0.2 |
-| **The same, 2 Exhaust each** | ~96% | ~43 | 0.5 |
+| **The same, 1 Exhaust each** | ~99% | ~50 | 0.3 |
+| **The same, 2 Exhaust each** | ~96% | ~43 | 0.7 |
 
 **The Exhaust they walk in with is the difficulty lever.** *At 2 Exhaust each it's ~96%; with nothing extra surfacing, it's back to ~99%.* **Against three generic characters it bites much harder** — *~75% at 1 each and ~51% at 2.* So a party that works out the Surge Rule and stops shedding Exhaust has most of the fight back. **A short rest before the Sink clears all of it** (`rules/card-glossary.md`, EXHAUST).
 

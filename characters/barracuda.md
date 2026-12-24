@@ -43,11 +43,11 @@
 | With him | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
 | **Alone** | ~100% | ~51 | 0.2 |
-| **+ 1 officer** | ~98% | ~43 | 0.5 |
-| **+ 2 officers** | **~83%** | ~30 | 1.1 |
-| + all 3 officers | ~47% | ~13 | 2.0 |
-| + 3 officers and 1 deckhand | ~28% | ~8 | 2.4 |
-| **Full strength: + 3 officers and 2 deckhands** | **~12%** | ~3 | 2.7 |
+| **+ 1 officer** | ~98% | ~43 | 0.6 |
+| **+ 2 officers** | **~83%** | ~30 | 1.4 |
+| + all 3 officers | ~47% | ~13 | 3.1 |
+| + 3 officers and 1 deckhand | ~28% | ~8 | 4.3 |
+| **Full strength: + 3 officers and 2 deckhands** | **~12%** | ~3 | 5.3 |
 
 **Full strength is Barracuda, all three officers and two deckhands** *(Drew, 2026-12-24)*. **It's a likely loss, the fight a party meets once and comes back from.** *The deckhands are there from the start, and nobody refills behind them: six is already the cap* (`bestiary/barracudas-crew.md`, Running them). *Until now full strength was him and the three officers, which was ~12–15% in November and had become a coin flip.*
 

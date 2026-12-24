@@ -7,11 +7,15 @@ and, where it has one, once without.
     python3 test_creature_wording.py
 """
 
+import random
 import unittest
 
+import fights
+import page_fights
 from engine import BACK, FRONT, set_table
 from testkit import MaxDice, Regression, card, fighter, foe, hit, plain, turn
 import engine
+from wheel import Wheel
 from cards import status_card
 
 
@@ -157,6 +161,60 @@ class CreatureWording(Regression):
         self.assertIn('EXHAUST', [c.name for c in it.discard])
         self.assertNotIn('WOUND', [c.name for c in it.discard])
         self.assertEqual(it.evade, 1)
+
+
+class BeddedIn(Regression):
+    """`bestiary/spooklight.md`: Armour 2 while it has not moved position
+    since the start of its last turn. The reward for moving one is that the
+    Armour is off for the very next hit."""
+
+    def one(self):
+        return page_fights.bedded_in(page_fights.glassgut)()(random.Random(1))
+
+    def test_8_20_moving_it_takes_the_armour_off_at_once(self):
+        it = self.one()
+        self.assertEqual(it.armour, 2)
+        it.set_position(BACK if it.position == FRONT else FRONT, forced=True)
+        self.assertEqual(it.armour, 0)
+
+    def test_8_21_a_move_that_is_stopped_leaves_it_on(self):
+        it = self.one()
+        it.rooted = 1
+        it.set_position(BACK if it.position == FRONT else FRONT, forced=True)
+        self.assertEqual((it.rooted, it.armour), (0, 2))
+
+    def test_8_22_it_settles_again_after_a_turn_standing_still(self):
+        it, you = self.one(), prey(position=BACK)
+        it.set_position(FRONT if it.position == BACK else BACK, forced=True)
+        it.staggered = 1                    # a turn spent doing nothing
+        turn(it, you)
+        self.assertEqual(it.armour, 2)
+
+
+class BroodCap(Regression):
+    """Drew, 2026-12-24: only Wrackclaws above 0 HP count towards the four."""
+
+    def calls(self, hps, down=False):
+        rng = random.Random(1)
+        boss = fights.mother(rng, 1)
+        out = [fights.wrackclaw(rng, i) for i in range(len(hps))]
+        for c, hp in zip(out, hps):
+            if hp <= 0:
+                c.take(c.hp, unpreventable=True)
+        if down:
+            boss.take(boss.hp, unpreventable=True)
+        engine.set_table([boss, *out])
+        boss.at_turn_start(boss, Wheel([boss, *out]), lambda *a: None, rng)
+        return len(engine.table()) - 1 - len(out)
+
+    def test_8_23_four_standing_is_the_cap(self):
+        self.assertEqual(self.calls([6, 6, 6, 6]), 0)
+
+    def test_8_25_she_calls_nobody_from_the_ground(self):
+        self.assertEqual(self.calls([], down=True), 0)
+
+    def test_8_24_one_on_the_ground_leaves_room(self):
+        self.assertEqual(self.calls([6, 6, 6, 0]), 1)
 
 
 if __name__ == '__main__':

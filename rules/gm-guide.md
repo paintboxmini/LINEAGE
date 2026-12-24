@@ -102,12 +102,12 @@ Three starting characters at nine stats each is 27. **How often they win**, agai
 | | They win |
 |---|---|
 | One Minotaur | 99% |
-| + 1 CTR 3 creature | 96% |
+| + 1 CTR 3 creature | 95% |
 | + 2 | 87% |
 | + 3 | 70% |
-| **+ 4** | **51%** |
-| + 5 | 31% |
-| Two Minotaurs | 56% |
+| **+ 4** | **53%** |
+| + 5 | 30% |
+| Two Minotaurs | 61% |
 
 **Total stats is what counts, near enough.** One Minotaur and four small things is 26 and an even fight; two Minotaurs is 28 and an even fight. *So bodies or bulk is a choice about feel:* **more bodies is pressure from every side, one big thing is a few hits that hurt.**
 
@@ -117,7 +117,7 @@ Three starting characters at nine stats each is 27. **How often they win**, agai
 
 **Party size moves the line harder than anything else.** A fourth character shifts every threshold by a full creature and sometimes two — two Harlocks against three starting characters is a 29% win; against four it is 77%. Recompute the number when a seat fills or empties, and **never carry an encounter built for four into a session where one player didn't show up.**
 
-**These figures are for any table: brand-new characters on random cards.** *A party with a few sessions behind it, playing cards picked to work together, is a good deal stronger: three Foulhauls are ~59% for three new characters and ~97% for the current party* (`bestiary/foulhaul.md`)*. A creature page says which of the two it was tested against.*
+**These figures are for any table: brand-new characters on random cards.** *A party with a few sessions behind it, playing cards picked to work together, is a good deal stronger: three Foulhauls are ~59% for three new characters and ~97% for the current party* (`bestiary/foulhaul.md`). *A creature page says which of the two it was tested against. Its Downs count every time somebody drops, so one person healed and dropped again is two.*
 
 *Calibration at a real table* *(Drew, 2026-11-19)*: **the party plays well above these numbers, and that was always expected.** *The simulated party never retreats, never uses the terrain, and has no ideas.* **Read a measured win rate as the floor for a table that plays well, not the forecast.** **Refined 2026-12-11 from the fight record** (`campaign/fight-record.md`): **in a straight fight the simulator and the table agree** — *the gap comes from what players do to a fight before and around the cards: ambush, terrain, explosives, allies, getting out.*
 
@@ -166,7 +166,7 @@ A session in Tales Untold typically has:
 
 That last one is important. Not every question needs an answer by session's end. Not every threat needs to be addressed. The world has things happening in it that aren't about the players — and occasionally reminding them of that makes the world feel much larger.
 
-**How lethal a session should be: about one character death in twenty** *(set 2026-09-22)*. Not one fight in twenty — **one session**, across however many fights that session holds. At one or two fights a sitting that works out around 2.5–5% per fight, and it is the number encounters get measured against (`combat-simulations/encounter_budget.py`).
+**How lethal a session should be: about one character death in twenty** *(set 2026-09-22)*. Not one fight in twenty — **one session**, across however many fights that session holds. At one or two fights a sitting that works out around 2.5–5% per fight. **The simulator can't check this one** *(2026-12-24)*: it stops when everybody is Down, before anybody decides what happens to them. *Count the deaths that happen at the table.*
 
 *It is a budget rather than a promise, and it is deliberately low.* **A campaign where the dice bury somebody every few months is tense; one where they do it every few weeks is a campaign nobody gets attached to.** Downs are a different matter and should be common — going down is the cost that teaches, and a party that has never seen one has not been in a real fight yet.
 
@@ -222,7 +222,7 @@ If something strange happens and you don't know why, you don't have to know why.
 *Re-measured after the simulator's repairs, and three things this section used to say came out differently.*
 
 - **The headcount cap was twice the party's number, and it is about two and a half.** It read *"six is the even fight and eight is a guaranteed wipe"* for CTR 3 creatures against three starting characters. Eight is the even fight and ten is close to a wipe.
-- **"Fewer stats, harder fight" is gone.** One Minotaur and four small things read as a 48% fight and two Minotaurs as 70%, so the advice was that extra bodies are harder than the same stats in one body. They come out level, 51% and 56%.
+- **"Fewer stats, harder fight" is gone.** One Minotaur and four small things read as a 48% fight and two Minotaurs as 70%, so the advice was that extra bodies are harder than the same stats in one body. They come out close, 53% and 61%.
 - **A lost fight averaged "two dead and one down".** The simulated creatures kept hitting whoever was already Down. They move on now (Drew's ruling, 2026-12-24), and a loss is almost always three Down and nobody dead.
 
 **The formula itself has held every time it's been checked**: 2026-09-18, 2026-10-03 when ties started landing the hit, 2026-12-23, and now.

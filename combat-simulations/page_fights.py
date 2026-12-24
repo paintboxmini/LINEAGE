@@ -13,6 +13,10 @@ run this and copy the lines that moved.
 The party is the one playing (`party.py`) unless a line says otherwise:
 "new x3" is three brand-new characters, which is what the GM guide means by
 any table. A floor, as ever: nobody retreats, uses the room or has an idea.
+
+`downs` is how many times somebody goes Down in a fight, so a character who is
+healed and dropped again is two. `any` is how many fights in a hundred have
+one at all.
 """
 
 import argparse
@@ -103,6 +107,8 @@ def minotaur(i=0, bond=False):
         c = sheet('minotaur', i)(rng)
 
         def start(who, wheel, log, rng):
+            if who.down:
+                return
             foes = [p for p in engine.table() if p.team != who.team
                     and p.alive() and not p.down and not p.is_object]
             for p in foes:
@@ -110,7 +116,7 @@ def minotaur(i=0, bond=False):
                     p.take(1, unpreventable=True, log=log)
             near = [p for p in foes if p.position == who.position
                     and not p.rooted and p.alive() and not p.down]
-            if near and not who.down:
+            if near:
                 p = rng.choice(near)
                 if d(10, rng) + d(10, rng) + max(p.body, p.soul) < 13:
                     fx.grant(p, 'rooted', log=log)
@@ -224,15 +230,26 @@ def in_water(maker, bonus=2):
 
 
 def bedded_in(maker):
-    """A Glassgut that hasn't moved since its last turn began has Armour 2."""
+    """Armour 2, gone the moment it changes position, and back once it has
+    ended a turn without moving since that turn began
+    (`bestiary/spooklight.md`)."""
     def make(i=0):
         def build(rng):
             c = maker(i)(rng)
 
-            def start(who, wheel, log, rng):
-                who.armour = 0 if who.moved_this_turn else 2
-            c.at_turn_start = start
-            c.armour = 2
+            c.armour += 2
+            settled = [True]
+
+            def moved():
+                if settled[0]:
+                    c.armour -= 2
+                    settled[0] = False
+
+            def end():
+                if not settled[0] and not c.moved_this_turn:
+                    c.armour += 2
+                    settled[0] = True
+            c.on_moved, c.at_turn_end = moved, end
             return c
         return build
     return make
@@ -385,13 +402,15 @@ def measure(job):
     at, runs, seed = job
     slug, label, foes, extra = FIGHTS[at]
     rng = random.Random(seed)
-    ended, hp, downs = [], 0, 0
+    ended, hp, downs, anybody = [], 0, 0, 0
     for _ in range(runs):
         r, h, dn, _ = fights.run(mix(foes), rng, **extra)
         ended.append(r)
         hp += h
         downs += dn
-    return slug, label, play.shares(ended), hp / runs, downs / runs
+        anybody += dn > 0
+    return (slug, label, play.shares(ended), hp / runs, downs / runs,
+            100 * anybody / runs)
 
 
 def main(argv=None):
@@ -404,16 +423,16 @@ def main(argv=None):
     jobs = [(i, args.runs, args.seed) for i, f in enumerate(FIGHTS)
             if not args.match or any(m.lower() in f[0] for m in args.match)]
     print(f'{args.runs} fights a row, seed {args.seed}.')
-    print(f'{"":<46} party wins  losses   draws  both Down  HP left  downs')
+    print(f'{"":<46} party wins  losses   draws  both Down  HP left  downs  any')
     last, began = None, time.time()
     with Pool(min(4, os.cpu_count() or 1)) as pool:
-        for slug, label, (won, lost, drawn, both), hp, downs \
+        for slug, label, (won, lost, drawn, both), hp, downs, anybody \
                 in pool.imap(measure, jobs):
             if slug != last:
                 print(f'\n{slug}')
                 last = slug
             print(f'  {label:<44} {won:9.1f}% {lost:6.1f}% {drawn:6.1f}% '
-                  f'{both:9.1f}% {hp:8.1f} {downs:6.2f}', flush=True)
+                  f'{both:9.1f}% {hp:8.1f} {downs:6.2f} {anybody:4.0f}', flush=True)
     print(f'\n{time.time() - began:.0f}s')
 
 

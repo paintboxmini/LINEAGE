@@ -62,10 +62,10 @@
 
 | How they play it | Party wins | Party HP left, of 63 | Downs | Hatchlings out, all told |
 |---|---|---|---|---|
-| **Break the sac at once** | ~99% | ~45 | 0.4 | ~1 |
-| **Hit the Spinner in round 1, then the sac once one hatches** — *the likely table* | ~94% | ~37 | 0.8 | ~2 |
-| **Kill the Spinner first, then the sac** | ~70% | ~23 | 1.5 | ~5 |
-| **Never touch the sac** | ~64% | ~28 | 1.3 | ~6 |
+| **Break the sac at once** | ~99% | ~45 | 0.5 | ~1 |
+| **Hit the Spinner in round 1, then the sac once one hatches** — *the likely table* | ~94% | ~37 | 0.9 | ~2 |
+| **Kill the Spinner first, then the sac** | ~70% | ~23 | 1.8 | ~5 |
+| **Never touch the sac** | ~64% | ~28 | 1.7 | ~6 |
 
 **The Spinner alone is easy** *(~100%, ~52 HP left)* — **it's a big pile of HP that mostly spits.** **The brood is the threat, and the sac is the answer.** *Make the sac obvious: describe the first hatching loudly.*
 

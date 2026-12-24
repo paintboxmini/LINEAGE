@@ -180,7 +180,7 @@
 
 ## How hard the fights are
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.** HP left is out of 63. **Three generic characters on random cards do far worse**: the Mother is ~48% at Ebb and ~41% at Flood for them. Her Water isn't in the test (`bestiary/wrack-mother.md`, Traits), so she plays a little harder than her row.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.** HP left is out of 63. **Three generic characters on random cards do far worse**: the Mother is ~46% at Ebb and ~25% at Flood for them. Her Water isn't in the test (`bestiary/wrack-mother.md`, Traits), so she plays a little harder than her row.*
 
 | Fight | Where | Party wins | HP left | Downs |
 |---|---|---|---|---|
@@ -188,15 +188,16 @@
 | **Five Wrackclaws** | the intake; wanderer | ~100% | ~59 | — |
 | **A Spinner + three Wrackclaws** | Room 4 | ~100% | ~57 | — |
 | **A Hauler + two Wrackclaws** | Room 8 | ~100% | ~55 | — |
-| **The Mutated Grid Spinner and its egg sac** — *turning on the sac once one hatches* | Room 14 | ~94% | ~37 | 0.8 |
-| *— breaking the sac at once · killing the Spinner first* | Room 14 | *~99% · ~70%* | *~45 · ~23* | *0.4 · 1.5* |
-| **A Hauler, a Spinner + two Wrackclaws** | Room 16 at Flood | ~99% | ~46 | 0.3 |
-| **The Wrack Mother** | Room 17 | **~89% at Ebb · ~81% at Flood** | ~32 · ~26 | 0.9 · 1.2 |
-| **The Mother + a grown Grid Spinner**, at Ebb | Room 17, *the egg sac left whole* | **~65%** | ~21 | 1.6 |
+| **The Mutated Grid Spinner and its egg sac** — *turning on the sac once one hatches* | Room 14 | ~94% | ~37 | 0.9 |
+| *— breaking the sac at once · killing the Spinner first* | Room 14 | *~99% · ~70%* | *~45 · ~23* | *0.5 · 1.8* |
+| **A Hauler, a Spinner + two Wrackclaws** | Room 16 at Flood | ~99% | ~46 | 0.4 |
+| **The Wrack Mother** | Room 17 | **~86% at Ebb · ~74% at Flood** | ~32 · ~23 | 1.3 · 1.9 |
+| *— clearing her Wrackclaws first, at Ebb · at Flood* | Room 17 | *~69% · ~4%* | *~28 · ~12* | *1.6 · 3.1* |
+| **The Mother + a grown Grid Spinner**, at Ebb | Room 17, *the egg sac left whole* | **~63%** | ~21 | 2.2 |
 
 **No single fight is the threat — the run of them is.** *Most cost a sixth to a third of the party's HP, and there are three short rests a day.*
 
-**A missing player is the biggest swing there is.** *Without Flint, the Loft drops to ~40%, Room 16 at Flood to ~77%, and the Mother at Ebb to ~42%. Without Caine it's ~25%, ~65% and ~40%. Without Code it's ~21%, ~65% and ~26%.* **The Loft and the Mother are fights for three.**
+**A missing player is the biggest swing there is.** *Without Flint, the Loft drops to ~40%, Room 16 at Flood to ~77%, and the Mother at Ebb to ~36%. Without Caine it's ~25%, ~65% and ~40%. Without Code it's ~21%, ~65% and ~25%.* **The Loft and the Mother are fights for three.**
 
 ---
 
@@ -414,11 +415,11 @@
 
 **A vast old-kingdom cistern, the floor gone under black water, web from the walls to the vault.** *In the middle, a heap of wrack and web. Then the web breathes.*
 
-**The Wrack Mother** (`bestiary/wrack-mother.md`). **Brood brings a Wrackclaw a turn, two at Flood, four out at most. In her water, 1d6 a turn until you climb out.**
+**The Wrack Mother** (`bestiary/wrack-mother.md`). **Brood brings a Wrackclaw a turn, two at Flood, four above 0 HP at most. In her water, 1d6 a turn until you climb out.**
 
 **The party's levers:** *fight her at Ebb · drain the cistern first* (Room 13) · *break the egg sac in the Loft* (Room 14).
 
-**If the egg sac in the Loft was left whole, the brood gets out** *(2026-12-21)* — *how fast they grow is the GM's call.* **One grown Grid Spinner in her fight is ~65% instead of ~89%** — *her SWADDLE roots, and the web is live* (`bestiary/grid-spinner.md`, How Hard). **Two is ~44% — more likely a wipe than not.** *The Mutated Grid Spinner itself never leaves its node.* **LONG BREATH and RUNNER'S VINEGAR are the answers on the shelf** — *one stops the water hurting, the other strips the Rooted before HELD UNDER* (`items/sunken-run-items.md`).
+**If the egg sac in the Loft was left whole, the brood gets out** *(2026-12-21)* — *how fast they grow is the GM's call.* **One grown Grid Spinner in her fight is ~63% instead of ~86%** — *her SWADDLE roots, and the web is live* (`bestiary/grid-spinner.md`, How Hard). **Two is ~44% — more likely a wipe than not.** *The Mutated Grid Spinner itself never leaves its node.* **LONG BREATH and RUNNER'S VINEGAR are the answers on the shelf** — *one stops the water hurting, the other strips the Rooted before HELD UNDER* (`items/sunken-run-items.md`).
 
 **Exits:** Room 16.
 

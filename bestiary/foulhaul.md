@@ -81,14 +81,14 @@ Rivermen call him **the Grandfather**, which is not affection. It is the ordinar
 | Encounter | Party wins | Party HP left, of 63 | Downs | Three new characters win |
 |---|---|---|---|---|
 | 1 Foulhaul | ~100% | ~58 | 0 | |
-| 2 Foulhauls | ~100% | ~51 | 0.1 | ~99% |
-| **3 Foulhauls** | **~97%** | ~37 | 0.7 | **~59%** |
-| **4 Foulhauls** | **~75%** | ~23 | 1.5 | ~17% |
-| 5 Foulhauls | ~40% | ~11 | 2.2 | |
-| The Grandfather alone | ~91% | ~39 | 0.7 | |
-| **Grandfather + 1** | **~56%** | ~18 | 1.8 | |
-| Grandfather + 2 | ~28% | ~9 | 2.4 | |
-| Grandfather + 3 | ~16% | ~6 | 2.6 | |
+| 2 Foulhauls | ~100% | ~51 | 0.2 | ~99% |
+| **3 Foulhauls** | **~97%** | ~37 | 1.1 | **~59%** |
+| **4 Foulhauls** | **~75%** | ~23 | 2.6 | ~17% |
+| 5 Foulhauls | ~40% | ~11 | 5.4 | |
+| The Grandfather alone | ~91% | ~39 | 0.8 | |
+| **Grandfather + 1** | **~56%** | ~18 | 3.2 | |
+| Grandfather + 2 | ~28% | ~9 | 4.9 | |
+| Grandfather + 3 | ~16% | ~6 | 6.1 | |
 
 *Reek is running, and so are their own cards. **Carries Off isn't**, so a real three-Foulhaul fight is tenser than its number: a Downed character is walking away. The Grandfather is fighting to the end here, which he never has to (The Offering, above).*
 

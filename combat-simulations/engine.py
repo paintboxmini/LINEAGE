@@ -302,6 +302,7 @@ class Combatant:
 
         self.in_cover = False     # Cover Evade: persistent, never spent
         self.down = False
+        self.collapses = 0           # times Down this fight
         # Healed above 0 and still on the ground: standing costs the Action
         # (`rules/combat.md`, Standing Up). Kept apart from `down` because
         # the two answer different questions — a side whose last member is
@@ -328,6 +329,8 @@ class Combatant:
         # sac hatching. A callable taking (who, wheel, log, rng), set by
         # whoever builds the fight (`fights.py`).
         self.at_turn_start = None
+        self.at_turn_end = None
+        self.on_moved = None         # called when their position changes
 
         # Damage modifiers that outlive the exchange that granted them —
         # CALLED SHOT against one target, ATTUNE on one colour, CLIMB while
@@ -420,6 +423,8 @@ class Combatant:
         self.moved_this_turn = self.ever_moved = True
         if log:
             log(f'  {self.name} moves to the {dest}.')
+        if self.on_moved is not None:
+            self.on_moved()
         self.break_anchors(log=log, reason='moved')
 
         # THINK TWICE: the move is legal and it costs. Charged after the
@@ -811,6 +816,7 @@ class Combatant:
 
     def collapse(self, log=None):
         self.down = True
+        self.collapses += 1
         self.prone = False
         if log:
             log(f'{self.name} Collapses.')

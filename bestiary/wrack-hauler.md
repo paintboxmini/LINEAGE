@@ -37,8 +37,8 @@
 |---|---|---|---|
 | **One Hauler** | ~100% | ~58 | — |
 | **Hauler + 2 Wrackclaws** | ~100% | ~55 | — |
-| **Two Haulers** | ~100% | ~48 | 0.3 |
-| **Two Haulers, Code and Caine alone** | ~93% | ~21 of 38 | 0.5 — *strong* |
+| **Two Haulers** | ~100% | ~48 | 0.4 |
+| **Two Haulers, Code and Caine alone** | ~93% | ~21 of 38 | 0.9 — *strong* |
 
 *Three generic characters on random cards: two Haulers are ~94%, with ~36 left.*
 

@@ -13,6 +13,10 @@ approximated.
 
 Read a number here as a floor (`rules/gm-guide.md`, How many of them). The
 party never retreats, never uses the room, and has no ideas.
+
+`downs` is how many times somebody goes Down in a fight, so a character who is
+healed and dropped again is two. `any` is how many fights in a hundred have
+one at all.
 """
 
 import argparse
@@ -109,14 +113,17 @@ MOTHER = ('DRAW IN', 'NAILED', 'VEIL', 'TAINT', 'UNRAVEL', 'HELD UNDER',
 
 def mother(rng, a_turn=0):
     """The Wrack Mother. Brood: `a_turn` Wrackclaws at the start of each of
-    her turns, never more than four out (`bestiary/wrack-mother.md`)."""
+    her turns, never more than four above 0 HP (`bestiary/wrack-mother.md`;
+    Drew, 2026-12-24)."""
     c = creature('The Wrack Mother', (5, 7, 6), MOTHER, rng, hp=48)
     born = [100]
 
     def brood(who, wheel, log, rng):
+        if who.down:
+            return
         for _ in range(a_turn):
             out = sum(1 for f in engine.table()
-                      if f.name.startswith('Wrackclaw') and f.alive())
+                      if f.name.startswith('Wrackclaw') and f.hp > 0)
             if out >= 4:
                 return
             born[0] += 1
@@ -173,11 +180,22 @@ def _aim_at_the_sac(member, sac, boss, plan):
     member._agent._pick_target = lambda me, options: pick(options)
 
 
+def _go_first_for(member, name):
+    """The party deals with one kind of enemy before it looks at the rest."""
+    ordinary = member._agent._weakest
+
+    def pick(options):
+        return ordinary([o for o in options if o.name.startswith(name)]
+                        or options)
+    member._agent._weakest = pick
+    member._agent._pick_target = lambda me, options: pick(options)
+
+
 def run(foes, rng, names=real.NAMES, warned=False, stand_ins=False, sac=None,
-        log=None, new=0):
+        log=None, new=0, first=None):
     """One fight. `foes` builds the other side fresh from an rng. Returns how
-    it ended (`play.ENDINGS`), the party's HP left, how many were Down, and how
-    many hatchlings there had been.
+    it ended (`play.ENDINGS`), the party's HP left, how many times somebody went
+    Down, and how many hatchlings there had been.
 
     `new` sends in that many brand-new characters instead (`budget.NEW_PARTY`).
     A creature with `meets` set gets to see the party before anyone rolls."""
@@ -203,6 +221,9 @@ def run(foes, rng, names=real.NAMES, warned=False, stand_ins=False, sac=None,
     if clock is not None:
         for c in side:
             _aim_at_the_sac(c, clock, other[0], sac or 'once one hatches')
+    if first:
+        for c in side:
+            _go_first_for(c, first)
     everyone = side + other
     rolled = [(d(6, rng) + c.soul, c.soul, c.team == 'party', c)
               for c in everyone if c is not clock]
@@ -213,7 +234,7 @@ def run(foes, rng, names=real.NAMES, warned=False, stand_ins=False, sac=None,
     result = play.run(side, other, wheel, log or (lambda *a: None), rng,
                       max_rounds=30, prepared=('party',) if warned else ())
     return (result, sum(max(0, c.hp) for c in side),
-            sum(1 for c in side if c.down),
+            sum(c.collapses for c in side),
             sum(1 for c in engine.table() if c.name.startswith('Hatchling')))
 
 
@@ -262,6 +283,12 @@ FIGHTS = [
     ('The Mother, no brood', mother, {}),
     ('The Mother at Ebb, one a turn', lambda r: mother(r, 1), {}),
     ('The Mother at Flood, two a turn', lambda r: mother(r, 2), {}),
+    ('The Mother at Ebb, clearing the Wrackclaws first',
+     lambda r: mother(r, 1), {'first': 'Wrackclaw'}),
+    ('The Mother at Flood, clearing the Wrackclaws first',
+     lambda r: mother(r, 2), {'first': 'Wrackclaw'}),
+    ('The Mother at Flood + a Spinner',
+     mix(lambda r: mother(r, 2), spinner), {}),
     ('The Mother at Ebb + a Spinner',
      mix(lambda r: mother(r, 1), spinner), {}),
     ('The Mother at Ebb + a Grid Spinner',
@@ -282,14 +309,16 @@ def measure(job):
     _, foes, extra = next(f for f in FIGHTS if f[0] == label)
     rng = random.Random(seed)
     results = []
-    hp = downs = hatched = 0
+    hp = downs = anybody = hatched = 0
     for _ in range(runs):
         r, h, dn, ht = run(mix(foes), rng, **{**options, **extra})
         results.append(r)
         hp += h
         downs += dn
+        anybody += dn > 0
         hatched += ht
-    return label, play.shares(results), hp / runs, downs / runs, hatched / runs
+    return (label, play.shares(results), hp / runs, downs / runs,
+            100 * anybody / runs, hatched / runs)
 
 
 def main(argv=None):
@@ -310,13 +339,13 @@ def main(argv=None):
     print(f"{', '.join(names)}. {args.runs} fights a row, seed {args.seed}"
           + (', one Ongoing Effect set up first' if args.warned else '')
           + (', stand-ins' if args.stand_ins else '') + '.')
-    print(f'{"":<40} party wins  losses   draws  both Down  HP left  downs  '
-          'hatched')
+    print(f'{"":<50} party wins  losses   draws  both Down  HP left  downs  '
+          'any  hatched')
     with Pool(min(4, os.cpu_count() or 1)) as pool:
-        for label, (won, lost, drawn, both), hp, downs, hatched \
+        for label, (won, lost, drawn, both), hp, downs, anybody, hatched \
                 in pool.imap(measure, jobs):
-            print(f'{label:<40} {won:9.1f}% {lost:6.1f}% {drawn:6.1f}% '
-                  f'{both:9.1f}% {hp:8.1f} {downs:6.2f}'
+            print(f'{label:<50} {won:9.1f}% {lost:6.1f}% {drawn:6.1f}% '
+                  f'{both:9.1f}% {hp:8.1f} {downs:6.2f} {anybody:4.0f}'
                   + (f' {hatched:8.1f}' if hatched else ''), flush=True)
 
 
