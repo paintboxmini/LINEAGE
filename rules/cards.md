@@ -113,7 +113,7 @@ The crossovers are deliberate and worth keeping: Red still body-blocks for the p
 
 ### The Attack line
 
-**The Attack line can carry more than the die.** Most cards read `Body + d8` and stop there, but the line legitimately holds anything that changes the roll or is paid to make it: a conditional bonus die (RHYTHM BREAK's `+1d6` against someone who moved, TRACE's `+2d6`, PIECE TOGETHER's discard-for-`+1d6`), a second hit (TWIN STRIKE's `(Soul + d4) x 2`; `rules/combat.md`, An attack that hits twice), or an HP cost (REPAY's `Pay 3 HP`). OVERCOMMIT puts a whole status there — `Gain Vulnerable` — which stretches the convention furthest.
+**The Attack line can carry more than the die.** Most cards read `Body + d8` and stop there, but the line legitimately holds anything that changes the roll or is paid to make it: a conditional bonus die (RHYTHM BREAK's `+1d6` against someone who moved, TRACE's `+2d6`, PIECE TOGETHER's discard-for-`+1d6`), a second hit (TWIN STRIKE's `Soul + d4, twice`; `rules/combat.md`, An attack that hits twice), or an HP cost (REPAY's `Pay 3 HP`). OVERCOMMIT puts a whole status there — `Gain Vulnerable` — which stretches the convention furthest.
 
 **REPAY's HP and OVERCOMMIT's Vulnerable are both prices, and you pay them when the card is revealed, whether the attack wins or loses** *(OVERCOMMIT: Drew, 2026-12-24)*.
 

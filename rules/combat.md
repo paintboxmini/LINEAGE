@@ -449,5 +449,5 @@ The GM may declare instant death at any point if the fiction demands it — a be
 
 ### Damage Pipeline — an attack that hits twice
 
-*TWIN STRIKE's `x 2` could be read as one hit doubled or as two hits* (`cards/green-soul.md`). **Drew ruled two hits, with Armour taken off each, to fit what the card is meant to be** (2026-12-24). *Against Armour 2 with Soul 3 it does 4 to 10, where one doubled hit would do 6 to 12. The rest of the ruling keeps it to one attack, so everything else is only counted once.*
+*TWIN STRIKE read `(Soul + d4) x 2` until 2026-12-24, which could mean one hit doubled or two hits. It now reads `Soul + d4, twice`* (`cards/green-soul.md`). **Drew ruled two hits, with Armour taken off each, to fit what the card is meant to be** (2026-12-24). *Against Armour 2 with Soul 3 it does 4 to 10, where one doubled hit would do 6 to 12. The rest of the ruling keeps it to one attack, so everything else is only counted once.*
 <!-- print:skip-end -->

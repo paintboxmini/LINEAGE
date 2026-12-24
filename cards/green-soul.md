@@ -146,7 +146,7 @@ Range: Both
 
 **TWIN STRIKE**
 GREEN — SOUL
-Attack: (Soul + d4) x 2
+Attack: Soul + d4, twice
 Effect: None
 Defense Effect: Target enemy gains Weak
 Range: Melee

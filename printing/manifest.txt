@@ -21,7 +21,7 @@
 # means that sheet moved and its PDF is stale.
 
   card-print-briarwatch           20 cards  6207a36c44b0
-  card-print-core                169 cards  7a2c83a1980e
+  card-print-core                169 cards  b34da34de999
   card-print-items-field           3 cards  ef40ebba8753
   card-print-items                15 cards  28b4c9c585c6
   card-print-mason                 6 cards  c34e16ee7f6b
@@ -35,5 +35,5 @@
   card-print-washed-ashore        12 cards  e283d0331e64
   character-sheets                4 sheets  39b0a7b322a9
   packet                       14 sections  a82160600adf
-  play-reference               46 sections  abfbba604edb
+  play-reference               46 sections  6198fb2fa2d7
   turn-guide                    4 sections  03b6f2924781

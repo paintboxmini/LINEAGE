@@ -80,7 +80,7 @@ class Card:
 def _die_of(attack_text):
     """Largest die named in an Attack line, as an int. 'Soul + d6' -> 6.
 
-    Cards like TWIN STRIKE read '(Soul + d4) x 2'; the multiplier is part of
+    Cards like TWIN STRIKE read 'Soul + d4, twice'; the second hit is part of
     the effect text a player applies, not something the die size captures.
     """
     dice = [int(d) for d in re.findall(r'd(\d+)', attack_text or '')]
