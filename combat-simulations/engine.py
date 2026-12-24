@@ -172,6 +172,7 @@ class Combatant:
         # Everything waiting on an event: Anchored, reactions, restrictions.
         self.pending = []
 
+        self.hp_extra = 0        # a boss's own HP total, over the formula
         self.hp = self.max_hp
 
         # Every shuffle this combatant ever makes comes from here. Using the
@@ -500,8 +501,17 @@ class Combatant:
         Derived on read, never stored. rules/invariants.md, Confirmed:
         caching this and failing to invalidate it on a stat change is the
         named bug, so there is nothing here to invalidate.
+
+        A boss may carry its own total instead (`CLAUDE.md`, Derived math).
+        That is held as the difference, so losing a stat still costs it what
+        that stat was worth (`rules/card-glossary.md`, Stat Change).
         """
-        return 4 * self.body + self.mind + self.soul
+        return 4 * self.body + self.mind + self.soul + self.hp_extra
+
+    def carry_hp(self, total):
+        """Give a boss the HP total on its sheet."""
+        self.hp_extra += total - self.max_hp
+        self.hp = self.max_hp
 
     @property
     def hand_size(self):

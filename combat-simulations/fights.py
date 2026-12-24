@@ -30,16 +30,6 @@ from engine import BACK, FRONT, Combatant, d
 from wheel import Wheel
 
 
-class Boss(Combatant):
-    """A boss may carry a custom HP pool instead of the formula's, stated on
-    its sheet (`CLAUDE.md`, Derived math)."""
-    pool = 0
-
-    @property
-    def max_hp(self):
-        return self.pool
-
-
 _CARDS = {}
 
 
@@ -51,11 +41,13 @@ def _card(name):
 
 
 def creature(name, st, deck, rng, position=FRONT, armour=0, hp=0):
-    """`st` is Mind / Body / Soul; `deck` is card names."""
-    kind = type('Boss', (Boss,), {'pool': hp}) if hp else Combatant
-    c = kind(name, mind=st[0], body=st[1], soul=st[2],
-             deck=[_card(n) for n in deck], position=position, team='foes',
-             rng=rng)
+    """`st` is Mind / Body / Soul; `deck` is card names; `hp` is a boss's own
+    total, if its page states one."""
+    c = Combatant(name, mind=st[0], body=st[1], soul=st[2],
+                  deck=[_card(n) for n in deck], position=position,
+                  team='foes', rng=rng)
+    if hp:
+        c.carry_hp(hp)
     c._agent = SimpleAI(rng)
     c.armour = armour
     return c
@@ -162,15 +154,6 @@ def egg_sac(rng):
 
 # ---- running one --------------------------------------------------------
 
-def _live_web(who, wheel, log, rng):
-    """Anyone Rooted takes 2 at the start of their turn while a Grid Spinner
-    is up, unpreventable (`bestiary/grid-spinner.md`)."""
-    if who.rooted and any(getattr(f, 'live_web', False) and f.alive()
-                          and not f.down for f in engine.table()):
-        log(f'  The web bites {who.name}.')
-        who.take(2, unpreventable=True, log=log)
-
-
 def _aim_at_the_sac(member, sac, boss, plan):
     """How the party handles the egg sac, which is a choice the page is
     about rather than something to leave to a default."""
@@ -204,9 +187,7 @@ def run(foes, rng, names=real.NAMES, warned=False, stand_ins=False, sac=None,
     else:
         side = real.party(rng, names)
     other = foes(rng)
-    if any(getattr(f, 'live_web', False) for f in other):
-        for c in side:
-            c.at_turn_start = _live_web
+    budget.string_the_web(side, other)
     clock = next((f for f in other if f.name == 'The egg sac'), None)
     if clock is not None:
         for c in side:

@@ -75,36 +75,7 @@ KNOWN_GAPS = {
     '3.20 weak': 'TWIN STRIKE hits once',
     '3.20 resist': 'TWIN STRIKE hits once',
     '3.20 vulnerable': 'TWIN STRIKE hits once',
-}
 
-
-def _gaps(number, why, slugs):
-    for slug in slugs.split():
-        KNOWN_GAPS[f'{number} {slug}'] = why
-
-
-_gaps('4.1', "a boss's own HP total is ignored",
-      'mutated-grid-spinner root-heart the-patient-host wrack-mother')
-_gaps('4.2', 'Armour on the page is never put on',
-      'blowback-beetle bone-collector delve-roller gluttony-abomination gowra '
-      'stiltjaw trisect wrack-hauler')
-_gaps('4.3', 'random cards stand in for the blank deck',
-      'blowback-beetle bone-collector borrower briar-scratcher briarbundles '
-      'briarwatch-jackalope chitterer corrupted-bather delve-roller duskwick '
-      'flapjack-octopus flower-snake fogcaller foulhaul gene-thief-tardigrade '
-      'gollop kiwi-bird minotaur muirn-hunter ocellus phase-leach redjaw '
-      'rootstalker shockquills skeinwing spooklight stiltjaw stonecoil '
-      'the-descended tollbird toughs void-runner wall-reader wallows-slime '
-      'wrack-hauler wrack-spinner')
-_gaps('4.4', 'random cards stand in for the written deck',
-      'alignment-marshal ashgrazer fermata gluttony-abomination gowra '
-      'grid-spinner hullback mutated-grid-spinner the-first-bundle '
-      'the-patient-host tithe-engine trisect weeping-wolf wrack-mother')
-
-KNOWN_GAPS.update({
-    '4.5': "the Minotaur's own cards live in a file of another name",
-    '4.8': 'one tool gives the Hauler its Armour and deck, the other does not',
-    '4.9': 'the sweep leaves Live Web off',
 
 
 
@@ -123,7 +94,7 @@ KNOWN_GAPS.update({
     '7.15': "a creature that can't attack loses its whole Action",
     '7.17': 'creatures never think of a Rushdown',
     '7.18': 'creatures never think of a Rushdown on a Quick',
-})
+}
 
 SEEN = {}     # number -> test id, filled as the test classes are built
 

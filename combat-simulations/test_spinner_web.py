@@ -9,6 +9,7 @@ import random
 import unittest
 
 import effects as fx
+import encounter_budget as budget
 import engine
 import fights
 from engine import BACK, FRONT
@@ -74,7 +75,7 @@ class LiveWeb(Regression):
     def bitten(self, *spinners, agent=None, **state):
         """Somebody starts a turn with these Spinners about."""
         target = fighter(agent=agent, **state)
-        target.at_turn_start = fights._live_web
+        target.at_turn_start = budget.live_web
         turn(target, *spinners)
         return target, target.max_hp - target.hp
 
@@ -115,7 +116,7 @@ class LiveWeb(Regression):
 
     def test_2_13_web_line_then_the_bite(self):
         target = fighter(body=20)
-        target.at_turn_start = fights._live_web
+        target.at_turn_start = budget.live_web
         spinner = self.spinner()
         hit(spinner, target, 'WEB LINE')
         before = target.hp

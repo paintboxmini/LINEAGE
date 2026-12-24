@@ -38,6 +38,7 @@ import re
 import sys
 
 import cards as cardlib
+import engine
 import play
 from engine import BACK, FRONT, Combatant, d
 from agents import SimpleAI
@@ -71,6 +72,60 @@ def stat_block(path):
     return dict(mind=int(g['m2']), body=int(g['b2']), soul=int(g['s2']))
 
 
+# Armour that is on from the start is stated at the head of a line: "Armour 2.",
+# "**Trait — Shell:** Armour 1, permanently." Armour that arrives later or
+# hangs on a condition is written inside a sentence, and is left out
+# (Drew, 2026-12-24: only if the page has it on from the start).
+ARMOUR = re.compile(r'(?m)^(?:\*\*)?(?:Trait — (?:[^*\n]*?:\*\*\s*)?)?'
+                    r'(?:\*\*)?Armour (\d+)(?=[.,:*\n]|\s*$)')
+NAME = r"[A-Z][A-Z'’\- ]+[A-Z]"
+_CARDS = {}
+
+
+def read_page(path):
+    """HP, Armour and deck from the first stat block on a page, as arguments
+    for `make`. Anything the page doesn't state is left out.
+
+    **A page with a Blank deck line runs from blanks**: one card per colour, as
+    many copies as that colour's stat. Everything else runs the deck written
+    out on its Deck line (`rules/gm-guide.md`, Running simple creatures from a
+    blank deck). A page that names no cards gives no deck, and `make` falls
+    back on its signature cards and a random fill.
+    """
+    if not _CARDS:
+        for c in cardlib.load():
+            _CARDS.setdefault(c.name, c)
+    with open(path, encoding='utf-8') as fh:
+        text = fh.read()
+    blocks = list(STATS.finditer(text))
+    text = text[blocks[0].start():
+                blocks[1].start() if len(blocks) > 1 else None]
+    out = {}
+
+    hp = re.search(r'HP (\d+)', text.split('\n')[0])
+    if hp:
+        out['hp'] = int(hp[1])
+    armour = ARMOUR.search(text)
+    if armour:
+        out['armour'] = int(armour[1])
+
+    blank = re.search(r'\*\*Blank deck[^\n]*', text)
+    deck = re.search(r'\*\*Deck \(\d+[^\n]*', text)
+    if blank:
+        names = re.findall(rf'(?:Blue|Red|Green) — ({NAME})', blank[0])
+    elif deck:
+        names = re.findall(NAME, deck[0])
+    else:
+        return out
+    named = [_CARDS[n] for n in names if n in _CARDS]
+    if blank or 'blanks only' in deck[0].lower():
+        st = stat_block(path)
+        named = [c for c in named for _ in range(st[c.stat.lower()])]
+    if named:
+        out['deck'] = named
+    return out
+
+
 def find(slug):
     """A creature by slug, from bestiary/ first and then characters/."""
     for folder in ('bestiary', 'characters'):
@@ -82,8 +137,12 @@ def find(slug):
     return None, None
 
 
-def make(name, st, pool, position, team, rng, sig=None, colors=None):
-    """Build the creature, signatures first and the rest filled by colour.
+def make(name, st, pool, position, team, rng, sig=None, colors=None,
+         deck=None, armour=0, hp=None):
+    """Build the creature. `deck`, `armour` and `hp` are what its page says
+    (`read_page`).
+
+    Without a `deck`: signatures first and the rest filled by colour.
 
     The fill used to be `sig + deck[len(sig):]` — prepend the signatures and
     keep the tail of a correctly-coloured random deck. That silently broke
@@ -105,19 +164,23 @@ def make(name, st, pool, position, team, rng, sig=None, colors=None):
     way to measure whether the mechanic paying for that imbalance actually
     pays for it. Deck size still comes out of the counts given.
     """
-    sig = list(sig or ())
-    want = dict(colors) if colors else {
-        'RED': st['body'], 'BLUE': st['mind'], 'GREEN': st['soul']}
-    for c in sig:
-        want[c.color] = want.get(c.color, 0) - 1
-    deck = list(sig)
-    for color, n in want.items():
-        if n <= 0:
-            continue
-        avail = [c for c in pool if c.color == color and c not in deck]
-        deck += rng.sample(avail, min(n, len(avail)))
+    if deck is None:
+        sig = list(sig or ())
+        want = dict(colors) if colors else {
+            'RED': st['body'], 'BLUE': st['mind'], 'GREEN': st['soul']}
+        for c in sig:
+            want[c.color] = want.get(c.color, 0) - 1
+        deck = list(sig)
+        for color, n in want.items():
+            if n <= 0:
+                continue
+            avail = [c for c in pool if c.color == color and c not in deck]
+            deck += rng.sample(avail, min(n, len(avail)))
     c = Combatant(name, body=st['body'], mind=st['mind'], soul=st['soul'],
                   deck=deck, position=position, team=team, rng=rng)
+    c.armour = armour
+    if hp is not None:
+        c.carry_hp(hp)
     c._agent = SimpleAI(rng)
     return c
 
@@ -127,8 +190,8 @@ _WORDS = {'two': 2, 'three': 3, 'four': 4}
 
 def traits_from(path):
     """The Traits the engine has to be told about, read off the sheet's own
-    prose so the markdown stays the source: "takes two Actions each turn"
-    and "cannot gain Blind"."""
+    prose so the markdown stays the source: "takes two Actions each turn",
+    "cannot gain Blind", and Live Web."""
     with open(os.path.join(REPO, path), encoding='utf-8') as fh:
         text = fh.read()
     out = {}
@@ -138,11 +201,29 @@ def traits_from(path):
     banned = {s.lower() for s in re.findall(r'cannot gain (\w+)', text, re.I)}
     if banned:
         out['cannot_gain'] = banned
+    if '**Trait — Live Web' in text:
+        out['live_web'] = True
     return out
 
 
+def live_web(who, wheel, log, rng):
+    """Anyone Rooted takes 2 at the start of their turn while a Grid Spinner
+    is up, unpreventable (`bestiary/grid-spinner.md`)."""
+    if who.rooted and any(getattr(f, 'live_web', False) and f.alive()
+                          and not f.down for f in engine.table()):
+        log(f'  The web bites {who.name}.')
+        who.take(2, unpreventable=True, log=log)
+
+
+def string_the_web(party, foes):
+    """If any of them carries Live Web, the party has to live with it."""
+    if any(getattr(f, 'live_web', False) for f in foes):
+        for c in party:
+            c.at_turn_start = live_web
+
+
 def one_fight(foe_st, count, pool, rng, foe_sig=None, running_hot=False,
-              traits=None, ours=False):
+              traits=None, ours=False, page=None):
     if ours:
         import party as real
         party = real.party(rng)
@@ -152,12 +233,14 @@ def one_fight(foe_st, count, pool, rng, foe_sig=None, running_hot=False,
     foes = []
     for i in range(count):
         f = make(f'foe{i+1}', foe_st, pool,
-                 FRONT if i % 2 == 0 else BACK, 'foes', rng, sig=foe_sig)
+                 FRONT if i % 2 == 0 else BACK, 'foes', rng, sig=foe_sig,
+                 **(page or {}))
         if running_hot:
             _arm_running_hot(f)
         for k, v in (traits or {}).items():
             setattr(f, k, set(v) if isinstance(v, set) else v)
         foes.append(f)
+    string_the_web(party, foes)
 
     everyone = party + foes
     rolled = [(d(6, rng) + c.soul, c.soul, c.team == 'party', c) for c in everyone]
@@ -197,8 +280,9 @@ def sweep(slug, pool, runs, max_count, seed, ours=False):
         sig = None  # creature with no signature cards; core fill only
     hot = slug == 'harlock'
     traits = traits_from(src)
+    page = read_page(os.path.join(REPO, src))
     total = sum(st.values())
-    hp = 4 * st['body'] + st['soul'] + st['mind']
+    hp = page.get('hp', 4 * st['body'] + st['soul'] + st['mind'])
     label = f"{slug}  (M{st['mind']}/B{st['body']}/S{st['soul']}, HP {hp}, CTR {total})"
     print(f'\n{label}')
     print(f'  {"n":>2}  {"party wins":>10}  {"losses":>7}  {"draws":>6}  '
@@ -209,7 +293,7 @@ def sweep(slug, pool, runs, max_count, seed, ours=False):
         hps = downs = deaths = 0
         for _ in range(runs):
             r, h, dn, dd = one_fight(st, n, pool, rng, foe_sig=sig, running_hot=hot,
-                                     traits=traits, ours=ours)
+                                     traits=traits, ours=ours, page=page)
             results.append(r)
             hps += h
             downs += dn

@@ -130,6 +130,13 @@ class CreaturePages(Regression):
                        random.Random(1))
         self.assertEqual(me.max_hp - me.hp, 2)
 
+    def test_4_11_a_boss_still_pays_for_a_lost_stat(self):
+        """Its own HP total, and a point of Body is still worth 4 of it
+        (`rules/card-glossary.md`, Stat Change)."""
+        boss = fights.mother(random.Random(1))
+        boss.body -= 1
+        self.assertEqual(boss.max_hp, PAGE['wrack-mother'].hp - 4)
+
     def test_4_10_extra_actions_and_what_it_cannot_gain(self):
         wolf = swept('weeping-wolf')
         self.assertEqual((wolf.actions_per_turn, wolf.cannot_gain),
