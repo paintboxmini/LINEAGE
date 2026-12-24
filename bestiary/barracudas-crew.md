@@ -22,6 +22,8 @@
 
 **Six at a time, refilled from the reserve, one shared deck for the deckhands** (`rules/gm-guide.md`, Running a crowd). *Barracuda's officers can share a second deck; he keeps his own.*
 
+**His full-strength fight is six bodies: Barracuda, the three officers and two deckhands** *(Drew, 2026-12-24)* — *no refills in that one; it's already a likely loss* (`characters/barracuda.md`, How hard he is).
+
 **Wounds:** **JAGGED RAPIER shuffles one into the defender's deck when it deals damage**, and that is all a pirate can do. *The captain is worse* (`characters/barracuda.md`, Stats).
 
 ## Now: the Red Fisher's crew *(session six; Drew, 2026-12-05)*

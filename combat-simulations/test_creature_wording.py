@@ -12,6 +12,7 @@ import unittest
 from engine import BACK, FRONT, set_table
 from testkit import MaxDice, Regression, card, fighter, foe, hit, plain, turn
 import engine
+from cards import status_card
 
 
 def beast(**kw):
@@ -128,6 +129,34 @@ class CreatureWording(Regression):
         hit(it, you, 'BOARDING ACTION')
         self.assertEqual((it.position, you.position, it.thorns),
                          (FRONT, FRONT, 2))
+
+    def test_8_16_drag_pulls_or_hits_harder(self):
+        near, far = prey(), prey(position=BACK)
+        more = hit(beast(position=BACK), near, 'DRAG')
+        less = hit(beast(), far, 'DRAG')
+        self.assertEqual((more - less, far.position), (2, FRONT))
+
+    def test_8_17_the_stonecoil_punishes_moving(self):
+        for name, extra in (('COIL LATCH', 2), ('STILL GROUND', 1)):
+            still, moved = prey(), prey()
+            moved.moved_this_turn = True
+            self.assertEqual(hit(beast(), moved, name)
+                             - hit(beast(), still, name), extra, name)
+
+    def test_8_18_vibration_lock_needs_the_match(self):
+        for top, blind in (('STRIKE', 1), ('PATIENCE', 0)):
+            you = prey()
+            you.deck = [card(top)]
+            hit(beast(), you, 'VIBRATION LOCK', plain('RED'))
+            self.assertEqual((you.blind, len(you.deck)), (blind, 1), top)
+
+    def test_8_19_shed_skin_destroys_a_wound_and_only_a_wound(self):
+        it = beast()
+        it.discard = [status_card('EXHAUST'), status_card('WOUND')]
+        hit(it, prey(), 'SHED SKIN')
+        self.assertIn('EXHAUST', [c.name for c in it.discard])
+        self.assertNotIn('WOUND', [c.name for c in it.discard])
+        self.assertEqual(it.evade, 1)
 
 
 if __name__ == '__main__':

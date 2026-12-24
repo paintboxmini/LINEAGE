@@ -25,7 +25,7 @@
   card-print-items-field           3 cards  ef40ebba8753
   card-print-items                15 cards  28b4c9c585c6
   card-print-mason                 6 cards  c34e16ee7f6b
-  card-print-nest                 53 cards  d6b8a0b44fe1
+  card-print-nest                 53 cards  376db6861a3a
   card-print-oracle-1             21 cards  7b5bf7f39632
   card-print-oracle-2             21 cards  9201a784bb84
   card-print-oracle-3             21 cards  4c636f088c0b

@@ -45,11 +45,13 @@
 | **Alone** | ~100% | ~51 | 0.2 |
 | **+ 1 officer** | ~98% | ~43 | 0.5 |
 | **+ 2 officers** | **~83%** | ~30 | 1.1 |
-| **+ all 3 officers** | **~47%** | ~13 | 2.0 |
+| + all 3 officers | ~47% | ~13 | 2.0 |
 | + 3 officers and 1 deckhand | ~28% | ~8 | 2.4 |
-| + 3 officers and 2 deckhands | ~12% | ~3 | 2.7 |
+| **Full strength: + 3 officers and 2 deckhands** | **~12%** | ~3 | 2.7 |
 
-**The officers are the dial, not his HP.** **Him and all three is meant to be a likely loss, the fight a party meets once and comes back from.** *It was in November (15% at HP 30, 12% at HP 40); against the party now it's a coin flip. Two of his deckhands in the fight as well put it back where it was* (`bestiary/barracudas-crew.md`). **Two officers is the strong fight.** *The simulated party never stops to tear a Wound out of its hand, and has none of Kevin's loads or drinks.* *Every officer the party drops before he arrives, or keeps busy elsewhere, moves it a row up.*
+**Full strength is Barracuda, all three officers and two deckhands** *(Drew, 2026-12-24)*. **It's a likely loss, the fight a party meets once and comes back from.** *The deckhands are there from the start, and nobody refills behind them: six is already the cap* (`bestiary/barracudas-crew.md`, Running them). *Until now full strength was him and the three officers, which was ~12–15% in November and had become a coin flip.*
+
+**His people are the dial, not his HP.** **Two officers is the strong fight.** *The simulated party never stops to tear a Wound out of its hand, and has none of Kevin's loads or drinks.* *Every officer the party drops before he arrives, or keeps busy elsewhere, moves it a row up.*
 
 **He sails under the Guild** *(implied, Drew, 2026-11-17)* — **which would normally oblige Harlock to back him against the party.** *Harlock has heard, likes the party, hasn't been told officially, and is looking the other way* (`characters/harlock.md`, Threads). **To force his hand, Barracuda has to say it to his face with two other captains there** (`factions-and-races/the-pirate-guild.md`, When a captain brings a complaint).
 
@@ -81,6 +83,7 @@
 
 - ~~**Where the Water Wing lies**, and who, if anyone, watches her~~ *Settled (2026-12-11): the party has her, reskinned, with Samuel at the helm.*
 - **Which of his men swapped the dice**
+- **Who stands with him next time.** *His three officers sail with Code now* (`bestiary/barracudas-crew.md`, Now: the Red Fisher's crew), *so full strength needs a new three, or some of the old ones back*
 - **Appearance and voice**, beyond Barbossa
 
 ## Related Documents

@@ -2130,8 +2130,9 @@ def _r_discard_up_to(m):
     return [DiscardUpToDraw(int(m.group(1)))]
 
 
-@menu(r'^pull the (defender|attacker) to the frontline\. '
-      r'if they were already there, (.+)$')
+@menu(r'^pull (?:the )?(defender|attacker) to (?:the )?frontline\. '
+      r'if (?:they were already there|defender is already in frontline), '
+      r'(.+?)(?: instead)?\.?$')
 def _r_pull_or_else(m):
     """PULL (2026-11-15): the pull, or — against someone already on the
     Frontline — the rider instead. Checked before the move, so the rider
@@ -3116,11 +3117,9 @@ def _r_blind_spelled_out(m):
     return [Grant(OPPONENT, 'blind')]
 
 
-@menu(r'^the defender is moved to frontline with you and gains rooted until '
-      r'the end of their next turn')
+@menu(r'^the defender is moved to frontline with you and gains rooted')
 def _r_overbear(m):
-    """OVERBEAR. Rooted has no clock: it waits for the movement it stops
-    (`rules/card-glossary.md`, Rooted), so it is granted as plain Rooted."""
+    """OVERBEAR."""
     from engine import FRONT
     return [Move(SELF, FRONT), Move(OPPONENT, FRONT), Grant(OPPONENT, 'rooted')]
 
@@ -3172,6 +3171,10 @@ _IF = [
     (r'(?:the )?defender is rooted',
      lambda ctx: ctx.opponent is not None and ctx.opponent.rooted > 0),
     (r'you are below half hp', _below_half),
+    # COIL LATCH and STILL GROUND. A combatant's flag clears as their own turn
+    # begins, so on the Stonecoil's turn it covers the one they just took.
+    (r'the defender (?:moved this turn|changed positions since their last turn)',
+     lambda ctx: ctx.opponent is not None and ctx.opponent.moved_this_turn),
 ]
 for _pattern, _test in _IF:
     @rule(rf'^if {_pattern},\s*([^.]+)')
@@ -3318,13 +3321,14 @@ def _r_any_deck(m):
 class LoseStatusCard(Op):
     """CUT THE LINE: one status card gone for good, out of the hand first."""
 
-    def __init__(self, target=SELF):
-        self.target = target
+    def __init__(self, target=SELF, only=None):
+        self.target, self.only = target, only
 
     def apply(self, ctx):
         for who in ctx.resolve(self.target, 'Clear'):
             for pile in (who.hand, who.discard):
-                bad = next((c for c in pile if c.color == 'COLORLESS'), None)
+                bad = next((c for c in pile if c.color == 'COLORLESS'
+                            and self.only in (None, c.name)), None)
                 if bad is not None:
                     pile.remove(bad)
                     ctx.log(f'  {who.name} is rid of {bad.name}.')
@@ -3334,6 +3338,36 @@ class LoseStatusCard(Op):
 @menu(r'^exile one wound, exhaust, or status card from your hand or discard pile')
 def _r_cut_the_line(m):
     return [LoseStatusCard()]
+
+
+@rule(r'^destroy 1 wound in your hand or discard pile')
+def _r_shed_skin(m):
+    return [LoseStatusCard(only='WOUND')]
+
+
+class ReadTheirDeck(Op):
+    """VIBRATION LOCK: look at the top of their deck, and a match with what
+    they just played tells it where they are. The card is left where it was."""
+
+    def apply(self, ctx):
+        who = ctx.opponent
+        if who is None or not who.deck:
+            return
+        top = who.deck[-1]
+        ctx.log(f'  {ctx.actor.name} looks at the top of {who.name}\'s deck.')
+        if top.color == who.last_reveal_color:
+            Grant(OPPONENT, 'blind').apply(ctx)
+
+
+@menu(r"^scry 1 of (?:the )?defender'?s deck\. if that card matches the color "
+      r'they just played, apply blind')
+def _r_vibration_lock(m):
+    return [ReadTheirDeck()]
+
+
+@menu(r'^scry (\d+) of your own deck')
+def _r_own_deck(m):
+    return [Scry(SELF, int(m.group(1)))]
 
 
 @rule(r'^if you are at frontline, you may move to backline for free')

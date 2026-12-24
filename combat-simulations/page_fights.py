@@ -164,6 +164,15 @@ def officers(n):
                     sig=[fights._card('JAGGED RAPIER')]) for i in range(n)]
 
 
+def stonecoil(i=0):
+    """One of the mated pair, on the deck its room gives it."""
+    return sheet('hollow-below-briarwatch', i, folder='quests',
+                 name='Stonecoil', position=FRONT, deck=(
+                     ['DRAG', 'COIL LATCH', 'PULL', 'VIBRATION LOCK'] * 2
+                     + ['STILL GROUND', 'PATIENCE OF STONE', 'DARK CORRIDOR',
+                        'SHED SKIN']))
+
+
 DECKHANDS = [dict(mind=2, body=2, soul=1), dict(mind=1, body=3, soul=1),
              dict(mind=1, body=2, soul=2)]
 
@@ -333,6 +342,10 @@ page('barracuda', ('Barracuda', barracuda),
        for n in (1, 2, 3)],
      *[(f'Barracuda + 3 officers + {n} deckhands',
         mix(barracuda, officers(3), deckhands(n))) for n in (1, 2)])
+page('hollow-below-briarwatch',
+     ('The mated Stonecoils', herd(stonecoil, 2)),
+     ('The mated Stonecoils, new x3', herd(stonecoil, 2), NEW),
+     ('The mated Stonecoils, new x4', herd(stonecoil, 2), {'new': 4}))
 page('amelia', ('Amelia', amelia()), ('2 hands', herd(hand, 2)),
      ('Amelia + 2 hands', herd(hand, 2, amelia())))
 page('the-drowned-temple', *counts('Flower Snakes', snake, (3, 4)),

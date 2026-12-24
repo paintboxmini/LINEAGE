@@ -9,7 +9,7 @@ Signature cards for the Foulhaul and for the Grandfather. See `bestiary/foulhaul
 **OVERBEAR**
 RED — BODY
 Attack: Body + d10
-Effect: The defender is moved to Frontline with you and gains Rooted until the end of their next turn.
+Effect: The defender is moved to Frontline with you and gains Rooted.
 Defense Effect: Deal 3 damage to the attacker, unpreventable.
 Range: Melee
 *"It does not swing at you. It arrives where you are and you are underneath it."*
