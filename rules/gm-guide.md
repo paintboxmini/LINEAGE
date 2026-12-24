@@ -119,7 +119,7 @@ Three starting characters at nine stats each is 27. **How often they win**, agai
 
 **These figures are for any table: brand-new characters on random cards.** *A party with a few sessions behind it, playing cards picked to work together, is a good deal stronger: three Foulhauls are ~59% for three new characters and ~97% for the current party* (`bestiary/foulhaul.md`). *A creature page says which of the two it was tested against. Its Downs count every time somebody drops, so one person healed and dropped again is two.*
 
-*Calibration at a real table* *(Drew, 2026-11-19)*: **the party plays well above these numbers, and that was always expected.** *The simulated party never retreats, never uses the terrain, and has no ideas.* **Read a measured win rate as the floor for a table that plays well, not the forecast.** **Refined 2026-12-11 from the fight record** (`campaign/fight-record.md`): **in a straight fight the simulator and the table agree** — *the gap comes from what players do to a fight before and around the cards: ambush, terrain, explosives, allies, getting out.*
+*Calibration at a real table* *(Drew, 2026-11-19)*: **the party plays well above these numbers, and that was always expected.** *The simulated party never retreats, never uses the terrain, and has no ideas.* **Read a measured win rate as a rough guide** *(Drew, 2026-12-24)*. **This table usually beats it, but anything a page says wasn't tested could make the fight harder.** **Refined 2026-12-11 from the fight record** (`campaign/fight-record.md`): **in a straight fight the simulator and the table agree** — *the gap comes from what players do to a fight before and around the cards: ambush, terrain, explosives, allies, getting out.*
 
 **Signature cards double as loot.** When a memorable enemy is defeated, its signature cards can enter the Oracle after the fight. They're a good way to make an enemy leave a permanent mark on the campaign.
 
@@ -219,11 +219,13 @@ If something strange happens and you don't know why, you don't have to know why.
 
 ### How many of them — what changed on 2026-12-24
 
-*Re-measured after the simulator's repairs, and three things this section used to say came out differently.*
+*Re-measured after the simulator's repairs, and these are the things that came out differently.*
 
 - **The headcount cap was twice the party's number, and it is about two and a half.** It read *"six is the even fight and eight is a guaranteed wipe"* for CTR 3 creatures against three starting characters. Eight is the even fight and ten is close to a wipe.
 - **"Fewer stats, harder fight" is gone.** One Minotaur and four small things read as a 48% fight and two Minotaurs as 70%, so the advice was that extra bodies are harder than the same stats in one body. They come out close, 53% and 61%.
 - **A lost fight averaged "two dead and one down".** The simulated creatures kept hitting whoever was already Down. They move on now (Drew's ruling, 2026-12-24), and a loss is almost always three Down and nobody dead.
+
+- **A win rate was called "the floor", and it's "a rough guide" now** *(Drew, 2026-12-24, on a point from an outside review)*. The players' ideas aren't in the test, and those win fights; some of the creatures' tricks aren't either, like the Wrack Mother's water, and those lose them. *Older session files still say floor.*
 
 **The formula itself has held every time it's been checked**: 2026-09-18, 2026-10-03 when ties started landing the hit, 2026-12-23, and now.
 

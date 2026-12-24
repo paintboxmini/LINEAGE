@@ -12,7 +12,8 @@ run this and copy the lines that moved.
 
 The party is the one playing (`party.py`) unless a line says otherwise:
 "new x3" is three brand-new characters, which is what the GM guide means by
-any table. A floor, as ever: nobody retreats, uses the room or has an idea.
+any table. A rough guide: nobody here retreats, uses the room or has an idea,
+and some of what a creature can do isn't run either.
 
 `downs` is how many times somebody goes Down in a fight, so a character who is
 healed and dropped again is two. `any` is how many fights in a hundred have

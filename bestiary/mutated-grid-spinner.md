@@ -58,7 +58,7 @@
 
 ## How Hard
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.***
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A rough guide. This table usually beats these numbers, but anything the page says wasn't tested could make the fight harder.***
 
 | How they play it | Party wins | Party HP left, of 63 | Downs | Hatchlings out, all told |
 |---|---|---|---|---|

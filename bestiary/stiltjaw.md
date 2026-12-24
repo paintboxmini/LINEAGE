@@ -48,7 +48,7 @@
 
 ## How Hard
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.***
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A rough guide. This table usually beats these numbers, but anything the page says wasn't tested could make the fight harder.***
 
 | Fight | Code, Flint, Caine | Code + Caine |
 |---|---|---|

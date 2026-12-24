@@ -37,7 +37,7 @@ Hand size 1. Initiative 1d6 + 2.
 
 ## How Hard It Is
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.***
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A rough guide. This table usually beats these numbers, but anything the page says wasn't tested could make the fight harder.***
 
 - **Three or four redjaws are a skirmish** — the party wins every time, and at four somebody goes Down in about three fights in ten
 - **Five are a real fight** — about 95%, and about one Down

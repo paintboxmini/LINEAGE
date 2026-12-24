@@ -48,7 +48,7 @@ A player gets rid of an Exhaust card, by any of the ways above. The vibration of
 
 ## How Hard
 
-*Tested against the party as it stands now — their own cards, Passives and gear — fighting to the end, 1,000 fights a row (re-measured 2026-12-24). **A floor** — the simulator doesn't use the noncombat paths, and the party will be stronger by the time they reach Ashfall.*
+*Tested against the party as it stands now — their own cards, Passives and gear — fighting to the end, 1,000 fights a row (re-measured 2026-12-24). **A rough guide** — the simulator doesn't use the noncombat paths, and the party will be stronger by the time they reach Ashfall.*
 
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|

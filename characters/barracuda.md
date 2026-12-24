@@ -38,7 +38,7 @@
 
 *Drew is aiming for more than one Barracuda fight* — **the party could win the first time, and probably won't.**
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row, with the Hooked Blade and FLAY running and him at **HP 44** (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.***
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row, with the Hooked Blade and FLAY running and him at **HP 44** (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A rough guide. This table usually beats these numbers, but anything the page says wasn't tested could make the fight harder.***
 
 | With him | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|

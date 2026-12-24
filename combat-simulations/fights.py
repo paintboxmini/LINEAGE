@@ -11,8 +11,9 @@ approximated.
     python3 fights.py --warned             # each sets up one Ongoing first
     python3 fights.py --stand-ins          # three random drafts instead
 
-Read a number here as a floor (`rules/gm-guide.md`, How many of them). The
-party never retreats, never uses the room, and has no ideas.
+Read a number here as a rough guide (`rules/gm-guide.md`, How many of them).
+The party never retreats, never uses the room, and has no ideas, and some of
+what a creature can do isn't run.
 
 `downs` is how many times somebody goes Down in a fight, so a character who is
 healed and dropped again is two. `any` is how many fights in a hundred have

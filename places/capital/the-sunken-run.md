@@ -180,7 +180,7 @@
 
 ## How hard the fights are
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.** HP left is out of 63. **Three generic characters on random cards do far worse**: the Mother is ~46% at Ebb and ~25% at Flood for them. Her Water isn't in the test (`bestiary/wrack-mother.md`, Traits), so she plays a little harder than her row.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A rough guide. This table usually beats these numbers, but anything the page says wasn't tested could make the fight harder.** HP left is out of 63. **Three generic characters on random cards do far worse**: the Mother is ~46% at Ebb and ~25% at Flood for them. Her Water isn't in the test (`bestiary/wrack-mother.md`, Traits), so she plays a little harder than her row.*
 
 | Fight | Where | Party wins | HP left | Downs |
 |---|---|---|---|---|

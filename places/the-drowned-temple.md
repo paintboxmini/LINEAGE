@@ -36,7 +36,7 @@
 
 **Four Flower Snakes in the blossom-heavy vine over the arch and the broken roof** (`bestiary/flower-snake.md`). **They ambush whoever is alone at height** — *climbing the arch, or first onto the roof.* **Ambush check: Soul 2 vs DC 10 + the target's Soul; on a success, the first bite auto-hits.**
 
-*Measured* — **four: the party wins about 79% on paper, with about one Down; three: about 95%.** *A floor, not a forecast — this table plays well above it (re-measured 2026-12-24, `combat-simulations/page_fights.py`; the ambush isn't run).* **Four is a real fight; it may cost a Down, not a life.**
+*Measured* — **four: the party wins about 79% on paper, with about one Down; three: about 95%.** *A rough guide — this table usually beats these numbers, but the ambush isn't tested and could make it harder (re-measured 2026-12-24, `combat-simulations/page_fights.py`).* **Four is a real fight; it may cost a Down, not a life.**
 
 ---
 
