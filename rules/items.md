@@ -108,7 +108,7 @@ Three questions the table actually needs to answer, in this order:
 - **Temple Edge** — Weapon, +1 attack damage. ~200 gold.
 - **First Glance** — Weapon, Evade on first attack against you each combat. ~200 gold.
 - **Opening Mark** — Weapon, Scry 1 on your first attack each combat. ~200 gold.
-- **Holdfast Head** — Weapon, every successful melee attack: defender gains Rooted until end of their next turn. ~250 gold.
+- **Holdfast Head** — Weapon, when you hit with a melee attack, the defender gains Rooted. No effect if they're already Rooted. ~250 gold.
 - **Temple Plate** — Armor, Armour 1. ~200 gold.
 - **First Blood** — Armor, start combat with Resist 1. ~200 gold.
 - **Rebuke Mail** — Armor, first successful hit against you each combat: attacker Staggered. ~200 gold.

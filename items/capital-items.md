@@ -32,7 +32,7 @@ The working counter, not the shrine. Harlan Vetch is the master smith — weapon
 ### Holdfast Head
 *Price: ~250 gold (Tier 1 weapon — priced above the flat Tier 1 anchor, Drew's call, for a stronger-than-usual effect)*
 
-**Equipment — Weapon (Tier 1). Effect:** Every successful melee attack inflicts Rooted on the defender, until the end of their next turn.
+**Equipment — Weapon (Tier 1). Effect:** When you hit with a melee attack, the defender gains Rooted. No effect if they're already Rooted.
 
 ---
 
