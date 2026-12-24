@@ -24,7 +24,7 @@ Not itself a list of invariants — a practical index for `combat-simulations/`:
 | Axiom | selection legality (color ban) | next reveal |
 | Paradox | RPS resolution (inverts) | the exchange |
 | Interrupt | defender may act (cannot-defend) | until your next turn |
-| Stagger | attacker/defender may act | until recovered (self or ally action) |
+| Stagger | attacker/defender may act | next attack or defence, whichever comes first (skipped) |
 | Intercept | who defends (ally substitutes) | next attack (team) |
 | Initiative Shift | turn order | immediate |
 | Resist | damage pipeline (reduction) | next hit |

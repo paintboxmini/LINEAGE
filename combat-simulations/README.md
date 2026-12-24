@@ -143,6 +143,25 @@ retreats, uses the room, or has an idea. Kevin's bag is a guess at one
 fight's share. And a Trait that is about the place, like the Wrack Mother's
 water, is not in the fight unless somebody writes it in.
 
+**Settled 2026-12-24, and not in the simulator yet.** The rules files carry
+these; the fights here still run the old way until each one is built:
+
+- **Creatures move on from the Down** unless their page gives a reason to stay
+  (`rules/gm-guide.md`, Who they go for when somebody is Down). Both sides
+  keep hitting them here. When it's fixed, **the party moves on too**.
+- **TWIN STRIKE is two hits** (`rules/combat.md`, An attack that hits twice).
+  Here it is one, not even doubled.
+- **OVERCOMMIT's Vulnerable arrives at the reveal, win or lose**
+  (`rules/cards.md`, The Attack line). Here it never arrives, and neither
+  does the extra d8.
+- **Blind nobody uses ends after your next turn** (`rules/card-glossary.md`,
+  Blind). Here it stays until it's rolled.
+- **Conditional Armour counts from the start only if the page has it on from
+  the start.**
+- **Draws get their own column**, still not counted as wins, and **both sides
+  Down at once is nobody's win**. Here a draw isn't shown, and both sides Down
+  counts as a loss.
+
 ## The marker rule
 
 Every worked case in `rules/initiative-shift-examples.md` passes, layout and

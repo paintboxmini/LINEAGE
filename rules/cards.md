@@ -111,7 +111,11 @@ The crossovers are deliberate and worth keeping: Red still body-blocks for the p
 
 **Effect strength is paid for in the die, and in Range.** Where the same effect appears in more than one colour, the pool prices it: OPEN GUARD, MARKED, and OPENING all apply Vulnerable, at d8/Melee, d6/Ranged, and d4/Both. UNBROKEN, LAST RESORT, and UNTOUCHED are the same trade on Immunity. Read those ladders before setting a new card's die — the pool has already decided what that effect costs.
 
-**The Attack line can carry more than the die.** Most cards read `Body + d8` and stop there, but the line legitimately holds anything that changes the roll or is paid to make it: a conditional bonus die (RHYTHM BREAK's `+1d6` against someone who moved, TRACE's `+2d6`, PIECE TOGETHER's discard-for-`+1d6`), a doubled attack (TWIN STRIKE's `(Soul + d4) x 2`), or an HP cost (REPAY's `Pay 3 HP`). OVERCOMMIT puts a whole status there — `Gain Vulnerable` — which stretches the convention furthest.
+### The Attack line
+
+**The Attack line can carry more than the die.** Most cards read `Body + d8` and stop there, but the line legitimately holds anything that changes the roll or is paid to make it: a conditional bonus die (RHYTHM BREAK's `+1d6` against someone who moved, TRACE's `+2d6`, PIECE TOGETHER's discard-for-`+1d6`), a second hit (TWIN STRIKE's `(Soul + d4) x 2`; `rules/combat.md`, An attack that hits twice), or an HP cost (REPAY's `Pay 3 HP`). OVERCOMMIT puts a whole status there — `Gain Vulnerable` — which stretches the convention furthest.
+
+**REPAY's HP and OVERCOMMIT's Vulnerable are both prices, and you pay them when the card is revealed, whether the attack wins or loses** *(OVERCOMMIT: Drew, 2026-12-24)*.
 
 This matters when reviewing: a card's power is not readable from its Effect lines alone, and a summary that lists only die, range and effects will show TWIN STRIKE as a plain d4 and RHYTHM BREAK as a d8 with nothing on offence. Both readings are wrong. Read the Attack line.
 

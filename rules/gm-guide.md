@@ -37,6 +37,16 @@ Intent is the part most GMs skip and most regret skipping. An enemy that wants t
 
 You don't need a backstory. You need an intent.
 
+### Who they go for when somebody is Down
+
+**Creatures usually move on to whoever is still standing** *(Drew, 2026-12-24)*. Somebody Down can't attack or move (`rules/combat.md`, While Down), so the ones on their feet are the danger.
+
+- **With no special reason to stay, a creature always switches.** If only the Down one is in reach, it moves toward somebody standing instead.
+- **Cruelty, a grudge, bloodlust or hunger can keep it on the one who's Down.** If a creature has one of those, its page says so. *The Gluttony Abomination stays for hunger* (`bestiary/gluttony-abomination.md`).
+- **Mind doesn't decide it alone, and a high Mind makes switching more likely**, because it's normally the better tactic.
+- **Somebody healed but not standing yet is still worth attacking.** They're about to get up.
+- **A creature's own page wins.** *A Foulhaul doesn't finish anybody; it carries them off* (`bestiary/foulhaul.md`, Carries Off). *The Descended go straight for the fallen, to drag them deeper* (`bestiary/the-descended.md`).
+
 ### Running simple creatures from a blank deck
 
 *Drew's method, 2026-09-28.* **Bosses, mini-bosses and key NPCs get a real deck**, cut and assembled. **Everything else runs from one shared stock of blank coloured cards** — generic foes, ordinary creatures, the people who are in the way.

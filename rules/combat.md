@@ -196,9 +196,9 @@ A Passive resolves exactly like a card from hand once concealment is settled —
 
 3. **Both cards reveal simultaneously** — only now do they become public and move to their owners' discard piles. With no defence, only the attacker's card turns over.
 4. **Blind and Evade resolve now — after the reveal, before Rock-Paper-Scissors, and before any Special Rule on either card** *(2026-09-28)*. Every check that applies actually rolls — being attacked is what triggers a defender's Evade and Blind, not whether the attack would land, so a stack gets spent, or a defender's own block-miss gets rolled, even when it turns out not to have mattered:
-   - **Attacker's Blind:** roll 1d2 if the attacker holds it.
+   - **Attacker's Blind:** roll 1d2 if the attacker holds it. The roll uses it up.
    - **Defender's Evade:** roll 1d2 if the defender holds it.
-   - **Defender's Blind:** roll 1d2 if the defender holds it and is actually defending.
+   - **Defender's Blind:** roll 1d2 if the defender holds it and is actually defending. The roll uses it up.
 
    **Resolving the rolls, in this order:**
    1. **Defender's Evade succeeds** → the defender auto-wins the resolution (step 6's Defender wins outcome). A clean dodge — nothing else in this step changes that.
@@ -206,10 +206,6 @@ A Passive resolves exactly like a card from hand once concealment is settled —
    3. **Otherwise, attacker's Blind misses alone** (the defender's own block, if any, didn't also miss) → the defender auto-wins the resolution.
    4. **Otherwise, defender's Blind misses alone** (the attacker's own attack, above, didn't also miss) → the attacker wins automatically, exactly like no legal defense, below.
    5. **Otherwise** (none of the above fired) → go on to step 5.
-
-   <!-- print:skip-start -->
-   *Why after the reveal, 2026-09-28.* **Both cards always get played and flipped, and the checks come first once they're face up** — the simplest order to run at a table. The cost is accepted on purpose: **an attack that misses to its own Blind still hands the defender their Defense Effect**, because the defender won. Checking before the defender commits would stop that, and would let the defender keep the card in hand — but it adds a branch every exchange has to walk. *Drew's call: keep it streamlined.* Nothing about the outcomes changed from the earlier wording, which ran the same checks just before the flip; only the moment moved.
-   <!-- print:skip-end -->
 
 5. If the defender cannot or chose not to defend, the attacker wins automatically — same outcome as a defender Blind-miss, above.
 6. Otherwise, resolve using Rock-Paper-Scissors:
@@ -227,10 +223,6 @@ Green (Soul)  beats  Blue  (Mind)
 
 **A tie lands the hit** *(Drew, 2026-10-03)*. Matching the attacker's colour does not stop the attack; it only earns the defender their Defense Effect on the way through. **So the defender is playing to win the reveal, and the attacker is playing not to lose it** — two colours in three connect. The defender's Defense Effect still fires if the tie's damage drops them, because a Down combatant still defends (Collapse & Death, below).
 
-<!-- print:skip-start -->
-*Why, 2026-10-03.* Drew's call after the first practice duels at the table. Until then a tie dealt no damage, and **players felt not enough was happening turn to turn with attacks landing only about a third of the time.** The fights themselves were not too long. Measured over 1,200 simulated one-on-ones between starting characters: damage landed on 40% of turns before and 61% after, and the first character reached 0 HP after about five turns each before and about four after. Most cards already read correctly under the new rule, because almost nothing was written to depend on a tie being harmless. What it does move is collected under the tie-winning family (`cards/tiers/middle.md`).
-<!-- print:skip-end -->
-
 An Effect that only *adds to or amplifies this attack's damage* has nothing to act on when the attack deals no damage — so it does nothing when the attacker loses (or on any miss). Exploding dice, "+2 damage this attack," "deal +2 for each Wound," and the like all need a landed hit, and a win or a tie both give them one. Effects that do something independent of attack damage — apply a status, shift a stat, move a card — still trigger normally. **"Only on a clean win" still means a win and not a tie** — that clause is what a card uses to keep its Effect off the tie.
 
 A standing bonus or penalty like "your next attack deals +X" is consumed by a miss.
@@ -246,6 +238,18 @@ When *attack* damage is dealt, it passes through this pipeline in fixed order:
 **reassignment** (the damage lands on someone else instead, in full, before anything reduces it — Protect volunteers you for an ally's hit; TURN sends an attack you're defending against at a target of your choice) → **Immunity** (held by whoever is actually receiving the damage — reduces it to 0, leaving the rest of the pipeline nothing to act on) → **Armour** (flat reduction) → **Resist / Vulnerable** (one stack of each cancels the other first; otherwise Resist halves or Vulnerable multiplies by 1.5, rounded down) → **temporary HP**, which absorbs what's left until it runs out (`rules/card-glossary.md`, Temporary HP) → apply to HP.
 
 Nothing pushes a *standing* combatant below 0 HP, attack or not (clamped to 0 = Collapse; see Collapse & Death below).
+
+### An attack that hits twice
+
+**It's one attack with two hits, and Armour comes off each hit** *(Drew, 2026-12-24)*. TWIN STRIKE is the card that does it. Everything else counts it as one attack:
+
+- **Each hit rolls its own die.**
+- **Deadly or Weak changes one of the two rolls**, one stack as usual.
+- **Take Armour off each hit, then add the two together.** Neither hit goes below 0.
+- **One stack of Resist or Vulnerable covers that total**, and one Immunity stops both hits.
+- **Thorns bites once.**
+
+### Damage that skips the pipeline
 
 **Unpreventable damage bypasses this pipeline entirely** — not as an exception carved out of it, but because the pipeline only ever governed *attack* damage in the first place. Thorns, status damage, and HP costs are not attacks, so none of the steps above apply: they cannot be reduced (Resist) or reassigned (Protect). They land on the original target, in full. **Temporary HP is not a reduction, so it still absorbs them** before regular HP does — **except an HP cost, which is always paid from regular HP** (`rules/card-glossary.md`, Temporary HP). Thorns specifically retaliates against a melee attacker after the hit lands, and is itself unpreventable.
 
@@ -430,4 +434,20 @@ The GM may declare instant death at any point if the fiction demands it — a be
 *Luminova Leaves and Luminova Powder were named here as items that cost an Action until 2026-12-22. That was an error; both cost a free action* (Drew; `items/hollow-and-weald-items.md`, `items/turnroot-weald-items.md`). *A dose of FourthEye was the last one left, and Drew made it free the same day* (`items/fourtheye.md`).
 
 *Until 2026-12-22 the cap was absolute: one free action a turn and no way to buy a second. Now the second costs your Action. The one-at-a-time rule was also written for drinks only, which left open whether an eaten or applied consumable counted. It does.*
+
+### Attack Resolution — why Blind and Evade wait for the reveal
+
+*Why after the reveal, 2026-09-28.* **Both cards always get played and flipped, and the checks come first once they're face up** — the simplest order to run at a table. The cost is accepted on purpose: **an attack that misses to its own Blind still hands the defender their Defense Effect**, because the defender won. Checking before the defender commits would stop that, and would let the defender keep the card in hand — but it adds a branch every exchange has to walk. *Drew's call: keep it streamlined.* Nothing about the outcomes changed from the earlier wording, which ran the same checks just before the flip; only the moment moved.
+
+### Attack Resolution — why Blind is used up by one roll
+
+*Until 2026-12-24 the rules gave Blind a duration and never said whether the first roll used it up.* **Drew ruled that it does**: rolling for every attack and block until the end of your next turn would make Blind far stronger, and it's more to keep track of at the table.
+
+### Attack Resolution — why a tie lands the hit
+
+*Why, 2026-10-03.* Drew's call after the first practice duels at the table. Until then a tie dealt no damage, and **players felt not enough was happening turn to turn with attacks landing only about a third of the time.** The fights themselves were not too long. Measured over 1,200 simulated one-on-ones between starting characters: damage landed on 40% of turns before and 61% after, and the first character reached 0 HP after about five turns each before and about four after. Most cards already read correctly under the new rule, because almost nothing was written to depend on a tie being harmless. What it does move is collected under the tie-winning family (`cards/tiers/middle.md`).
+
+### Damage Pipeline — an attack that hits twice
+
+*TWIN STRIKE's `x 2` could be read as one hit doubled or as two hits* (`cards/green-soul.md`). **Drew ruled two hits, with Armour taken off each, to fit what the card is meant to be** (2026-12-24). *Against Armour 2 with Soul 3 it does 4 to 10, where one doubled hit would do 6 to 12. The rest of the ruling keeps it to one attack, so everything else is only counted once.*
 <!-- print:skip-end -->
