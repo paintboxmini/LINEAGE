@@ -7,7 +7,7 @@ table — a human party against scripted creatures is the normal case.
 
 import random
 
-from engine import FRONT, BACK
+from engine import FRONT, BACK, NO_ATTACK
 
 
 class Knowledge:
@@ -95,7 +95,8 @@ class Agent:
         self.known = Knowledge()
 
     def choose_action(self, me, foes, allies):
-        """Return ('attack', target) | ('move',) | ('cover',) | ('pass',)."""
+        """Return ('attack', target) | ('move',) | ('rushdown', target) |
+        ('free', free action) | ('cover',) | ('pass',)."""
         raise NotImplementedError
 
     def choose_attack(self, me, target):
@@ -105,6 +106,27 @@ class Agent:
     def choose_defense(self, me, attacker):
         """Return a range-legal Card from me.hand, or None to take the hit."""
         raise NotImplementedError
+
+    def worth_attacking(self, me, foes):
+        """Everyone worth going for: whoever is still standing.
+
+        `rules/gm-guide.md`, Who they go for when somebody is Down. A creature
+        whose page says it stays on the Down is the exception. Somebody healed
+        and not yet up is about to be a danger, so they count as standing.
+        """
+        live = [f for f in foes if f.alive()]
+        fallen = [f for f in live if f.down]
+        if getattr(me, 'stays_on_the_down', False) and fallen:
+            return fallen
+        return [f for f in live if not f.down] or live
+
+    def closes_on(self, me, live):
+        """Who a Rushdown would bring into reach, for somebody holding Melee
+        cards with their target hanging back."""
+        if me.position != FRONT:
+            return []
+        return [f for f in live if f.position == BACK
+                and not me.playable(f) and me.playable(f, closing=True)]
 
     # ---- choices a card Effect asks for (effects.py) --------------------
     #
@@ -236,15 +258,19 @@ class SimpleAI(Agent):
     def choose_action(self, me, foes, allies):
         if me.down:
             return ('pass',)
-        live = [f for f in foes if f.alive()]
+        live = self.worth_attacking(me, foes)
         if not live:
             return ('pass',)
         reachable = [f for f in live if me.playable(f)]
         if reachable:
+            if me.restriction(NO_ATTACK) is not None:
+                return ('pass',)
             return ('attack', self._pick_target(me, reachable))
-        if not me.rooted:
-            return ('move',)
-        return ('pass',)
+        # Rooted or not: the move is what tears free of it.
+        near = self.closes_on(me, live)
+        if near:
+            return ('rushdown', self._pick_target(me, near))
+        return ('move',)
 
     # Mind at which a creature reads the table rather than the nearest body.
     _CLEVER = 3
@@ -271,10 +297,14 @@ class SimpleAI(Agent):
     def choose_free_action(self, me, foes, allies):
         """Spend a banked Quick rather than an Action to get within reach."""
         if me.quick and not me.down and not me.prone and not me.rooted:
-            live = [f for f in foes if f.alive()]
+            live = self.worth_attacking(me, foes)
+            if any(me.playable(f) for f in live):
+                return None
+            near = self.closes_on(me, live)
+            if near:
+                return ('quick', 'rushdown', self._pick_target(me, near))
             there = BACK if me.position == FRONT else FRONT
-            if live and not any(me.playable(f) for f in live) \
-                    and any(me.playable(f, position=there) for f in live):
+            if any(me.playable(f, position=there) for f in live):
                 return ('quick',)
         return None
 
@@ -338,7 +368,7 @@ class SimpleAI(Agent):
                            ('heal', 'give', 'protect', 'draw', 'ally')):
             return self._weakest(friends)
         foes = [o for o in options if o.team != me.team]
-        return self._weakest(foes or options)
+        return self._weakest(self.worth_attacking(me, foes) or options)
 
     def choose_option(self, me, options, prompt='Choose'):
         return options[0]
@@ -643,35 +673,32 @@ class KitAI(SimpleAI):
         """
         if me.down:
             return ('pass',)
-        live = [f for f in foes if f.alive()]
+        live = self.worth_attacking(me, foes)
         if not live:
             return ('pass',)
 
+        # A step has to beat what reaches from here by a margin. With nothing
+        # in reach any step will do, and it is what tears free of a Rooted.
         here = self._reach_value(me, live, me.position)
-        if not me.rooted:
-            other = BACK if me.position == FRONT else FRONT
-            there = self._reach_value(me, live, other)
-            # Moving ends anything Anchored, so what it still has to pay is
-            # part of the price of walking.
-            held = self._anchored_here(me, allies)
-            # Nothing reaches from here: walking is free, since the
-            # alternative is passing.
-            if here is None and there is not None and there > held:
-                return ('move',)
-            if here is not None and there is not None \
-                    and there > here * self._MOVE_GAIN + held:
-                return ('move',)
-
-        if here is not None:
+        step = self._best_step(me, live, allies)
+        if here is None:
+            if step is not None and step[0] > 0:
+                return step[1]
+            if step is None and me.position == BACK \
+                    and not self._anchored_here(me, allies) \
+                    and any(me.playable(f, closing=True) for f in live):
+                return ('move',)          # and Rushdown from there
+        elif me.restriction(NO_ATTACK) is None:
+            if step is not None and not me.rooted \
+                    and step[0] > here * self._MOVE_GAIN:
+                return step[1]
             # Position is this method's decision; *who* to hit is not, and
             # it stays what it was — the one the table has watched absorb
             # the most, ties at random (`_weakest`). An earlier cut of this
             # picked the target with the best attack value instead and
             # quietly threw focus fire away, which cost six points of party
             # win rate and looked like a finding about movement.
-            reachable = [f for f in live if me.playable(f)]
-            if reachable:
-                return ('attack', self._weakest(reachable))
+            return ('attack', self._weakest([f for f in live if me.playable(f)]))
 
         # Nothing reaches from either position. Backline can at least take
         # cover — a dodge that persists instead of being spent
@@ -730,13 +757,31 @@ class KitAI(SimpleAI):
             return theirs
         return max(mine, theirs)
 
+    def _best_step(self, me, live, allies, walk_only=False):
+        """The better of walking to the other position and closing on somebody
+        in the Backline, as (what it would be worth, the action), or None.
+
+        Walking ends anything Anchored, so what that still has to pay comes
+        off. A Rushdown doesn't: the line moves and you don't.
+        """
+        steps = []
+        there = self._reach_value(me, live, BACK if me.position == FRONT else FRONT)
+        if there is not None:
+            steps.append((there - self._anchored_here(me, allies), ('move',)))
+        near = [f for f in live if f.position == BACK
+                and me.playable(f, closing=True)]
+        if near and me.position == FRONT and not walk_only:
+            steps.append((self._reach_value(me, near, closing=True),
+                          ('rushdown', self._weakest(near))))
+        return max(steps, key=lambda s: s[0]) if steps else None
+
     def _anchored_here(self, me, allies=()):
         """What walking off would throw away: every Anchored effect up, for
         as long as it could still be expected to pay."""
         return sum(self._ANCHOR_TURNS * self._worth(me, p.ops, allies)
                    for p in me.pending if p.breaks_on_move and p.ops)
 
-    def _reach_value(self, me, live, position):
+    def _reach_value(self, me, live, position=None, closing=False):
         """What standing at `position` is worth, or None if nothing reaches.
 
         The mean of the best two options rather than the single best one.
@@ -750,7 +795,7 @@ class KitAI(SimpleAI):
         best = None
         price = self._card_price(me)
         for f in live:
-            opts = me.playable(f, position=position)
+            opts = me.playable(f, position=position, closing=closing)
             if not opts:
                 continue
             vals = sorted((self._attack_value(me, c, f)
@@ -999,8 +1044,8 @@ class KitAI(SimpleAI):
         # A banked Quick is a move that costs no Action. First when nothing
         # in hand reaches from here, last when the other side is only better.
         step = self._quick_worth_it(me, foes, allies)
-        if step == 'needed':
-            return ('quick',)
+        if step and step[0] == 'needed':
+            return step[1]
 
         # A seed is only worth taking for what it would actually heal —
         # harvesting at full HP throws the bank away, and the whole point
@@ -1030,35 +1075,31 @@ class KitAI(SimpleAI):
         if me.load is None and special:
             return ('reload', self._best_round(me, special))
         if me.oranges > 0:
-            live = [f for f in foes if f.alive() and not f.is_object]
+            live = [f for f in self.worth_attacking(me, foes)
+                    if not f.is_object]
             if len(live) >= 2:
                 where = max((engine.FRONT, engine.BACK),
                             key=lambda p: sum(1 for f in live if f.position == p))
                 if sum(1 for f in live if f.position == where) >= 2:
                     return ('orange', where)
-        if step == 'better':
-            return ('quick',)
+        if step:
+            return step[1]
         return dose
 
-    def _quick_worth_it(self, me, foes, allies, banked=None):
-        """'needed' when nothing reaches from here and something would from
-        there, 'better' when the other side is worth crossing to for free,
-        None otherwise."""
+    def _quick_worth_it(self, me, foes, allies, banked=None, walk_only=False):
+        """What to spend a Quick on, or None: ('needed', the free action) when
+        nothing reaches from here and something would after it, 'better' when
+        the step is only worth taking because it is free."""
         if not (me.quick if banked is None else banked) \
                 or me.down or me.prone or me.rooted:
             return None
-        live = [f for f in foes if f.alive()]
-        if not live:
-            return None
+        live = self.worth_attacking(me, foes)
         here = self._reach_value(me, live, me.position)
-        there = self._reach_value(me, live,
-                                  BACK if me.position == FRONT else FRONT)
-        held = self._anchored_here(me, allies)
-        if there is None:
+        step = self._best_step(me, live, allies, walk_only)
+        if step is None or step[0] <= (here or 0) * self._QUICK_GAIN:
             return None
-        if here is None:
-            return 'needed' if there > held else None
-        return 'better' if there > here * self._QUICK_GAIN + held else None
+        how = ('quick',) if step[1] == ('move',) else ('quick',) + step[1]
+        return ('needed' if here is None else 'better', how)
 
     def _best_consumable(self, me, foes, allies, step):
         """The drink or other consumable most worth using now, or None.
@@ -1092,7 +1133,8 @@ class KitAI(SimpleAI):
                     if c.team != me.team and c.alive()]
             mates = [c for c in engine.table()
                      if c.team == me.team and c is not me]
-            return self._quick_worth_it(me, foes, mates, True) is not None
+            return self._quick_worth_it(me, foes, mates, True,
+                                        walk_only=True) is not None
         return True
 
     def choose_target(self, me, options, prompt='Target'):

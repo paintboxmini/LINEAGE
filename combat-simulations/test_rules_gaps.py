@@ -37,6 +37,26 @@ class TheRules(Regression):
         self.assertEqual((me.quick, me.position, them.position), (0, FRONT, FRONT))
         self.assertLess(them.hp, them.max_hp)
 
+    def test_7_21_rooted_cancels_a_rushdown(self):
+        them = fighter(position=BACK)
+        me = foe(rooted=1, agent=Does(rushdown(them)))
+        turn(me, them)
+        self.assertEqual((me.rooted, them.position), (0, BACK))
+
+    def test_7_22_being_reached_is_not_being_moved(self):
+        """Their Rooted is unspent. They are out of the Backline, so out of
+        cover."""
+        them = fighter(position=BACK, rooted=1, in_cover=True)
+        turn(foe(agent=Does(rushdown(them))), them)
+        self.assertEqual((them.position, them.rooted, them.in_cover),
+                         (FRONT, 1, False))
+
+    def test_7_23_no_rushdown_from_the_backline(self):
+        them = fighter(position=BACK)
+        me = foe(position=BACK, agent=Does(rushdown(them)))
+        turn(me, them)
+        self.assertEqual((me.position, them.position), (BACK, BACK))
+
     # ---- Staggered: rules/card-glossary.md -------------------------------
 
     def test_7_3_staggered_skips_a_defence(self):
@@ -61,6 +81,15 @@ class TheRules(Regression):
 
     def test_7_5_blind_nobody_uses_still_ends(self):
         me = foe(blind=1)
+        turn(me, fighter())
+        self.assertEqual(me.blind, 0)
+
+    def test_7_24_blind_gained_on_your_own_turn_lasts_through_the_next(self):
+        me = foe(agent=Does(('move',)))
+        me.set_position = lambda *a, **k: setattr(me, 'blind', 1)
+        turn(me, fighter())
+        self.assertEqual(me.blind, 1)
+        del me.set_position
         turn(me, fighter())
         self.assertEqual(me.blind, 0)
 
@@ -191,6 +220,31 @@ class TheirChoices(Regression):
         engine.set_table([me, them])
         self.assertEqual(me._agent.choose_free_action(me, [them], []),
                          quick_rushdown(them))
+
+    def test_7_25_a_party_member_asks_to_rushdown(self):
+        me = foe(hand=['STRIKE'], agent=agents.KitAI(random.Random(1)))
+        them = fighter(position=BACK)
+        engine.set_table([me, them])
+        self.assertEqual(me._agent.choose_action(me, [them], []),
+                         rushdown(them))
+
+    def test_7_26_rooted_with_nothing_in_reach_tears_free(self):
+        """The cancelled move is what uses the Rooted up."""
+        me, them = self.brute(rooted=1), fighter(position=BACK)
+        turn(me, them)
+        self.assertEqual((me.rooted, them.position), (0, BACK))
+        turn(me, them)
+        self.assertEqual(them.position, FRONT)
+
+    def test_7_27_barred_from_attacking_does_not_ask_to(self):
+        for agent in (agents.SimpleAI, agents.KitAI):
+            with self.subTest(agent.__name__):
+                them = fighter()
+                me = foe(hand=['STRIKE'], agent=agent(random.Random(1)))
+                me.add_pending(Pending(None, them, kind=NO_ATTACK))
+                engine.set_table([me, them])
+                self.assertNotEqual(
+                    me._agent.choose_action(me, [them], [])[0], 'attack')
 
 
 if __name__ == '__main__':

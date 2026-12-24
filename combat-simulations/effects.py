@@ -773,37 +773,11 @@ class MayPay(Op):
 
 
 class Rushdown(Op):
-    """`rules/combat.md`, Positioning -> Rushdown.
-
-    Not a move behind their line and not a shove of theirs. The line of
-    conflict is a relative thing — where each combatant stands in relation
-    to it, not a fixed place on a map — so closing on a Backline enemy
-    redraws the line to sit between the two of you. Both of you are
-    Frontline afterwards because that is what the line now means.
-
-    Which is why the target's own Rooted does not stop it: they never
-    changed position. The line came to them. The mover's Rooted does stop
-    it, the same as any other movement of their own.
-    """
+    """A card that lets you Rushdown the opponent (`Combatant.rushdown`)."""
 
     def apply(self, ctx):
-        from engine import FRONT
-        target = ctx.opponent
-        if target is None:
-            return
-        if ctx.actor.position != FRONT:
-            ctx.log(f'  {ctx.actor.name} must be Frontline to Rushdown.')
-            return
-        if ctx.actor.rooted > 0:
-            ctx.actor.rooted -= 1
-            ctx.log(f'  {ctx.actor.name} is Rooted — the Rushdown is cancelled.')
-            return
-        if target.position == FRONT:
-            return
-        target._position = FRONT          # the line moved, they did not
-        target.break_anchors(ctx.log, reason='the line closed on them')
-        ctx.log(f'  {ctx.actor.name} closes — the Frontline is between them '
-                f'and {target.name} now.')
+        if ctx.opponent is not None:
+            ctx.actor.rushdown(ctx.opponent, log=ctx.log)
 
 
 class ReturnToHand(Op):
@@ -965,6 +939,24 @@ def menu(pattern):
     return wrap
 
 
+class ReadOut(Op):
+    """A sentence the table keeps count of and the fight doesn't turn on."""
+
+    def __init__(self, text):
+        self.text = text
+
+    def apply(self, ctx):
+        ctx.log(f'  {self.text}')
+
+
+@rule(r'^(counts as a CARRION PULL success against them)')
+def _r_carrion_pull_success(m):
+    """WEB LINE and DRAW IN keep CARRION PULL's count going. Who has gone into
+    the water is the GM's to say (`bestiary/wrackclaw.md`), so it is read out,
+    and the rest of the card still happens."""
+    return [ReadOut(m.group(1))]
+
+
 # -- grants ------------------------------------------------------------
 
 @rule(rf'^(?:you\s+)?gains?\s+((?:{STATUS_RE})(?:[\s,]+(?:and\s+)?(?:{STATUS_RE})(?:\s+\d+|\s+twice)?)*(?:\s+\d+|\s+twice)?)')
@@ -1085,7 +1077,8 @@ def _r_move_them(m):
     return [Move(who, dest)] if who else None
 
 
-@rule(r'^pull (defender|attacker) to (?:the\s+)?frontline')
+@rule(r'^(?:pull (?:the )?(defender|attacker) to|(?:the )?(defender|attacker) moves to) '
+      r'(?:the\s+)?frontline')
 def _r_pull(m):
     from engine import FRONT
     return [Move(OPPONENT, FRONT)]

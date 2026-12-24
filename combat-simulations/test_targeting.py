@@ -7,14 +7,16 @@ choices, so they ask the ordinary agents what they want to do and stop there.
 """
 
 import collections
+import os
 import random
 import unittest
 
 import agents
+import encounter_budget as budget
 import fights
 import play
 from engine import BACK, FRONT, MUST_TARGET, Pending
-from testkit import (QUIET, Does, Regression, card, engine, fighter, floored,
+from testkit import (QUIET, REPO, Does, Regression, card, engine, fighter, floored,
                      foe, sweep_sides, turn)
 
 TRIES = 60
@@ -98,13 +100,18 @@ class AttackingTheDown(Regression):
                          ('down', 'pass'))
 
     def test_1_10_the_abomination_stays_out_of_hunger(self):
-        """`bestiary/gluttony-abomination.md`. It passes today because
-        everything stays on the Down; it is here to catch a repair that moves
-        this one on too."""
+        """`bestiary/gluttony-abomination.md`, It stays on the Down."""
         me = sweep_sides('gluttony-abomination')[1][0]
         me.hand = [card('PATIENCE')]
         self.assertEqual(wants(me, floored(fighter('down')),
                                fighter('standing')), 'down')
+
+    def test_1_13_only_the_abomination_stays(self):
+        """Every other page is silent, so everything else moves on."""
+        stays = {f[:-3] for f in os.listdir(os.path.join(REPO, 'bestiary'))
+                 if f.endswith('.md') and budget.traits_from(
+                     os.path.join('bestiary', f)).get('stays_on_the_down')}
+        self.assertEqual(stays, {'gluttony-abomination'})
 
     def test_1_11_high_mind_leaves_more_readily(self):
         self.skipTest('a creature has no way to carry a grudge or a hunger '

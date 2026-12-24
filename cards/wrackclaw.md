@@ -31,8 +31,7 @@ Range: Both
 **CARRION PULL**
 BLUE — MIND — SHORELINE
 Attack: Mind + d4
-Effect: The second time this card succeeds against the same target, that
-target goes into the water. Counted per target, for the whole fight.
+Effect: The second time this card succeeds against the same target, that target goes into the water. Counted per target, for the whole fight.
 Defense Effect: Gain Thorns 1.
 Range: Ranged
 *"Everything on this bank gets dragged back to the water eventually."*

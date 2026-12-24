@@ -19,8 +19,7 @@ from testkit import (Does, Regression, card, fighter, floored, foe, hit, plain,
 # Card halves in the written fights that still have to be read out loud. Add a
 # card that can't be read and this fails; teach the simulator one and take it
 # off the list.
-READ_OUT = {'CARRION PULL / effect', 'WEB LINE / effect',
-            'HELD UNDER / effect', 'DRAW IN / effect',
+READ_OUT = {'CARRION PULL / effect', 'HELD UNDER / effect',
             'CONSUME / defense_effect', 'HEAVE AND HAUL / effect',
             'HEAVE AND HAUL / defense_effect'}
 
@@ -52,6 +51,11 @@ class WebLine(Regression):
     def test_2_14_carrion_pull_loads_whole(self):
         text = card('CARRION PULL').effect
         self.assertTrue(text.rstrip().endswith('.'), f'cut off: {text!r}')
+
+    def test_2_16_draw_in_pulls(self):
+        target = fighter(body=20, position=BACK)
+        hit(foe(position=BACK), target, 'DRAW IN')
+        self.assertEqual(target.position, FRONT)
 
     def test_2_15_every_other_card_in_the_written_fights_runs(self):
         found = set()

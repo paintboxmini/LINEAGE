@@ -43,21 +43,6 @@ QUIET = lambda *a, **k: None
 
 # number: why it fails today. `4.3 hauler` style keys are one creature each.
 KNOWN_GAPS = {
-    '1.1': 'creatures go for whoever has soaked the most, Down or not',
-    '1.2': 'the same at high Mind',
-    '1.3': 'party members do the same',
-    '1.4': 'the Loft plan picks its own targets and does the same',
-    '1.5': 'the Foulhaul keeps hitting somebody it should carry off',
-    '1.9': 'a creature settles for the Down one rather than closing in',
-    '1.12': 'the same, counted over whole fights',
-
-    '2.1': "WEB LINE's Effect cannot be read past its second sentence",
-    '2.2': 'so it never leaves anyone Rooted',
-    '2.3': 'so it never leaves anyone Rooted',
-    '2.5': 'so Ward has nothing to stop',
-    '2.13': 'so the web never bites',
-    '2.14': "CARRION PULL's Effect wraps, and only its first line is loaded",
-
     '3.2': 'TWIN STRIKE hits once',
     '3.3': "OVERCOMMIT's extra d8 is never rolled",
     '3.4': "OVERCOMMIT's Vulnerable never arrives",
@@ -76,24 +61,11 @@ KNOWN_GAPS = {
     '3.20 resist': 'TWIN STRIKE hits once',
     '3.20 vulnerable': 'TWIN STRIKE hits once',
 
-
-
-
-    '7.1': 'Rushdown only exists on cards, not as an Action',
-    '7.2': 'Quick cannot Rushdown',
-    '7.3': 'Staggered never skips a defence',
-    '7.4': 'Staggered eats the whole turn, even with nothing to attack',
-    '7.5': 'Blind nobody uses never ends',
     '7.7': 'Resist and Vulnerable cancel but neither is used up',
-    '7.8': 'cover comes along to the Frontline',
-    '7.9': 'cover comes along to the Frontline',
     '7.10': 'temporary HP does not exist yet',
     '7.11': 'Thorns only bites when the hit does damage',
     '7.12': 'Thorns only bites when the hit does damage',
     '7.14': 'nothing checks for a maximum HP of 0',
-    '7.15': "a creature that can't attack loses its whole Action",
-    '7.17': 'creatures never think of a Rushdown',
-    '7.18': 'creatures never think of a Rushdown on a Quick',
 }
 
 SEEN = {}     # number -> test id, filled as the test classes are built

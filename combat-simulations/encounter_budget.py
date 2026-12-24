@@ -191,7 +191,7 @@ _WORDS = {'two': 2, 'three': 3, 'four': 4}
 def traits_from(path):
     """The Traits the engine has to be told about, read off the sheet's own
     prose so the markdown stays the source: "takes two Actions each turn",
-    "cannot gain Blind", and Live Web."""
+    "cannot gain Blind", Live Web, and "stays on the Down"."""
     with open(os.path.join(REPO, path), encoding='utf-8') as fh:
         text = fh.read()
     out = {}
@@ -203,6 +203,8 @@ def traits_from(path):
         out['cannot_gain'] = banned
     if '**Trait — Live Web' in text:
         out['live_web'] = True
+    if '**It stays on the Down' in text:
+        out['stays_on_the_down'] = True
     return out
 
 

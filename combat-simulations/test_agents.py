@@ -202,13 +202,20 @@ def position_is_a_decision():
           ag.choose_action(me, [foe], [])[0] == 'move',
           f'holding STRIKE at {me.position}')
 
-    # Rooted: the same character cannot move, and Backline with a
-    # melee-only hand has nothing to do but take cover.
-    me.rooted = True
+    # Rooted: the move is cancelled and it is also what uses the Rooted up
+    # (`rules/card-glossary.md`, Rooted), so with nothing in reach it is
+    # worth the Action. Standing there would leave them Rooted all fight.
+    me.rooted = 1
     act = ag.choose_action(me, [foe], [])
-    check('takes cover when rooted with nothing that reaches',
+    check('tears free when rooted with nothing that reaches',
+          act[0] == 'move', f'chose {act[0]}')
+    me.rooted = 0
+
+    # Nothing in hand reaches from anywhere: take cover.
+    me.hand = []
+    act = ag.choose_action(me, [foe], [])
+    check('takes cover when nothing reaches from either side',
           act[0] == 'cover', f'chose {act[0]}')
-    me.rooted = False
 
 
 def moving_does_not_cost_the_focus_fire():

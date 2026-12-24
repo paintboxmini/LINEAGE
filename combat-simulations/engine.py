@@ -293,6 +293,7 @@ class Combatant:
         self.blind = 0
         self.rooted = 0
         self.staggered = 0
+        self.blind_ending = 0    # how much of it goes at the end of this turn
         self.immunity = 0
         self.protect_for = None   # ally whose next hit this combatant takes
         self._protected_by = None  # set on the ally being shielded
@@ -411,6 +412,7 @@ class Combatant:
                 log(f'  {self.name} is Rooted — the move is cancelled.')
             return False
         self._position = dest
+        self.in_cover = False    # cover ends when you leave the Backline
         self.moved_this_turn = True
         if log:
             log(f'  {self.name} moves to the {dest}.')
@@ -424,6 +426,41 @@ class Combatant:
             self.take(toll.data.get('damage', 0), source=toll.data.get('who'),
                       log=log)
         return True
+
+    def spend_blind(self):
+        """One roll uses it up, and the one that runs out first goes first."""
+        self.blind -= 1
+        self.blind_ending = max(0, self.blind_ending - 1)
+
+    def rushdown(self, target, log=None):
+        """Close on a Backline enemy (`rules/combat.md`, Positioning ->
+        Rushdown).
+
+        Not a move behind their line and not a shove of theirs. The line of
+        conflict is a relative thing — where each combatant stands in relation
+        to it, not a fixed place on a map — so closing on a Backline enemy
+        redraws the line to sit between the two of you. Both of you are
+        Frontline afterwards because that is what the line now means.
+
+        Which is why the target's own Rooted does not stop it: they never
+        changed position. The line came to them. The mover's Rooted does stop
+        it, the same as any other movement of their own.
+        """
+        log = log or (lambda *a: None)
+        if self.position != FRONT:
+            log(f'  {self.name} must be Frontline to Rushdown.')
+            return
+        if target.team == self.team or target.position == FRONT:
+            return
+        if self.rooted > 0:
+            self.rooted -= 1
+            log(f'  {self.name} is Rooted — the Rushdown is cancelled.')
+            return
+        target._position = FRONT          # the line moved, they did not
+        target.in_cover = False
+        target.break_anchors(log, reason='the line closed on them')
+        log(f'  {self.name} closes — the Frontline is between them '
+            f'and {target.name} now.')
 
     def break_anchors(self, log=None, reason='moved'):
         """`rules/card-glossary.md`, Anchored: moving ends it immediately.
@@ -561,7 +598,7 @@ class Combatant:
         return drawn
 
     def playable(self, opponent, passives=True, position=None,
-                 defending=False):
+                 defending=False, closing=False):
         """Cards whose Range is legal for the current positions.
 
         Hand, plus the Passives in their own zone — a Passive is a legal
@@ -573,7 +610,8 @@ class Combatant:
         going there: what would be legal if I stood in the Backline? That
         is what an agent has to know to decide whether moving is worth a
         turn, and asking it by shuffling the combatant back and forth would
-        leave the table wrong if anything raised in between.
+        leave the table wrong if anything raised in between. `closing` asks
+        it of a Rushdown: both of us in the Frontline.
 
         An attack whose line asks for HP you don't have is not legal
         (`rules/card-glossary.md`, Paying HP). Blocking never pays the
@@ -583,12 +621,13 @@ class Combatant:
         pool = list(self.hand)
         if passives:
             pool += [c for c in self.passives if self.passive_applies(c, opponent)]
-        where = position or self.position
+        where = FRONT if closing else position or self.position
+        theirs = FRONT if closing else opponent.position
         return [c for c in pool
                 if c.is_playable()
                 and (defending or self.hp >= c.attack_hp_cost())
                 and c.color not in banned
-                and c.range_ok(where, opponent.position)]
+                and c.range_ok(where, theirs)]
 
     def dissipate(self, log=None):
         """`campaign/pat.md`: "If the spirit reaches 0 HP, it dissipates."
@@ -880,7 +919,7 @@ def resolve_attack(attacker, defender, atk_card, def_card, rng=random,
     # ends up mattering: being attacked is what triggers them.
     atk_blind_miss = attacker.blind > 0 and d(2, rng) == 1
     if attacker.blind:
-        attacker.blind -= 1
+        attacker.spend_blind()
     if atk_traits.ignores_attacker_blind and atk_blind_miss:
         # CERTAIN STRIKE: the stack is still spent — being attacked is what
         # triggers a check — but the miss does not land.
@@ -907,7 +946,7 @@ def resolve_attack(attacker, defender, atk_card, def_card, rng=random,
     def_blind_miss = False
     if defender.blind > 0 and def_card is not None:
         def_blind_miss = d(2, rng) == 1
-        defender.blind -= 1
+        defender.spend_blind()
 
     # Resolution priority.
     if evaded:

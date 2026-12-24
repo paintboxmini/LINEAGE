@@ -56,6 +56,18 @@ def build_deck(pool, size, body, mind, soul, rng, colors=None):
 
 
 def take_turn(who, agent, foes, allies, wheel, log, rng):
+    """One turn. A Blind held since before it began ends with it, used or not
+    (`rules/card-glossary.md`, Blind); one picked up during it has until the
+    end of the next."""
+    who.blind_ending = who.blind
+    _turn(who, agent, foes, allies, wheel, log, rng)
+    if who.blind_ending:
+        who.blind -= who.blind_ending
+        who.blind_ending = 0
+        log(f"{who.name}'s Blind wears off.")
+
+
+def _turn(who, agent, foes, allies, wheel, log, rng):
     if not who.alive():
         return
 
@@ -116,10 +128,6 @@ def take_turn(who, agent, foes, allies, wheel, log, rng):
         log(f'{who.name} spends their Action getting up.')
         return
 
-    if who.restriction(NO_ATTACK) is not None:
-        log(f'{who.name} cannot attack this turn.')
-        return
-
     # A partitioned enemy is not a legal target, so it should never reach
     # the agent as one.
     foes = [f for f in foes if f.restriction(NO_TARGET) is None]
@@ -138,11 +146,6 @@ def take_turn(who, agent, foes, allies, wheel, log, rng):
             log(f'{who.name} spends their Action finding {found.name} again.')
             return
         foes = seen
-
-    if who.staggered:
-        who.staggered -= 1
-        log(f'{who.name} is Staggered — their attack is skipped.')
-        return
 
     who.extra_attacks = who.extra_actions = 0
     # A Trait that grants more than one Action a turn (the weeping wolf's
@@ -185,7 +188,8 @@ def spend_free_action(who, choice, log):
     name) to drink one of your own, ('orange', position) to throw one,
     ('harvest',) to take back a seed you are standing with, ('consume',
     name) for any other consumable, ('quick',) to spend a banked Quick on a
-    Move Position, or None to keep it.
+    Move Position, ('quick', 'rushdown', target) to spend it on a Rushdown, or
+    None to keep it.
 
     All of them are things `rules/combat.md` already names as free — gear
     you activate, eating or drinking, a Quick. A seed is eating
@@ -226,7 +230,10 @@ def spend_free_action(who, choice, log):
         # the move: the move was made.
         who.quick -= 1
         log(f'{who.name} spends a Quick.')
-        who.set_position(BACK if who.position == FRONT else FRONT, log=log)
+        if choice[1:2] == ('rushdown',):
+            who.rushdown(choice[2], log=log)
+        else:
+            who.set_position(BACK if who.position == FRONT else FRONT, log=log)
     elif kind == 'orange' and who.oranges > 0:
         where = choice[1] if len(choice) > 1 else FRONT
         who.oranges -= 1
@@ -282,6 +289,15 @@ def _one_action(who, agent, foes, allies, wheel, log, rng):
 
     if kind == 'attack':
         target = action[1]
+        if who.restriction(NO_ATTACK) is not None:
+            log(f'{who.name} cannot attack this turn.')
+            return None
+        # `rules/card-glossary.md`, Staggered: the next attack or defence,
+        # whichever comes first, and nothing else about the turn.
+        if who.staggered:
+            who.staggered -= 1
+            log(f'{who.name} is Staggered — their attack is skipped.')
+            return None
         # MOCKERY, CHAIN, INTERCEPT: someone has to be answered first.
         forced = who.restriction(MUST_TARGET)
         if forced is not None:
@@ -312,6 +328,10 @@ def _one_action(who, agent, foes, allies, wheel, log, rng):
 
         dagent = target._agent
         dcard = dagent.choose_defense(target, who)
+        if dcard is not None and target.staggered:
+            target.staggered -= 1
+            log(f'{target.name} is Staggered — their defence is skipped.')
+            dcard = None
         if dcard is not None and not target.is_passive(dcard):
             target.hand.remove(dcard)
 
@@ -340,6 +360,8 @@ def _one_action(who, agent, foes, allies, wheel, log, rng):
 
     if kind == 'move':
         who.set_position(BACK if who.position == FRONT else FRONT, log=log)
+    elif kind == 'rushdown':
+        who.rushdown(action[1], log=log)
     elif kind == 'free':
         # "Anything that uses a free action can be done with your Action
         # instead" (`rules/combat.md`, Free Actions).

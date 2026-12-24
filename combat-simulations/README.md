@@ -179,19 +179,11 @@ sure it passes once the thing it describes is true.
 these; the fights here still run the old way until each one is built. The full list
 is `KNOWN_GAPS`; these are the ones Drew ruled on:
 
-- **Creatures move on from the Down** unless their page gives a reason to stay
-  (`rules/gm-guide.md`, Who they go for when somebody is Down). Both sides
-  keep hitting them here. When it's fixed, **the party moves on too**.
 - **TWIN STRIKE is two hits** (`rules/combat.md`, An attack that hits twice).
   Here it is one, not even doubled.
 - **OVERCOMMIT's Vulnerable arrives at the reveal, win or lose**
   (`rules/cards.md`, The Attack line). Here it never arrives, and neither
   does the extra d8.
-- **Blind nobody uses ends after your next turn** (`rules/card-glossary.md`,
-  Blind). Here it stays until it's rolled.
-- **Conditional Armour counts from the start only if the page has it on from
-  the start.**
-
 ## The marker rule
 
 Every worked case in `rules/initiative-shift-examples.md` passes, layout and
@@ -494,11 +486,10 @@ across 200 fights, because whichever side he stood on the other looked
 about as good and noise decided it. A position is scored by the mean of
 its best two options now, which is steadier.
 
-**Still not implemented: Rushdown.** `rules/combat.md` gives Move Position
-a second shape — a Frontline character closing on a Backline enemy, which
-drags the Frontline to include them. `play.py` only has the Frontline /
-Backline toggle, so no agent can do it and no measurement here involves
-it.
+**Rushdown works for both sides since 2026-12-24.** `rules/combat.md` gives
+Move Position a second shape — somebody in the Frontline closing on a Backline
+enemy, which drags the Frontline to include them. Anybody holding Melee cards
+with their target hanging back will ask for it, on an Action or on a Quick.
 
 ## MEASURE was paying out into the void
 
