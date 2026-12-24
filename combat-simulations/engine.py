@@ -14,6 +14,7 @@ is playing, which is what every card did before it existed.
 
 import math
 import random
+import re
 
 import effects as fx
 from cards import Card
@@ -293,6 +294,7 @@ class Combatant:
         self.blind = 0
         self.rooted = 0
         self.staggered = 0
+        self.temp_hp = 0
         self.blind_ending = 0    # how much of it goes at the end of this turn
         self.immunity = 0
         self.protect_for = None   # ally whose next hit this combatant takes
@@ -311,6 +313,7 @@ class Combatant:
         # PLANT asks whether you held position through your last turn.
         self.moved_this_turn = False
         self.moved_last_turn = False
+        self.ever_moved = False      # this combat
 
         # Turns handed back mid-turn: DOUBLE DOWN and TRAMPLE.
         self.extra_attacks = 0
@@ -413,7 +416,7 @@ class Combatant:
             return False
         self._position = dest
         self.in_cover = False    # cover ends when you leave the Backline
-        self.moved_this_turn = True
+        self.moved_this_turn = self.ever_moved = True
         if log:
             log(f'  {self.name} moves to the {dest}.')
         self.break_anchors(log=log, reason='moved')
@@ -712,12 +715,19 @@ class Combatant:
              ignore_resist=False):
         """Apply damage through the pipeline (`rules/combat.md`).
 
-        reassignment -> Immunity -> Armour -> Resist/Vulnerable -> HP.
+        reassignment -> Immunity -> Armour -> Resist/Vulnerable
+        -> temporary HP -> HP.
 
-        Unpreventable damage bypasses the pipeline entirely: it was never
-        attack damage, so none of the steps apply.
+        Unpreventable damage bypasses the pipeline: it was never attack
+        damage, so nothing reduces it. Temporary HP is not a reduction and
+        still absorbs it. An HP cost is not damage at all (`pay`).
+
+        `amount` is a list for an attack that hits more than once: Armour
+        comes off each hit, and everything after that sees the total.
         """
         target = self
+        hits = amount if isinstance(amount, list) else [amount]
+        amount = sum(hits)
 
         if not unpreventable:
             # reassignment — the damage lands on someone else instead, in
@@ -738,12 +748,14 @@ class Combatant:
                 return 0
 
             if target.armour:
-                amount = max(0, amount - target.armour)
+                amount = sum(max(0, h - target.armour) for h in hits)
 
-            # One stack of each cancels the other first.
+            # One stack of each cancels the other first, and both are used.
             r, v = (0 if ignore_resist else target.resist), target.vulnerable
             cancel = min(r, v)
             r, v = r - cancel, v - cancel
+            target.resist -= cancel
+            target.vulnerable -= cancel
             if r > 0:
                 amount = amount // 2
                 target.resist -= 1
@@ -751,6 +763,22 @@ class Combatant:
                 amount = int(amount * 1.5)
                 target.vulnerable -= 1
 
+        soaked = min(target.temp_hp, amount)
+        if soaked:
+            target.temp_hp -= soaked
+            amount -= soaked
+            if log:
+                log(f"{target.name}'s temporary HP absorbs {soaked}.")
+        return target._lose(amount, source, log)
+
+    def pay(self, amount, log=None):
+        """An HP cost: regular HP only, and nothing reduces it
+        (`rules/card-glossary.md`, Paying HP)."""
+        return self._lose(amount, None, log)
+
+    def _lose(self, amount, source, log):
+        """HP actually going, and what follows from it."""
+        target = self
         before = target.hp
         target.hp -= amount
 
@@ -766,11 +794,7 @@ class Combatant:
         if target.hp <= 0 and target.is_object:
             target.dissipate(log)
         elif target.hp <= 0 and not target.down:
-            target.down = True
-            target.prone = False
-            if log:
-                log(f'{target.name} Collapses.')
-            target.break_anchors(log=log, reason='Collapsed')
+            target.collapse(log)
         if target.hp <= target.death_threshold:
             target.dead = True
             if log:
@@ -783,6 +807,13 @@ class Combatant:
             enemies = [c for c in _TABLE if c.team != target.team]
             target.fire('damaged', source, allies, enemies, None, log or (lambda *a: None))
         return dealt
+
+    def collapse(self, log=None):
+        self.down = True
+        self.prone = False
+        if log:
+            log(f'{self.name} Collapses.')
+        self.break_anchors(log=log, reason='Collapsed')
 
     def heal(self, amount, log=None):
         was_down = self.down
@@ -826,21 +857,77 @@ def _roll_die(sides, rng, explode=0):
     return total
 
 
+# Bonus dice an Attack line offers for something being true, and the test for
+# it: (attacker, defender, the card, what the defender played or None).
+EARNED = [
+    # TRACE
+    (r'if the defender plays the same colou?r as either of the top two cards '
+     r'of their discard pile',
+     lambda me, them, card, block: block is not None and bool(block.color)
+     and block.color in [c.color for c in them.discard[-2:]]),
+    # PIECE TOGETHER: any card but this one.
+    (r'discard a card; if you do',
+     lambda me, them, card, block: any(c is not card for c in me.hand)),
+    # GUTTERING
+    (r'if you are below half HP',
+     lambda me, them, card, block: me.hp * 2 < me.max_hp),
+    # RHYTHM BREAK
+    (r'if the defender moved since their last turn',
+     lambda me, them, card, block: them.moved_this_turn),
+    # STILL COUNTING
+    (r'if you have not changed position this combat',
+     lambda me, them, card, block: not me.ever_moved),
+]
+
+
+def earned_dice(attacker, defender, card, block=None):
+    """The conditional dice this attack rolls, as things stand."""
+    dice = []
+    for when, met in EARNED:
+        m = re.search(when + r', \+(\d+)d(\d+)', card.attack or '', re.I)
+        if m and met(attacker, defender, card, block):
+            dice += [int(m[2])] * int(m[1])
+    return dice
+
+
+def expected_damage(me, card, target):
+    """What an attack does on average, by the same rough die-over-two the
+    agents weigh everything else with. Before the reveal, so nothing that
+    turns on what the defender plays is counted."""
+    dice = card.attack_extra_dice() + earned_dice(me, target, card)
+    return (card.attack_hits() * (me.stat(card.stat) + (card.die or 0) / 2)
+            + sum(dice) / 2)
+
+
+def roll_hits(attacker, card, rng=random, **mods):
+    """One roll for each time the attack hits. Deadly or Weak, and anything
+    added to the damage, go on the first (`rules/combat.md`, An attack that
+    hits twice)."""
+    hits = [roll_damage(attacker, card, rng, **mods)]
+    for _ in range(card.attack_hits() - 1):
+        hits.append(roll_damage(attacker, card, rng, mult=mods.get('mult', 1),
+                                stacks=False))
+    return hits
+
+
 def roll_damage(attacker, card, rng=random, bonus=0, extra_dice=(), mult=1,
-                explode=0):
+                explode=0, stacks=True):
     """Stat + die, with Deadly/Weak folded in. One stack of each cancels
     before either applies.
 
     `bonus`, `extra_dice`, `mult` and `explode` are this attack's own
     modifiers, written by the Effect before the roll (see `_finish`).
+    `stacks=False` leaves Deadly and Weak for another roll.
     """
     # A Colorless card has no stat to add — it is the flat die and nothing
     # else (`cards/colorless.md`).
     base = attacker.stat(card.stat) if card.stat else 0
     total = base + (_roll_die(card.die, rng, explode) if card.die else 0)
     total += bonus
-    for sides in extra_dice:
+    for sides in [*card.attack_extra_dice(), *extra_dice]:
         total += _roll_die(sides, rng, explode)
+    if not stacks:
+        return max(0, int(total * mult))
 
     deadly, weak = attacker.deadly, attacker.weak
     cancel = min(deadly, weak)
@@ -908,9 +995,20 @@ def resolve_attack(attacker, defender, atk_card, def_card, rng=random,
                 defender.discard.append(def_card)
             return Outcome.MUTUAL_MISS
 
-    # REPAY: "Pay 3 HP", up front, whether or not the attack lands.
-    if atk_card is not None and atk_card.attack_hp_cost():
-        attacker.take(atk_card.attack_hp_cost(), unpreventable=True, log=log)
+    # What the Attack line asks for is paid at the reveal, whether or not the
+    # attack lands (`rules/cards.md`, The Attack line): REPAY's 3 HP, and
+    # OVERCOMMIT's Vulnerable, which the card then stands for.
+    price = []
+    if atk_card is not None:
+        if atk_card.attack_hp_cost():
+            attacker.pay(atk_card.attack_hp_cost(), log=log)
+        for status in atk_card.attack_gains():
+            if fx.grant(attacker, status, log=log):
+                price.append([attacker, fx.STATUS_ATTR[status.lower()], 1])
+
+    def finish(outcome):
+        return _finish(outcome, attacker, defender, atk_card, def_card, log,
+                       rng, wheel, price)
 
     atk_traits = fx.traits(atk_card, 'attack')
     def_traits = fx.traits(def_card, 'defense')
@@ -950,19 +1048,19 @@ def resolve_attack(attacker, defender, atk_card, def_card, rng=random,
 
     # Resolution priority.
     if evaded:
-        return _finish(Outcome.DEFENDER, attacker, defender, atk_card, def_card, log, rng, wheel)
+        return finish(Outcome.DEFENDER)
     if atk_blind_miss and def_blind_miss:
         log('Both miss — Mutual Miss. No damage, no Effect, no Defense Effect.')
-        return _finish(Outcome.MUTUAL_MISS, attacker, defender, atk_card, def_card, log, rng, wheel)
+        return finish(Outcome.MUTUAL_MISS)
     if atk_blind_miss:
         log(f'{attacker.name} misses (Blind).')
-        return _finish(Outcome.DEFENDER, attacker, defender, atk_card, def_card, log, rng, wheel)
+        return finish(Outcome.DEFENDER)
     if def_blind_miss:
         log(f'{defender.name} misses their block (Blind).')
-        return _finish(Outcome.ATTACKER, attacker, defender, atk_card, def_card, log, rng, wheel)
+        return finish(Outcome.ATTACKER)
     if def_card is None:
         log(f'{defender.name} has no legal defense.')
-        return _finish(Outcome.ATTACKER, attacker, defender, atk_card, def_card, log, rng, wheel)
+        return finish(Outcome.ATTACKER)
 
     # Step 5. Reveal.
     log(f'  {atk_card.name} ({atk_card.color}) vs {def_card.name} ({def_card.color})')
@@ -994,8 +1092,7 @@ def resolve_attack(attacker, defender, atk_card, def_card, rng=random,
     outcome = _apply_traits(outcome, atk_traits, def_traits, atk_card,
                             def_card, log)
     outcome = _held_tie_win(outcome, attacker, defender, log)
-    result = _finish(outcome, attacker, defender, atk_card, def_card, log,
-                     rng, wheel)
+    result = finish(outcome)
     for who, n in watched:
         if n and who.alive():
             who.heal(n, log=log)
@@ -1077,9 +1174,9 @@ def _held_tie_win(outcome, attacker, defender, log):
 
 
 def _finish(outcome, attacker, defender, atk_card, def_card, log,
-            rng=random, wheel=None):
+            rng=random, wheel=None, price=()):
     """Apply the outcome, run whatever of each half is executable, then
-    discard both cards."""
+    discard both cards. `price` is any status the Attack line cost."""
     dealt = 0
     returned_atk = returned_def = False
     gone_atk = gone_def = False   # a card exiled out of the exchange itself
@@ -1124,16 +1221,24 @@ def _finish(outcome, attacker, defender, atk_card, def_card, log,
                 f'instead of damage.')
             rolled = dealt = 0
         else:
-            rolled = roll_damage(
+            earned = earned_dice(attacker, defender, atk_card, def_card)
+            if earned and 'discard a card' in atk_card.attack.lower():
+                spent = attacker.hand.pop()
+                attacker.discard.append(spent)
+                log(f'  {attacker.name} discards {spent.name} for it.')
+            hits = roll_hits(
                 attacker, atk_card, rng,
                 bonus=(ctx.dmg_bonus if ctx else 0) + bonus + attacker.shard_live,
-                extra_dice=ctx.dmg_dice if ctx else (),
+                extra_dice=[*(ctx.dmg_dice if ctx else ()), *earned],
                 mult=(ctx.dmg_mult if ctx else 1) * mult,
                 explode=ctx.explode if ctx else 0)
-            dealt = defender.take(rolled, source=attacker, log=log,
+            rolled = sum(hits)
+            dealt = defender.take(hits, source=attacker, log=log,
                                   ignore_resist=atk_traits.ignores_resist)
 
-        if dealt and defender.thorns and \
+        # On the hit, not on the damage: Armour stopping it all still counts
+        # as being hit (`rules/card-glossary.md`, Thorns).
+        if defender.thorns and \
                 (atk_card.range or '').strip().lower().startswith('melee'):
             log(f'{defender.name}\'s Thorns bites back.')
             attacker.take(defender.thorns, unpreventable=True, log=log)
@@ -1209,6 +1314,10 @@ def _finish(outcome, attacker, defender, atk_card, def_card, log,
         ops = compiled(card, half)
         if ops and any(isinstance(o, fx.AsLoadedRound) for o in ops):
             who.spend_load(log)
+
+    if price and held_atk is not True:
+        held_atk = Token(atk_card, [*(held_atk.lots if held_atk else ()), *price],
+                         held_atk.anchors if held_atk else ())
 
     # A Passive was never in a pile and does not enter one — it goes back
     # to being face up in its own zone, which is where it already was.

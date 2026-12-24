@@ -10,10 +10,11 @@ is test 6.2. The first figure is the area:
     5  seeds, 6  counting results  test_results.py
     7  differences from the rules  test_rules_gaps.py
 
-**KNOWN_GAPS below is the regression baseline.** A test listed there describes
-the right behaviour and fails today, so it is expected to fail and the suite
-still passes. When a repair makes one pass, the suite goes red and names it:
-delete its line here. That is the only place a gap is recorded.
+**KNOWN_GAPS below is the regression baseline, and it is empty.** Anything
+found wrong and not yet repaired goes in it by number, with a test describing
+the right behaviour. That test is then expected to fail and the suite still
+passes. When a repair makes one pass, the suite goes red and names it: delete
+its line here. That is the only place a gap is recorded.
 
 A listed test may only fail by its assertion. One that crashes instead has
 stopped testing anything, and is reported rather than excused.
@@ -42,31 +43,7 @@ REPO = cardlib.REPO
 QUIET = lambda *a, **k: None
 
 # number: why it fails today. `4.3 hauler` style keys are one creature each.
-KNOWN_GAPS = {
-    '3.2': 'TWIN STRIKE hits once',
-    '3.3': "OVERCOMMIT's extra d8 is never rolled",
-    '3.4': "OVERCOMMIT's Vulnerable never arrives",
-    '3.5': "OVERCOMMIT's Vulnerable never arrives",
-    '3.6': "TRACE's extra dice are never rolled",
-    '3.8': "RHYTHM BREAK's extra die is never rolled",
-    '3.10': 'PIECE TOGETHER never discards and never rolls the extra die',
-    '3.12': "GUTTERING's extra die is never rolled",
-    '3.14': "STILL COUNTING's extra die is never rolled",
-    '3.18': 'TWIN STRIKE hits once',
-    '3.19': 'TWIN STRIKE hits once',
-    '3.21': "OVERCOMMIT's Vulnerable never arrives",
-    '3.22': "OVERCOMMIT's Vulnerable never arrives",
-    '3.20 deadly': 'TWIN STRIKE hits once',
-    '3.20 weak': 'TWIN STRIKE hits once',
-    '3.20 resist': 'TWIN STRIKE hits once',
-    '3.20 vulnerable': 'TWIN STRIKE hits once',
-
-    '7.7': 'Resist and Vulnerable cancel but neither is used up',
-    '7.10': 'temporary HP does not exist yet',
-    '7.11': 'Thorns only bites when the hit does damage',
-    '7.12': 'Thorns only bites when the hit does damage',
-    '7.14': 'nothing checks for a maximum HP of 0',
-}
+KNOWN_GAPS = {}
 
 SEEN = {}     # number -> test id, filled as the test classes are built
 

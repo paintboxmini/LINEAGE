@@ -65,6 +65,21 @@ class AttackLines(Regression):
         lost = hit(me, big(evade=1), 'OVERCOMMIT', dice=MinDice(0))
         self.assertEqual((lost, me.vulnerable), (0, 1))
 
+    def test_3_23_ward_stops_overcommits_price(self):
+        me = fighter(ward=1)
+        hit(me, big(), 'OVERCOMMIT')
+        self.assertEqual((me.ward, me.vulnerable), (0, 0))
+
+    def test_3_24_overcommit_stays_out_until_the_vulnerable_is_used(self):
+        """A card that hands out a status is its token
+        (`rules/card-glossary.md`), win or lose."""
+        me = fighter(body=20)
+        hit(me, big(), 'OVERCOMMIT', plain('BLUE'))
+        self.assertEqual([c.name for c in me.in_play], ['OVERCOMMIT'])
+        hit(big(), me, 'STRIKE')
+        self.assertEqual((me.vulnerable, me.in_play,
+                          [c.name for c in me.discard]), (0, [], ['OVERCOMMIT']))
+
     def test_3_6_trace_on_a_repeat(self):
         them = far(discard=[plain('RED'), plain('RED')])
         self.assertEqual(hit(fighter(), them, 'TRACE', plain('RED')), 21)
@@ -106,6 +121,12 @@ class AttackLines(Regression):
         me.set_position(BACK)
         me.set_position(FRONT)
         self.assertEqual(hit(me, big(), 'STILL COUNTING'), 9)
+
+    def test_3_25_still_counting_after_being_reached(self):
+        """A Rushdown moves the line, not the one it reaches."""
+        me = fighter(position=BACK)
+        foe().rushdown(me)
+        self.assertEqual(hit(me, big(), 'STILL COUNTING'), 15)
 
     def test_3_16_repay_is_paid_up_front(self):
         me = fighter()

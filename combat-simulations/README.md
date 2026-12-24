@@ -43,7 +43,7 @@ python3 party.py                # who holds what, and any card it can't act out
 | `engine.py` | Combatants, statuses, the damage pipeline, and Attack Resolution. |
 | `agents.py` | Who decides: `HumanAgent` prompts at the terminal, `SimpleAI` plays to type, `RandomAgent` plays legally at random. Any mix can share a table. |
 | `play.py` | Turn loop and CLI. |
-| `encounter_budget.py` | Sweeps opponent *count* against the written party and reports where a fight stops being free and starts being lethal. Count is the balance lever, so this varies count rather than stats. Reads stat blocks straight out of `bestiary/` and `characters/`, and checks the engine's derived HP against the published one on the way past. Conclusions live in `rules/gm-guide.md`, How many of them. |
+| `encounter_budget.py` | Sweeps opponent *count* against the written party and reports where a fight stops being free and starts being lethal. Count is the balance lever, so this varies count rather than stats. Reads the stat block, deck, Armour and HP straight off the page in `bestiary/` or `characters/`. Conclusions live in `rules/gm-guide.md`, How many of them. |
 | `party.py` | The party actually playing: stats, cards, Passives and gear, read off `campaign/`. **What each of them holds is the table in `campaign/card-picks.md`, What each of them holds now — when a player gains or swaps a card, that is the only place to change it.** Which ten are in the deck isn't recorded, so each fight deals three signatures plus a random fill from the rest. |
 | `fights.py` | Named mixed fights with the Traits their pages describe running for real — Brood, Live Web, the egg sac. The Sunken Run's numbers come from here. Takes a missing player, and one Ongoing Effect set up beforehand. |
 | `test_wheel.py` | `rules/initiative-shift-examples.md` as assertions. |
@@ -147,9 +147,9 @@ water, is not in the fight unless somebody writes it in.
 
 ### The regression tests
 
-Written 2026-12-24 from the simulator audit, before any of it was repaired.
-**They describe the right behaviour, so many fail today on purpose.** Each has
-a number: the first figure is the area, the rest is the test.
+Written 2026-12-24 from the simulator audit, before any of it was repaired, so
+each one was seen to fail first. Each has a number: the first figure is the
+area, the rest is the test.
 
 | Area | File |
 |---|---|
@@ -172,18 +172,29 @@ a number: the first figure is the area, the rest is the test.
   rule, 7.17 and 7.18 for the choice.*
 - **No test checks a win rate.** Every one has a single right answer.
 
-Every known gap was checked against a rough repair on a throwaway copy, to be
-sure it passes once the thing it describes is true.
+**All of them were repaired the same day, and the list is empty.** What that
+changed, in the order it was done:
 
-**Settled 2026-12-24, and not in the simulator yet.** The rules files carry
-these; the fights here still run the old way until each one is built. The full list
-is `KNOWN_GAPS`; these are the ones Drew ruled on:
+- **A fight repeats from its seed**, stand-ins and creatures included, and
+  **losses, draws and both sides Down are counted apart**.
+- **A creature in `encounter_budget.py` runs its own page**: its deck, blank or
+  written, its Armour, a boss's own HP total, and Live Web. Before, only one
+  page in fifty-one got its own deck. **Armour counts if the page has it on
+  from the start**; Armour that arrives later is left out (Drew).
+- **WEB LINE roots and DRAW IN pulls.** Going into the water is still read out.
+- **Both sides move on from the Down** (`rules/gm-guide.md`, Who they go for
+  when somebody is Down). A page that says **It stays on the Down** is obeyed.
+- **Somebody Rooted with nothing in reach spends the Action tearing free.**
+- **The whole Attack line runs** (`rules/cards.md`, The Attack line), except
+  AFTERIMAGE, BECOMING and FOLLOW-UP, which copy something.
+- **Seven smaller rules**: Rushdown, Staggered on a defence, Blind that nobody
+  uses, cover ending with the Backline, temporary HP, Thorns on a hit that does
+  no damage, and a maximum HP of 0.
 
-- **TWIN STRIKE is two hits** (`rules/combat.md`, An attack that hits twice).
-  Here it is one, not even doubled.
-- **OVERCOMMIT's Vulnerable arrives at the reveal, win or lose**
-  (`rules/cards.md`, The Attack line). Here it never arrives, and neither
-  does the extra d8.
+**1.11 is waiting, not failing.** It asks whether a high Mind makes a creature
+likelier to leave somebody Down, and no page yet gives a creature a motive for
+Mind to work against.
+
 ## The marker rule
 
 Every worked case in `rules/initiative-shift-examples.md` passes, layout and
@@ -473,8 +484,7 @@ no measured cost and still walks when the gap is real.
 The cases this benchmark cannot produce are checked directly in
 `test_agents.py` instead: a Ranged hand at the Frontline walks, the same
 hand at the Backline stays, a Melee hand at the Backline closes, and a
-Rooted character with nothing that reaches takes cover rather than
-passing.
+Rooted character with nothing that reaches tears free rather than passing.
 
 **Two things found by breaking them.** The first cut folded "where to
 stand" and "who to hit" into one search and silently dropped `_weakest`,
@@ -709,7 +719,7 @@ allies and no time, so nothing a setup play buys can pay back in one.
 ## Extending it
 
 To play a real creature, build a `Combatant` with its stat block from
-`bestiary/` and a deck from its signature cards plus core fill:
+`bestiary/` and the deck its page gives:
 
 ```python
 # from inside combat-simulations/

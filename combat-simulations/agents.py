@@ -7,7 +7,7 @@ table — a human party against scripted creatures is the normal case.
 
 import random
 
-from engine import FRONT, BACK, NO_ATTACK
+from engine import FRONT, BACK, NO_ATTACK, expected_damage
 
 
 class Knowledge:
@@ -341,7 +341,7 @@ class SimpleAI(Agent):
         # never leaves its zone.
         price = self._card_price(me)
         return max(opts, key=lambda c: (
-            me.stat(c.stat) + c.die / 2 - (0 if me.is_passive(c) else price),
+            expected_damage(me, c, target) - (0 if me.is_passive(c) else price),
             c.die))
 
     def choose_defense(self, me, attacker):
@@ -626,10 +626,6 @@ class KitAI(SimpleAI):
 
     # ---- shared scoring -------------------------------------------------
 
-    def _expected(self, me, card):
-        """Expected damage before any effect."""
-        return me.stat(card.stat) + (card.die or 0) / 2
-
     def _ops(self, card, half):
         import engine
         try:
@@ -879,7 +875,9 @@ class KitAI(SimpleAI):
         # Attack Resolution), so damage and the Effect carry the same
         # weight: both happen unless the reveal is lost.
         runs = 1.5 * (beat + tie)    # 1.0 against an unknown opponent
-        value = self._expected(me, card) * runs
+        # What the Attack line costs is paid win or lose, so it isn't weighted.
+        value = expected_damage(me, card, target) * runs \
+            - sum(self._STACK.get(s.lower(), 0) for s in card.attack_gains())
 
         ops = self._ops(card, 'effect')
 
@@ -1190,7 +1188,7 @@ class KitAI(SimpleAI):
         Effect would be, minus the card's own damage, which a prepared
         card never rolls."""
         def worth(card):
-            return self._attack_value(me, card, me) - self._expected(me, card)
+            return self._attack_value(me, card, me) - expected_damage(me, card, me)
         return max(options, key=worth)
 
     def choose_option(self, me, options, prompt='Choose'):

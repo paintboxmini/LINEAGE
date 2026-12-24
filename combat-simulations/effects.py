@@ -332,7 +332,10 @@ class PayHP(Op):
         self.amount, self.is_cost = amount, is_cost
 
     def apply(self, ctx):
-        ctx.actor.take(self.amount, unpreventable=True, log=ctx.log)
+        if self.is_cost:
+            ctx.actor.pay(self.amount, log=ctx.log)
+        else:
+            ctx.actor.take(self.amount, unpreventable=True, log=ctx.log)
 
 
 def hp_cost(ops):
@@ -511,6 +514,8 @@ class StatLoss(Op):
             who.hp = min(who.hp, who.max_hp)
             ctx.log(f'  {who.name} loses {self.n} {self.stat.title()} '
                     f'(Max HP {before} -> {who.max_hp}).')
+            if who.max_hp <= 0 and not who.down:
+                who.collapse(ctx.log)
 
 
 class CounterAttack(Op):
@@ -520,8 +525,8 @@ class CounterAttack(Op):
     def apply(self, ctx):
         if ctx.opponent is None or ctx.card is None:
             return
-        from engine import roll_damage
-        dmg = roll_damage(ctx.actor, ctx.card, ctx.rng or ctx.actor.rng)
+        from engine import roll_hits
+        dmg = roll_hits(ctx.actor, ctx.card, ctx.rng or ctx.actor.rng)
         ctx.log(f'  {ctx.actor.name} Counter Attacks.')
         ctx.opponent.take(dmg, source=ctx.actor, log=ctx.log)
 
@@ -974,6 +979,23 @@ def _r_gain_other(m):
 def _r_give(m):
     who = _who(m.group(1))
     return [Grant(who, m.group(2).lower())] if who else None
+
+
+class TempHP(Op):
+    """`rules/card-glossary.md`, Temporary HP. It stacks."""
+
+    def __init__(self, target, n):
+        self.target, self.n = target, n
+
+    def apply(self, ctx):
+        for who in ctx.resolve(self.target, 'Give temporary HP to'):
+            who.temp_hp += self.n
+            ctx.log(f'  {who.name} gains {self.n} temporary HP.')
+
+
+@rule(r'^(?:you\s+)?gains?\s+(\d+)\s+temporary HP')
+def _r_temp_hp(m):
+    return [TempHP(SELF, int(m.group(1)))]
 
 
 # -- healing and HP ----------------------------------------------------
@@ -1800,7 +1822,7 @@ class TransferHP(Op):
                                              f'HP to give {who.name}')
         if amount <= 0:
             return
-        ctx.actor.take(amount, unpreventable=True, log=ctx.log)
+        ctx.actor.pay(amount, log=ctx.log)
         who.heal(amount, log=ctx.log)
         ctx.log(f'  {ctx.actor.name} gives {who.name} {amount} HP.')
 
@@ -2642,7 +2664,7 @@ class PlantSeed(Op):
         if who.hp < self.COST:
             ctx.log(f'  {who.name} cannot pay {self.COST} HP — nothing planted.')
             return
-        who.take(self.COST, unpreventable=True, log=ctx.log)
+        who.pay(self.COST, log=ctx.log)
         # The roll goes into Soul for the same reason a spirit's does:
         # max HP is derived and must stay derived (`rules/invariants.md`),
         # and 4x0 + 0 + n is exactly n.

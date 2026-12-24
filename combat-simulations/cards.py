@@ -58,6 +58,24 @@ class Card:
         m = re.search(r'\bpay\s+(\d+)\s*HP', self.attack or '', re.I)
         return int(m.group(1)) if m else 0
 
+    # What the Attack line says besides a stat and a die (`rules/cards.md`,
+    # The Attack line). Conditional dice are read by `engine.EARNED`, because
+    # whether they are earned depends on who is standing where.
+
+    def attack_hits(self):
+        """How many times it hits, like the "twice" on TWIN STRIKE."""
+        return 2 if re.search(r', twice\b', self.attack or '', re.I) else 1
+
+    def attack_extra_dice(self):
+        """Dice it always rolls on top of its own, like OVERCOMMIT's d8."""
+        roll = (self.attack or '').split('. ')[0]
+        return [int(sides) for n, sides in re.findall(r'\+ (\d+)d(\d+)', roll)
+                for _ in range(int(n))]
+
+    def attack_gains(self):
+        """Statuses paid to make the attack, like OVERCOMMIT's Vulnerable."""
+        return re.findall(r'\. Gain (\w+)\.', self.attack or '')
+
     def range_ok(self, mine, theirs):
         """Range legality for the two positions (rules/combat.md, Range).
 
@@ -80,8 +98,8 @@ class Card:
 def _die_of(attack_text):
     """Largest die named in an Attack line, as an int. 'Soul + d6' -> 6.
 
-    Cards like TWIN STRIKE read 'Soul + d4, twice'; the second hit is part of
-    the effect text a player applies, not something the die size captures.
+    Everything else an Attack line can say is read separately
+    (`Card.attack_hits` and the methods beside it).
     """
     dice = [int(d) for d in re.findall(r'd(\d+)', attack_text or '')]
     return max(dice) if dice else 0

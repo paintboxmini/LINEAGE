@@ -135,6 +135,17 @@ class TheRules(Regression):
         me.take(4)
         self.assertEqual(me.max_hp - me.hp, 2)
 
+    def test_7_28_temporary_hp_takes_unpreventable_damage(self):
+        me = fighter(temp_hp=2)
+        engine.set_table([me])
+        me.take(3, unpreventable=True)
+        self.assertEqual((me.temp_hp, me.max_hp - me.hp), (0, 1))
+
+    def test_7_29_temporary_hp_never_pays_a_cost(self):
+        me = fighter(temp_hp=5)
+        hit(me, foe(body=20), 'REPAY')
+        self.assertEqual((me.temp_hp, me.max_hp - me.hp), (5, 3))
+
     # ---- Thorns: rules/card-glossary.md ----------------------------------
 
     def pricked(self, **state):
