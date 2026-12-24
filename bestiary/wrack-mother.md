@@ -44,7 +44,7 @@
 
 ## How Hard
 
-*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.** Brood runs as written: she starts alone and calls them in. **Her Water isn't in the test**, so she plays a little harder than this.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, after the simulator's repairs; `combat-simulations/fights.py`). **A floor — the table plays well above the simulator.** Brood runs as written: she starts alone and calls them in. **Her Water isn't in the test, and neither are HELD UNDER, HEAVE AND HAUL or CONSUME's defence**, so she plays a little harder than this.*
 
 | Fight | Party wins | Party HP left, of 63 | Downs |
 |---|---|---|---|
