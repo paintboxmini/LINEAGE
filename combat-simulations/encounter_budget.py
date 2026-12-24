@@ -117,7 +117,7 @@ def make(name, st, pool, position, team, rng, sig=None, colors=None):
         avail = [c for c in pool if c.color == color and c not in deck]
         deck += rng.sample(avail, min(n, len(avail)))
     c = Combatant(name, body=st['body'], mind=st['mind'], soul=st['soul'],
-                  deck=deck, position=position, team=team)
+                  deck=deck, position=position, team=team, rng=rng)
     c._agent = SimpleAI(rng)
     return c
 
@@ -201,19 +201,22 @@ def sweep(slug, pool, runs, max_count, seed, ours=False):
     hp = 4 * st['body'] + st['soul'] + st['mind']
     label = f"{slug}  (M{st['mind']}/B{st['body']}/S{st['soul']}, HP {hp}, CTR {total})"
     print(f'\n{label}')
-    print(f'  {"n":>2}  {"party wins":>10}  {"avg HP left":>11}  {"downs":>6}  {"deaths":>7}')
+    print(f'  {"n":>2}  {"party wins":>10}  {"losses":>7}  {"draws":>6}  '
+          f'{"both Down":>9}  {"avg HP left":>11}  {"downs":>6}  {"deaths":>7}')
     for n in range(1, max_count + 1):
         rng = random.Random(seed)
-        wins = hps = downs = deaths = 0
+        results = []
+        hps = downs = deaths = 0
         for _ in range(runs):
             r, h, dn, dd = one_fight(st, n, pool, rng, foe_sig=sig, running_hot=hot,
                                      traits=traits, ours=ours)
-            wins += (r == 'party')
+            results.append(r)
             hps += h
             downs += dn
             deaths += dd
-        pct = 100.0 * wins / runs
-        print(f'  {n:>2}  {pct:>9.1f}%  {hps/runs:>11.1f}  '
+        pct, lost, drawn, both = play.shares(results)
+        print(f'  {n:>2}  {pct:>9.1f}%  {lost:>6.1f}%  {drawn:>5.1f}%  '
+              f'{both:>8.1f}%  {hps/runs:>11.1f}  '
               f'{downs/runs:>6.2f}  {deaths/runs:>7.2f}')
         if pct < 5:
             break

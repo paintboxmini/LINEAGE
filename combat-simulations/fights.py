@@ -192,7 +192,9 @@ def _aim_at_the_sac(member, sac, boss, plan):
 
 def run(foes, rng, names=real.NAMES, warned=False, stand_ins=False, sac=None,
         log=None):
-    """One fight. `foes` builds the other side fresh from an rng."""
+    """One fight. `foes` builds the other side fresh from an rng. Returns how
+    it ended (`play.ENDINGS`), the party's HP left, how many were Down, and how
+    many hatchlings there had been."""
     if stand_ins:
         pool = cardlib.core_pool()
         side = [budget.make(n, st, pool, pos, 'party', rng)
@@ -218,7 +220,7 @@ def run(foes, rng, names=real.NAMES, warned=False, stand_ins=False, sac=None,
         c.draw_up()
     result = play.run(side, other, wheel, log or (lambda *a: None), rng,
                       max_rounds=30, prepared=('party',) if warned else ())
-    return (result == 'party', sum(max(0, c.hp) for c in side),
+    return (result, sum(max(0, c.hp) for c in side),
             sum(1 for c in side if c.down),
             sum(1 for c in engine.table() if c.name.startswith('Hatchling')))
 
@@ -287,14 +289,15 @@ def measure(job):
     label, runs, seed, options = job
     _, foes, extra = next(f for f in FIGHTS if f[0] == label)
     rng = random.Random(seed)
-    wins = hp = downs = hatched = 0
+    results = []
+    hp = downs = hatched = 0
     for _ in range(runs):
-        w, h, dn, ht = run(mix(foes), rng, **{**options, **extra})
-        wins += w
+        r, h, dn, ht = run(mix(foes), rng, **{**options, **extra})
+        results.append(r)
         hp += h
         downs += dn
         hatched += ht
-    return label, 100 * wins / runs, hp / runs, downs / runs, hatched / runs
+    return label, play.shares(results), hp / runs, downs / runs, hatched / runs
 
 
 def main(argv=None):
@@ -315,10 +318,13 @@ def main(argv=None):
     print(f"{', '.join(names)}. {args.runs} fights a row, seed {args.seed}"
           + (', one Ongoing Effect set up first' if args.warned else '')
           + (', stand-ins' if args.stand_ins else '') + '.')
-    print(f'{"":<40} party wins  HP left  downs  hatched')
+    print(f'{"":<40} party wins  losses   draws  both Down  HP left  downs  '
+          'hatched')
     with Pool(min(4, os.cpu_count() or 1)) as pool:
-        for label, win, hp, downs, hatched in pool.imap(measure, jobs):
-            print(f'{label:<40} {win:9.1f}% {hp:8.1f} {downs:6.2f}'
+        for label, (won, lost, drawn, both), hp, downs, hatched \
+                in pool.imap(measure, jobs):
+            print(f'{label:<40} {won:9.1f}% {lost:6.1f}% {drawn:6.1f}% '
+                  f'{both:9.1f}% {hp:8.1f} {downs:6.2f}'
                   + (f' {hatched:8.1f}' if hatched else ''), flush=True)
 
 

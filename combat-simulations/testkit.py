@@ -69,6 +69,8 @@ KNOWN_GAPS = {
     '3.14': "STILL COUNTING's extra die is never rolled",
     '3.18': 'TWIN STRIKE hits once',
     '3.19': 'TWIN STRIKE hits once',
+    '3.21': "OVERCOMMIT's Vulnerable never arrives",
+    '3.22': "OVERCOMMIT's Vulnerable never arrives",
     '3.20 deadly': 'TWIN STRIKE hits once',
     '3.20 weak': 'TWIN STRIKE hits once',
     '3.20 resist': 'TWIN STRIKE hits once',
@@ -104,17 +106,7 @@ KNOWN_GAPS.update({
     '4.8': 'one tool gives the Hauler its Armour and deck, the other does not',
     '4.9': 'the sweep leaves Live Web off',
 
-    '5.1': 'the generic party rolls on an unseeded source',
-    '5.2': 'the creatures roll on an unseeded source',
-    '5.4': 'the stand-ins roll on an unseeded source',
 
-    '6.2': 'the winner is only checked before a turn, never after the last',
-    '6.4': 'the sweep has nowhere to show a draw',
-    '6.5': 'the fights table has nowhere to show a draw',
-    '6.6 sweep': 'only wins are shown',
-    '6.6 fights': 'only wins are shown',
-    '6.7': 'both sides Down is counted as a party loss',
-    '6.8': 'both sides Down is counted as a party loss',
 
     '7.1': 'Rushdown only exists on cards, not as an Action',
     '7.2': 'Quick cannot Rushdown',

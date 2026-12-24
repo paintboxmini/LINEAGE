@@ -352,12 +352,24 @@ def _one_action(who, agent, foes, allies, wheel, log, rng):
     return action
 
 
+# How a fight can end: won, lost, still going when time ran out, or both sides
+# Down at once, which is nobody's win (Drew, 2026-12-24).
+ENDINGS = ('party', 'foes', 'draw', 'both down')
+
+
+def shares(results):
+    """What share of these fights ended each way, in `ENDINGS` order."""
+    return [100 * results.count(e) / len(results) for e in ENDINGS]
+
+
 def run(party, foes, wheel, log, rng, max_rounds=40, prepared=()):
     """`prepared` names the sides that had time and a reason to set up one
     Ongoing Effect before initiative (`rules/combat.md`, Setting one up
     before the fight) — ('party',), ('foes',), both, or nothing. Off by
     default, because walking round a corner into something is the case
     that needs no warning and the engine cannot judge which this was.
+
+    Returns one of `ENDINGS`.
     """
     everyone = party + foes
     # The engine resolves "all allies" and "any enemy" against this, so it
@@ -373,31 +385,44 @@ def run(party, foes, wheel, log, rng, max_rounds=40, prepared=()):
     turns = 0
     cap = max_rounds * len(everyone)
 
-    def standing(side):
-        """Who is still in the fight on one side.
+    def beaten(side):
+        """Whether everyone on one side is Down or dead.
 
         Objects do not count. A summoned spirit holds HP and can be
         attacked, but it is not a combatant (`campaign/pat.md`, Wild Magic
         Summoning) — a party whose last standing member is a totem has lost.
         """
-        return [c for c in side if not c.is_object]
+        return all(c.down or not c.alive() for c in side if not c.is_object)
+
+    def ending():
+        """How it ended, or None while both sides are still in it.
+
+        Reads the table rather than the opening line-up: something summoned
+        mid-fight counts.
+        """
+        party_out = beaten([c for c in engine.table() if c.team == 'party'])
+        foes_out = beaten([c for c in engine.table() if c.team != 'party'])
+        if party_out and foes_out:
+            log('\nBoth sides are Down.')
+            return 'both down'
+        if party_out:
+            log('\nThe party is down.')
+            return 'foes'
+        if foes_out:
+            log('\nThe party wins.')
+            return 'party'
+        return None
 
     current = wheel.order()[0]
     while turns < cap:
         turns += 1
 
-        # Read the table rather than the opening line-up: something
-        # summoned mid-fight has to be visible to everyone afterwards.
-        everyone = list(engine.table())
-        party = [c for c in everyone if c.team == 'party']
-        foes = [c for c in everyone if c.team != 'party']
+        ended = ending()
+        if ended:
+            return ended
 
-        if all(not c.alive() or c.down for c in standing(party)):
-            log('\nThe party is down.')
-            return 'foes'
-        if all(not c.alive() or c.down for c in standing(foes)):
-            log('\nThe party wins.')
-            return 'party'
+        # The table again, so an arrival is visible to everyone.
+        everyone = list(engine.table())
 
         if current is not None and current.alive():
             allies = [c for c in everyone if c.team == current.team and c is not current]
@@ -428,6 +453,10 @@ def run(party, foes, wheel, log, rng, max_rounds=40, prepared=()):
             if c.dead and c is not current:
                 wheel.remove(c)
 
+    # The last turn allowed can be the one that wins it.
+    ended = ending()
+    if ended:
+        return ended
     log('\nRound cap reached — calling it a draw.')
     return 'draw'
 

@@ -191,9 +191,6 @@ is `KNOWN_GAPS`; these are the ones Drew ruled on:
   Blind). Here it stays until it's rolled.
 - **Conditional Armour counts from the start only if the page has it on from
   the start.**
-- **Draws get their own column**, still not counted as wins, and **both sides
-  Down at once is nobody's win**. Here a draw isn't shown, and both sides Down
-  counts as a loss.
 
 ## The marker rule
 

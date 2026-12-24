@@ -55,6 +55,16 @@ class AttackLines(Regression):
         lost = hit(me, big(), 'OVERCOMMIT', plain('BLUE'))
         self.assertEqual((lost, me.vulnerable), (0, 1))
 
+    def test_3_21_overcommit_costs_when_blind_makes_it_miss(self):
+        me = fighter(blind=1)
+        lost = hit(me, big(), 'OVERCOMMIT', dice=MinDice(0))
+        self.assertEqual((lost, me.vulnerable), (0, 1))
+
+    def test_3_22_overcommit_costs_when_it_is_evaded(self):
+        me = fighter()
+        lost = hit(me, big(evade=1), 'OVERCOMMIT', dice=MinDice(0))
+        self.assertEqual((lost, me.vulnerable), (0, 1))
+
     def test_3_6_trace_on_a_repeat(self):
         them = far(discard=[plain('RED'), plain('RED')])
         self.assertEqual(hit(fighter(), them, 'TRACE', plain('RED')), 21)
