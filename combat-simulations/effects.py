@@ -70,6 +70,9 @@ SELF_AND_ALLY = 'self_and_ally'      # "you and target ally each ..."
 SELF_OR_ALLY = 'self_or_ally'        # "you or target ally ..."
 SAME_POSITION_ENEMIES = 'enemies_here'   # enemies beside the defender
 DEFENDER_POSITION = 'defender_position'  # the defender and everyone beside them
+ENEMIES_BY_ME = 'enemies_by_me'          # every enemy in the actor's position
+OTHER_BY_ME = 'other_by_me'              # one of those, not the defender
+OTHER_FRONT = 'other_front'              # one Frontline enemy, not the defender
 
 
 # A clause with no subject of its own inherits the last one named in the
@@ -147,8 +150,17 @@ class Context:
             if self.opponent is None:
                 return []
             return [self.opponent] + self.resolve(SAME_POSITION_ENEMIES, prompt)
-        if spec == OTHER_ENEMY:
-            rest = [e for e in self.enemies if e is not self.opponent]
+        if spec == ENEMIES_BY_ME:
+            return [e for e in self.enemies
+                    if e.position == self.actor.position]
+        if spec in (OTHER_ENEMY, OTHER_BY_ME, OTHER_FRONT):
+            from engine import FRONT
+            where = {OTHER_ENEMY: None, OTHER_FRONT: FRONT,
+                     OTHER_BY_ME: self.actor.position}[spec]
+            rest = [e for e in self.enemies if e is not self.opponent
+                    and (where is None or e.position == where)]
+            if where is not None:
+                rest = [e for e in rest if not e.down] or rest
             if not rest:
                 return []
             rng = self.rng or self.actor.rng
@@ -3081,6 +3093,257 @@ def _r_lets_go_defence(m):
 # resolution.
 
 
+# ---- the bestiary's own phrasing ---------------------------------------
+#
+# Creature cards say what core cards say in other words: "Apply Blind to the
+# defender" for "Defender gains Blind". Everything here is something the
+# engine already did; only the sentence is new. Added 2026-12-24 for the
+# creatures whose pages quote a fight. Core cards are read by the rules above
+# and none of them reads differently for this.
+
+_OVER = r'(?=\s*(?:[.,;]|and\b|then\b|$))'
+
+
+@rule(rf'^(?:also\s+)?apply ({STATUS_RE})(?: to (?:the )?(?:defender|attacker))?{_OVER}')
+def _r_apply_plain(m):
+    return [Grant(OPPONENT, m.group(1).lower())]
+
+
+@menu(r'^(?:the )?defender gains blind until the end of their next turn')
+def _r_blind_spelled_out(m):
+    """SNUFF spells out how long Blind lasts anyway
+    (`rules/card-glossary.md`, Blind)."""
+    return [Grant(OPPONENT, 'blind')]
+
+
+@menu(r'^the defender is moved to frontline with you and gains rooted until '
+      r'the end of their next turn')
+def _r_overbear(m):
+    """OVERBEAR. Rooted has no clock: it waits for the movement it stops
+    (`rules/card-glossary.md`, Rooted), so it is granted as plain Rooted."""
+    from engine import FRONT
+    return [Move(SELF, FRONT), Move(OPPONENT, FRONT), Grant(OPPONENT, 'rooted')]
+
+
+@rule(rf'^all enemies in (your position|the frontline) gains? (?:1 )?({STATUS_RE}){_OVER}')
+def _r_all_here(m):
+    where = ENEMIES_BY_ME if 'your' in m.group(1).lower() else FRONT_ENEMIES
+    return [Grant(where, m.group(2).lower())]
+
+
+@menu(r'^gain (armour|thorns) (\d+) for the rest of combat')
+def _r_for_the_rest(m):
+    """Both already run to the end of the fight."""
+    return [Grant(SELF, m.group(1).lower(), int(m.group(2)))]
+
+
+@rule(r'^pull them to (?:the )?frontline')
+def _r_pull_them(m):
+    from engine import FRONT
+    return [Move(OPPONENT, FRONT)]
+
+
+@rule(r'^you and the defender both move to (?:the )?frontline')
+def _r_both_front(m):
+    from engine import FRONT
+    return [Move(SELF, FRONT), Move(OPPONENT, FRONT)]
+
+
+@menu(r'^the attacker moves to frontline with you')
+def _r_attacker_front(m):
+    from engine import FRONT
+    return [Move(SELF, FRONT), Move(OPPONENT, FRONT)]
+
+
+def _below_half(ctx):
+    return ctx.actor.hp * 2 < ctx.actor.max_hp
+
+
+def _back(who):
+    from engine import BACK
+    return who is not None and who.position == BACK
+
+
+_IF = [
+    (r'the defender is in the backline', lambda ctx: _back(ctx.opponent)),
+    (r'you are in the backline', lambda ctx: _back(ctx.actor)),
+    (r'you were in backline at the start of your last turn',
+     lambda ctx: ctx.actor.began_last_turn_at == 'Backline'),
+    (r'(?:the )?defender is rooted',
+     lambda ctx: ctx.opponent is not None and ctx.opponent.rooted > 0),
+    (r'you are below half hp', _below_half),
+]
+for _pattern, _test in _IF:
+    @rule(rf'^if {_pattern},\s*([^.]+)')
+    def _r_if(m, test=_test):
+        # "If the defender is Rooted, they gain Vulnerable": they, not you.
+        body = re.sub(r'^they gain', 'the defender gains', m.group(1), flags=re.I)
+        inner = compile_half(body)
+        return [Gated(test, inner, m.group(0).split(',')[0])] if inner else None
+
+
+@rule(r'^deal (\d+) damage to one other frontline enemy(?: of your choice)?')
+def _r_other_front(m):
+    return [Damage(OTHER_FRONT, int(m.group(1)))]
+
+
+@rule(r'^deal half the total attack damage \(rounded up\) to another '
+      r'frontline enemy')
+def _r_splinter(m):
+    return [Splash(OTHER_FRONT, 0.5, 'up')]
+
+
+class StatDamage(Op):
+    """TAIL BLADE: "Also deal Body damage to one other enemy"."""
+
+    def __init__(self, target, stat):
+        self.target, self.stat = target, stat
+
+    def apply(self, ctx):
+        for who in ctx.resolve(self.target, 'Damage'):
+            who.take(ctx.actor.stat(self.stat), source=ctx.actor, log=ctx.log)
+
+
+@rule(r'^(?:also )?deal (body|mind|soul) damage to one other enemy in this '
+      r'position')
+def _r_tail_blade(m):
+    return [StatDamage(OTHER_BY_ME, m.group(1).lower())]
+
+
+@menu(r'^if this attack wins, the ground here gives way\s*[\u2014-]+\s*every '
+      r'combatant in this position moves to frontline and cannot leave it '
+      r'until the end of their next turn')
+def _r_tuskwork(m):
+    """The attack is Melee, so "this position" is already the Frontline. One
+    round, counted from the Gowra's own turn."""
+    from engine import NO_MOVE
+    held = [Restrict(NO_MOVE, who, 'in the hole') for who in (SELF, ENEMIES_BY_ME)]
+    return [Gated(lambda ctx: ctx.outcome == 'attacker wins', held, 'a clean win')]
+
+
+def _best_card(who):
+    """The card you'd take out of a hand you can see: the biggest die."""
+    real = [c for c in who.hand if c.color != 'COLORLESS']
+    return max(real, key=lambda c: (c.die + who.stat(c.stat), c.name)) if real else None
+
+
+class TakeBestCard(Op):
+    """HALF-SEEN: look at their hand and discard one of them."""
+
+    def __init__(self, target=OPPONENT):
+        self.target = target
+
+    def apply(self, ctx):
+        for who in ctx.resolve(self.target, 'Discard from'):
+            pick = _best_card(who)
+            if pick is not None:
+                who.hand.remove(pick)
+                who.discard.append(pick)
+                ctx.log(f'  {who.name} loses {pick.name}.')
+
+
+@menu(r"^look at the defender'?s hand and discard 1 of them")
+def _r_half_seen(m):
+    return [TakeBestCard()]
+
+
+class SpendAnAlly(Op):
+    """CUTS BOTH WAYS: 2 to an ally beside you, and this attack hits harder
+    for it. With nobody beside it there is nothing to pay with."""
+    phase = 'pre'
+
+    def __init__(self, cost, bonus):
+        self.cost, self.bonus = cost, bonus
+
+    def apply(self, ctx):
+        beside = [a for a in ctx.resolve(ALLIES_HERE)
+                  if not a.is_object and not a.down]
+        if not beside:
+            ctx.log('  (nobody beside them \u2014 no effect.)')
+            return
+        who = min(beside, key=lambda a: a.seen_damage)
+        who.take(self.cost, source=ctx.actor, log=ctx.log)
+        ctx.dmg_bonus += self.bonus
+
+
+@menu(r'^deal (\d+) damage to target ally in your position\. if you do, '
+      r'deal \+(\d+) damage')
+def _r_cuts_both_ways(m):
+    return [SpendAnAlly(int(m.group(1)), int(m.group(2)))]
+
+
+# -- Harlock ---------------------------------------------------------------
+
+class NameTheCost(Op):
+    """THE PRICE: the other side picks a card out of their hand, chosen by
+    Harlock, or the damage. They pay the card once the damage would hurt."""
+
+    def __init__(self, amount):
+        self.amount = amount
+
+    def apply(self, ctx):
+        who = ctx.opponent
+        if who is None:
+            return
+        if _best_card(who) is not None and who.hp <= 2 * self.amount:
+            TakeBestCard().apply(ctx)
+        else:
+            who.take(self.amount, unpreventable=True, source=ctx.actor,
+                     log=ctx.log)
+
+
+@menu(r'^name the cost\. the defender chooses: discard a card of your choosing '
+      r'from their hand, or take (\d+) unpreventable damage')
+def _r_the_price(m):
+    return [NameTheCost(int(m.group(1)))]
+
+
+@menu(r'^the attacker chooses: their card is discarded with no effect, or they '
+      r'take (\d+) unpreventable damage')
+def _r_the_price_defending(m):
+    """An attack that lost has no Effect to give up, so the card goes and it
+    costs nothing. On a tie the Effect has happened: the damage it is."""
+    return [Gated(lambda ctx: ctx.outcome == 'tie',
+                  [Damage(OPPONENT, int(m.group(1)), unpreventable=True)],
+                  'the card was lost already')]
+
+
+@menu(r'^scry (\d+) on any one deck(?: in the combat)?\.?\s*'
+      r'(gain quick)?')
+def _r_any_deck(m):
+    return [Scry(SELF, int(m.group(1)))] + (
+        [Grant(SELF, 'quick')] if m.group(2) else [])
+
+
+class LoseStatusCard(Op):
+    """CUT THE LINE: one status card gone for good, out of the hand first."""
+
+    def __init__(self, target=SELF):
+        self.target = target
+
+    def apply(self, ctx):
+        for who in ctx.resolve(self.target, 'Clear'):
+            for pile in (who.hand, who.discard):
+                bad = next((c for c in pile if c.color == 'COLORLESS'), None)
+                if bad is not None:
+                    pile.remove(bad)
+                    ctx.log(f'  {who.name} is rid of {bad.name}.')
+                    break
+
+
+@menu(r'^exile one wound, exhaust, or status card from your hand or discard pile')
+def _r_cut_the_line(m):
+    return [LoseStatusCard()]
+
+
+@rule(r'^if you are at frontline, you may move to backline for free')
+def _r_step_off(m):
+    from engine import FRONT
+    return [Gated(lambda ctx: ctx.actor.position == FRONT,
+                  [Move(SELF, optional=True)], 'already back')]
+
+
+
 class Traits:
     __slots__ = ('wins_ties', 'tie_instead_of_loss', 'reverse_outcome',
                  'ignores_evade', 'ignores_resist', 'ignores_attacker_blind',
@@ -3210,7 +3473,15 @@ if __name__ == '__main__':
           f'({100 * handled / total:.0f}%)')
     print(f'  {len(done):>3} compile to operations')
     print(f'  {len(trait):>3} are traits the reveal consults')
-    print(f'  {len(left):>3} narrate\n')
+    print(f'  {len(left):>3} narrate')
+
+    # Kept apart on purpose: for a long time only the core figure was
+    # printed, and it hid how many creature cards did nothing in a fight.
+    core = {c.name for c in pool}
+    other = [c for c in cardlib.load() if c.name not in core]
+    d2, t2, l2 = coverage(other)
+    print(f'{len(d2) + len(t2)}/{len(d2) + len(t2) + len(l2)} on every other '
+          f'card: creatures, characters, signatures\n')
 
     if '-v' in sys.argv:
         print('Traits:')
@@ -3219,3 +3490,6 @@ if __name__ == '__main__':
         print('\nNarrated:')
         for name, half, text in sorted(left):
             print(f'  {name:<18} {half}  {text[:96]}')
+        print('\nNarrated, creatures and characters:')
+        for name, half, text in sorted(l2):
+            print(f'  {name:<22} {half}  {text[:92]}')

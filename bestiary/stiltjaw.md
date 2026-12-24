@@ -48,17 +48,18 @@
 
 ## How Hard
 
-*Measured 2026-10-23, 1,000 fights a row across two seeds, Armour 2 on, everyone fighting to the end. Win rate and Downs are the numbers to use; the simulator's deaths are a ceiling.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.***
 
 | Fight | Code, Flint, Caine | Code + Caine |
 |---|---|---|
-| **Stiltjaw alone** | ~99% · ~0.5 Downs — **a solid fight** | **~60% · ~1.2 Downs — hard** |
-| **+ 1 Wrackclaw** | — | ~41% · too much |
-| **+ 2 Wrackclaws** | **~91% · ~1.2 Downs — strong** | ~22% |
-| **+ 3 Wrackclaws** | ~76% · ~1.6 Downs — hard | — |
-| **Two Stiltjaws** | ~35% — *they are solitary; don't* | — |
+| **Stiltjaw alone** | ~100% · 0.1 Downs | **~94% · 0.4 Downs — a solid fight** |
+| **+ 1 Wrackclaw** | ~100% · 0.2 Downs | ~89% · 0.5 Downs |
+| **+ 2 Wrackclaws** | ~100% · 0.3 Downs | **~80% · 0.7 Downs — strong** |
+| **+ 3 Wrackclaws** | ~99% · 0.4 Downs — a solid fight | — |
+| **+ 6 Wrackclaws** | **~80% · 1.3 Downs — strong** | — |
+| **Two Stiltjaws** | ~91% · 1 Down — *they are solitary; don't* | — |
 
-**For three: the Stiltjaw plus two Wrackclaws is the strong fight.** **For two: the Stiltjaw alone already is.**
+**For three: it takes a Stiltjaw and about six Wrackclaws to be the strong fight now.** **For two: the Stiltjaw plus two.**
 
 *The Wrackclaws are not on its side.* **They are its food, and they are in the water because the wrack is.** *Whether they keep fighting the party or scatter from the thing that eats them is the GM's call in the moment — scattering is the more honest animal and a softer fight.*
 

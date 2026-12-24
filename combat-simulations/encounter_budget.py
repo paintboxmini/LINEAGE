@@ -11,23 +11,21 @@ lethal.
     python3 encounter_budget.py rootstalker ocellus
     python3 encounter_budget.py --max-count 8
     python3 encounter_budget.py wrackclaw --ours   # the party actually playing
+    python3 encounter_budget.py wrackclaw --new 3  # three brand-new characters
 
-Two parties can stand in the ring. The default is three generic characters
-on random drafts, which is what `rules/gm-guide.md` quotes and what "how hard
-is this for any table" means. `--ours` is the table that is playing, on their
-own cards, Passives and gear (`party.py`), and it is a good deal stronger.
-Mixed fights and the ones with special Traits live in `fights.py`.
+Three parties can stand in the ring. `--ours` is the table that is playing,
+on their own cards, Passives and gear (`party.py`). `--new N` is N characters
+on their first night, nine stats each on random drafts, which is what
+`rules/gm-guide.md` quotes and what "how hard is this for any table" means.
+The default sits between: the current party's stats with random cards.
+Mixed fights and the ones with special Traits live in `fights.py` and
+`page_fights.py`.
 
-Caveat that governs every number below: roughly seven in eight Effect
-halves are modelled (see `effects.py`); the rest are narrated and therefore
-absent from these runs. The tables were originally measured with none of
-them running, on the argument that Effects push both sides up. Re-measured
-2026-09-18 at three thousand fights a row: the heavy end did not move —
-one and two minotaurs at 94.5% and 65.0% against 94.5% and 64.6% before —
-but the swarm end did, six wrackclaws going from a 48% fight to a 54-56%
-one. Effects widen the over-count at the weak end rather than closing it.
-Treat a 50% line as "a real fight" rather than a precise coin flip, and
-expect drift from a party built around the cards still narrated.
+Caveat that governs every number below: not every card is acted out. About nine in ten Effect halves in the core pool are modelled, and under two
+thirds of everybody else's (`python3 effects.py` prints both). The rest are
+read out and do nothing here, so a creature whose own cards are among them
+measures easier than it is. Check before quoting a number. Treat a 50% line
+as "a real fight" rather than a precise coin flip.
 """
 
 import argparse
@@ -46,12 +44,24 @@ from wheel import Wheel
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# The party as written, at session one: nine total stats each, so nine-card
-# decks (`rules/character-creation.md`, Starting Deck).
+# The party's stats as they stand now, ten each: the stand-ins are the current
+# party with random cards instead of their own.
 PARTY = [
     ('Chris', dict(mind=4, body=3, soul=3), FRONT, 'campaign/chris.md'),
     ('Kevin', dict(mind=3, body=5, soul=2), FRONT, 'campaign/kevin.md'),
     ('Pat',   dict(mind=3, body=3, soul=4), BACK,  'campaign/pat.md'),
+]
+
+# Three characters on their first night, and a fourth and fifth for asking what
+# another seat does: nine stats each (`rules/character-creation.md`, Starting
+# Deck). The first three are this party before anybody advanced. **The GM
+# guide's numbers are these**, because they are for any table.
+NEW_PARTY = [
+    ('Chris', dict(mind=4, body=3, soul=2), FRONT, 'campaign/chris.md'),
+    ('Kevin', dict(mind=3, body=4, soul=2), FRONT, 'campaign/kevin.md'),
+    ('Pat',   dict(mind=2, body=3, soul=4), BACK,  'campaign/pat.md'),
+    ('Fourth', dict(mind=3, body=3, soul=3), BACK, None),
+    ('Fifth', dict(mind=3, body=3, soul=3), FRONT, None),
 ]
 
 STATS = re.compile(
@@ -59,14 +69,15 @@ STATS = re.compile(
     r'|Body (?P<b2>\d+) / Mind (?P<m2>\d+) / Soul (?P<s2>\d+))')
 
 
-def stat_block(path):
-    """Pull Mind/Body/Soul out of a bestiary or character file."""
+def stat_block(path, which=0):
+    """Pull Mind/Body/Soul out of a bestiary or character file. `which` picks
+    the second or third creature on a page that has more than one."""
     with open(path, encoding='utf-8') as fh:
         text = fh.read()
-    m = STATS.search(text)
-    if not m:
+    found = list(STATS.finditer(text))
+    if which >= len(found):
         return None
-    g = m.groupdict()
+    g = found[which].groupdict()
     if g['m1'] is not None:
         return dict(mind=int(g['m1']), body=int(g['b1']), soul=int(g['s1']))
     return dict(mind=int(g['m2']), body=int(g['b2']), soul=int(g['s2']))
@@ -82,9 +93,10 @@ NAME = r"[A-Z][A-Z'’\- ]+[A-Z]"
 _CARDS = {}
 
 
-def read_page(path):
-    """HP, Armour and deck from the first stat block on a page, as arguments
-    for `make`. Anything the page doesn't state is left out.
+def read_page(path, which=0):
+    """HP, Armour and deck from one stat block on a page (the first, unless
+    `which` says otherwise), as arguments for `make`. Anything the page
+    doesn't state is left out.
 
     **A page with a Blank deck line runs from blanks**: one card per colour, as
     many copies as that colour's stat. Everything else runs the deck written
@@ -98,8 +110,8 @@ def read_page(path):
     with open(path, encoding='utf-8') as fh:
         text = fh.read()
     blocks = list(STATS.finditer(text))
-    text = text[blocks[0].start():
-                blocks[1].start() if len(blocks) > 1 else None]
+    text = text[blocks[which].start():
+                blocks[which + 1].start() if len(blocks) > which + 1 else None]
     out = {}
 
     hp = re.search(r'HP (\d+)', text.split('\n')[0])
@@ -119,7 +131,7 @@ def read_page(path):
         return out
     named = [_CARDS[n] for n in names if n in _CARDS]
     if blank or 'blanks only' in deck[0].lower():
-        st = stat_block(path)
+        st = stat_block(path, which)
         named = [c for c in named for _ in range(st[c.stat.lower()])]
     if named:
         out['deck'] = named
@@ -225,13 +237,13 @@ def string_the_web(party, foes):
 
 
 def one_fight(foe_st, count, pool, rng, foe_sig=None, running_hot=False,
-              traits=None, ours=False, page=None):
+              traits=None, ours=False, page=None, new=0):
     if ours:
         import party as real
         party = real.party(rng)
     else:
         party = [make(n, st, pool, pos, 'party', rng)
-                 for n, st, pos, _ in PARTY]
+                 for n, st, pos, _ in (NEW_PARTY[:new] or PARTY)]
     foes = []
     for i in range(count):
         f = make(f'foe{i+1}', foe_st, pool,
@@ -271,7 +283,7 @@ def _arm_running_hot(c):
     c.take = take
 
 
-def sweep(slug, pool, runs, max_count, seed, ours=False):
+def sweep(slug, pool, runs, max_count, seed, ours=False, new=0):
     st, src = find(slug)
     if st is None:
         print(f'  ?  {slug}: no stat block found')
@@ -295,7 +307,8 @@ def sweep(slug, pool, runs, max_count, seed, ours=False):
         hps = downs = deaths = 0
         for _ in range(runs):
             r, h, dn, dd = one_fight(st, n, pool, rng, foe_sig=sig, running_hot=hot,
-                                     traits=traits, ours=ours, page=page)
+                                     traits=traits, ours=ours, page=page,
+                                     new=new)
             results.append(r)
             hps += h
             downs += dn
@@ -321,18 +334,22 @@ def main(argv=None):
     ap.add_argument('--seed', type=int, default=11)
     ap.add_argument('--ours', action='store_true',
                     help='the party actually playing, not three random drafts')
+    ap.add_argument('--new', type=int, default=0, metavar='N',
+                    help='N brand-new characters, two to five: the GM guide')
     args = ap.parse_args(argv)
 
     pool = cardlib.core_pool()
-    party_hp = sum(4 * st['body'] + st['soul'] + st['mind'] for _, st, _, _ in PARTY)
+    side = NEW_PARTY[:args.new] or PARTY
+    party_hp = sum(4 * st['body'] + st['soul'] + st['mind'] for _, st, _, _ in side)
     print(f'Party: ' + ', '.join(
-        f"{n} (M{st['mind']}/B{st['body']}/S{st['soul']})" for n, st, _, _ in PARTY))
+        f"{n} (M{st['mind']}/B{st['body']}/S{st['soul']})" for n, st, _, _ in side))
     print(f'Total party HP {party_hp}. {args.runs} runs per row, seed {args.seed}.')
     print('Their own cards, Passives and gear (`party.py`).' if args.ours
           else 'Generic characters on random drafts.')
 
     for slug in (args.slugs or DEFAULT):
-        sweep(slug, pool, args.runs, args.max_count, args.seed, args.ours)
+        sweep(slug, pool, args.runs, args.max_count, args.seed, args.ours,
+              args.new)
 
 
 if __name__ == '__main__':

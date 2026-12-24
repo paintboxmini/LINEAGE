@@ -43,7 +43,11 @@
 
 ## How Hard It Is
 
-*Measured 2026-10-02 against Chris, Kevin and Pat, fighting to the end, with everything on this sheet running in the simulator except the undefended opener.* **Against one wolf the party wins about 85% of the time, takes about one Down a fight, and deaths are common — roughly one for every two fights.** Two wolves at once is a likely loss (16%). *Re-measured 2026-10-03 after ties started landing the hit: about 87% against one and 13% against two — the same mini-boss.* **That is a mini-boss: beatable, and it costs.** *The undefended opener makes it harder still* — which is exactly what **watching for it, spreading out and getting Ward up** take back.
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.*** *Everything on this sheet is running except the undefended opener.*
+
+**Against one wolf the party wins about 98% of the time and somebody goes Down in about two fights in five.** **Two wolves at once is about 44%**, with two of them Down on average. **That is still a mini-boss, on the easy side for this party now** — *the undefended opener makes it harder*, which is exactly what **watching for it, spreading out and getting Ward up** take back.
+
+*It read ~87%, a Down a fight and frequent deaths until 2026-12-24. The deaths came from a simulator that kept hitting whoever was already Down* (`rules/gm-guide.md`, Who they go for when somebody is Down).
 
 ## Loot
 

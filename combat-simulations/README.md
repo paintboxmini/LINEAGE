@@ -27,9 +27,12 @@ python3 cards.py                # card counts, as a load check
 python3 encounter_budget.py     # how many of each creature is a fight
 python3 encounter_budget.py harlock ocellus --runs 1000
 python3 encounter_budget.py wrackclaw --ours    # against the party playing now
+python3 encounter_budget.py wrackclaw --new 3   # against three brand-new characters
 
 python3 fights.py               # the mixed fights the pages quote
 python3 fights.py mother --without Flint --warned
+python3 page_fights.py          # every other fight a page quotes, about a minute
+python3 page_fights.py guide --runs 1000   # the GM guide's tables, page-sized
 python3 party.py                # who holds what, and any card it can't act out
 ```
 
@@ -46,6 +49,7 @@ python3 party.py                # who holds what, and any card it can't act out
 | `encounter_budget.py` | Sweeps opponent *count* against the written party and reports where a fight stops being free and starts being lethal. Count is the balance lever, so this varies count rather than stats. Reads the stat block, deck, Armour and HP straight off the page in `bestiary/` or `characters/`. Conclusions live in `rules/gm-guide.md`, How many of them. |
 | `party.py` | The party actually playing: stats, cards, Passives and gear, read off `campaign/`. **What each of them holds is the table in `campaign/card-picks.md`, What each of them holds now — when a player gains or swaps a card, that is the only place to change it.** Which ten are in the deck isn't recorded, so each fight deals three signatures plus a random fill from the rest. |
 | `fights.py` | Named mixed fights with the Traits their pages describe running for real — Brood, Live Web, the egg sac. The Sunken Run's numbers come from here. Takes a missing player, and one Ongoing Effect set up beforehand. |
+| `page_fights.py` | **Every other fight a page quotes a number for**, grouped by page, and the tables in `rules/gm-guide.md`. Stats, Armour, HP and decks come off the page; the Traits a page describes run where they can (Reek, the Minotaur's Grapple and Labyrinth Bond, the Hooked Blade, Bedded In, Unraveling State). When a rule or a card changes, run it and copy the lines that moved. **Not here:** the two Ashfall fights, whose cards were acted out by hand in a one-off (`bestiary/ashgrazer.md`, `bestiary/tithe-engine.md`). |
 | `test_wheel.py` | `rules/initiative-shift-examples.md` as assertions. |
 | `test_invariants.py` | `rules/invariants.md`, Confirmed, as assertions — derived stats stay live under stat changes, and card count is conserved per combatant across 600 randomised fights, both agents, and across 200 more with the real party, whose cards spend the most time face up. |
 | `test_effects.py` | `rules/card-glossary.md` as assertions, through the cards that use each keyword. |
@@ -107,7 +111,15 @@ drops the "and draw 1" produces a wrong fight that reports as a right one.
 When any clause fails to read, the whole half is printed for whoever is
 playing — the behaviour every card had before `effects.py` existed.
 
-The remaining third is narrated on purpose. Most of it needs a judgement a
+**Creature cards are the weaker half, and it is worth checking before quoting
+a number.** `effects.py` prints both figures: about nine in ten of the core
+pool, and under two thirds of everything else. A creature whose own cards are
+read out in silence measures as easier than it is. The ones a page quotes a
+fight for were brought up to date on 2026-12-24 (`test_creature_wording.py`),
+and what is left on those pages is short: CARRION PULL's going into the water,
+THRESHOLD, NOTHING TO READ.
+
+What remains of the core pool is narrated on purpose. Most of it needs a judgement a
 person makes at the table (BECOMING rewriting a deck permanently, FOLLOW-UP
 copying another card, PRESS THE WOUND counting status cards), or a hook the
 engine does not have yet (ANTICIPATE and PUNISH winning ties, AXIOM banning
@@ -159,6 +171,7 @@ area, the rest is the test.
 | 4. A creature in a fight is the creature on its page | `test_creature_pages.py` |
 | 5. Seeds, 6. Counting results | `test_results.py` |
 | 7. Differences from the rules | `test_rules_gaps.py` |
+| 8. Creature cards that say a familiar thing in their own words | `test_creature_wording.py` |
 
 - **A known gap is listed by number in `testkit.KNOWN_GAPS`, and nowhere
   else.** It is expected to fail, so the suite stays green.

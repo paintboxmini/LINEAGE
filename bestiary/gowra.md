@@ -79,20 +79,20 @@ Under a bank, in its own dug chamber, in a collapsed hollow — the sound has no
 
 ## Running It — and an honest note on the numbers
 
-**Re-measured 2026-10-18 against the drafted party** (600 fights a row): **one gowra on flat ground ~97%, two ~67%** — *still without the roar, the collapse or the drag, which is where the danger lives. The table below is the older measurement.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.***
 
-*Three starting characters, 800 fights per row (`combat-simulations/encounter_budget.py`).*
+| | Party wins | Party HP left, of 63 | Downs | Three new characters win |
+|---|---|---|---|---|
+| **One gowra, open ground** (no roar) | ~94% | ~41 | 0.6 | ~83% |
+| **One, in its den** | ~93% | ~41 | 0.6 | ~85% |
+| Two, open ground | ~58% | ~19 | 1.7 | ~16% |
+| Two, in the den | ~52% | ~18 | 1.8 | |
 
-| | Party wins | Avg deaths |
-|---|---|---|
-| One gowra, flat | 99% | 0.4 |
-| Two | 23% | 1.8 |
+**Its cards all run now**, *the roar, the tail and the ground giving way included, and the den barely moves the number.* **What still isn't in there is how it starts**: somebody taken under, alone with it, and the rest coming in after them one at a time. *One gowra on open dry ground is a bad afternoon and not a disaster, and that is correct.*
 
-**Take that 99% with a large caveat.** The simulator does not execute card Effects, so it is running a lone heavy animal with no roar, no collapse, and no terrain — which is precisely the version of this creature that is supposed to be survivable. **The floor says one gowra on open dry ground is a bad afternoon and not a disaster, and that is correct.**
+**What makes it a fight is the hole it drops you into**, and the fact that it starts with one of the party already in there. A group Staggered on the first exchange, coming into a dug chamber one at a time, with a friend somewhere ahead of them in the dark, is having a very different encounter from the one the table above measures.
 
-**What makes it a fight is the hole it drops you into**, and the fact that it starts with one of the party already in there. A group Staggered on the first exchange, coming into a dug chamber one at a time, with a friend somewhere ahead of them in the dark, is having a very different encounter from the one the table above measures — and the sim cannot model any of it.
-
-**So: one, always.** They are solitary and territorial and two is a wipe at 23%. If a GM has stripped the terrain and wants it to still be dangerous, add a second — but the better answer is to put the terrain back.
+**So: one, always.** They are solitary and territorial and two is a coin flip for this party and close to a wipe for a new one. If a GM has stripped the terrain and wants it to still be dangerous, add a second — but the better answer is to put the terrain back.
 
 ---
 

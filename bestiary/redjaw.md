@@ -37,13 +37,14 @@ Hand size 1. Initiative 1d6 + 2.
 
 ## How Hard It Is
 
-*Measured 2026-10-06 against Chris, Kevin and Pat, run from blanks the way the table runs it, fighting to the end:*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.***
 
-- **Three redjaws are a skirmish** — the party wins about 99% of the time and somebody occasionally goes Down
-- **Four are a real fight** — about 93%, and **about one Down a fight**
-- **Five are a coin flip**, and six are a likely loss
+- **Three or four redjaws are a skirmish** — the party wins every time, and at four somebody goes Down in about one fight in four
+- **Five are a real fight** — about 95%, and most of a Down
+- **Six are a hard one** — about 76%, one or two Downs
+- **Seven are a coin flip**, leaning the wolves' way
 
-*The simulator does not run Last of the Pack, so every fight it measured went to the last wolf.* **At the table the last one runs, and these fights are a little easier than the numbers say.** The count to reach for is **four**, five if the party has been careless.
+*Last of the Pack isn't run, so every fight here went to the last wolf.* **At the table the last one runs, and these fights are a little easier than the numbers say.** The count to reach for is **five**, six if the party has been careless.
 
 ## Not Yet Set
 

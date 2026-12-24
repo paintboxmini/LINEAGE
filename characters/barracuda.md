@@ -38,16 +38,18 @@
 
 *Drew is aiming for more than one Barracuda fight* — **the party could win the first time, and probably won't.**
 
-*Measured 2026-11-15 against Chris, Kevin and Pat, 300 fights a row, fighting to the end, with the Hooked Blade and FLAY running.* **Treat these as harsh on the party**: the simulated party never stops to tear a Wound out of its hand, and has none of Kevin's loads or drinks — *and the real table beat sixteen Muirn hunters easily.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row, with the Hooked Blade and FLAY running and him at **HP 44** (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.***
 
-| With him | Barracuda at HP 30 | at HP 40 |
-|---|---|---|
-| **Alone** | the party always wins | 99% |
-| **+ 1 officer** | 93% | 85% |
-| **+ 2 officers** | **about half** | 45% |
-| **+ all 3 officers** | **15%** | **12%** |
+| With him | Party wins | Party HP left, of 63 | Downs |
+|---|---|---|---|
+| **Alone** | ~100% | ~51 | 0.2 |
+| **+ 1 officer** | ~98% | ~43 | 0.5 |
+| **+ 2 officers** | **~83%** | ~30 | 1.1 |
+| **+ all 3 officers** | **~47%** | ~13 | 2.0 |
+| + 3 officers and 1 deckhand | ~28% | ~8 | 2.4 |
+| + 3 officers and 2 deckhands | ~12% | ~3 | 2.7 |
 
-**The officers are the dial, not his HP.** *Each one changes the fight far more than ten points of health does.* **Full strength — him and all three — is a likely loss**, which is the fight a party meets once and comes back from. **Two officers is the fair fight.** *Every officer the party drops before he arrives, or keeps busy elsewhere, moves it a row up.*
+**The officers are the dial, not his HP.** **Him and all three is meant to be a likely loss, the fight a party meets once and comes back from.** *It was in November (15% at HP 30, 12% at HP 40); against the party now it's a coin flip. Two of his deckhands in the fight as well put it back where it was* (`bestiary/barracudas-crew.md`). **Two officers is the strong fight.** *The simulated party never stops to tear a Wound out of its hand, and has none of Kevin's loads or drinks.* *Every officer the party drops before he arrives, or keeps busy elsewhere, moves it a row up.*
 
 **He sails under the Guild** *(implied, Drew, 2026-11-17)* — **which would normally oblige Harlock to back him against the party.** *Harlock has heard, likes the party, hasn't been told officially, and is looking the other way* (`characters/harlock.md`, Threads). **To force his hand, Barracuda has to say it to his face with two other captains there** (`factions-and-races/the-pirate-guild.md`, When a captain brings a complaint).
 

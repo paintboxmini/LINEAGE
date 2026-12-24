@@ -64,7 +64,7 @@
 
 *The two turns are the warning.* **A party that hears her call has one round to finish it, leave, or brace** — the same clock the Gollops run on (`bestiary/gollop.md`, The encounter, as it actually runs), with a shorter fuse and a hard stop.
 
-**How hard** *(measured 2026-10-12 against Chris, Kevin and Pat, 800 fights a row; the trait is not run)*: **Amelia alone, the party wins about 97%, but somebody dies in roughly one fight in eleven** — over the session budget of about one death in twenty sessions (`rules/gm-guide.md`, Pacing Sessions). **Two hands alone are a formality** (99%). *Amelia with her two hands together was not measured — the tool only runs copies of one creature — and will be harder than either.* **She is not a casual fight**, which suits a first mate on her own deck.
+**How hard** *(re-measured 2026-12-24 against the party as it stands now, 1,000 fights a row, `combat-simulations/page_fights.py`)*: **Amelia alone is an easy fight for this party on paper** — they win every time with most of their HP. **With her two hands there from the start it's still about 98%**, with somebody Down in about one fight in four. *The old figure, a death in one fight in eleven, came from a simulator that kept hitting whoever was already Down.* **What makes her serious is where she fights**: a Guild deck, with a crew in earshot.
 
 **An Arcadia hand** — combat-only, and unnamed until a player makes one matter.
 

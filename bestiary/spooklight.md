@@ -97,7 +97,7 @@ All core cards. It has no technique — it is a heavy animal that pushes.
 
 **Trait — Carrying the Light:** It cannot hide, ever, in any darkness, and it cannot be ambushed for the same reason — there is nowhere for it to be that isn't lit. Both sides always know exactly where the other one is.
 
-**Measured** *(three starting characters, 700 fights per row, `combat-simulations/encounter_budget.py`; Effects not executed)*: one is a formality at 100%, two is a warm-up at 100% with the odd casualty, **three is the fight at 56%**, four is 12% and kills somebody. They are not social and do not travel in families, so **three is already a strange night** and wants a reason — a gravel bar in still water, on a long slow tide, will do it.
+**How hard** *(re-measured 2026-12-24, 1,000 fights a row, with Bedded In on until something moves it, `combat-simulations/page_fights.py`)*: for the party as it stands now, **one is a formality, two is a solid fight (~85%, half a Down), three is a likely loss (~26%).** For three new characters, two is already a likely loss (~39%). **Getting it to move is worth a lot**: *without Bedded In, two is ~95% and three is a coin flip.* They are not social and do not travel in families, so **two is already a strange night** and wants a reason — a gravel bar in still water, on a long slow tide, will do it.
 
 ---
 

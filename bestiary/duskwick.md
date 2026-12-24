@@ -11,7 +11,7 @@
 
 **Blank deck:** Blue — HALF-SEEN *(Ranged)* · Red — SNUFF *(Melee)* · Green — GUTTERING *(Both)* (`rules/gm-guide.md`, Running simple creatures from a blank deck). *The ordinary Duskwick is a simple creature; the Large One below keeps its full deck.*
 
-**How hard** *(measured 2026-10-09 against Chris, Kevin and Pat, run from blanks, fighting to the end)*: **two are a skirmish, three cost about one Down, four is a real fight** (about 72%), **and five is a likely loss** (about 25%). *They are solitary, so more than two at once is a choice the GM makes on purpose.*
+**How hard** *(re-measured 2026-12-24 against the party as it stands now, run from blanks, fighting to the end, `combat-simulations/page_fights.py`)*: **two or three are a skirmish, four or five a warm-up with the odd Down, six is a real fight** (about 80%), **and seven is a coin flip** (about 55%). *They are solitary, so more than two at once is a choice the GM makes on purpose.* **The Large One alone is about 100%**, and seldom puts anybody Down.
 
 *Changed 2026-10-09 by Drew, from Mind 4 / Body 2 / Soul 5 (HP 17, Threat 11) with a core-card fill. **A cat-sized thing at the edge of the light should be a small fight**, and it is now — the Large One below is where the threat lives.*
 

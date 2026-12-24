@@ -183,7 +183,7 @@ They do not guard the entrance. They are already inside.
 - **The Wall-Reader and the Chitterers are combat chances too** (`bestiary/wall-reader.md`, `bestiary/chitterer.md`).
 - **Resting is judged in the moment** — *what's plausible where they are, and how clever the party is about it.* **Not a fixed rule.**
 
-**Stat block:** `bestiary/minotaur.md`. **Labyrinth Bond gives every Minotaur attack +d6 while the track is 5 or more — so the encounter at 7+ is always the boosted one.** *Measured 2026-11-13 with that on: one Minotaur ~94% for Code, Flint and Caine (~0.7 Downs); ~56% for Code and Caine alone; two Minotaurs ~34%.*
+**Stat block:** `bestiary/minotaur.md`. **Labyrinth Bond gives every Minotaur attack +d6 while the track is 5 or more — so the encounter at 7+ is always the boosted one.** *Measured 2026-12-24 with that on, and its grab: one Minotaur ~100% for Code, Flint and Caine; ~98% for Code and Caine alone; **two Minotaurs ~95%, with about half a Down** (`combat-simulations/page_fights.py`). The party is a good deal stronger than when this was first measured (~94%, ~56% and ~34%), so the second and third arrivals are what makes it a fight now.*
 
 ---
 

@@ -313,6 +313,7 @@ class Combatant:
         # PLANT asks whether you held position through your last turn.
         self.moved_this_turn = False
         self.moved_last_turn = False
+        self.began_turn_at = self.began_last_turn_at = None
         self.ever_moved = False      # this combat
 
         # Turns handed back mid-turn: DOUBLE DOWN and TRAMPLE.

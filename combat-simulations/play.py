@@ -83,6 +83,8 @@ def _turn(who, agent, foes, allies, wheel, log, rng):
     who.expire_pending(log=log)
     engine.settle_tokens(log)
 
+    # HEADLONG asks where you stood when your last turn began.
+    who.began_last_turn_at, who.began_turn_at = who.began_turn_at, who.position
     who.moved_last_turn = who.moved_this_turn
     who.moved_this_turn = False
 

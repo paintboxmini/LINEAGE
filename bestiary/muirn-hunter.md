@@ -26,7 +26,17 @@
 
 ## How Hard It Is
 
-*Measured 2026-10-01 against Chris, Kevin and Pat, on dry ground, everyone fighting to the end:* **three hunters alone are a real fight** — the party wins about 85% of the time and usually loses someone to a Down. **Vaun is worth more than one more hunter**, so the full group of four sits somewhere between a coin flip and a likely loss, *before* the water. **That is deliberate: this is not a fight the party is meant to take head-on early.** Step aside, split them up, get them out of the water, or turn Tamm — any one of those changes the sum.
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.***
+
+| | Party wins | Party HP left, of 63 | Downs |
+|---|---|---|---|
+| Three hunters, dry ground | ~100% | ~53 | 0.1 |
+| Four hunters | ~99% | ~44 | 0.4 |
+| **Vaun + three hunters, dry ground** | **~93%** | ~36 | 0.8 |
+| **Vaun + three hunters, in the water** | **~78%** | ~27 | 1.3 |
+| Six hunters | ~55% | ~15 | 2.0 |
+
+**Vaun is worth more than one more hunter, and the water is worth more than Vaun.** *The full group was written as a fight the party isn't meant to take head-on early. This party has grown past that on dry ground; in the water it still costs them.* Step aside, split them up, get them out of the water, or turn Tamm — any one of those still changes the sum.
 
 ## Unnamed on Purpose
 

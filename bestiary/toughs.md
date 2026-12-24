@@ -47,20 +47,22 @@
 
 ## How Many
 
-*Measured 2026-10-18 against Code, Flint and Caine as drafted, 1,000 fights a row across two seeds, everyone fighting to the end — the hardest version. **Not Paid Enough** ends a real fight sooner, and the simulator does not run it.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.*** **Not Paid Enough** *ends a real fight sooner, and isn't run here.*
 
 | Group | Party wins | Downs a fight | |
 |---|---|---|---|
-| **3 Toughs** | ~98% | ~0.6 | **A warm-up.** Somebody gets hurt |
-| **2 Toughs + 1 Slinger** | ~96% | ~0.7 | Warm-up, and the Slinger teaches the range lesson |
-| **Boss + 1 Tough + 1 Slinger** | **~81%** | **~1.4** | **The strong fight.** Somebody goes Down; they should win, and they will feel it |
-| **3 Toughs + 1 Slinger** | ~69% | ~1.6 | **Hard.** A real chance of losing |
-| **2 Toughs + 2 Slingers** | ~64% | ~1.7 | **Hard**, and nastier for a melee party — two shooters at the back |
-| **Boss + 2 Toughs + 1 Slinger** | ~46% | ~2.2 | **Too much** for this party now |
+| **3 Toughs** | ~100% | 0.1 | **A warm-up** |
+| **2 Toughs + 1 Slinger** | ~100% | 0.1 | Warm-up, and the Slinger teaches the range lesson |
+| **3 Toughs + 1 Slinger** | ~99% | 0.5 | Somebody gets hurt |
+| **2 Toughs + 2 Slingers** | ~98% | 0.6 | The same, and nastier for a melee party — two shooters at the back |
+| **Boss + 1 Tough + 1 Slinger** | ~96% | 0.6 | **A solid fight** |
+| **Boss + 2 Toughs + 1 Slinger** | **~85%** | **1.1** | **The strong fight now.** Somebody goes Down; they should win, and they will feel it |
+| **Boss + 3 Toughs + 1 Slinger** | ~60% | 1.8 | **Hard.** A real chance of losing |
+| **Boss + 2 Toughs + 2 Slingers** | ~52% | 2.0 | **A coin flip** |
 
-**Read the deaths with a pinch of salt.** *The simulator fights to the last character and keeps hitting the Downed; a table rarely does. Six Wrackclaws measured as a death in one fight in three, and at the table the party rolled over them. Use the win rate and the Downs; the deaths are the ceiling.*
+*The party has moved up a size since session two.* **Boss + 1 Tough + 1 Slinger was the strong fight then** *(~81%, about one Down, measured 2026-10-18), and the table's own result matched it* (`campaign/fight-record.md`, fight 2).
 
-**With two players, every group is a size smaller** — Boss + one Tough is the strong fight for Code and Caine alone (`campaign/session-2-scarves.md`, Fights for two).
+**With two players, every group is a size smaller** — Boss + one Tough is the strong fight for Code and Caine alone, ~86% (`campaign/session-2-scarves.md`, Fights for two).
 
 **The lever is the Slinger.** *One more Slinger moves a fight further than one more Tough does.*
 

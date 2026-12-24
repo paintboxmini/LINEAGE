@@ -76,20 +76,21 @@ Rivermen call him **the Grandfather**, which is not affection. It is the ordinar
 
 ## Running Them — measured counts
 
-**Re-measured 2026-10-18 against Code, Flint and Caine as drafted** (600 fights a row): **one or two Foulhauls are near-certain wins; three is a strong fight — the party wins about 92% and somebody goes Down about once a fight; four is a coin flip (~60%).** *Carries Off is not run, so a real three-Foulhaul fight is tenser than that: a Downed character is walking away. The table below is the older measurement, against pre-draft decks.*
+*Tested against the party as it stands now — their own cards, Passives and gear, 1,000 fights a row (re-measured 2026-12-24, `combat-simulations/page_fights.py`). **A floor — the table plays well above the simulator.***
 
-*Against three starting characters, 700 fights per row (`combat-simulations/encounter_budget.py`). Card Effects are not executed, so these are structural floors (`rules/gm-guide.md`, How many of them).*
+| Encounter | Party wins | Party HP left, of 63 | Downs | Three new characters win |
+|---|---|---|---|---|
+| 1 Foulhaul | ~100% | ~58 | 0 | |
+| 2 Foulhauls | ~100% | ~51 | 0.1 | ~99% |
+| **3 Foulhauls** | **~97%** | ~37 | 0.7 | **~59%** |
+| **4 Foulhauls** | **~75%** | ~23 | 1.5 | ~17% |
+| 5 Foulhauls | ~40% | ~11 | 2.2 | |
+| The Grandfather alone | ~91% | ~39 | 0.7 | |
+| **Grandfather + 1** | **~56%** | ~18 | 1.8 | |
+| Grandfather + 2 | ~28% | ~9 | 2.4 | |
+| Grandfather + 3 | ~16% | ~6 | 2.6 | |
 
-| Encounter | Party wins | Avg deaths |
-|---|---|---|
-| 1–2 Foulhauls | 100% | 0.0–0.1 |
-| **3 Foulhauls** | **80%** | 1.0 |
-| 4 Foulhauls | 25% | 1.8 |
-| 5+ Foulhauls | ≤2% | 2.0 |
-| The Grandfather alone | 97% | 0.5 |
-| Grandfather + 1 | 85% | 0.8 |
-| **Grandfather + 2** | **41%** | 1.6 |
-| Grandfather + 3 | 8% | 1.9 |
+*Reek is running, and so are their own cards. **Carries Off isn't**, so a real three-Foulhaul fight is tenser than its number: a Downed character is walking away. The Grandfather is fighting to the end here, which he never has to (The Offering, above).*
 
 **Two or three is a bank encounter. Four is a crisis.** The travel band is deliberately narrow — these are not meant to be the fight, they are meant to be the reason anchoring somewhere is a decision.
 

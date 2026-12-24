@@ -36,7 +36,7 @@
 
 **Four Flower Snakes in the blossom-heavy vine over the arch and the broken roof** (`bestiary/flower-snake.md`). **They ambush whoever is alone at height** — *climbing the arch, or first onto the roof.* **Ambush check: Soul 2 vs DC 10 + the target's Soul; on a success, the first bite auto-hits.**
 
-*Measured* — **four: the party wins about 74% on paper; three: about 97%.** *A floor, not a forecast — this table plays well above it.* **Four is a real fight; it may cost a Down, not a life.**
+*Measured* — **four: the party wins about 79% on paper, with about one Down; three: about 95%.** *A floor, not a forecast — this table plays well above it (re-measured 2026-12-24, `combat-simulations/page_fights.py`; the ambush isn't run).* **Four is a real fight; it may cost a Down, not a life.**
 
 ---
 
@@ -63,7 +63,7 @@
 
 **The water is the clock.** **When it comes back in, anyone still in the pool takes 1d6 and is swept to its edge** — *the faithful are not.*
 
-*Measured* — **three: about 93% on paper; four: about 67%.** **Three, with the water moving, is the fight.**
+*Measured* — **three: about 97% on paper; four: about 75%, with one or two Downs** *(re-measured 2026-12-24; the water isn't run)*. **Three, with the water moving, is the fight.**
 
 ### 5. The Silent Choir — puzzle
 

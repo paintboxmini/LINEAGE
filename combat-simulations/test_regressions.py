@@ -21,6 +21,7 @@ AREAS = {
     '5': ('Seeds', 'test_results'),
     '6': ('Counting results', 'test_results'),
     '7': ('Differences from the rules', 'test_rules_gaps'),
+    '8': ('Creature card wording', 'test_creature_wording'),
 }
 
 

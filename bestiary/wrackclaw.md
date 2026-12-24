@@ -71,7 +71,7 @@ They don't distinguish between driftwood, dead fish, and anything else that's we
 
 ## Encounter Setup
 
-Start with **3** Wrackclaws, all Frontline — they don't hang back, they don't reposition tactically, they just close and grab. *Against the party as drafted (re-measured 2026-10-18): **three is a safe first fight — the party wins every time and almost never takes a Down; five is where a Down shows up about one fight in four; six is a real fight**, with a death in about one in three. The figures in the 2026-09-21 review below were measured against pre-session-0 decks.* On the dock at the Nest they are the session-one fight; on the Unheld shoreline they are the first real threat the party meets after washing ashore, before the trail is even found.
+Start with **3** Wrackclaws, all Frontline — they don't hang back, they don't reposition tactically, they just close and grab. *Against three brand-new characters (re-measured 2026-12-24, `combat-simulations/page_fights.py`): **three is a safe first fight, and so is six** — somebody goes Down in about one fight in five at six. **Eight costs about one Down, and ten is the even fight.** The party as it stands now needs about fourteen for that. The figures in the 2026-09-21 review below belong to an older, bigger Wrackclaw and an older simulator.* On the dock at the Nest they are the session-one fight; on the Unheld shoreline they are the first real threat the party meets after washing ashore, before the trail is even found.
 
 *Teaching moment: Rooted shows up here, on a card a brand-new party has never seen work against them before — this is where "cannot voluntarily change position" starts meaning something at the table rather than on a card nobody had reason to read closely.*
 

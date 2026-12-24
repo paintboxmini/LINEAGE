@@ -72,41 +72,54 @@ You don't need a backstory. You need an intent.
 
 ### How many of them
 
-**Count is the balance lever, not the creature.** A weak creature is only weak alone, and the honest way to make a fight harder is to add another one rather than to inflate the one you have.
-
-**The number that makes a fight genuinely uncertain is:**
+**An even fight is the party's combined total stats divided by the creature's CTR.** Take one off for a fight the party should win and still remember. Add one for a fight they will probably lose.
 
 > **N ≈ (the party's combined total stats) ÷ (the creature's CTR)**
 
-Three starting characters at nine stats each is 27. Against a CTR 9 creature that is three of them; against CTR 4 it is six or seven; against a CTR 13 or 14 it is two. **Take one off for a fight the party should win and still remember. Add one for a fight they will probably lose.**
+**Count is the balance lever, not the creature.** A weak creature is only weak alone, and the honest way to make a fight harder is to add another one rather than to inflate the one you have.
 
-Measured against the simulator at a thousand fights per row (`combat-simulations/encounter_budget.py`), and accurate to about ±1 across party sizes from two to five. It drifts at both extremes and in opposite directions: it **over-counts swarms** of very weak creatures, because a lot of small things get a lot of actions, and **under-counts heavies**, because a big party can focus one down before it spends its turns. Trust it in the middle; sanity-check the edges.
+Three starting characters at nine stats each is 27. **How often they win**, against creatures on ordinary cards:
 
-*Re-checked 2026-10-03, when ties started landing the hit (`rules/combat.md`, Attack Resolution): **the formula still holds.** Fights end faster on both sides, and that pulls the two ends apart a little. One or two of a thing got a few points easier, because the party finishes it sooner. A crowd got harder, because every body's ties land now too — five rootstalkers went from a 20% fight to 13%, three minotaurs from 18% to 9%. **Lean a step toward the smaller count when a fight is a swarm.***
+| CTR | The formula says | Two fewer | One fewer | **Even** | One more | Two more |
+|---|---|---|---|---|---|---|
+| 3 | 9 | 6: 88% | 7: 68% | **8: 46%** | 9: 22% | 10: 11% |
+| 4 | 6–7 | 4: 95% | 5: 83% | **6: 56%** | 7: 26% | 8: 9% |
+| 6 | 4–5 | 3: 94% | 4: 73% | **5: 34%** | 6: 11% | 7: 4% |
+| 7 | 4 | 2: 98% | 3: 85% | **4: 46%** | 5: 12% | 6: 4% |
+| 9 | 3 | — | 2: 94% | **3: 55%** | 4: 13% | — |
+| 13 | 2 | — | 1: 96% | **2: 60%** | 3: 8% | — |
 
-**These figures are for any table: three new characters on random cards.** *A party with a few sessions behind it, playing cards picked to work together, is a good deal stronger — the current party wins fights at ~99% that these three win at ~85% (`places/capital/the-sunken-run.md`, How hard the fights are). A creature page says which of the two it was tested against. Re-checked on two creatures, 2026-12-23, after the simulator learned to stand up, spend Quick and leave cards face up: one to four minotaurs and one to four rootstalkers all landed within three points of before.*
+*CTR 6 falls between two counts: four is a fight they should win, five probably isn't. A thousand fights a row, three new characters on random cards (measured 2026-12-24, `combat-simulations/page_fights.py guide`).*
 
-*Calibration at a real table* *(Drew, 2026-11-19)*: **the party plays well above these numbers, and that was always expected.** *The simulated party drafts at random, never retreats, never uses the terrain, and has none of a player's consumables or ideas. Six Muirn hunters at once measure as about an 8% party win (2026-11-15); sixteen of them, run six at a time, were an easy win at the table* (`campaign/session-4-log.md`, The Muirn hunters). **Read a measured win rate as the floor for a table that plays well, not the forecast.** **Refined 2026-12-11 from the fight record** (`campaign/fight-record.md`): **in a straight fight the simulator and the table agree** — *the gap comes from what players do to a fight before and around the cards: ambush, terrain, explosives, allies, getting out.*
+**A creature's own page beats the formula.** CTR counts its stats, not its cards. *Wrackclaws and Rootstalkers run a step or two easier than their CTR says — it takes ten Wrackclaws to be an even fight, not eight. Anything with Armour runs harder: two Glassguts that nobody has moved are already a likely loss* (`bestiary/spooklight.md`).
 
-**There is a headcount cap, and below CTR 5 it binds before the formula does.** Bodies are worth more than the stats on them, because every body is another turn on the wheel. **Somewhere around twice the party's number, a fight tips regardless of how weak the individuals are** — measured at 2.0x, 2.0x and 1.8x against parties of two, three and five, and at that point the swarm is carrying only about two-thirds of the party's total stats and winning half the time anyway.
+**Very small creatures: stop at about two and a half times the party's number.** Below CTR 5 the formula asks for slightly too many, because every body is another turn on the wheel, and the bigger the party the further off it gets. **An even fight of the tiniest things is about 6 against two players, 8 against three, 10 against four and 12 against five.**
 
-So: nine creatures at one-in-every-stat sounds like an even match against three starting characters, because nine times CTR 3 is exactly the party's 27. It is not. **Six is the even fight and eight is a guaranteed wipe.** Take the formula's answer and the headcount cap, and use whichever is smaller.
+**Count alone has good resolution at the weak end and almost none at the strong end.** Against CTR 4 creatures a GM can dial four, five, six or seven and get four different fights. Against a CTR 13 creature there are three settings and only one of them is a fight.
 
-**Count alone has good resolution at the weak end and almost none at the strong end.** Against CTR 4 creatures a GM can dial four, five, six or seven and get four different fights. Against a CTR 13 creature there are three settings and only one of them is a fight: one is a formality, two is real, three is a wipe.
+**Mix CTRs to get the settings back.** This is the fine-tuning lever, and the answer to a boss encounter that needs to be hard but survivable. For three starting characters:
 
-**Mix CTRs to get the settings back.** This is the fine-tuning lever, and it is the answer to a boss encounter that needs to be hard but survivable. One minotaur against three starting characters is a formality at 100%; two is 70%. But one minotaur plus one, two, three or four CTR-3 creatures reads 98%, 95%, 84%, 48% — four usable settings inside a gap that count alone could not divide at all.
+| | They win |
+|---|---|
+| One Minotaur | 99% |
+| + 1 CTR 3 creature | 96% |
+| + 2 | 87% |
+| + 3 | 70% |
+| **+ 4** | **51%** |
+| + 5 | 31% |
+| Two Minotaurs | 56% |
 
-*Those six percentages are rounded references taken off an earlier, incomplete engine, and they are illustrating the shape rather than reporting the current number — the point is that mixing divides a gap that count alone cannot, not that one minotaur is exactly 100%. Re-running `combat-simulations/encounter_budget.py` today gives 95% and 64% for the first two, and that is drift in the instrument, not an error in the guidance. **Don't treat them as a target to reproduce**, and don't update them one at a time; if they are ever refreshed, refresh the row together.*
-
-**And note which way that cuts.** One minotaur and four small things is 26 total stats and a 48% fight. Two minotaurs is 28 total stats and a 70% fight. *Fewer stats, harder fight* — because five bodies act more often than two do. When you want pressure rather than a bigger number, add bodies.
+**Total stats is what counts, near enough.** One Minotaur and four small things is 26 and an even fight; two Minotaurs is 28 and an even fight. *So bodies or bulk is a choice about feel:* **more bodies is pressure from every side, one big thing is a few hits that hurt.**
 
 **The real limiter on mixed encounters is fiction, not math.** What makes sense hunting together, or hired by the same person, or living in the same ruin. A GM who needs a specific difficulty and cannot justify the adds should change the terrain instead.
 
-**There is no soft-loss band.** One creature past even, the party's win rate falls to single digits and the losses are not near-misses: a wiped three-person party averages two dead and one down, not three bloodied survivors. The step from "in doubt" to "obituary" is one creature wide the whole way up the scale. Decide before the session which side of that you meant to be on.
+**There is almost no soft-loss band.** One creature past even, the party wins somewhere between one fight in four and one in ten; two past, hardly ever. **And a loss is everybody Down, not everybody dead**, because creatures move on to whoever is still standing (Who they go for when somebody is Down, above). *What happens to three people lying on the ground is the fiction's to answer, so know the answer before the fight.* **Decide before the session which side of even you meant to be on.**
 
-**Party size moves the line harder than anything else.** A fourth character shifts every threshold by a full creature and sometimes two — two Harlocks against three starting characters is a 43% win; against four it is 88%. Recompute the number when a seat fills or empties, and **never carry an encounter built for four into a session where one player didn't show up.**
+**Party size moves the line harder than anything else.** A fourth character shifts every threshold by a full creature and sometimes two — two Harlocks against three starting characters is a 29% win; against four it is 77%. Recompute the number when a seat fills or empties, and **never carry an encounter built for four into a session where one player didn't show up.**
 
-*These numbers were first measured as a structural floor — dice, HP, range, the reveal, positioning and the wheel — back when the simulator did not execute card Effects, with the reasoning that Effects raise both sides. **The simulator runs most of them now, and the both-sides argument mostly held.** Re-measured on 2026-09-18 at three thousand fights a row with roughly seven in eight Effect halves modelled: the heavy end did not move at all — one and two minotaurs read 94.5% and 65.0% against 94.5% and 64.6% before. **The swarm end moved, and it moved the way this section already warned it would.** Six wrackclaws were a 48% fight on the structural floor and are a 54–56% fight with Effects running: the formula over-counts swarms, and executing Effects widens that gap by about half a creature rather than closing it. At the weak end, take the formula's answer, take the headcount cap, and lean on the cap. Still read the 50% line as "a real fight" rather than a precise coin flip — an eighth of the pool is still narrated, and a party built around those cards will drift from this.*
+**These figures are for any table: brand-new characters on random cards.** *A party with a few sessions behind it, playing cards picked to work together, is a good deal stronger: three Foulhauls are ~59% for three new characters and ~97% for the current party* (`bestiary/foulhaul.md`)*. A creature page says which of the two it was tested against.*
+
+*Calibration at a real table* *(Drew, 2026-11-19)*: **the party plays well above these numbers, and that was always expected.** *The simulated party never retreats, never uses the terrain, and has no ideas.* **Read a measured win rate as the floor for a table that plays well, not the forecast.** **Refined 2026-12-11 from the fight record** (`campaign/fight-record.md`): **in a straight fight the simulator and the table agree** — *the gap comes from what players do to a fight before and around the cards: ambush, terrain, explosives, allies, getting out.*
 
 **Signature cards double as loot.** When a memorable enemy is defeated, its signature cards can enter the Oracle after the fight. They're a good way to make an enemy leave a permanent mark on the campaign.
 
@@ -126,7 +139,7 @@ Not every old printing is worth the bother. A card that only changed by a die si
 - **Refill at the end of each round.** However many died that round, that many step in from the reserve.
 - **One shared deck per side.** *Every hunter drew from one pirate deck; both sailors drew from one sailor deck.* **Each body still has its own stats and HP** — *the hunters were all variations on five stat points.* **Only the draw pile is shared.**
 
-**The cap is what makes a big number fair.** *A crowd's danger is how many of them get a turn* (the headcount cap, above). **A cap of six held the active fight near twice a party of three**, so sixteen bodies became a long fight rather than an impossible one. *Cap low against a small party, higher against a big one.*
+**The cap is what makes a big number fair.** *A crowd's danger is how many of them get a turn* (the headcount cap, above). **A cap of six held the active fight at twice a party of three**, so sixteen bodies became a long fight rather than an impossible one. *Cap low against a small party, higher against a big one.*
 
 **It also works for the party's own hired hands.** *A shared deck for the crew means allies fight on real cards without each needing their own.*
 
@@ -198,3 +211,53 @@ Consequences don't have to be death. Lost equipment, forced position changes, cu
 You don't have to explain it. You don't have to know what it wants. Drop hints when they feel right. Let some of them point toward something. Let others be noise. The distinction between signal and noise is part of what players are navigating — don't resolve it for them prematurely.
 
 If something strange happens and you don't know why, you don't have to know why. Sometimes that's the world.
+
+---
+
+<!-- print:skip-start -->
+## Design notes
+
+### How many of them — what changed on 2026-12-24
+
+*Re-measured after the simulator's repairs, and three things this section used to say came out differently.*
+
+- **The headcount cap was twice the party's number, and it is about two and a half.** It read *"six is the even fight and eight is a guaranteed wipe"* for CTR 3 creatures against three starting characters. Eight is the even fight and ten is close to a wipe.
+- **"Fewer stats, harder fight" is gone.** One Minotaur and four small things read as a 48% fight and two Minotaurs as 70%, so the advice was that extra bodies are harder than the same stats in one body. They come out level, 51% and 56%.
+- **A lost fight averaged "two dead and one down".** The simulated creatures kept hitting whoever was already Down. They move on now (Drew's ruling, 2026-12-24), and a loss is almost always three Down and nobody dead.
+
+**The formula itself has held every time it's been checked**: 2026-09-18, 2026-10-03 when ties started landing the hit, 2026-12-23, and now.
+
+**Two things had been quietly off in the older numbers.** *The three "starting characters" had picked up the real party's stat increases and were ten stats each instead of nine. And about thirty-five creature card effects were worded in a way the simulator didn't recognise, so they did nothing — THE ROAR, SNUFF, THE PRICE and the like. The cards were right; the simulator reads them now.*
+
+**An older calibration point, kept because it is the clearest one there is** *(2026-11-15)*: six Muirn hunters at once measured as about an 8% party win, and sixteen of them, run six at a time, were an easy win at the table (`campaign/session-4-log.md`, The Muirn hunters).
+
+**What the section said before, kept whole.** *Every number in it is superseded by the tables above.*
+
+> Three starting characters at nine stats each is 27. Against a CTR 9 creature that is three of them; against CTR 4 it is six or seven; against a CTR 13 or 14 it is two. **Take one off for a fight the party should win and still remember. Add one for a fight they will probably lose.**
+>
+> Measured against the simulator at a thousand fights per row (`combat-simulations/encounter_budget.py`), and accurate to about ±1 across party sizes from two to five. It drifts at both extremes and in opposite directions: it **over-counts swarms** of very weak creatures, because a lot of small things get a lot of actions, and **under-counts heavies**, because a big party can focus one down before it spends its turns. Trust it in the middle; sanity-check the edges.
+>
+> *Re-checked 2026-10-03, when ties started landing the hit (`rules/combat.md`, Attack Resolution): **the formula still holds.** Fights end faster on both sides, and that pulls the two ends apart a little. One or two of a thing got a few points easier, because the party finishes it sooner. A crowd got harder, because every body's ties land now too — five rootstalkers went from a 20% fight to 13%, three minotaurs from 18% to 9%. **Lean a step toward the smaller count when a fight is a swarm.***
+>
+> **These figures are for any table: three new characters on random cards.** *A party with a few sessions behind it, playing cards picked to work together, is a good deal stronger — the current party wins fights at ~99% that these three win at ~85% (`places/capital/the-sunken-run.md`, How hard the fights are). A creature page says which of the two it was tested against. Re-checked on two creatures, 2026-12-23, after the simulator learned to stand up, spend Quick and leave cards face up: one to four minotaurs and one to four rootstalkers all landed within three points of before.*
+>
+> *Calibration at a real table* *(Drew, 2026-11-19)*: **the party plays well above these numbers, and that was always expected.** *The simulated party drafts at random, never retreats, never uses the terrain, and has none of a player's consumables or ideas. Six Muirn hunters at once measure as about an 8% party win (2026-11-15); sixteen of them, run six at a time, were an easy win at the table* (`campaign/session-4-log.md`, The Muirn hunters). **Read a measured win rate as the floor for a table that plays well, not the forecast.** **Refined 2026-12-11 from the fight record** (`campaign/fight-record.md`): **in a straight fight the simulator and the table agree** — *the gap comes from what players do to a fight before and around the cards: ambush, terrain, explosives, allies, getting out.*
+>
+> **There is a headcount cap, and below CTR 5 it binds before the formula does.** Bodies are worth more than the stats on them, because every body is another turn on the wheel. **Somewhere around twice the party's number, a fight tips regardless of how weak the individuals are** — measured at 2.0x, 2.0x and 1.8x against parties of two, three and five, and at that point the swarm is carrying only about two-thirds of the party's total stats and winning half the time anyway.
+>
+> So: nine creatures at one-in-every-stat sounds like an even match against three starting characters, because nine times CTR 3 is exactly the party's 27. It is not. **Six is the even fight and eight is a guaranteed wipe.** Take the formula's answer and the headcount cap, and use whichever is smaller.
+>
+> **Count alone has good resolution at the weak end and almost none at the strong end.** Against CTR 4 creatures a GM can dial four, five, six or seven and get four different fights. Against a CTR 13 creature there are three settings and only one of them is a fight: one is a formality, two is real, three is a wipe.
+>
+> **Mix CTRs to get the settings back.** This is the fine-tuning lever, and it is the answer to a boss encounter that needs to be hard but survivable. One minotaur against three starting characters is a formality at 100%; two is 70%. But one minotaur plus one, two, three or four CTR-3 creatures reads 98%, 95%, 84%, 48% — four usable settings inside a gap that count alone could not divide at all.
+>
+> *Those six percentages are rounded references taken off an earlier, incomplete engine, and they are illustrating the shape rather than reporting the current number — the point is that mixing divides a gap that count alone cannot, not that one minotaur is exactly 100%. Re-running `combat-simulations/encounter_budget.py` today gives 95% and 64% for the first two, and that is drift in the instrument, not an error in the guidance. **Don't treat them as a target to reproduce**, and don't update them one at a time; if they are ever refreshed, refresh the row together.*
+>
+> **And note which way that cuts.** One minotaur and four small things is 26 total stats and a 48% fight. Two minotaurs is 28 total stats and a 70% fight. *Fewer stats, harder fight* — because five bodies act more often than two do. When you want pressure rather than a bigger number, add bodies.
+>
+> **There is no soft-loss band.** One creature past even, the party's win rate falls to single digits and the losses are not near-misses: a wiped three-person party averages two dead and one down, not three bloodied survivors. The step from "in doubt" to "obituary" is one creature wide the whole way up the scale. Decide before the session which side of that you meant to be on.
+>
+> **Party size moves the line harder than anything else.** A fourth character shifts every threshold by a full creature and sometimes two — two Harlocks against three starting characters is a 43% win; against four it is 88%. Recompute the number when a seat fills or empties, and **never carry an encounter built for four into a session where one player didn't show up.**
+>
+> *These numbers were first measured as a structural floor — dice, HP, range, the reveal, positioning and the wheel — back when the simulator did not execute card Effects, with the reasoning that Effects raise both sides. **The simulator runs most of them now, and the both-sides argument mostly held.** Re-measured on 2026-09-18 at three thousand fights a row with roughly seven in eight Effect halves modelled: the heavy end did not move at all — one and two minotaurs read 94.5% and 65.0% against 94.5% and 64.6% before. **The swarm end moved, and it moved the way this section already warned it would.** Six wrackclaws were a 48% fight on the structural floor and are a 54–56% fight with Effects running: the formula over-counts swarms, and executing Effects widens that gap by about half a creature rather than closing it. At the weak end, take the formula's answer, take the headcount cap, and lean on the cap. Still read the 50% line as "a real fight" rather than a precise coin flip — an eighth of the pool is still narrated, and a party built around those cards will drift from this.*
+<!-- print:skip-end -->

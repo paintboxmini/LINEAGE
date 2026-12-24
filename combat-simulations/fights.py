@@ -174,11 +174,18 @@ def _aim_at_the_sac(member, sac, boss, plan):
 
 
 def run(foes, rng, names=real.NAMES, warned=False, stand_ins=False, sac=None,
-        log=None):
+        log=None, new=0):
     """One fight. `foes` builds the other side fresh from an rng. Returns how
     it ended (`play.ENDINGS`), the party's HP left, how many were Down, and how
-    many hatchlings there had been."""
-    if stand_ins:
+    many hatchlings there had been.
+
+    `new` sends in that many brand-new characters instead (`budget.NEW_PARTY`).
+    A creature with `meets` set gets to see the party before anyone rolls."""
+    if new:
+        pool = cardlib.core_pool()
+        side = [budget.make(n, st, pool, pos, 'party', rng)
+                for n, st, pos, _ in budget.NEW_PARTY[:new]]
+    elif stand_ins:
         pool = cardlib.core_pool()
         side = [budget.make(n, st, pool, pos, 'party', rng)
                 for (n, st, pos, _), who in zip(budget.PARTY,
@@ -188,6 +195,10 @@ def run(foes, rng, names=real.NAMES, warned=False, stand_ins=False, sac=None,
         side = real.party(rng, names)
     other = foes(rng)
     budget.string_the_web(side, other)
+    for f in other:
+        meets = getattr(f, 'meets', None)
+        if meets is not None:
+            meets(side, rng)
     clock = next((f for f in other if f.name == 'The egg sac'), None)
     if clock is not None:
         for c in side:
