@@ -339,7 +339,7 @@ What the kit delivers so far:
 
 **The Filigree Dagger — Weapon, Tier 1: +1 attack damage** (`items/vultures-nest-items.md`). *Given to Code in session 7 (Drew, 2026-12-18); Caine had been carrying it unused.* **He holds it inside his body** — *so in the fiction he still fights with Mimetic Blade, and nobody sees the dagger.*
 
-**Barracuda's gems: 155** *(session 7)* — *uncut, from the hidden chest; roughly 17 gold each on the night's numbers* (`campaign/session-7-log.md`, The bridge checkpoint).
+**Barracuda's gems: 155** *(session 7)* — *uncut, from the hidden chest; roughly 17 gold each on the night's numbers* (`campaign/session-7-log.md`, The bridge checkpoint). **His plan, as Chris has said it at the table: use them piecemeal, during negotiations and to pay for crew** *(Drew, 2026-12-24)*.
 
 ## Skills
 

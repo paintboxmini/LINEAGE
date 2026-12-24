@@ -51,7 +51,7 @@
 
 - **All three already have a weapon, and nobody wears armour**: the Filigree Dagger (`campaign/chris.md`, Gear), the gauntlets (`campaign/pat.md`, Gear and coin), the grinder (`campaign/kevin.md`, Gear). **Armour, accessories and carried things are what this party has room for.** *Holdfast Head would cost Caine his gauntlets.*
 - **Dock Broth could take off a curse.** It removed any status card, and FOURTHEYE is one, meant to come off *by story* (`items/fourtheye.md`).
-- **No file says who in the capital buys uncut gems.** Code's 155 are worth about 2,600 gold only once somebody does (`campaign/session-7-log.md`, The bridge checkpoint).
+- **No file says who in the capital buys uncut gems.** Code's 155 are worth about 2,600 gold only once somebody does (`campaign/session-7-log.md`, The bridge checkpoint). ***Settled:*** *Drew will wing the buyer at the table, and Code plans to spend them a few at a time* (Drew, 2026-12-24; `campaign/chris.md`, Gear).
 
 ### Changed *(Drew, 2026-12-24)*
 
