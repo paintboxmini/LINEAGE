@@ -83,3 +83,12 @@
 | The Uncut Key | Brother Alden | ~300 gold + a plan given up for good |
 
 *Compared the same way as the table at the top: everybody in a Kennelmaster's Coat wins ~62%, everybody in Standfast Plate ~73%. The rest aren't tested.* **At ~17 gold a gem**, *50 gold is 3 gems, 200 is 12, 300 is 18 and 800 is 47.*
+
+### Follow-up *(2026-12-25)*
+
+*A second look at the changes and the new wares found four things to pin down. All four are written on the items.*
+
+- **Quick-Loop Belt** — a second belt adds nothing. *The same line now covers every reusable carried item, the Mile-Marker Ring and Ledger Weight included* (`rules/equipment.md`, The Default).
+- **Sidestep Coat** — a miss works like a successful Evade, so you win the exchange and your Defense Effect goes off. *That's what the rules already do with every other dodge* (`rules/combat.md`, Attack Resolution, step 4). **Drew's to change if it should be a plain dodge.**
+- **Echothorn Seed** — the echo is the damage actually dealt, after Armour and Resist. *That's how it was tested for the table above, so its price holds.*
+- **The Uncut Key** — only a choice already made that can't be taken back, answered up to the present moment. *Otherwise a party could take one door, ask about the other, and walk back to it.*

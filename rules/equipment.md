@@ -12,7 +12,7 @@ Fiction is unrestricted. A character can carry, wear, and wield anything the sto
 
 **The slots exist because the tier curve is superlinear on purpose.** A point of power costs 200 gold at Tier 1, 400 at Tier 2 and 667 at Tier 3 (below), which prices concentration at a premium — and that premium only means anything if breadth is capped. Without the slots, two Tier 1 armors would out-perform a Tier 2 at half the price, and the whole ladder would invert.
 
-Carried items (potions, tools, one-use consumables) are a separate category entirely; see `rules/items.md` for where those live. **A consumable is gone once it's used, and using one is a free action, unless its own text says otherwise** (`rules/combat.md`, Free Actions).
+Carried items (potions, tools, one-use consumables) are a separate category entirely; see `rules/items.md` for where those live. **A consumable is gone once it's used, and using one is a free action, unless its own text says otherwise** (`rules/combat.md`, Free Actions). **Two of the same reusable carried item work as one:** if it says once per combat, that's the limit however many you own.
 
 ---
 

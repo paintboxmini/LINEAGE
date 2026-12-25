@@ -18,6 +18,8 @@
 
 **The fog ambush, session six** (`campaign/session-6-log.md`): **fire arrows, grappling hooks and a boarding party onto Fortune's Fancy — routed.** **Code climbed onto his ship, put him over the rail, took his face, and talked his own crew into leaving him in the water.** *He has lost two ships to these people now, and the second time someone wore his face to do it.* **He gets picked up — likely after some time stranded on an island** *(Drew, 2026-12-01)*. **His crew joined Code, reluctantly, and his ship — the Black Death — was renamed Kingfisher, then Red Fisher** *(Drew, 2026-12-05; 2026-12-12)*.
 
+**His captain's log is Flint's now** *(Drew, 2026-12-25)*. *What it says is a draft until Drew approves it* (`items/barracudas-log.md`).
+
 ## Stats *(Drew, 2026-11-15)*
 
 **Mind 4 / Body 4 / Soul 4 — HP 44** *(a custom pool, Drew, 2026-12-05; the formula would give 24)*

@@ -51,7 +51,7 @@ Three questions the table actually needs to answer, in this order:
 *Full entries: `items/turnroot-weald-items.md` — the most fully built items file in the repo.*
 
 **Consumables**
-- **Echothorn Seed** — the next attack or heal you land happens again at the start of your next turn, same number, same target. ~20 gold. *Source: The Thorne Throne.*
+- **Echothorn Seed** — the next attack or heal you land happens again to the same target at the start of your next turn, for whatever it actually did. ~20 gold. *Source: The Thorne Throne.*
 - **Luminova Powder** — heal 8 HP. ~20 gold. *Source: Luminova Clearing.* Ground from 1 Luminova Leaf (above) and 1 hour of processing — the more potent form of the same plant.
 - **Sap Vial** — heal 8 and you gain Rooted, or your next melee attack that lands deals +1 and the defender gains Rooted. ~20 gold. *Source: Rootstalker (rare).*
 - **Vision Shard** — Scry 3 on any deck. ~30 gold. *Source: The Mirror-Slick Pond.*
@@ -114,7 +114,7 @@ Three questions the table actually needs to answer, in this order:
 - **Rebuke Mail** — Armor, first successful hit against you each combat: attacker Staggered. ~200 gold.
 - **Warding Harness** — Armor, start combat with Evade and Protect 1. ~200 gold.
 - **Kennelmaster's Coat** — Armor, the first time each combat an ally goes Down or a spirit or companion of yours is destroyed, gain Deadly 2. ~200 gold.
-- **Sidestep Coat** — Armor, the first time you're attacked each combat, change position before you pick your card; if the attack can't reach you there, it misses. ~200 gold.
+- **Sidestep Coat** — Armor, the first time you're attacked each combat, change position before you pick your card; if the attack can't reach you there, you've dodged it, the same as a successful Evade. ~200 gold.
 - **Blind Edge** *(display, Tier 2)* — +1 damage; once/combat on clean win, Blind. ~800 gold.
 - **Thorned Cuirass** *(display, Tier 2)* — Armour 1; start combat with Thorns 1. ~800 gold.
 - **Standfast Plate** *(Tier 2 armor)* — Armour 1; Anchored: your attacks deal +2 damage. ~800 gold.
@@ -134,11 +134,11 @@ Three questions the table actually needs to answer, in this order:
 - **Ledger Weight** — carried; 1/combat, force defender re-reveal at cost of a discard. ~45 gold.
 - **The Quiet Index** *(Artifact — Knowledge)* — start-of-combat Scry 1; 1/session read an author's intent on something written/carved. ~400 gold + a true secret archived.
 - **Cord of the Held** *(Artifact — Love/Binding)* — once per long rest, prevent an ally's Collapse (they stay at 1 HP). ~250 gold + a real vow.
-- **The Uncut Key** *(Artifact — Hope and Possibilities)* — 1/combat reroll one of your own dice, keep the second; 1/session ask what would have happened if you'd done the other thing. ~300 gold + a plan given up for good.
+- **The Uncut Key** *(Artifact — Hope and Possibilities)* — 1/combat reroll one of your own dice, keep the second; 1/session name a choice you've made and can't take back, and ask what would have happened if you'd done the other thing, up to the present moment. ~300 gold + a plan given up for good.
 
 **Marketplace — General Stalls** *(Layered Scarves, Iron & Twine, The Salt Pot, Quill & Measure, Odds & Ends)*
 - **Layered Scarves** — healing draughts, no formal Positive Status Effect: 4/8/12 HP at 10/20/30 gold, matching the existing Luminova rate. Unexplained colour-shift quirk, cosmetic only.
-- **Quick-Loop Belt** *(Iron & Twine)* — carried; 1/combat, use a consumable without spending your free action. ~50 gold.
+- **Quick-Loop Belt** *(Iron & Twine)* — carried; 1/combat, use a consumable without spending your free action; a second belt adds nothing. ~50 gold.
 - **The Blank Seal** *(Odds & Ends)* — copies the mark off a wax seal, one at a time. 8 gold.
 - Everything else at those four is non-mechanical: rope, blades, food, maps, courier service, and second-hand curios, priced to sit inside the existing economy. Full stock: `items/capital-items.md`.
 

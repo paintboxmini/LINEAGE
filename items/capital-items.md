@@ -87,11 +87,13 @@ A long hide coat, chewed at the hem and mended by somebody who didn't mind. Sera
 ### Sidestep Coat
 *Price: ~200 gold (Tier 1 armor)*
 
-**Equipment — Armor (Tier 1). Effect:** The first time you're attacked each combat, you may change position before you pick your card. If the attack can't reach you there, it misses.
+**Equipment — Armor (Tier 1). Effect:** The first time you're attacked each combat, you may change position before you pick your card. If the attack can't reach you there, it misses, and you've dodged it.
 
 Light, close at the ribs, split high at the back so nothing catches when you turn.
 
 *Rooted stops it, the same as any change of position* (`rules/card-glossary.md`, Rooted).
+
+*You still pick a card, from where you're now standing, and both cards turn over as usual. If the attack can't reach you, it works like a successful Evade: you win the exchange, your Defense Effect goes off, and your card is discarded* (`rules/combat.md`, Attack Resolution, step 4)*. If you had no card to play, the attack still misses and there's no Defense Effect.*
 
 ---
 
@@ -207,7 +209,7 @@ Seat-adjacent objects and the rare Artifact. Formerly Temple of Knowledge; still
 ### The Uncut Key
 *Price: ~300 gold + a plan you give up for good — Artifact, Hope and Possibilities*
 
-**Use:** Once per combat, reroll one of your own dice and keep the second roll. Once per session, ask what would have happened if you'd done the other thing. The GM answers truly.
+**Use:** Once per combat, reroll one of your own dice and keep the second roll. Once per session, name a choice you've already made and can't take back, and ask what would have happened if you'd done the other thing. The GM answers truly, up to the present moment and no further.
 
 An iron key with no teeth cut into it. It fits no lock, and it feels heavier when you're standing at a door you've decided not to open.
 
@@ -244,7 +246,7 @@ Practical tools, rope, basic weapons, travel gear.
 | Heavy Cloak | Warm, waterproof enough | 2 gold |
 | Iron Spikes (set of 10) | Climbing / utility | 5 silver |
 | Lantern + oil (4 hrs) | Ordinary light | 8 silver |
-| **Quick-Loop Belt** | Carried. Once per combat, use a consumable without spending your free action | ~50 gold |
+| **Quick-Loop Belt** | Carried. Once per combat, use a consumable without spending your free action. A second belt adds nothing | ~50 gold |
 
 ---
 
