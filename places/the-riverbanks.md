@@ -4,9 +4,9 @@
 
 *When it's printed: **two pages, one for slow tide and one for fast** (Drew, 2026-12-25), with the rolling rules at the top of each.*
 
-**When to roll** *(suggested)*: **each night the boats tie up, roll a d6. On a 1, something's happening.** *That's about two on a thirteen-day trip.* **Then roll a d4 on whichever tide the bank is on.** *Can't decide the tide? Flip a coin.*
+**When to roll** *(suggested)*: **each night the boats tie up, roll a d6. On a 1, something's happening.** *That's about two on a thirteen-day trip.* **Then roll a d6 on whichever tide the bank is on.** *Can't decide the tide? Flip a coin. There's no sixth one yet, so on a 6, pick.*
 
-**★ is the Nest end of the river only.** *Rolled one up near the capital? Use the one above it.* **Cross each one off once it's used.**
+**★ is the Nest end of the river only, and ◆ is the capital end only.** *Rolled one at the wrong end? Use the one above it, and keep going up if that's wrong too.* **Cross each one off once it's used.**
 
 **None of these start with initiative.** *Something is already going on when the party gets there, and they can walk away from all of it.*
 
@@ -54,6 +54,18 @@
 
 **It ends when** the tide turns, with or without the tree. **Ask Merrin straight and the answer's honest:** it belongs to the next island over, who said no.
 
+### 5. The trees are falling over
+
+**They notice:** on the bank ahead, a treetop shivers and drops out of sight. Then the one next to it. Then the next. *It's a line, and it's coming toward the water.*
+
+**What's going on:** a Fellworm, eating roots. It doesn't care about the boat. **Then one falls right across the river, and the way's blocked.** *An axe brings the worm up. A saw doesn't.* **Dorrit**'s timber crew is half a day behind it, after the free wood, and would hate to see it scared off.
+
+**Already ashore?** *Same thing, but they're under it. Somebody chopping firewood or hammering in tent pegs is what brings it.*
+
+**If it's a fight:** **one**, among the trees, is one they should win (~97%, somebody probably goes Down). *With one player missing it's a coin flip.*
+
+**It ends when** the chopping stops and they're off its line, or it's down to 15 HP.
+
 ---
 
 ## Fast tide
@@ -96,13 +108,25 @@
 
 **No fight.** **The current is quick, so there's time for one thing:** turn their own boat (Mind, DC 13, or the hull takes a scrape), or reach the kids. *With a crew, they can do both.*
 
+### 5. ◆ Somebody's talking
+
+**They notice:** after dark, low voices from the water, several at once. *They're saying things people on the boat are thinking.*
+
+**What's going on:** a Hoodwit is hanging in the current off the stern, repeating whatever it hears. **Ask each player what's on their character's mind. They choose what comes out**, *and "supper" is a fair answer.* **You choose for the crew**, *and anybody with a secret is having a bad night. Tristan, say, if he's still aboard.*
+
+**If it's a fight:** **alone** it's easy (~100%). **With four Wrackclaws under it**, it's one they should win (~98%, somebody might go Down). **With six**, somebody goes Down (~92%).
+
+**It ends when** the whole boat goes quiet for a round. *The crews at that end hum, all together.* **Left alone,** it keeps pace with them until morning, talking.
+
 ---
 
 ## Behind the page
 
 **How hard:** *the numbers are for Code, Flint and Caine with their own cards, and nobody helping. **A rough guide.** Crew ashore makes any of these easier.* **Not tested, and any of it could make a fight harder:** the Foulhauls carrying somebody off, the Gowra's grab, and the octopuses hiding.
 
-**Where they come from:** `bestiary/foulhaul.md`, `bestiary/stiltjaw.md`, `bestiary/driftfire.md` *(the Thread Save)*, `flora/stiltwood.md`, `bestiary/toughs.md`, `bestiary/gowra.md`, `bestiary/deepmane.md` — *stats, decks, blank decks and counts are on those pages and aren't repeated here.* `bestiary/flapjack-octopus.md` had no numbers for this party; they were measured for this page, 1,200 fights a row. *Pullways:* `world/geography-overview.md`, How a boat actually moves. *The ship's paint and the tusks:* `campaign/session-5-log.md`.
+**Where they come from:** `bestiary/foulhaul.md`, `bestiary/stiltjaw.md`, `bestiary/driftfire.md` *(the Thread Save)*, `flora/stiltwood.md`, `bestiary/toughs.md`, `bestiary/gowra.md`, `bestiary/deepmane.md`, `bestiary/fellworm.md`, `bestiary/hoodwit.md` — *stats, decks, blank decks and counts are on those pages and aren't repeated here.* `bestiary/flapjack-octopus.md` had no numbers for this party; they were measured for this page, 1,200 fights a row. *Pullways:* `world/geography-overview.md`, How a boat actually moves. *The ship's paint and the tusks:* `campaign/session-5-log.md`.
+
+**The two number fives are drafts** *(2026-12-25)*, *because their creatures are.*
 
 **New here, and Drew's to change:** every name, the five-gold toll, the DCs, how often to roll, and two of the endings *(throwing the Stiltjaw a better meal, and the octopuses leaving for easier fish)*.
 

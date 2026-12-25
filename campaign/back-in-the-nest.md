@@ -12,7 +12,7 @@
 - **What they don't:** a ship that sits still too long can be trapped by it (`flora/siftreed.md`, What It Does to a Ship), and the lights sit over wrecks (`bestiary/spooklight.md`). *Spooklights haven't come up at the table at all yet* (Drew, 2026-12-22)*, so this scene would be their first.*
 - **Worth knowing when it's built:** the Fancy and the Red Fisher have been at anchor a mile off the Run since session 7 (`campaign/session-7-log.md`, Where things stand). The storm and the Drowned Temple are still available for the same trip (`campaign/voyage-to-the-capital.md`, The order, roughly).
 
-- **For the nights in between:** eight things that could be happening on a riverbank (`places/the-riverbanks.md`).
+- **For the nights in between:** ten things that could be happening on a riverbank (`places/the-riverbanks.md`).
 
 ## Who is after them
 

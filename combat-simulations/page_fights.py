@@ -256,6 +256,111 @@ def bedded_in(maker):
     return make
 
 
+BEATEN_BY = {'RED': 'BLUE', 'GREEN': 'RED', 'BLUE': 'GREEN'}
+
+
+def hoodwit(i=0):
+    """Says It Out Loud: it knows the colour coming from one person, whoever
+    hurt it most since its last turn. HOLD THAT THOUGHT keeps a card out of a
+    hand until it goes Down (`bestiary/hoodwit.md`). Nobody here answers the
+    listening by changing what they play, or goes quiet."""
+    def build(rng):
+        c = sheet('hoodwit', i, position=BACK)(rng)
+        c.ear, held, hurt = None, [], {}
+
+        def start(who, wheel, log, rng):
+            up = [p for p in engine.table() if p.team != who.team
+                  and p.alive() and not p.down and not p.is_object]
+            if up:
+                most = max(hurt.get(p.name, 0) for p in up)
+                c.ear = rng.choice([p for p in up
+                                    if hurt.get(p.name, 0) == most])
+                hurt.clear()
+        c.at_turn_start = start
+        ordinary = c._agent.choose_defense
+
+        def block(me, attacker):
+            said = getattr(attacker, 'said', None)
+            if attacker is c.ear and said:
+                cards = me.playable(attacker, defending=True)
+                for want in (BEATEN_BY[said], said):
+                    for card in cards:
+                        if card.color == want:
+                            return card
+            return ordinary(me, attacker)
+        c._agent.choose_defense = block
+
+        def meets(side, rng):
+            for p in side:
+                if not hasattr(p, 'said'):
+                    p.said = None
+
+                    def say(me, target, _p=p, _was=p._agent.choose_attack):
+                        card = _was(me, target)
+                        _p.said = card.color if card and card.color \
+                            in BEATEN_BY else None
+                        return card
+                    p._agent.choose_attack = say
+
+                def take(amount, *a, _p=p, _was=p.take, **kw):
+                    dealt = _was(amount, *a, **kw)
+                    if dealt > 0 and kw.get('source') is c and _p.hand \
+                            and c.color_this_turn == 'BLUE':
+                        held.append((_p, _p.hand.pop(
+                            rng.randrange(len(_p.hand)))))
+                    return dealt
+                p.take = take
+
+            def struck(amount, *a, _was=c.take, **kw):
+                dealt = _was(amount, *a, **kw)
+                by = kw.get('source')
+                if by is not None and dealt:
+                    hurt[by.name] = hurt.get(by.name, 0) + dealt
+                if c.down or not c.alive():
+                    while held:
+                        whose, card = held.pop()
+                        whose.hand.append(card)
+                return dealt
+            c.take = struck
+        c.meets = meets
+        return c
+    return build
+
+
+def fellworm(trees=True):
+    """Timber, and THE NEXT TREE's extra one on a hit
+    (`bestiary/fellworm.md`). Nobody steps out from under a tree or shoves
+    one, and the worm never leaves."""
+    def build(rng):
+        c = sheet('fellworm')(rng)
+        falling = []
+
+        def start(who, wheel, log, rng):
+            if not trees or who.down or not who.alive():
+                return
+            for spot in falling:
+                hurt = d(8, rng)
+                for p in list(engine.table()):
+                    if p.alive() and not p.is_object and p.position == spot \
+                            and (spot == FRONT or p.team != who.team):
+                        p.take(hurt, unpreventable=True, log=log)
+            falling[:] = [FRONT if d(6, rng) <= 3 else BACK]
+        c.at_turn_start = start
+
+        def meets(side, rng):
+            for p in side:
+                def take(amount, *a, _p=p, _was=p.take, **kw):
+                    dealt = _was(amount, *a, **kw)
+                    if trees and dealt > 0 and kw.get('source') is c \
+                            and c.color_this_turn == 'BLUE':
+                        falling.append(_p.position)
+                    return dealt
+                p.take = take
+        c.meets = meets
+        return c
+    return build
+
+
 VAUN = ('FROM THE WATER', 'GRAPPLE', 'SKEWER', 'ENDURE', 'DO THE SUM', 'NAILED',
         'MARKED', 'FOR THE REST', 'PATIENCE', 'INSTINCT')
 AMELIA = ('STRIKE', 'GUARD', 'DART', 'GROUNDING STANCE', 'ANTICIPATE',
@@ -353,6 +458,16 @@ page('spooklight', *counts('Glassguts', glassgut, (1, 2, 3, 4)),
      *counts('Glassguts, Bedded In', bedded_in(glassgut), (1, 2, 3, 4)),
      *counts('Glassguts, Bedded In', bedded_in(glassgut), (1, 2, 3, 4), NEW,
              ', new x3'))
+page('hoodwit', ('1 Hoodwit', hoodwit()),
+     *[(f'Hoodwit + {n} Wrackclaws', herd(claw, n, hoodwit()))
+       for n in (2, 4, 6, 8)],
+     ('Hoodwit + 4 Wrackclaws, Code + Caine', herd(claw, 4, hoodwit()), TWO),
+     ('Hoodwit, new x3', hoodwit(), NEW),
+     ('Hoodwit + 2 Wrackclaws, new x3', herd(claw, 2, hoodwit()), NEW))
+page('fellworm', ('Fellworm, among trees', fellworm()),
+     ('Fellworm, open ground', fellworm(False)),
+     ('Fellworm, among trees, Code + Caine', fellworm(), TWO),
+     ('Fellworm, among trees, new x3', fellworm(), NEW))
 page('duskwick', *counts('Duskwicks', duskwick, (2, 3, 4, 5, 6, 7)),
      ('The Large One', plain('duskwick', 1)()))
 page('barracuda', ('Barracuda', barracuda),

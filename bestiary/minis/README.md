@@ -45,8 +45,8 @@ From Drew's description of the rest of the collection:
 | **Flesh hound**: raw red skin, spines, a fanged face | `flesh-hound-and-mouth-ogre.jpg` | — |
 | **Red spider**: dog-sized, yellow eye cluster, white spines and claws, on a red-rock base | `red-spider.jpg` | **The Mutated Grid Spinner** (`bestiary/mutated-grid-spinner.md`) — *a mini boss, 2026-12-21.* *Built first for the Wrack Spinner (2026-12-18), but too big next to the party's minis to stand for an ordinary one (Drew, 2026-12-21) — the Wrack Spinner and the Grid Spinner use their art as cutouts now* |
 | **Spined lizard**: small, blue and purple scales, an orange spiked crest | `spined-lizard-front.jpg`, `spined-lizard-back.jpg` | — |
-| **Purple worm** with orange plates and red pores, a rider on its back | `purple-worm-with-rider.jpg` | — |
-| **Brain-squid**: floating on a clear stand, the brain exposed, green eyes, tentacles below | `brain-squid.jpg` | — |
+| **Purple worm** with orange plates and red pores, a rider on its back | `purple-worm-with-rider.jpg` | **The Fellworm** (`bestiary/fellworm.md`), *a draft.* *The rider is a skeleton and comes off; it's built without it for now, and comes back as a mount when the party fights skeletons (Drew, 2026-12-25)* |
+| **Brain-squid**: floating on a clear stand, the brain exposed, green eyes, tentacles below | `brain-squid.jpg` | **The Hoodwit** (`bestiary/hoodwit.md`), *a draft, 2026-12-25* |
 | **Serpent-tailed stalker**: orange body, a long purple tail curled overhead | `serpent-tailed-stalker.jpg` | — |
 | **Troll shaman**: blue skin, tusks, skull-topped staff | `troll-shaman.jpg` | — |
 | **Stone golem**: red-and-white rock body with a sword | `shelf-right-row.jpg` | — |
@@ -76,13 +76,13 @@ From Drew's description of the rest of the collection:
 
 ## Where the bestiary is thin
 
-**Drew wants more creatures, no rush** *(2026-12-25)*. *These are the gaps the riverbank page showed up. Nothing here is designed yet.*
+**Drew wants more creatures, no rush** *(2026-12-25)*. *These are the gaps the riverbank page showed up. The Hoodwit and the Fellworm are the first two built.*
 
-- **The river near the capital.** *No river animal belongs to that end: the ones that turn up there also turn up everywhere else, and half of `places/the-riverbanks.md` only works near the Nest.*
+- **The river near the capital.** *It has one creature of its own now, the Hoodwit* (`bestiary/hoodwit.md`)*. Everything else that turns up there turns up everywhere.*
 - **The Kings Road.** *Its only creature is the innkeeper at the Milestone, on the Turnroot road* (`bestiary/the-patient-host.md`). *The Nest road and the Glasslight road have none.*
 - **Glasslight Reach.** *Shockquills and the Unity Jelly, and nothing bigger* (`places/glasslight-reach.md`).
 
-**Eleven minis above have no creature yet** *(the ones marked —)*, and neither does the black slime.
+**Nine minis above have no creature yet** *(the ones marked —)*, and neither does the black slime.
 
 ---
 

@@ -13,7 +13,7 @@
     cleared, on the bench    45
     middle tier              37
 
-  every card in cards/      434   (Red 153, Blue 133, Green 144, colourless 4)
+  every card in cards/      440   (Red 155, Blue 135, Green 146, colourless 4)
 
 ## Print artifacts
 
