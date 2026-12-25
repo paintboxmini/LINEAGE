@@ -1,6 +1,8 @@
 # The riverbanks — something's happening
 
-***Draft, 2026-12-25, for Drew to look over.** GM only. One page for travel on the river, anywhere between Vulture's Nest and the capital.*
+***In use** (Drew, 2026-12-25, after a quick read; anything that looks off gets fixed as it's found). GM only. For travel on the river, anywhere between Vulture's Nest and the capital.*
+
+*When it's printed: **two pages, one for slow tide and one for fast** (Drew, 2026-12-25), with the rolling rules at the top of each.*
 
 **When to roll** *(suggested)*: **each night the boats tie up, roll a d6. On a 1, something's happening.** *That's about two on a thirteen-day trip.* **Then roll a d4 on whichever tide the bank is on.** *Can't decide the tide? Flip a coin.*
 

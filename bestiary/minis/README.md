@@ -74,6 +74,18 @@ From Drew's description of the rest of the collection:
 
 ---
 
+## Where the bestiary is thin
+
+**Drew wants more creatures, no rush** *(2026-12-25)*. *These are the gaps the riverbank page showed up. Nothing here is designed yet.*
+
+- **The river near the capital.** *No river animal belongs to that end: the ones that turn up there also turn up everywhere else, and half of `places/the-riverbanks.md` only works near the Nest.*
+- **The Kings Road.** *Its only creature is the innkeeper at the Milestone, on the Turnroot road* (`bestiary/the-patient-host.md`). *The Nest road and the Glasslight road have none.*
+- **Glasslight Reach.** *Shockquills and the Unity Jelly, and nothing bigger* (`places/glasslight-reach.md`).
+
+**Eleven minis above have no creature yet** *(the ones marked —)*, and neither does the black slime.
+
+---
+
 ## Photos
 
 | File | What it shows |
