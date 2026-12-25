@@ -34,7 +34,7 @@
 > Lusk swears no dice came over his counter. Then he told me there were five of them, which I hadn't. Sold apart, one buyer each, so nobody ever sits down at his table with the set again. I'd have done the same.
 >
 > **The Nest. Slow tide.**
-> Traced three. One went to a deckhand who works the capital boats. One to Drake, who shows it to strangers and calls it lucky. One to a fool who went after the serpent's jewel. The Night Ferryman rowed him out to the black rock and rowed back alone. Nobody will say about the other two.
+> Traced three. One went to a deckhand who works the capital boats. One to Captain Drake of the Guild, who shows it to strangers and calls it lucky. One to a fool who went after the serpent's jewel. The Night Ferryman rowed him out to the black rock and rowed back alone. Nobody will say about the other two.
 >
 > **The Nest. Fast tide.**
 > Counted the ballast. Four hundred and twenty.
@@ -67,7 +67,7 @@
 > I have asked them to explain the orange.
 >
 > **Upriver.**
-> Passed what's left of a southern Lizardkin raider. Hole in her side, burned to the deck, and a rowing boat stuck in her. I don't know what these people are.
+> Passed what's left of a Muirn hunter. Hole in her side, burned to the deck, and a rowing boat stuck in her. I don't know what these people are.
 >
 > **Upriver.**
 > Saw the Wing at last, far off. Red, of all things. He still takes a bend the way I showed him.
@@ -126,7 +126,7 @@
 ## Left out on purpose
 
 - **Harlock's FourthEye.** *Barracuda has never had a lead on it* (`characters/barracuda.md`).
-- **Gharial, or any route to it, and the name Muirn.** *Caine gets there by following somebody* (`places/gharial.md`)*, and to a privateer they're only the southern Lizardkin* (`factions-and-races/the-pirate-guild.md`, The Muirn).
+- **Gharial, or any route to it.** *Caine gets there by following somebody* (`places/gharial.md`).
 - **Where the gems were before the boat.** The river south of the Nest runs toward the Abyssal Ruins (`world/geography-overview.md`, Past the hubs), and one layer down there turns living things to gem (`places/abyssal-ruins.md`, The Descent). **Flint knows that river, so he may wonder.** *The University sits on the rim and is Chris's, so the log stops at the water.*
 - **Where Barracuda is now.** *The book was on the ship, and he wasn't.*
 

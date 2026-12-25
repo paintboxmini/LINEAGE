@@ -4,6 +4,8 @@
 
 **A Riverdog** *(Drew, 2026-11-05)* — like most captains on this water (`factions-and-races/races-riverdogs.md`).
 
+*Not the Custodian captain at the bridge checkpoint. That's Hollis Brack, and the Custodian who whispered to him is Dace Merrow* (`campaign/session-7-log.md`, The bridge checkpoint). **As of session 7 the party hasn't met Drake.**
+
 **The pirate a party works with if they want one who is not Harlock.** Harlock runs the Guild and carries things he will not explain. **Drake runs one ship, takes small prizes often, and explains everything** — at length, cheerfully, mostly about himself.
 
 ---

@@ -48,7 +48,7 @@
 
 **The Guild's standing enemy is the Muirn** *(Drew, 2026-10-12)* — the southern Lizardkin tribe, from the swamps south of the Nest (`factions-and-races/races-lizardkin.md`, The Muirn). **The Muirn hunt vessels that sail close to their territory, and the Nest's pirates return the favour.** Muirn boats are lawful prizes under the Guild's commissions.
 
-**What the Nest knows, and what it does not.** To a privateer they are *the southern Lizardkin*, deadly in the water and worse in the reeds. **The name Muirn and the island Gharial are not dock talk** (`places/gharial.md`): Muirn boats come out of the swamp and go back into it, and no Guild ship has ever followed one home. *Which keeps Gharial hard to find, and makes a privateer who has fought them the closest thing the Nest has to an expert.*
+**What the Nest knows, and what it does not.** **The Nest knows the name Muirn, and so does the party** *(Drew, 2026-12-25; this used to say the name wasn't dock talk)*. To a privateer they are the southern Lizardkin, deadly in the water and worse in the reeds. **What the Nest doesn't know is the island, Gharial** (`places/gharial.md`): Muirn boats come out of the swamp and go back into it, and no Guild ship has ever followed one home. *Which keeps Gharial hard to find, and makes a privateer who has fought them the closest thing the Nest has to an expert.*
 
 *This crosses Caine's search* (`campaign/pat.md`; `characters/osha.md`): **the people the Guild raids are Osha's people.** How that plays is the table's.
 
