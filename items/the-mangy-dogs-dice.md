@@ -24,19 +24,33 @@
 
 - **Flint has one already: his lucky die** *(Drew, 2026-12-25)*. *Where he got it isn't written.*
 - **Captain Drake has one**, and shows it to strangers (`characters/drake.md`).
-- **The Reedmark glassblower has one**, bought to see how it was made (`places/reedmark.md`).
+- **One is in the Coil**, on a treasure hunter who went after the jewel and never came back (`places/the-coil.md`, Open Hooks).
 - **One is still untraced.** *Drew's to place.*
 - **The cup is on the shelf in the cabin of the Red Fisher.**
 
-*The Counting Stair's came down with a deckhand who works the capital boats. Drake, the glassblower and the deckhand are all in Barracuda's log, which Flint has* (`items/barracudas-log.md`).
+*The Counting Stair's came down with a deckhand who works the capital boats. Drake, the treasure hunter and the deckhand are all in Barracuda's log, which Flint has* (`items/barracudas-log.md`).
 
 ## What they do
 
-**Flint's lucky die: once per long rest, he can reroll it** *(Drew, 2026-12-25)*. *Drew's first version was once per game of liar's dice; the long rest is simpler to keep track of.*
+**Every die in the set works differently** *(Drew, 2026-12-25)*. *Kevin uses a different coloured die for each at the table, so they're easy to tell apart.*
 
-**Still Drew's call:** whether it works outside liar's dice, and whether the other pieces do the same. *If they do, each die should keep its own reroll. Otherwise the rule that two of the same carried item work as one* (`rules/equipment.md`, The Default) *would make collecting them pointless.*
+| Die | What it does | Where it is |
+|---|---|---|
+| **1. Flint's lucky die** | **Once per long rest, reroll it. Only works in liar's dice** | With Flint |
+| **2. The second chance** | **Once per long rest, reroll any one d6 you've just rolled** | Not set |
+| **3. The sure thing** | **Always rolls a 6** | Not set |
+| **4. The obedient one** | **You pick what it lands on** | Not set |
+| **5.** | *Not set* | Not set |
 
-*Shapes considered before that ruling:*
+*The first four effects are Drew's. The names are only handles for this table.*
+
+**Suggested, not set:**
+
+- **How often.** Die 3 once per combat, die 4 once per long rest, each rolled in place of one of your own d6s. *At the same rate, die 4 would do everything die 3 does and more.*
+- **Die 5:** once per long rest, flip any d6 on the table to its opposite side, an enemy's included. *A 6 becomes a 1.*
+- **Which is where:** die 2 on the Counting Stair *(it already "comes up six a little more often than it should")*, die 3 with Drake *(who calls it lucky, and he's right)*, die 4 in the Coil *(the hardest to reach)*, die 5 the one nobody can trace.
+
+*Shapes considered before those rulings:*
 
 - **Each die is a reroll** — at the Den's table, a loaded die lets the holder re-roll one die of their own per game
 - **Each die is a step** — a gambling check gets **+1 for every piece Flint holds**, and the full set wins against anybody playing honest
@@ -47,7 +61,7 @@
 
 - ~~**How many pieces**~~ *Settled: five dice and a cup.* **What makes them recognisable** as *the* set
 - ~~**Which of Barracuda's men swapped them**, and how the Red Scarves take them off him~~ *Settled (Drew, 2026-12-25): Alice Blackwake; and one child, between the Keel and the pier* (`items/barracudas-log.md`).
-- **What the rest of the set does**, and whether the reroll works outside liar's dice (above)
+- **What the fifth die does, how often dice 3 and 4 work, and which die is where** (above)
 - ~~**How a piece got from Barracuda's hand to a runners' stair under the capital**~~ *Settled (Drew, 2026-12-25): Lusk sold it to a deckhand who works the capital boats.* — *Dace learned Barracuda's secret over liar's dice from one of Barracuda's old crew* (`campaign/session-7-log.md`, Open Hooks), *and nothing says that's connected*
 - **What else is "a very big deal" about dice at the Den** — who inspects them, and what happens to a cheat who is caught
 

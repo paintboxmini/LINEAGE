@@ -311,7 +311,7 @@ His real exchange rate is already written above under Supply and restocking: **o
 - **The pepper grinder** — hand-cranked, and a **ranged** weapon. Loaded with a pepper; the crank ignites the flesh and throws the seeds.
 - **The vibro knife** — **his only knife.** Chris's originally, and the one object on Kevin's sheet that did not come out of a kitchen or a hold. He prepped, chopped, fought and cooked with it; there is no second blade and no kitchen knife behind it. **No numbers, deliberately** — it is the thing he came back from school with and the proof the two of them knew each other before any of this started, and that is all it has to be for now.
 - **His kit** — the supplies a working cook carries. This is why field prep is the default rather than the exception (Where he can work, above).
-- **His lucky die** — **one of the Mangy Dog's set. Once per long rest, he can reroll it** *(Drew, 2026-12-25;* `items/the-mangy-dogs-dice.md`*, What they do)*. *Where he got it isn't written.*
+- **His lucky die** — **one of the Mangy Dog's set. Once per long rest, he can reroll it, and it only works in liar's dice** *(Drew, 2026-12-25;* `items/the-mangy-dogs-dice.md`*, What they do)*. *Where he got it isn't written.*
 - **A bandolier of incendiary oranges** — written below as a consumable rather than a card. **Three in it at the start** (What he starts with, above), made of Burnrind rather than fruit (`flora/burnrind.md`).
 
 ```

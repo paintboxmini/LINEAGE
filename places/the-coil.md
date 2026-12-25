@@ -482,7 +482,7 @@ The Night Ferryman is also more than he lets on — an Archon of Navigation (`wo
 
 **Where the Minotaurs drag the fallen** *(2026-11-19)*. *They don't enter the center. Somewhere they keep what they take — and a party going to fetch a friend is a party breaking every rule the Coil has.*
 
-**The bodies.** Some are old. Some are not. At least one has a Vulture's Nest dock badge.
+**The bodies.** Some are old. Some are not. At least one has a Vulture's Nest dock badge. **One is a treasure hunter who came for the jewel with one of the Mangy Dog's dice in a pocket** *(Drew, 2026-12-25)*. *The Night Ferryman rowed him out and rowed back alone, and Barracuda's log, which Flint has, says so* (`items/barracudas-log.md`; `items/the-mangy-dogs-dice.md`). *Which room he's in is Drew's call.*
 
 **What the answering actually looked like, and what happened to the rest of them.** At least one of them is the Wall-Reader now — see GM Secret, above. Whether that was the only one, and whether the unofficial visitor knows it, isn't decided.
 
