@@ -326,7 +326,7 @@
 
 **The runners' waiting cache** *(2026-12-20)*: **a hook in a ring on the fortieth step** — *a loose riser.* **Two LONG BREATH, a RUNNER'S VINEGAR and a SANCTUARY GREEN** (`items/sunken-run-items.md`), *a few candle stubs, and a cup with five dice in it — somebody played liar's dice here, waiting for the water.*
 
-**One of the five is a piece of the Mangy Dog's set — and it's magic** *(Drew, 2026-12-20: "for Flint's collection")*. **The tell:** *bone-white and worn smooth among four plain wooden ones; it comes up six a little more often than it should, and it's warm in the hand.* **Every die in the set works differently, and which one this is hasn't been set** *(Drew, 2026-12-25)*. **Suggested: once per long rest, reroll any one d6 you've just rolled** (`items/the-mangy-dogs-dice.md`, What they do). **Lusk sold it to a deckhand who works the capital boats** *(Drew, 2026-12-25)*, *and Barracuda's log, which Flint has, says as much* (`items/barracudas-log.md`).
+**One of the five is a piece of the Mangy Dog's set — and it's magic** *(Drew, 2026-12-20: "for Flint's collection")*. **The tell:** *bone-white and worn smooth among four plain wooden ones; it comes up six a little more often than it should, and it's warm in the hand.* **What it does: once per long rest, reroll any one d6 you've just rolled** *(Drew, 2026-12-25;* `items/the-mangy-dogs-dice.md`*, What they do)*. **Lusk sold it to a deckhand who works the capital boats** *(Drew, 2026-12-25)*, *and Barracuda's log, which Flint has, says as much* (`items/barracudas-log.md`).
 
 **The cable runs down the stair beside the numbers** *and goes through the stone beside the float-lock door, in its own bored hole.*
 
@@ -457,7 +457,7 @@
 
 | Where | What |
 |---|---|
-| **10. The Counting Stair** — *the runners' waiting cache* | 2 LONG BREATH · 1 RUNNER'S VINEGAR · 1 SANCTUARY GREEN · **a die from the Mangy Dog's set** *(for Flint)* |
+| **10. The Counting Stair** — *the runners' waiting cache* | 2 LONG BREATH · 1 RUNNER'S VINEGAR · 1 SANCTUARY GREEN · **a die from the Mangy Dog's set** *(for Flint — once per long rest, reroll any one d6)* |
 | **14. The Spinner Loft** — *the dead Custodian* | **the Glyphed Apron** *(Armour 1)* · **the flood lance** *(Tier 1 weapon — to sell)* · rubber waders · 1 LONG BREATH |
 | **14. The Spinner Loft** — *the dead Weaver* | **the Weaver's gloves** · a resonance fork, a ripple hook · 1 SANCTUARY GREEN |
 | **18. The Larder** | 2 SANCTUARY GREEN *(older bundles)* · 2 RUNNER'S VINEGAR *(Nettle's satchel)* |
