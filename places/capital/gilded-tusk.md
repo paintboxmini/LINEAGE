@@ -191,6 +191,10 @@ Every night at midnight, Marcus rings a brass bell. All patrons raise a glass to
 
 **Why two of them are gold and five are silver.** *The silver five are hard to collect. The gold two are hard to keep alive or intact on the way here* — and transport is what a cook cannot do for himself, so that is what he pays for. **A party is not being hired to find animals. It is being hired to deliver them in a state a kitchen can use.**
 
+### The pan on the wall
+
+**The Harbour-Black Pan** (`items/accessories.md`) **hangs in his kitchen and he'll part with it**: 100 gold, or one ingredient he has never cooked. *He would much rather have the ingredient.*
+
 ### The Fricassee loses money and he is delighted to pay it
 
 **Future-Lock Fricassee sells for 8 gold** (The Menu, above) — **the only naturalist dish priced in gold**, while the rest of the mains are 6 to 9 silver. *The larvae behind it cost him ~35 gold a delivery.*

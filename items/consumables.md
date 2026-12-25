@@ -19,21 +19,21 @@ End of combat: Shuffle 2 Wound cards into your deck.
 **ECHO SHELL**
 *Consumable*
 *Price: ~20 gold*
-Repeat your last action this turn — replay the card that produced it directly from your discard pile, as a fresh attack. Only works if that card hasn't already been shuffled back into your deck.
+Repeat your last action this turn — replay the card that produced it directly from your discard pile, as a fresh attack. Only works if that card hasn't already been shuffled back into your deck. Attacks only. The defender picks a new card, and knows your colour this time.
 
 ---
 
 **BLOOD PHIAL**
 *Consumable*
 *Price: ~20 gold*
-When you attack, add the Effect of the target's own most recently played card to your attack, on top of your own card's Effect.
+When you attack, add the Effect of the target's own most recently played card to your attack, on top of your own card's Effect. Use it before you attack; it only works if the attack lands, and the Effect works as if it were yours.
 
 ---
 
 **IMPRINT SIGIL**
 *Consumable*
 *Price: ~20 gold*
-Target follows one simple command you give them, for their next turn only.
+Target follows one simple command you give them, for their next turn only. It has to be one action they could really take, and they won't hurt themselves.
 
 ---
 
@@ -47,4 +47,4 @@ Fix a target in place — they cannot change position — until the start of the
 **PHASE DRAUGHT**
 *Consumable*
 *Price: ~20 gold*
-Take your turn as normal. At the end of it, you return to the position and state you were in at the start of the turn — the turn's outcome for everyone else stands; only your own position and state snap back.
+Take your turn as normal. At the end of it, you return to the position and state you were in at the start of the turn — the turn's outcome for everyone else stands; only your own position and state snap back. Your HP, position and statuses go back; cards you played and items you used stay spent.

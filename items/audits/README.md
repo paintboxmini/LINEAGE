@@ -68,4 +68,18 @@
 | **Gene-Thief Tartare** | Resistance to one damage type, no duration | **Armour 2 against one colour for your next fight; roll for the colour.** 12 gold |
 | **Negotiation and Persuasion** | Two names, never said to be one Skill | **One Skill, called Persuasion** — so the Honest Coat and the Listening Ring work for Flint |
 
-**Still to do, not agreed yet:** one plain line each for Echo Shell, Blood Phial, Imprint Sigil and Phase Draught, then new wares for the empty armour and accessory slots and for Brother Alden's table.
+**One plain line each** went onto Echo Shell, Blood Phial, Imprint Sigil and Phase Draught (`items/consumables.md`).
+
+### New wares *(2026-12-25)*
+
+| Item | Where | Price |
+|---|---|---|
+| The Blank Seal | Odds & Ends | 8 gold |
+| Quick-Loop Belt | Iron & Twine | ~50 gold |
+| Harbour-Black Pan | Senshi's kitchen | ~100 gold, or an ingredient he has never cooked |
+| Kennelmaster's Coat | Temple of the Forge | ~200 gold |
+| Sidestep Coat | Temple of the Forge | ~200 gold |
+| Standfast Plate | Temple of the Forge | ~800 gold |
+| The Uncut Key | Brother Alden | ~300 gold + a plan given up for good |
+
+*Compared the same way as the table at the top: everybody in a Kennelmaster's Coat wins ~62%, everybody in Standfast Plate ~73%. The rest aren't tested.* **At ~17 gold a gem**, *50 gold is 3 gems, 200 is 12, 300 is 18 and 800 is 47.*

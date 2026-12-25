@@ -75,6 +75,26 @@ A plain blade with a whetstone set into the guard, and a habit: every pass throu
 
 ---
 
+### Kennelmaster's Coat
+*Price: ~200 gold (Tier 1 armor)*
+
+**Equipment — Armor (Tier 1). Effect:** The first time each combat an ally goes Down, or a spirit or companion of yours is destroyed, gain Deadly 2.
+
+A long hide coat, chewed at the hem and mended by somebody who didn't mind. Sera keeps it on the end peg. The man who ordered it bred dogs, and never came back for it.
+
+---
+
+### Sidestep Coat
+*Price: ~200 gold (Tier 1 armor)*
+
+**Equipment — Armor (Tier 1). Effect:** The first time you're attacked each combat, you may change position before you pick your card. If the attack can't reach you there, it misses.
+
+Light, close at the ribs, split high at the back so nothing catches when you turn.
+
+*Rooted stops it, the same as any change of position* (`rules/card-glossary.md`, Rooted).
+
+---
+
 ### Blind Edge
 *Price: ~800 gold (Tier 2 weapon)*
 
@@ -86,6 +106,17 @@ A plain blade with a whetstone set into the guard, and a habit: every pass throu
 *Price: ~800 gold (Tier 2 armor)*
 
 **Equipment — Armor (Tier 2). Effect:** Armour 1. Start combat with Thorns 1.
+
+---
+
+### Standfast Plate
+*Price: ~800 gold (Tier 2 armor)*
+
+**Equipment — Armor (Tier 2). Effect:** Armour 1. Anchored: your attacks deal +2 damage.
+
+Broad across the shoulders and weighted low, with hobnailed greaves that bite whatever they're standing on. It asks you to pick your ground first.
+
+*In a rough test it did as well as Second Skin.*
 
 ---
 
@@ -173,6 +204,17 @@ Seat-adjacent objects and the rare Artifact. Formerly Temple of Knowledge; still
 
 ---
 
+### The Uncut Key
+*Price: ~300 gold + a plan you give up for good — Artifact, Hope and Possibilities*
+
+**Use:** Once per combat, reroll one of your own dice and keep the second roll. Once per session, ask what would have happened if you'd done the other thing. The GM answers truly.
+
+An iron key with no teeth cut into it. It fits no lock, and it feels heavier when you're standing at a door you've decided not to open.
+
+*The plan has to be something the buyer really meant to do. They say it out loud, Alden writes it down, and they never do it. Nobody is written as holding this Seat* (`world/seats.md`, Hope and Possibilities)*, and a Resonant Item doesn't need its Seat Filled to work* (`rules/equipment.md`, Artifacts).
+
+---
+
 ## Marketplace — General Stalls
 
 Five locked, stocked stalls beyond Nessa Coil and Brother Alden — ordinary Marketplace commerce, priced to sit cleanly inside the existing economy. Everything else on offer (stall food, cloth, incidental tools) stays GM-improv.
@@ -202,6 +244,7 @@ Practical tools, rope, basic weapons, travel gear.
 | Heavy Cloak | Warm, waterproof enough | 2 gold |
 | Iron Spikes (set of 10) | Climbing / utility | 5 silver |
 | Lantern + oil (4 hrs) | Ordinary light | 8 silver |
+| **Quick-Loop Belt** | Carried. Once per combat, use a consumable without spending your free action | ~50 gold |
 
 ---
 
@@ -248,6 +291,9 @@ Second-hand goods and minor curios. Everything slightly used.
 | Small Mirror | Ordinary | 3 silver |
 | Mystery Box (locked) | Contents unknown; she won't open it | 5 gold |
 | Worn Deck of Cards | Ordinary playing cards | 2 silver |
+| **The Blank Seal** | A brass seal with nothing on its face. Press it to a wax seal and it copies the mark; it holds one at a time | 8 gold |
+
+*She thinks the Blank Seal was never finished, and has priced it as brass. It copies the mark and nothing else — the letter still has to be written, and the hand still has to pass.*
 
 ---
 

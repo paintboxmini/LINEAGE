@@ -30,6 +30,10 @@ Carved bone, two notes, both of them low. Animals that have never heard it befor
 Twenty pages of knots tied into the pages themselves rather than drawn. Half of them are for things that no longer exist.
 *Where: Vulture's Nest docks.*
 
+**HARBOUR-BLACK PAN** — *Cooking +1*
+Cast iron, seasoned for longer than its owner has been alive. Whatever goes in it comes out tasting slightly of the sea.
+*Where: Senshi's kitchen wall, the Gilded Tusk (`places/capital/gilded-tusk.md`) — 100 gold, or one ingredient he has never cooked.*
+
 **SMOKED LENS** — *Forgery +1*
 A palm-sized disc of dark glass on a thong. Holds a document at the right angle and shows where the ink went down twice.
 *Where: Willem's stall, Underground Bazaar; capital scriveners.*

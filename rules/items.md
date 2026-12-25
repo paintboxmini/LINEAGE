@@ -113,8 +113,11 @@ Three questions the table actually needs to answer, in this order:
 - **First Blood** — Armor, start combat with Resist 1. ~200 gold.
 - **Rebuke Mail** — Armor, first successful hit against you each combat: attacker Staggered. ~200 gold.
 - **Warding Harness** — Armor, start combat with Evade and Protect 1. ~200 gold.
+- **Kennelmaster's Coat** — Armor, the first time each combat an ally goes Down or a spirit or companion of yours is destroyed, gain Deadly 2. ~200 gold.
+- **Sidestep Coat** — Armor, the first time you're attacked each combat, change position before you pick your card; if the attack can't reach you there, it misses. ~200 gold.
 - **Blind Edge** *(display, Tier 2)* — +1 damage; once/combat on clean win, Blind. ~800 gold.
 - **Thorned Cuirass** *(display, Tier 2)* — Armour 1; start combat with Thorns 1. ~800 gold.
+- **Standfast Plate** *(Tier 2 armor)* — Armour 1; Anchored: your attacks deal +2 damage. ~800 gold.
 - **Counterweight Maul** *(Tier 2)* — the one the Vetches sell more of than everything else on this counter combined. ~800 gold.
 - **Second Skin** *(Tier 2 armor)* — scale that reads as cloth at four paces; two hours to get into properly. ~800 gold.
 - **The Long Argument** *(Tier 3 weapon, back room)* — a duellist's blade with a notch the Vetches were asked not to grind out. ~2,000 gold.
@@ -131,10 +134,13 @@ Three questions the table actually needs to answer, in this order:
 - **Ledger Weight** — carried; 1/combat, force defender re-reveal at cost of a discard. ~45 gold.
 - **The Quiet Index** *(Artifact — Knowledge)* — start-of-combat Scry 1; 1/session read an author's intent on something written/carved. ~400 gold + a true secret archived.
 - **Cord of the Held** *(Artifact — Love/Binding)* — once per long rest, prevent an ally's Collapse (they stay at 1 HP). ~250 gold + a real vow.
+- **The Uncut Key** *(Artifact — Hope and Possibilities)* — 1/combat reroll one of your own dice, keep the second; 1/session ask what would have happened if you'd done the other thing. ~300 gold + a plan given up for good.
 
 **Marketplace — General Stalls** *(Layered Scarves, Iron & Twine, The Salt Pot, Quill & Measure, Odds & Ends)*
 - **Layered Scarves** — healing draughts, no formal Positive Status Effect: 4/8/12 HP at 10/20/30 gold, matching the existing Luminova rate. Unexplained colour-shift quirk, cosmetic only.
-- The other four are non-mechanical: rope, blades, food, maps, courier service, and second-hand curios, priced to sit inside the existing economy. Full stock: `items/capital-items.md`.
+- **Quick-Loop Belt** *(Iron & Twine)* — carried; 1/combat, use a consumable without spending your free action. ~50 gold.
+- **The Blank Seal** *(Odds & Ends)* — copies the mark off a wax seal, one at a time. 8 gold.
+- Everything else at those four is non-mechanical: rope, blades, food, maps, courier service, and second-hand curios, priced to sit inside the existing economy. Full stock: `items/capital-items.md`.
 
 ---
 
@@ -164,11 +170,11 @@ Three questions the table actually needs to answer, in this order:
 *Full entries: `items/consumables.md`. Sources and availability left to GM discretion.*
 
 - **Terrormite Capsule** — Armour 1 and +1d6 damage, 1 combat; costs 2 Wound cards at combat's end. ~60 gold.
-- **Echo Shell** — repeat your last action, if it's still retrievable from discard.
-- **Blood Phial** — add the target's own last-used card's effect to your attack.
-- **Imprint Sigil** — target follows a simple command, 1 turn.
+- **Echo Shell** — repeat your last attack, if its card is still in your discard. The defender picks a new card, knowing your colour.
+- **Blood Phial** — add the target's own last-used card's effect to your attack, if it lands.
+- **Imprint Sigil** — target follows a simple command, 1 turn: one action they could take, and never hurting themselves.
 - **Universal Pin** — fix a target in place until their next turn.
-- **Phase Draught** — take your turn, then return to your prior position and state at turn's end.
+- **Phase Draught** — take your turn, then return to your prior position, HP and statuses at turn's end. Cards and items stay spent.
 
 ---
 
@@ -256,7 +262,7 @@ The Gilded Tusk runs a Naturalist Collection and the kitchen buys (`places/capit
 
 Every accessory names a **Skill tag** and grants +1, +2 or +3 to it, and none of them do anything in a fight. They sit on the equipment ladder at half rate — Tier 1 ~100 gold, Tier 2 ~400, Tier 3 ~1,000 — with a one-tier surcharge for anything that buffs a whole Perception mode rather than a trained action, which stops at +2 (`rules/equipment.md`, Pricing Accessories).
 
-**Tier 1** — Gripwax Block (Climbing), The Honest Coat (Persuasion), Tallow-Line Spool (Lockpicking), Drover's Whistle (Animal Handling), Riverman's Knotbook (Sailing), Smoked Lens (Forgery), Weighted Hem (Stealth), Salt-Cured Gloves (Fishing).
+**Tier 1** — Gripwax Block (Climbing), The Honest Coat (Persuasion), Tallow-Line Spool (Lockpicking), Drover's Whistle (Animal Handling), Riverman's Knotbook (Sailing), Harbour-Black Pan (Cooking), Smoked Lens (Forgery), Weighted Hem (Stealth), Salt-Cured Gloves (Fishing).
 
 **Tier 2** — The Listening Ring (Persuasion +2), Quartz Eye (Reason +1), Pitchdark Cloak (Stealth +2), False-Bottom Case (Forgery +2), Coldhand Picks (Lockpicking +2), The Long Tether (Animal Handling +2).
 
