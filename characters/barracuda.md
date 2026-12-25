@@ -18,7 +18,7 @@
 
 **The fog ambush, session six** (`campaign/session-6-log.md`): **fire arrows, grappling hooks and a boarding party onto Fortune's Fancy — routed.** **Code climbed onto his ship, put him over the rail, took his face, and talked his own crew into leaving him in the water.** *He has lost two ships to these people now, and the second time someone wore his face to do it.* **He gets picked up — likely after some time stranded on an island** *(Drew, 2026-12-01)*. **His crew joined Code, reluctantly, and his ship — the Black Death — was renamed Kingfisher, then Red Fisher** *(Drew, 2026-12-05; 2026-12-12)*.
 
-**His captain's log is Flint's now** *(Drew, 2026-12-25)*. *What it says is a draft until Drew approves it* (`items/barracudas-log.md`).
+**His captain's log is Flint's now** *(Drew, 2026-12-25)*. **It shows he hid the gems from his own crew, cheated Samuel, and misses him** (`items/barracudas-log.md`).
 
 ## Stats *(Drew, 2026-11-15)*
 
@@ -55,7 +55,7 @@
 
 **His people are the dial, not his HP.** **Two officers is the strong fight.** *The simulated party never stops to tear a Wound out of its hand, and has none of Kevin's loads or drinks.* *Every officer the party drops before he arrives, or keeps busy elsewhere, moves it a row up.*
 
-**He sails under the Guild** *(implied, Drew, 2026-11-17)* — **which would normally oblige Harlock to back him against the party.** *Harlock has heard, likes the party, hasn't been told officially, and is looking the other way* (`characters/harlock.md`, Threads). **To force his hand, Barracuda has to say it to his face with two other captains there** (`factions-and-races/the-pirate-guild.md`, When a captain brings a complaint).
+**He sails under the Guild** *(implied, Drew, 2026-11-17)* — **which would normally oblige Harlock to back him against the party.** *Harlock has heard, likes the party, hasn't been told officially, and is looking the other way* (`characters/harlock.md`, Threads). **Barracuda has kept it that way himself: a complaint would bring questions about the gems he never declared** *(Drew, 2026-12-25;* `items/barracudas-log.md`*)*. **To force his hand, Barracuda has to say it to his face with two other captains there** (`factions-and-races/the-pirate-guild.md`, When a captain brings a complaint).
 
 ## How he won the ship
 
@@ -69,7 +69,7 @@
 
 **The Dog is Samuel Gullis** (`characters/samuel-gullis.md`), **and his first voyage, as a young man, was on Barracuda's deck** — *where he got the name.* **The ship was the Water Wing**, and **Barracuda leaves her to rot at the docks** with Samuel watching.
 
-**How he loses the dice** *(Drew's plan)*: **through a Red Scarf thread.** *Not set beyond that.*
+**How he lost the dice** *(Drew, 2026-12-25)*: **a Red Scarf stole them off him between the Keel and the pier, and Lusk sold them apart** (`items/the-mangy-dogs-dice.md`).
 
 **Session three** *(2026-11-07)*: **told that Samuel had a new ship and was at sea again, he finished preparing in a rush and left the Nest almost at once** — *presumably after his rival.* **While he was gone, the Water Wing was stolen** — **by a man wearing his face**, who told the dock he was trolling for the Mangy Dog (`campaign/session-3-log.md`).
 
@@ -84,7 +84,7 @@
 ## Not Yet Set
 
 - ~~**Where the Water Wing lies**, and who, if anyone, watches her~~ *Settled (2026-12-11): the party has her, reskinned, with Samuel at the helm.*
-- **Which of his men swapped the dice**
+- ~~**Which of his men swapped the dice**~~ *Settled (Drew, 2026-12-25): Alice Blackwake, his quartermaster* (`items/barracudas-log.md`).
 - **Who stands with him next time.** *His three officers sail with Code now* (`bestiary/barracudas-crew.md`, Now: the Red Fisher's crew), *so full strength needs a new three, or some of the old ones back*
 - **Appearance and voice**, beyond Barbossa
 

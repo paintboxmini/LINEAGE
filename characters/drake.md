@@ -22,6 +22,8 @@
 
 **He does it by the book**, because the book pays: a clean prize condemned is money, and a sloppy one is a quarrel with Isabella's court (`factions-and-races/the-pirate-guild.md`, The Prize Court). *A party sailing with Drake learns the whole system — commission, capture, hold sealed, condemnation, shares — on a ship where nobody is hiding anything.*
 
+**He has one of the Mangy Dog's loaded dice**, bought from Lusk *(Drew, 2026-12-25)*. He calls it lucky and shows it to strangers (`items/the-mangy-dogs-dice.md`).
+
 **He and Harlock get on.** Drake does not want the Guild; the Guild is a desk. He wants a legend. *Harlock finds that restful.*
 
 ## The Circumnavigation

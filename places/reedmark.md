@@ -11,6 +11,8 @@
 
 **What the party left here:** **Belder**, the eldest of the four Muirn, **running a small stall selling the party's goods** — *the Adolla Stand, in Chris's handout* (`characters/the-four-muirn.md`; `campaign/handouts/chris/red-button-book.md`).
 
+**GM only: the glassblower has one of the Mangy Dog's dice** *(Drew, 2026-12-25)*, bought to see how it was made (`items/the-mangy-dogs-dice.md`).
+
 ## Not Yet Set
 
 - **The glassblower's name, look and voice** — *the party has met him face to face, so he wants a name*

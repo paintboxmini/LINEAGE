@@ -1,6 +1,8 @@
 # Barracuda's Captain's Log
 
-> **DRAFT, waiting on Drew** *(2026-12-25)*. **One thing here is set: Flint has the log.** He took it when the party commandeered Barracuda's ship *(Drew, 2026-12-25;* `campaign/session-6-log.md`*)*, and he wants to know if there's anything interesting in it. **Everything the log says is a proposal** until Drew approves it (What's new here, below).
+*Settled with Drew, 2026-12-25.* **Flint has it.** He took it when the party commandeered Barracuda's ship (`campaign/session-6-log.md`), and he wants to know if there's anything interesting in it.
+
+**Only What it says is for players.** *Everything after it is GM only, so read it out or copy that part. Don't hand over this page.*
 
 **A water-stained book from the captain's cabin of the Black Death**, kept by Captain Barracuda (`characters/barracuda.md`). It starts the night he won the Water Wing and stops in the fog past Reedmark. Most entries are two lines. The rest of the book is empty.
 
@@ -93,9 +95,9 @@
 - **Where he was going the day they met.** He was already getting ready to leave (`campaign/session-3-log.md`, Barracuda, and the Water Wing). He was off to sell the gems, **and the party's lie sent him the other way. That's why the chest was still aboard for them to find.**
 - **Why Harlock was never told officially** (`characters/harlock.md`, Threads). A complaint would have brought questions.
 
-**2. The dice trail, for Flint** (`items/the-mangy-dogs-dice.md`). **The deckhand's die is the one on the Counting Stair**, a couple of rooms ahead of where the party is resting (`places/capital/the-sunken-run.md`, 10. The Counting Stair). **The cup is still on the shelf in the cabin of the Red Fisher.** Two dice are left untraced on purpose: one may already be Flint's (Drew is asking Kevin), and the other is Drew's to place.
+**2. The dice trail, for Flint** (`items/the-mangy-dogs-dice.md`). **The deckhand's die is the one on the Counting Stair**, a couple of rooms ahead of where the party is resting (`places/capital/the-sunken-run.md`, 10. The Counting Stair). **The cup is still on the shelf in the cabin of the Red Fisher.** **Of the two nobody could trace, Flint already has one** *(Drew, 2026-12-25)*, and the other is Drew's to place.
 
-**3. It proves Samuel was cheated, and says who did it.** *Whether he knows is open* (`characters/samuel-gullis.md`, Not Yet Set). **The quartermaster is Alice Blackwake**, who sails with Code now (`bestiary/barracudas-crew.md`) and was never paid the double share. *Samuel captains the other ship in the same fleet.*
+**3. It proves Samuel was cheated, and says who did it.** *Whether he already knows is open* (`characters/samuel-gullis.md`, Not Yet Set). **The quartermaster is Alice Blackwake**, who sails with Code now (`bestiary/barracudas-crew.md`) and was never paid the double share. *Samuel captains the other ship in the same fleet.*
 
 **4. Barracuda misses him.** Everything else gets two lines. He went down to the pier and waited.
 
@@ -109,22 +111,17 @@
 
 ---
 
-## What's new here
+## What it settled *(Drew, 2026-12-25)*
 
-**Drawn from what's already written:** the dice game and *spot on*; the log on the rudder; the Red Scarf taking the dice *(Drew's plan, 2026-11-05)*; the Scarves selling to Lusk, whose family owns the dice table; the visit, the lie, and the borrowed face; the rule about two captains; Flint's ambush; the hole in the hunters' ship and the dinghy through it *(what became of her afterwards wasn't written; here she's a burnt hull)*; the Shred, the Coil, the Drowned Temple, and the lights over the reeds.
-
-**New, for Drew to say yes or no to:**
-
-| | Proposal | If it's no |
-|---|---|---|
-| **1** | **Alice Blackwake switched the dice** | Change "quartermaster" to "my man" in the first entry and cut the double share; who did it stays open. *Chris named Alice, so this touches his crew* |
-| **2** | **Lusk split the set up and sold the five dice apart; Barracuda still has the cup** | Cut the two entries after the theft |
-| **3** | **Three of them went to a deckhand, Captain Drake, and the Reedmark glassblower** | Swap in anybody. *Drake is there because Kevin wants pirate friends, and the glassblower because Flint already trades with him* |
-| **4** | **The gems came off a nameless boat from the south** | Say only that he won them |
-| **5** | **He was sailing to the capital to sell them, on the jeweller's advice** | Cut the jeweller. *He's Drew's, planned and not written* (`campaign/back-in-the-nest.md`) |
-| **6** | **He kept quiet to Harlock because of the gems** | Cut the entry |
-| **7** | **He taught Samuel to sail** | Cut the last sentence of that entry. *Samuel's first voyage was on his deck, so it's a small step* |
-| **8** | **The back cover** | Any line can go. *The green island is the Drowned Temple, and the lights are the shipwreck scene planned for the way home* |
+- **Alice Blackwake switched the dice**, for a double share that was never paid (`bestiary/barracudas-crew.md`). *Chris named Alice, so this touches his crew.*
+- **A Red Scarf stole the set, and Lusk sold the five dice apart.** Barracuda kept the cup (`items/the-mangy-dogs-dice.md`).
+- **Three went to a deckhand on the capital boats, Captain Drake** (`characters/drake.md`) **and the Reedmark glassblower** (`places/reedmark.md`). *Drake is there because Kevin wants pirate friends, and the glassblower because Flint already trades with him.*
+- **The gems came off a nameless boat from the south**, and Barracuda logged them as ballast.
+- **He was sailing to the capital to sell them**, on the Nest jeweller's advice (`campaign/back-in-the-nest.md`). *The jeweller is still Drew's to write.*
+- **He never took his complaint to Harlock because of the gems** (`characters/harlock.md`, Threads).
+- **He taught Samuel to sail** (`characters/samuel-gullis.md`).
+- **The back cover** points at the Shred, the Coil, the Drowned Temple (`places/the-drowned-temple.md`) and the shipwreck scene planned for the way home (`campaign/back-in-the-nest.md`).
+- **The hunters' ship burned to the deck**, with the party's dinghy still through her side (`campaign/session-4-log.md`, The Muirn hunters).
 
 ## Left out on purpose
 

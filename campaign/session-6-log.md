@@ -44,7 +44,7 @@
 - **Barracuda is in the fog, in the water, alone.** *A Riverdog swims* (`factions-and-races/races-riverdogs.md`). **He has now lost two ships to the same people** — *the Water Wing, and this one* — **and the second time somebody wore his face to do it.**
 - **Hardwire was used twice** — **each use is a Soul Save, the count kept hidden** (`campaign/chris.md`, Hardwire's cost).
 - **Rusty's Anchor** is a friendly ship headed to the same port, *with Code's offer standing.*
-- **Flint has Barracuda's captain's log**, *taken when the party commandeered his ship (Drew, 2026-12-25)*. **What's in it is drafted and waiting on Drew** (`items/barracudas-log.md`).
+- **Flint has Barracuda's captain's log**, *taken when the party commandeered his ship (Drew, 2026-12-25)*. **What it says:** `items/barracudas-log.md`.
 
 ## Drew's calls *(2026-12-01)*
 

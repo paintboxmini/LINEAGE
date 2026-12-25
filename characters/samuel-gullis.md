@@ -12,6 +12,8 @@
 
 **He took the name.** *At least they were still calling him a dog.*
 
+**Barracuda taught him to sail** *(Drew, 2026-12-25;* `items/barracudas-log.md`*)*. *He still takes a bend the way he was shown.*
+
 **A drunk, a risk-taker, and a captain without a ship.** Shrouded, slouched over a back-corner table with his head on one arm and his other hand round a jug of rum. **Maxa hesitated to even suggest him**: *"You're just as likely to not come back at all when you voyage out with him."* **Flint said that was perfect.**
 
 **Jack Sparrow is the inspiration** *(Drew)* — *never quite where the fight is, never quite hit, always walking out the other side of it.* In the Den brawl he stumbled the length of the room promising he was on his way to help, and never arrived; everyone who went for him got blindsided by somebody else.
@@ -38,7 +40,7 @@
 
 - **Appearance and voice** beyond the above
 - ~~**Where on the docks the Water Wing lies**, and what a month unused has done to her~~ *Settled (2026-12-11): she sails with the party now.*
-- **Whether he knows it was Barracuda's man who swapped his dice**
+- **Whether he knows who swapped his dice.** *It was Alice Blackwake, who sails on the Red Fisher now, and Flint has the log that says so* (Drew, 2026-12-25; `items/barracudas-log.md`)
 - **Whether he sails under a Guild commission** (`factions-and-races/the-pirate-guild.md`) — *or is exactly the kind of pirate a commission is meant to tell apart*
 - **What Flint is paying him**
 

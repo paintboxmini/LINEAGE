@@ -73,7 +73,7 @@
 **Still waiting for them:**
 
 - **Harwick Sundries** — **Dess Harwick**, *for Code and Caine; Flint has been in, just before his ambush* (`campaign/session-4-log.md`, Flint's week) (`places/vultures-nest.md`, Harwick Sundries — Counter Items). *The Tuning Fork Sword, the Ticking Box.*
-- **The jeweller** — *Drew's, planned; **the Vells clean their money through the shop**.*
+- **The jeweller** — *Drew's, planned; **the Vells clean their money through the shop**.* **Barracuda showed him one of the gems, and he wouldn't touch it uncut. He sent him to the capital** *(Drew, 2026-12-25;* `items/barracudas-log.md`*)*.
 
 *The return is a chance to show what kind of town the Nest is, and the town doesn't have to wait for them to ask.*
 

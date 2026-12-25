@@ -100,8 +100,8 @@
 
 ## Open Hooks
 
-- **Liar's dice, again.** *Samuel lost the Water Wing to Barracuda at liar's dice, with loaded dice swapped by one of Barracuda's men* (`characters/samuel-gullis.md`; `bestiary/barracudas-crew.md`). **Dace learned Barracuda's secret over the same game, from one of Barracuda's old crew.** *Whether that's the same man is open — and nothing says it has to be.*
-- **The gems were Barracuda's.** *He's alive* (`characters/barracuda.md`), *and they were hidden well enough that his own crew didn't find them.*
+- **Liar's dice, again.** *Samuel lost the Water Wing to Barracuda at liar's dice, with loaded dice swapped by one of Barracuda's men* (`characters/samuel-gullis.md`; `bestiary/barracudas-crew.md`). **Dace learned Barracuda's secret over the same game, from one of Barracuda's old crew.** *The swap was Alice Blackwake's* (Drew, 2026-12-25; `items/barracudas-log.md`)*; who told Dace is still open.*
+- **The gems were Barracuda's** — *off a nameless boat from the south, logged as ballast and hidden from his crew* (Drew, 2026-12-25; `items/barracudas-log.md`). *He's alive* (`characters/barracuda.md`), *and they were hidden well enough that his own crew didn't find them.*
 - **Brack, Dace and the 4,000** — *they leave the capital, or they're found and tried for treason.*
 - **Caine holds 13 gems, and his Price is about sharing with those in greater need** (`campaign/pat.md`, The Price).
 - **The dead Custodian in the Feeding Cistern** — *who, and whether anyone comes looking.*

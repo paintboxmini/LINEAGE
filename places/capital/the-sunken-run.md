@@ -326,7 +326,7 @@
 
 **The runners' waiting cache** *(2026-12-20)*: **a hook in a ring on the fortieth step** — *a loose riser.* **Two LONG BREATH, a RUNNER'S VINEGAR and a SANCTUARY GREEN** (`items/sunken-run-items.md`), *a few candle stubs, and a cup with five dice in it — somebody played liar's dice here, waiting for the water.*
 
-**One of the five is a piece of the Mangy Dog's set — and it's magic** *(Drew, 2026-12-20: "for Flint's collection")*. **The tell:** *bone-white and worn smooth among four plain wooden ones; it comes up six a little more often than it should, and it's warm in the hand.* **What it does is still Drew's call** (`items/the-mangy-dogs-dice.md`, What they do). **How it got onto a runners' stair is open.**
+**One of the five is a piece of the Mangy Dog's set — and it's magic** *(Drew, 2026-12-20: "for Flint's collection")*. **The tell:** *bone-white and worn smooth among four plain wooden ones; it comes up six a little more often than it should, and it's warm in the hand.* **Flint's own die can be rerolled once per long rest; whether this one does the same is still Drew's call** (`items/the-mangy-dogs-dice.md`, What they do). **Lusk sold it to a deckhand who works the capital boats** *(Drew, 2026-12-25)*, *and Barracuda's log, which Flint has, says as much* (`items/barracudas-log.md`).
 
 **The cable runs down the stair beside the numbers** *and goes through the stone beside the float-lock door, in its own bored hole.*
 
