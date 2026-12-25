@@ -45,8 +45,8 @@ From Drew's description of the rest of the collection:
 | **Flesh hound**: raw red skin, spines, a fanged face | `flesh-hound-and-mouth-ogre.jpg` | — |
 | **Red spider**: dog-sized, yellow eye cluster, white spines and claws, on a red-rock base | `red-spider.jpg` | **The Mutated Grid Spinner** (`bestiary/mutated-grid-spinner.md`) — *a mini boss, 2026-12-21.* *Built first for the Wrack Spinner (2026-12-18), but too big next to the party's minis to stand for an ordinary one (Drew, 2026-12-21) — the Wrack Spinner and the Grid Spinner use their art as cutouts now* |
 | **Spined lizard**: small, blue and purple scales, an orange spiked crest | `spined-lizard-front.jpg`, `spined-lizard-back.jpg` | — |
-| **Purple worm** with orange plates and red pores, a rider on its back | `purple-worm-with-rider.jpg` | **The Fellworm** (`bestiary/fellworm.md`), *a draft.* *The rider is a skeleton and comes off; it's built without it for now, and comes back as a mount when the party fights skeletons (Drew, 2026-12-25)* |
-| **Brain-squid**: floating on a clear stand, the brain exposed, green eyes, tentacles below | `brain-squid.jpg` | **The Hoodwit** (`bestiary/hoodwit.md`), *a draft, 2026-12-25* |
+| **Purple worm** with orange plates and red pores, a rider on its back | `purple-worm-with-rider.jpg` | **The Fellworm** (`bestiary/fellworm.md`). *The rider is a skeleton and comes off; it's built without it for now, and comes back as a mount when the party fights skeletons (Drew, 2026-12-25)* |
+| **Brain-squid**: floating on a clear stand, the brain exposed, green eyes, tentacles below | `brain-squid.jpg` | **The Hoodwit** (`bestiary/hoodwit.md`) |
 | **Serpent-tailed stalker**: orange body, a long purple tail curled overhead | `serpent-tailed-stalker.jpg` | — |
 | **Troll shaman**: blue skin, tusks, skull-topped staff | `troll-shaman.jpg` | — |
 | **Stone golem**: red-and-white rock body with a sword | `shelf-right-row.jpg` | — |

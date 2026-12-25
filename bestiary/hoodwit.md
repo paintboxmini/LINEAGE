@@ -1,6 +1,6 @@
 # Hoodwit
 
-***Draft, 2026-12-25, for Drew to look over.** Built to the brain-squid mini. **The name is a placeholder** — rename freely.*
+*Built to the brain-squid mini, and approved by Drew, 2026-12-25. **The name can still change** — rename freely.*
 
 **Cards:** `cards/hoodwit.md`
 
@@ -78,7 +78,6 @@
 
 ## Not Yet Set
 
-- **The name**
 - **What the city makes of them**, *and whether anybody there has ever kept one*
 
 ## Related Documents

@@ -1,6 +1,6 @@
 # Fellworm
 
-***Draft, 2026-12-25, for Drew to look over.** Built to the purple worm mini, without its rider (Drew). **The name is a placeholder** — rename freely.*
+*Built to the purple worm mini, without its rider, and approved by Drew, 2026-12-25. **The name can still change** — rename freely.*
 
 **Cards:** `cards/fellworm.md`
 
@@ -68,7 +68,6 @@
 
 ## Not Yet Set
 
-- **The name**
 - **The rider.** *Drew's plan (2026-12-25): it comes back later as a mount, when the party fights a group of skeletons. The mini has reins for it. Not built yet.*
 
 ## Related Documents

@@ -126,8 +126,6 @@
 
 **Where they come from:** `bestiary/foulhaul.md`, `bestiary/stiltjaw.md`, `bestiary/driftfire.md` *(the Thread Save)*, `flora/stiltwood.md`, `bestiary/toughs.md`, `bestiary/gowra.md`, `bestiary/deepmane.md`, `bestiary/fellworm.md`, `bestiary/hoodwit.md` — *stats, decks, blank decks and counts are on those pages and aren't repeated here.* `bestiary/flapjack-octopus.md` had no numbers for this party; they were measured for this page, 1,200 fights a row. *Pullways:* `world/geography-overview.md`, How a boat actually moves. *The ship's paint and the tusks:* `campaign/session-5-log.md`.
 
-**The two number fives are drafts** *(2026-12-25)*, *because their creatures are.*
-
 **New here, and Drew's to change:** every name, the five-gold toll, the DCs, how often to roll, and two of the endings *(throwing the Stiltjaw a better meal, and the octopuses leaving for easier fish)*.
 
 **Left off on purpose:** **spooklights.** *Their first appearance is being saved for the shipwreck* (`campaign/back-in-the-nest.md`, On the way home). *Wrackclaws, a Foulhaul, a Gowra and Muirn hunters have all been fought already, so the ones that come back here come back in a different situation.*
