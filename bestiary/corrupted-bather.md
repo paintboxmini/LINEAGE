@@ -14,7 +14,7 @@ People who went into the Unheld Ocean and came back wrong. Not evil. Unpredictab
 **Blank deck:** Blue — NOTHING TO READ *(Ranged)* · Red — CUTS BOTH WAYS *(Melee)* · Green — UNDERTOW *(Melee)* (`rules/gm-guide.md`, Running simple creatures from a blank deck)
 
 **Trait — Unraveling State:** At the start of each Corrupted Bather's turn, the DM selects one state (don't randomize — choose for dramatic effect):
-- *Fluid:* gains Evade, may reposition freely this turn
+- *Fluid:* gains Evade, may reposition freely this turn. **That includes closing in on somebody in the Backline** *(Drew, 2026-12-26)*, and it doesn't cost the Action (`rules/combat.md`, Rushdown)
 - *Grounded:* gains Resist 1, deals +d4 on win
 - *Surging:* deals +d6 on win, takes 1 damage after attacking
 

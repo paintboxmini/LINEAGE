@@ -7,7 +7,7 @@
 **Mind 10 / Body 12 / Soul 20 — HP 78**
 **Creature Threat Rating:** 42 *(above-curve legendary — deliberately well past the standard 3-player baseline of CTR 27. This is not calibrated to be a fair fight. It is calibrated to be survivable.)*
 
-**Deck (12 — 3 Blue / 3 Red / 6 Green):** DIRGE, BLANK, FOCUS *(blue)* · STRIKE, ENDURE, BRACE *(red)* · THE HELD NOTE, SEALED CHORD, PATIENCE, DELAY, INSTINCT, BRISTLE *(green)*
+**Deck (12 — 3 Blue / 3 Red / 6 Green):** DIRGE, BLANK, FOCUS *(blue)* · STRIKE, ENDURE, BRACE *(red)* · THE HELD NOTE, SEALED CHORD, PATIENCE OF STONE, DELAY, INSTINCT, BRISTLE *(green)*
 
 **Bespoke — deck size does not equal total stats.** The formula baseline for Mind 10/Body 12/Soul 20 would be a 42-card deck; this one is fixed at 12, the same exception `bestiary/hullback.md` set the precedent for. Big numbers, small toolkit — Fermata has held the same handful of moves for longer than she has a name for how long that's been.
 
@@ -45,7 +45,9 @@ See `places/the-silent-choir.md` for the full table-level rule (players communic
 
 **Trait — The Held Note.** While this Trait is active, no sound exists in the Choir except Fermata's own. If Fermata is ever afflicted with Staggered, or otherwise forced to lose a turn, the note breaks for one full round: ambient sound floods back in all at once, and Fermata gains Vulnerable until the start of her next turn. This is the fight's real opening — not a damage race, a chance to land one clean hit while the boundary is down.
 
-**Trait — Undivided Attention.** The first Red card played against Fermata each combat resolves normally, but Fermata gains Evade in response, active until her own next turn. Loud, direct force gets noticed and answered. It does not get punished twice — this triggers once per combat, not on every Red card after the first.
+**Trait — Undivided Attention.** The first Red **attack** against Fermata each combat *(a Red block doesn't count; Drew, 2026-12-26)* resolves normally, but Fermata gains Evade in response, active until her own next turn. Loud, direct force gets noticed and answered. It does not get punished twice — this triggers once per combat, not on every Red card after the first.
+
+**PATIENCE OF STONE heals her 5 a turn while she doesn't move** *(in for PATIENCE, which only helps an ally, and she never has one; Drew, 2026-12-26)*. She never moves herself, so it runs until somebody **forces her to change position** (`rules/card-glossary.md`, Anchored).
 
 ---
 

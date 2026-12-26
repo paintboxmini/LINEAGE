@@ -196,6 +196,8 @@ A Passive resolves exactly like a card from hand once concealment is settled —
 
 ## Attack Resolution
 
+**Both cards go down hidden and turn over together, and colour decides it. A win or a tie lands the hit and the Effect; a loss does nothing.**
+
 1. **Attacker declares a target** and plays 1 card, face down — committed, not yet public. **If one of the target's allies holds Protect, they step in now and are the defender from here on** (`rules/card-glossary.md`, Protect).
 2. Defender may choose 1 card to defend with, face down — **The chosen card must satisfy its own Range requirement for the current positions, exactly as if the defender were attacking the attacker** — a Melee card cannot defend unless both combatants are Frontline; Ranged and Both are unaffected.
 **A mistaken illegal pick** (wrong Range for the current positions) is fixed differently depending on when it's caught. Caught before the attacker's card is known: swap freely, no penalty — nothing about the attacker's choice has leaked, so the pick is still genuinely blind. Caught only after the attacker's card is already revealed: too late for a free redo, since that knowledge can't be un-known and picking again now would mean picking with information blind defense is supposed to deny you. Resolve it as no legal defense — but the illegal card itself returns to hand, not the discard pile, since it was never actually, legally played. The attacker still learns what it was (a real cost, already paid), but the mistake doesn't also cost a card on top of the auto-loss.
@@ -229,7 +231,7 @@ Green (Soul)  beats  Blue  (Mind)
 
 **A tie lands the hit** *(Drew, 2026-10-03)*. Matching the attacker's colour does not stop the attack; it only earns the defender their Defense Effect on the way through. **So the defender is playing to win the reveal, and the attacker is playing not to lose it** — two colours in three connect. The defender's Defense Effect still fires if the tie's damage drops them, because a Down combatant still defends (Collapse & Death, below).
 
-An Effect that only *adds to or amplifies this attack's damage* has nothing to act on when the attack deals no damage — so it does nothing when the attacker loses (or on any miss). Exploding dice, "+2 damage this attack," "deal +2 for each Wound," and the like all need a landed hit, and a win or a tie both give them one. Effects that do something independent of attack damage — apply a status, shift a stat, move a card — still trigger normally. **"Only on a clean win" still means a win and not a tie** — that clause is what a card uses to keep its Effect off the tie.
+**A blocked attack does nothing** *(Drew, 2026-12-26)*. **When the attacker loses or misses, the card's Effect doesn't happen, whatever it is:** no extra damage, no status, no shift, no movement. A win and a tie both give the attacker the Effect (the outcomes above). **A price on the Attack line is still paid** (`rules/cards.md`, The Attack line). **"Only on a clean win" still means a win and not a tie** — that clause is what a card uses to keep its Effect off the tie.
 
 A standing bonus or penalty like "your next attack deals +X" is consumed by a miss.
 
@@ -340,7 +342,7 @@ Multiple ongoing effects can be active simultaneously unless a card specifies ot
 
 **A character who has time and a reason may set up one Ongoing Effect before initiative is rolled. One, not two.** They play the card, it goes face up in front of them, and the fight starts with it already running.
 
-**An Evade counts as that one** *(Drew, 2026-12-26)*, on yourself or on an ally if the card allows it. So does any other Positive Status Effect: its card sits face up until it's used, the same as an Ongoing Effect does (`rules/card-glossary.md`, status-effect tokens).
+**An Evade counts as that one** *(Drew, 2026-12-26)*, on yourself or on an ally if the card allows it. So does any other Positive Status Effect: its card sits face up until it's used, the same as an Ongoing Effect does (`rules/card-glossary.md`, status-effect tokens). **Thorns counts too** *(Drew, 2026-12-26)*: its card stays face up for the whole fight.
 
 **What "time and a reason" means** is the ordinary table judgement: they knew something was coming, they were not surprised, and they said so before the GM called for initiative. A party that has smelled a Foulhaul on the wind (`bestiary/foulhaul.md`), watched a light refuse to move, or spent the evening deciding to kick a door has all three. A party walking round a corner into something has none of them.
 
@@ -460,6 +462,10 @@ The GM may declare instant death at any point if the fiction demands it — a be
 ### Attack Resolution — why a tie lands the hit
 
 *Why, 2026-10-03.* Drew's call after the first practice duels at the table. Until then a tie dealt no damage, and **players felt not enough was happening turn to turn with attacks landing only about a third of the time.** The fights themselves were not too long. Measured over 1,200 simulated one-on-ones between starting characters: damage landed on 40% of turns before and 61% after, and the first character reached 0 HP after about five turns each before and about four after. Most cards already read correctly under the new rule, because almost nothing was written to depend on a tie being harmless. What it does move is collected under the tie-winning family (`cards/tiers/middle.md`).
+
+### Attack Resolution — a blocked attack does nothing
+
+*Until 2026-12-26 this passage said that an Effect which only adds to the attack's damage does nothing when the attacker loses, and that "Effects that do something independent of attack damage — apply a status, shift a stat, move a card — still trigger normally."* **That second half contradicted the outcome list right above it**, which gives the attacker's Effect on a win or a tie and not on a loss. *The outcome list is how it had been played. The second playtest noticed* (issue PT-15 in `playtests/2026-12-26-drowned-temple-02/report.md`), *and Drew settled it.*
 
 ### Damage Pipeline — an attack that hits twice
 

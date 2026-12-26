@@ -38,6 +38,8 @@
 
 **Four Flower Snakes in the blossom-heavy vine over the arch and the broken roof** (`bestiary/flower-snake.md`). **They ambush whoever is alone at height** — *climbing the arch, or first onto the roof.* **If somebody is keeping watch, they roll to notice, DC 12. If nobody is, the snake rolls: Soul 2 vs DC 10 + the target's Soul. If the ambush succeeds, the first bite auto-hits** (`rules/combat.md`, Stealth & Ambush).
 
+**If the arch comes down, the snakes go up onto the broken roof and stay there** *(Drew, 2026-12-26, after the second playtest)*. *They only strike somebody who climbs up alone.*
+
 *Measured* — **four: the party wins about 79% on paper, with about one Down; three: about 95%.** *A rough guide — this table usually beats these numbers, but the ambush isn't tested and could make it harder (re-measured 2026-12-24, `combat-simulations/page_fights.py`).* **Four is a real fight; it may cost a Down, not a life.**
 
 ---
@@ -69,7 +71,7 @@
 
 **Giving it back ends the fight** *(Drew, 2026-12-26, after the first playtest)*. **When everything that was taken is back in the pool, the faithful lie down again.** *No roll, and it doesn't matter how it gets there. One thing back out of two isn't enough.*
 
-*Measured* — **three: about 97% on paper; four: about 75%, with about two Downs** *(re-measured 2026-12-24; the water isn't run)*. **Three, with the water moving, is the fight.**
+*Measured* — **three: about 97% on paper; four: about 75%, with about two Downs** *(re-measured 2026-12-24; the water isn't run, and neither is a Fluid one closing in for free, which could make it harder)*. **Three, with the water moving, is the fight.**
 
 ### 5. The Silent Choir — puzzle
 
