@@ -4,9 +4,10 @@
 
 | Picture | Who | What it shows |
 |---|---|---|
-| `kino.jpg` | **Kino** | *Coat off: red scarf at the throat, buttoned grey waistcoat, bracers, the foil at his hip. The picture is captioned "Without Coat"* |
 | `odda-brannoc.jpg` | **Odda Brannoc** | *Long white hair in two loose braids, blue shirt, leather work harness* |
 | `wick-sorrel.jpg` | **Wick Sorrel** | *Pale hair tied back with a blue ribbon, long blue-green coat, a big brown pack* |
 | `kino-flashback-the-ribs.jpg` | **Kino, aged ten** | *The scene itself is canon since 2026-12-26 (`places/vultures-nest.md`, Kino and Bean). Drew's picture for the flashback in the second run: the look he gives the boots overhead. A detail of The Fallen Angel, Alexandre Cabanel, 1847* |
+
+*Kino's own portrait was here and was taken out on 2026-12-26 at Drew's word: it carried the caption "Without Coat", nobody was sure who made it, and this repo is public. Drew has his copy. **What it showed:** coat off, red scarf at the throat, buttoned grey waistcoat, bracers, the foil at his hip.*
 
 *Their sheets:* `playtests/parties/old-halls-kino-odda-wick.md`

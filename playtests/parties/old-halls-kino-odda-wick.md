@@ -26,8 +26,6 @@
 
 ## Kino
 
-![Kino](images/kino.jpg)
-
 *Human, he/him. The young man Kino becomes after Vulture's Nest* (`characters/orin-vane.md`). *A foil, a grey-brown traveling coat, and a red scarf tied properly.*
 
 **Price:** *"I must always serve the needs of others."*
