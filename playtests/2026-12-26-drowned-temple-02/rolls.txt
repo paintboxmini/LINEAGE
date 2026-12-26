@@ -1,0 +1,149 @@
+opening hands: {"Kino": ["VERDANT GLYPH", "MOCKERY", "QUICKEN", "FORESEE"], "Odda": ["CHAIN", "SHARED BURDEN"], "Wick": ["MEND", "ENFEEBLE", "SHARPEN"]}
+Where Wick is standing when the first cut goes in, 1 = beside Kino, 2 = two steps down: 2
+Kino / the arch comes down, Body Save: rolled [1, 4, 6] keep [4, 6] +2 = 12 vs 13: fail
+  Kino takes 1+6 = 7 -> 9/16
+Odda / the arch comes down, Body Save: rolled [6, 8] keep [6, 8] +5 = 19 vs 13: success
+Kino short rest 1 of 3: 4+2+2 = 8, 9 -> 16/16
+Wick / keeping watch while they go over the heap, Senses: rolled [3, 4] keep [3, 4] +4 = 11 vs 12: fail
+CORRECTION: Senses is Body, and Wick's Body is 3, so that roll is 10, not 11. Still a fail.
+Water when they reach the foot of the stair (1-3 = that round of it being out, 4-5 = first or second round of it being in): 1
+Kino / out of the pool with the ring, Body: rolled [5, 9, 9] keep [9, 9] +2 = 20 vs 13: success
+initiative {'Kino': 9, 'Wick': 8, 'Figure 1': 7, 'Figure 3': 7, 'Odda': 6, 'Figure 2': 4}
+hands at fight start {"Kino": ["VERDANT GLYPH", "MOCKERY", "QUICKEN", "FORESEE"], "Odda": ["CHAIN", "SHARED BURDEN"], "Wick": ["MEND", "ENFEEBLE", "SHARPEN"], "Figure 1": ["UNDERTOW", "CUTS BOTH WAYS"], "Figure 2": ["OVERCOMMIT", "ADAPT"], "Figure 3": ["CUTS BOTH WAYS", "UNDERTOW"]}
+blocks locked against Kino: {'Figure 1': None, 'Figure 2': 'ADAPT', 'Figure 3': None}
+Kino VERDANT GLYPH(GREEN) -> Figure 1 None(None): ATT []
+  Figure 1 takes 8 (4+4) -> 9/17
+blocks locked against Wick: {'Figure 1': None, 'Figure 2': 'ADAPT', 'Figure 3': None}
+Wick SHARPEN(RED) -> Figure 1 None(None): ATT []
+  Figure 1 takes 5 (3+2) -> 4/17
+Figure 1 Fluid, closes on Kino, commits UNDERTOW
+Figure 1 UNDERTOW(GREEN) -> Kino QUICKEN(GREEN): DEF ['glyph stops the GREEN attack']
+Odda +2: order now Odda, Figure 1, Figure 3, Figure 2, Kino, Wick
+blocks locked against Odda: {'Figure 1': None, 'Figure 2': 'ADAPT', 'Figure 3': None}
+Odda SHARED BURDEN(GREEN) -> Figure 1 None(None): ATT ['Figure 1 Evade no']
+  Figure 1 takes 9 (3+2+4(Deadly)) -> 0/17
+Figure 3 state: Surging, goes for Kino (has the ring)
+Figure 3 commits CUTS BOTH WAYS at Kino
+Odda steps in with Protect, blocks with CHAIN (chosen before the card is seen; the only one of hers that reaches)
+Figure 3 CUTS BOTH WAYS(RED) -> Odda CHAIN(BLUE): DEF ['Odda Evade no']
+Figure 3 takes 1 from Surging -> 16/17; CHAIN: has to go for Odda next turn if it can
+Figure 2 state: Grounded, goes for Kino
+Figure 2 commits OVERCOMMIT at Kino
+Figure 2 OVERCOMMIT(RED) -> Kino QUICK FEET(GREEN): ATT []
+  Grounded, on a win: +2
+  Kino takes 10 (3+4+1+2) -> 6/16
+round 2, Kino draws ['CRIMSON GLYPH', 'AZURE GLYPH']
+blocks locked against Kino: {'Figure 2': 'ADAPT', 'Figure 3': 'UNDERTOW'}
+Kino moves to the Backline (his Action)
+blocks locked against Wick: {'Figure 2': 'ADAPT', 'Figure 3': None}
+Wick MEND(GREEN) -> Figure 2 ADAPT(GREEN): DEF ['ADAPT wins the tie']
+Odda moves to the Frontline (her Action; both her cards are Melee)
+Figure 3 state: Fluid. CHAIN holds it to Odda if it can
+Figure 3 UNDERTOW(GREEN) -> Odda BLINDSIDE(RED): DEF []
+BLINDSIDE: Figure 3 is Blind
+Figure 2 state: Surging, still after Kino
+Figure 2 closes on Kino (its Action, nothing in its hand reached): Kino is in the Frontline
+blocks locked against Kino: {'Figure 2': 'MAUL', 'Figure 3': None}
+Kino moves to the Backline again (his Action)
+blocks locked against Wick: {'Figure 2': None, 'Figure 3': 'NOTHING TO READ'}
+Wick AID(GREEN) -> Figure 2 None(None): ATT []
+  Figure 2 takes 7 (4+3) -> 10/17
+  AID: Kino 6 -> 10, draws ['CERTAIN STRIKE']
+blocks locked against Odda: {'Figure 2': 'MAUL', 'Figure 3': None}
+Odda RETALIATE(RED) -> Figure 2 MAUL(RED): TIE []
+  Figure 2 takes 14 (5+9) -> 0/17
+Figure 3 state: Grounded, goes after the ring
+Figure 3 commits NOTHING TO READ at Kino
+Figure 3 NOTHING TO READ(BLUE) -> Kino AZURE GLYPH(BLUE): DEF ['Figure 3 Blind misses']
+blocks locked against Kino: {'Figure 3': None}
+Kino CERTAIN STRIKE(RED) -> Figure 3 None(None): ATT []
+  Figure 3 takes 9 (2+7) -> 7/17
+blocks locked against Wick: {'Figure 3': None}
+Wick MARKED(BLUE) -> Figure 3 None(None): ATT ['Figure 3 Evade no']
+  Figure 3 takes 3 (3+3 halved) -> 4/17
+blocks locked against Odda: {'Figure 3': 'MAUL'}
+Odda CLOSE IN(RED) -> Figure 3 MAUL(RED): TIE []
+  Figure 3 takes 9 (5+1 x1.5) -> 0/17
+FIGHT OVER: three figures down in four rounds, nobody Down
+Kino refills for the new scene: ['STILL POINT'] -> ['MOCKERY', 'FORESEE', 'CRIMSON GLYPH', 'STILL POINT']
+Odda refills for the new scene: ['BRISTLE'] -> ['SMOKESCREEN', 'BRISTLE']
+Wick refills for the new scene: ['SHELTER'] -> ['ENFEEBLE', 'CALLED SHOT', 'SHELTER']
+Kino short rest 2 of 3: 6+5+2 = 13, 10 -> 16/16
+Water as the rest ends (1-3 out, 4-5 in): 4
+Before the fight: Kino sets up FORESEE, Evade on Odda (his one). Card stays face up until it is used
+Before the fight: Odda sets up BRISTLE, Thorns 3 (her one). Wick holds nothing that can be set up
+Kino hand ['MOCKERY', 'CRIMSON GLYPH', 'STILL POINT', 'SLIP THE BLADE']
+Odda hand ['SMOKESCREEN', 'PRESSURE']
+Wick hand ['ENFEEBLE', 'CALLED SHOT', 'SHELTER']
+Singer hand ['PATIENCE', 'FOCUS', 'DELAY', 'INSTINCT', 'BRISTLE', 'BRACE', 'BLANK', 'STRIKE', 'SEALED CHORD', 'THE HELD NOTE']
+initiative, the Choir {'Singer': 22, 'Wick': 10, 'Kino': 6, 'Odda': 5}
+Singer commits INSTINCT at Kino (random among 7 that reach)
+Singer INSTINCT(GREEN) -> Kino CRIMSON GLYPH(RED): DEF []
+blocks locked against Wick: {'Singer': 'PATIENCE'}
+Wick ENFEEBLE(BLUE) -> Singer PATIENCE(GREEN): DEF []
+PATIENCE: she has no ally, so it does nothing
+blocks locked against Kino: {'Singer': 'DELAY'}
+Kino MOCKERY(GREEN) -> Singer DELAY(GREEN): TIE []
+  Singer takes 6 (4+2) -> 72/78
+MOCKERY and DELAY tie: both delays happen. Coming turns: Odda, Wick, Odda, Kino, Wick, Singer, Odda, Kino, Wick, Singer
+Odda goes down the seats to the Frontline (her Action; nothing in her hand reaches)
+blocks locked against Wick: {'Singer': 'THE HELD NOTE'}
+Wick DISORIENT(GREEN) -> Singer THE HELD NOTE(GREEN): TIE []
+  Singer takes 8 (4+4) -> 64/78
+blocks locked against Odda: {'Singer': 'SEALED CHORD'}
+THE HELD NOTE: Wick's SHELTER is Locked until they leave the Choir
+Odda SHOULDER IN(RED) -> Singer SEALED CHORD(GREEN): ATT ['Singer Blind block misses']
+  Singer takes 9 (5+4) -> 55/78
+First Red card at her this fight: she gains Evade until her next turn
+blocks locked against Kino: {'Singer': 'BLANK'}
+Kino SLIP THE BLADE(RED) -> Singer BLANK(BLUE): DEF ['Singer Evade no']
+blocks locked against Wick: {'Singer': 'FOCUS'}
+BLANK: Kino discards MIRROR STEP at random -> ['STILL POINT', 'QUICKEN']
+Wick CALLED SHOT(BLUE) -> Singer FOCUS(BLUE): TIE []
+  Singer takes 7 (3+4) -> 48/78
+FOCUS: she moves up one, onto the slot in play. Coming turns: Singer, Wick, Odda, Kino, Singer
+She turns on Odda, the one who hit her hardest up close; card picked at random
+Singer ENDURE(RED) -> Odda SHOULDER IN(RED): DEF ['Odda Evade dodges']
+blocks locked against Wick: {'Singer': 'DIRGE'}
+Wick CALCULATE(BLUE) -> Singer DIRGE(BLUE): TIE []
+  Singer takes 14 (3+4 x2) -> 34/78
+blocks locked against Odda: {'Singer': 'PATIENCE'}
+DIRGE: she gains Resist
+Odda SHOULDER IN(RED) -> Singer PATIENCE(GREEN): ATT []
+  Singer takes 4 (5+3 halved) -> 30/78
+blocks locked against Kino: {'Singer': 'FOCUS'}
+Kino QUICKEN(GREEN) -> Singer FOCUS(BLUE): ATT []
+  Singer takes 7 (4+3) -> 23/78
+QUICKEN: Kino acts after one other instead of three. Coming turns: Singer, Kino, Wick, Odda, Singer
+Singer goes for Kino, who hit her last; commits DELAY (random among 7)
+Singer DELAY(GREEN) -> Kino CERTAIN STRIKE(RED): DEF []
+CERTAIN STRIKE: Kino gains Ward
+blocks locked against Kino: {'Singer': 'FOCUS'}
+Kino VERDANT GLYPH(GREEN) -> Singer FOCUS(BLUE): ATT []
+  Singer takes 8 (4+4) -> 15/78
+blocks locked against Wick: {'Singer': 'BLANK'}
+Wick SHARPEN(RED) -> Singer BLANK(BLUE): DEF []
+blocks locked against Odda: {'Singer': 'INSTINCT'}
+BLANK: Wick discards WEATHERED at random
+Odda SHOULDER IN(RED) -> Singer INSTINCT(GREEN): ATT []
+  Singer takes 7 (5+2) -> 8/78
+She goes for Odda, the last to hit her (random among 7)
+Singer BRACE(RED) -> Odda SHOULDER IN(RED): TIE []
+  Odda takes 15 (12+3) -> 10/25
+  Odda's Thorns 3: she takes 3 -> 5/78
+  BRACE: she gains Resist
+blocks locked against Kino: {'Singer': 'INSTINCT'}
+Kino MOCKERY(GREEN) -> Singer INSTINCT(GREEN): TIE []
+  Singer takes 4 (4+4 halved) -> 1/78
+INSTINCT: she gains Ward. MOCKERY: she is pushed back two
+blocks locked against Wick: {'Singer': 'PATIENCE'}
+Kino shakes his head: Wick and Odda both give up their turns
+blocks locked against Kino: {'Singer': 'DIRGE'}
+Kino QUICK FEET(GREEN) -> Singer DIRGE(BLUE): ATT []
+  Singer takes 8 (4+4) -> 0/78
+FIGHT OVER: the Singer is down. Nobody Down. She had four turns and landed one
+Kino refills: [] -> ['STILL POINT', 'AZURE GLYPH', 'SLIP THE BLADE', 'FORESEE']
+Odda refills: [] -> ['SMOKESCREEN', 'PRESSURE']
+Wick refills: [] -> ['SHELTER', 'CALCULATE', 'MEND']
+Odda short rest 1 of 3: 2+1+5 = 8, 10 -> 18/25
+Out through the halls on a full dry stretch, no rolls
