@@ -96,7 +96,7 @@ Drew's answers, as he gave them:
 
 **Retests Drew asked for:** sneaking past the snakes; beating the faithful; fighting Fermata.
 
-**Done since** *(Drew, 2026-12-26)*: giving everything back ends the fight (`places/the-drowned-temple.md`, 4. The drowned faithful) · RETALIATE is d10 and Thorns 2 (`cards/red-body.md`) · the Silent Ring shuts off one card (`items/the-silent-choir-items.md`) · a lookout rolls to notice an ambush, and the ambusher rolls if there isn't one (`rules/combat.md`, Stealth & Ambush). *Everything else above is still waiting.*
+**Done since** *(Drew, 2026-12-26)*: giving everything back ends the fight (`places/the-drowned-temple.md`, 4. The drowned faithful) · RETALIATE is d10 and Thorns 2 (`cards/red-body.md`) · the Silent Ring shuts off one card (`items/the-silent-choir-items.md`) · a lookout rolls to notice an ambush, and the ambusher rolls if there isn't one (`rules/combat.md`, Stealth & Ambush) · the halls take two rounds to cross, with a dry ledge round the pool, and a hand overboard can be saved (`places/the-drowned-temple.md`). *Everything else above is still waiting.*
 
 ## 9. Limitations
 

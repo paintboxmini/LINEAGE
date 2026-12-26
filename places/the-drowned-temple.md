@@ -12,6 +12,8 @@
 
 **Three rounds. Each player picks a job and rolls, DC 13:** *hold the wheel* (Ship Piloting or Mind), *reef the sails* (Body), *secure the cargo* (Body), *keep the fleet in sight* (Mind). **Every failure costs one, GM's pick:** a hired hand overboard · a spar or a sail · **one of Harlock's crates** · a ship lost in the dark until morning.
 
+**A hand overboard can be saved** *(Drew, 2026-12-26)*. **Somebody spends their next round going in after them instead of doing a job: DC 13**, with whichever stat fits how they do it. *If it happens in the last round, there's one more round to try.*
+
 **When it clears, they've lost their bearings** — and a dark green island is close enough to beach on. **The fleet regroups at the island by evening**; *nobody has to go looking.* **Tristan, the steersman, is the one who can read the currents back to the right course** (`characters/the-four-muirn.md`) — *the Muirn with the grudge is the one they need tomorrow.*
 
 ## The island
@@ -47,6 +49,8 @@
 ### 3. The breathing halls — puzzle
 
 **The lower halls breathe.** **The water runs out for three rounds, then comes back in for two** — *a pulse and a pause, over and over.*
+
+**The halls take two rounds to cross, and there's nowhere dry on the way** *(Drew, 2026-12-26)*. *Set off as the water leaves and there's a round to spare. Set off a round late and it's just enough. Any later and it catches you.* **A dry ledge runs round the pool at the end**, a few steps up, just above the weed line.
 
 **The clue is on the walls, not in anybody's mouth:** *the weed line, and a carved frieze of a river drawn as three long strokes and two short ones* — **out, out, out, in, in.** *A party that counts it walks the halls dry.*
 
