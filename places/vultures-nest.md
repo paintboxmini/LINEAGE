@@ -229,6 +229,8 @@ He will hand the bags back completely clean if it comes to that. Charming about 
 
 Kino keeps him close anyway.
 
+**How Bean came to the Scarves** — **GM only, until Kino or Bean tells it** *(Drew, 2026-12-26; first played as Kino's flashback, `playtests/2026-12-26-drowned-temple-02/gm-log.md`)*. **About five years ago, when Kino was ten, he found Bean outside a workhouse that makes bricks: unconscious, beaten, and thrown away for being too scrawny and too clever for his own good.** Down in the Ribs, Kino wiped his feverish brow with his own scarf and cried over him, then glared up at the sound of boots walking overhead: *"You'll pay for this."* **Bean half woke, and what he saw in Kino's eyes scared him.** He was asleep again before he had time to think about it. A couple of the others came to help look after the newest Red Scarf. *What places like that one do to children is below* (What they ran from). *Whose brickworks it was is not set.*
+
 **Kino studies the bindings** *(2026-11-06)*. *"You have to understand how the mechanisms work if you want to ever fight against it."* **His reading: destroying the contracts takes away a company's legitimacy over every child named in them** — *Kino's belief; whether the law agrees is not set.* **He burns them one at a time, after reading each.**
 
 **Code is a Red Scarf** *(2026-11-06)* — **the first grown member**; passed his trial (`campaign/session-2-log.md`, Between sessions).

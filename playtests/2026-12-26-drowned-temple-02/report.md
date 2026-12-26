@@ -1,6 +1,6 @@
 # Report — the Drowned Temple, second run
 
-**Spoilers for the module. Nothing in here is canon.** *What has been changed since because of it is at the end of section 8.* *Evidence is in `gm-log.md` by event number, and every roll is in `rolls.txt`.*
+**Spoilers for the module. Nothing in here is canon**, except Kino's flashback. *What has been changed since because of it is at the end of section 8.* *Evidence is in `gm-log.md` by event number, and every roll is in `rolls.txt`.*
 
 ## 1. Run and scope
 
@@ -92,7 +92,7 @@ Drew's answers, as he gave them:
 6. **PATIENCE** (PT-22). *Suggested: PATIENCE OF STONE instead, which heals her 5 a turn while she doesn't move. It makes her a bit tougher.*
 7. **Two delays in one tie** (PT-13). *Suggested: leave it. It needs both sides to play a delay in the same exchange.*
 
-**Done since** *(Drew, 2026-12-26)*: suggestions 1 to 6 are written in, and 7 stays as it was. `places/the-drowned-temple.md` · `rules/combat.md`, Attack Resolution and Setting one up before the fight · `bestiary/fermata.md` · `bestiary/corrupted-bather.md`.
+**Done since** *(Drew, 2026-12-26)*: suggestions 1 to 6 are written in, and 7 stays as it was. `places/the-drowned-temple.md` · `rules/combat.md`, Attack Resolution and Setting one up before the fight · `bestiary/fermata.md` · `bestiary/corrupted-bather.md`. **Kino's flashback is now Bean's real history** (`places/vultures-nest.md`, Kino and Bean).
 
 **Retests:** sneaking past the snakes. **New, from Drew:** skip the temple and spend the day with the crew. *The module has almost nothing for that: the page names Tristan and says the fleet regroups by evening. Whoever runs it needs a few people and something for them to want before play starts.*
 

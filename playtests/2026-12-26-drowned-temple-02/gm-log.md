@@ -1,6 +1,6 @@
 # GM log — 2026-12-26-drowned-temple-02
 
-**Spoilers, and nothing in here is canon.** *Every roll is in `rolls.txt`; the three characters are in `party.md`.*
+**Spoilers, and nothing in here is canon**, except The flashback. *Every roll is in `rolls.txt`; the three characters are in `party.md`.*
 
 ```yaml
 run_id: 2026-12-26-drowned-temple-02
@@ -126,7 +126,7 @@ status: completed
 
 *Drew's words, and Kino's memory.* Kino is ten. He has just found Bean outside a workhouse that makes bricks, "beaten and discarded. Thrown away for being too scrawny and too clever for his own good." He wipes his brow with his own scarf, cries, and looks up at the boots going home overhead: "You'll pay for this." Bean half wakes, sees his eyes, and is scared by them, then sleeps again. A couple of the others come to help look after the newest Red Scarf.
 
-*It fits what's written: Kino is fifteen now and Bean about ten, so Bean was about five* (`places/vultures-nest.md`, Kino and Bean). *The brickworks is new. **Not canon unless Drew says so.** His picture for it is in `playtests/parties/images/`.*
+*It fits what's written: Kino is fifteen now and Bean about ten, so Bean was about five* (`places/vultures-nest.md`, Kino and Bean). *The brickworks is new. **Drew made it Bean's real history on 2026-12-26** (`places/vultures-nest.md`, Kino and Bean). His picture for it is in `playtests/parties/images/`.*
 
 ## Issue ledger
 
