@@ -13,7 +13,7 @@ What each field on a card means, "Attacker"/"Defender" vs. "Target," and a full 
 When you look at a hand of cards, the dice tell you who you are right now.
 
 A hand full of d8s is a brawler who hits hard and moves with purpose.
-A d10 is a fourth tier and a Red one — three cards in the game carry it, and each pays for it somewhere else on its own text.
+A d10 is a fourth tier and a Red one — four cards in the game carry it, and each pays for it somewhere else on its own text.
 A hand full of d4s is a strategist watching for the moment everything opens up.
 A hand full of d6s is someone threading the gap between the two.
 
@@ -37,15 +37,15 @@ General conventions, not laws. A card that breaks one for a good reason is fine;
 - **Blue sits in the middle** — Ranged is a real restriction, but a softer one than Melee.
 - **Green is the most flexible**, so it is paid the least. Both-range is the default, and the default die is small.
 
-*Re-measured 2026-12-23 across all 166 colour-list cards.*
+*Re-measured 2026-12-26 across all 166 colour-list cards.*
 
 | Colour | Melee | Ranged | Both | mean die |
 |---|---|---|---|---|
-| **Red** | 52% | 16% | 31% | **6.26** |
+| **Red** | 52% | 16% | 31% | **6.30** |
 | **Blue** | 27% | 61% | 12% | **5.29** |
 | **Green** | 15% | 30% | 56% | **5.00** |
 
-**And restriction really is the driver, not colour.** Ignore colour entirely and sort the same cards by range alone: **Melee d6.44, Ranged d5.33, Both d4.91.** The ordering is the same one, and it holds *inside* each colour as well — Red runs d7.00 Melee against d5.16 Both, Blue d5.57 against d4.33, Green d5.75 against d4.87.
+**And restriction really is the driver, not colour.** Ignore colour entirely and sort the same cards by range alone: **Melee d6.48, Ranged d5.33, Both d4.91.** The ordering is the same one, and it holds *inside* each colour as well — Red runs d7.06 Melee against d5.16 Both, Blue d5.57 against d4.33, Green d5.75 against d4.87.
 
 <!-- print:skip-start -->
 *Six days on from the first measurement, three numbers moved and all three are Green: Both 56% → 55%, Green's mean die 5.04 → 5.02, and Green Both d4.93 → d4.90. **That is one card.** SEED was Green, Both, d6 and left the core pool on 2026-09-20 to become Chris's (`cards/chris.md`), which drops a card from the band and pulls its mean down. Everything else is identical to the digit.*
@@ -54,12 +54,14 @@ General conventions, not laws. A card that breaks one for a good reason is fine;
 
 *Re-measured 2026-12-23, when **CLOSE IN went from Melee to Both** (Drew). As Melee its Effect could never fire: Melee only reaches someone already in the Frontline, and a Rushdown only closes on someone in the Backline (`rules/combat.md`, Rushdown). The other small moves are three cards that joined the lists since November.*
 
+*Re-measured 2026-12-26, when **RETALIATE went from d8 and Thorns 4 to d10 and Thorns 2** (Drew: Thorns 4 was too much). Red's mean die 6.26 → 6.30, Red Melee d7.00 → d7.06, and Melee across every colour d6.44 → d6.48.*
+
 ***This table cannot be cited from elsewhere, because it prints.*** It is in the play reference players read at the table (`printing/generate-rules-pdf.py`), so a pointer to a regenerated file would be a pointer to nothing on paper. **It is the one set of measured numbers in this repo that has to be re-measured by hand when the pool moves** — the card counts do not, and live in `printing/manifest.txt`. Re-measure it whenever a card enters or leaves the core lists.*
 <!-- print:skip-end -->
 
 **What this is for.** It tells you what a new card should cost before you argue about it: a Both-range card wants a small die whatever colour it is, and a Melee card has already paid for a big one. It also tells a player something real at character creation — **a Mind- or Soul-primary character drafts from a smaller-dice pool than a Body-primary one**, by roughly half a point of expected damage per card, and is being paid for it in reach and flexibility rather than shortchanged.
 
-**Red Melee runs a full die step above Blue Melee and Green Melee** — 7.00 against 5.57 and 5.75 — and that part is deliberate rather than drift. **Each colour's stat is paid in a different currency**, and Red's is damage: Body buys the damage *and* the HP, Mind buys hand size, Soul buys initiative. Red buys a little more with range than the other two because damage is the thing Red is for.
+**Red Melee runs a full die step above Blue Melee and Green Melee** — 7.06 against 5.57 and 5.75 — and that part is deliberate rather than drift. **Each colour's stat is paid in a different currency**, and Red's is damage: Body buys the damage *and* the HP, Mind buys hand size, Soul buys initiative. Red buys a little more with range than the other two because damage is the thing Red is for.
 
 *That premium was set when Body was a ×3 multiplier on HP rather than ×4, so it is fair to ask whether the damage gap should have closed when the HP weight went up. **It was measured on 2026-09-19 and the answer is no.** With Passives in play the three colours finish within 1.4 points of each other over 750 duels — the economy is already balanced, the ×3 → ×4 change moved the colours under two points against each other, and softening Red's dice moves nothing at all. `combat-simulations/README.md`, What Passives are actually for.*
 
@@ -101,9 +103,9 @@ Two cards sit off that on purpose. **BRISTLE** is Green at 3: both its halves do
 |--------|-------------|----------------------------|
 | Green | 2 | CONFRONT 2 — and BRISTLE at 3 |
 | Blue | 3 | **nothing.** RETORT was Blue's only Thorns card, and it dropped Thorns entirely |
-| Red | 4 | RETALIATE 4, SHATTER 3, PAIN IS FUEL 2 |
+| Red | 4 | RETALIATE 2 *(4 until 2026-12-26)*, SHATTER 3, PAIN IS FUEL 2 |
 
-Red was the colour the ladder anchored and it holds three different values across three cards. Blue has none at all, and BRAMBLE — the card that existed to be Green's rung and did nothing else — was cut on 2026-09-18 once the ladder stopped justifying it — which is the outcome the colour conventions above should have predicted from the start: **Thorns is retaliation damage, so it belongs to Body, and Blue was only ever holding it because a ladder said every colour needed a rung.** Price Thorns per card, on the die and the range, the way everything else is priced.
+Red was the colour the ladder anchored, and not one of the three sits on its number. Blue has none at all, and BRAMBLE — the card that existed to be Green's rung and did nothing else — was cut on 2026-09-18 once the ladder stopped justifying it — which is the outcome the colour conventions above should have predicted from the start: **Thorns is retaliation damage, so it belongs to Body, and Blue was only ever holding it because a ladder said every colour needed a rung.** Price Thorns per card, on the die and the range, the way everything else is priced.
 
 BRISTLE at 3 was once a strict dominance against RETORT, which read "Gain Thorns 3" at a smaller die and a freer range. RETORT's defence half became Weak on 2026-09-08, and on 2026-09-17 its attack half dropped Thorns for Vulnerable — the card does what Blue does now, taking an enemy's options away rather than mirroring a Green card in another colour. That is the lesson worth keeping: two cards can share a keyword and a number as long as they aren't the same card, and a card that has to be argued into its colour probably belongs in a different one.
 

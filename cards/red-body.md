@@ -295,8 +295,8 @@ Range: Ranged
 
 **RETALIATE**
 RED — BODY
-Attack: Body + d8
-Effect: Gain Thorns 4.
+Attack: Body + d10
+Effect: Gain Thorns 2.
 Defense Effect: Apply Initiative Shift -1 to the attacker.
 Range: Melee
 *"Pain is just momentum, redirected."*

@@ -63,6 +63,8 @@
 
 **The water is the clock.** **When it comes back in, anyone still in the pool takes 1d6 and is swept to its edge** — *the faithful are not.*
 
+**Giving it back ends the fight** *(Drew, 2026-12-26, after the first playtest)*. **When everything that was taken is back in the pool, the faithful lie down again.** *No roll, and it doesn't matter how it gets there. One thing back out of two isn't enough.*
+
 *Measured* — **three: about 97% on paper; four: about 75%, with about two Downs** *(re-measured 2026-12-24; the water isn't run)*. **Three, with the water moving, is the fight.**
 
 ### 5. The Silent Choir — puzzle

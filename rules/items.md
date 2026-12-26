@@ -183,7 +183,7 @@ Three questions the table actually needs to answer, in this order:
 *Full entries: `items/the-silent-choir-items.md`. Source: `places/the-silent-choir.md`, held by Fermata (`bestiary/fermata.md`). Neither item is for sale.*
 
 - **The Silent Blade** *(Weapon, Tier 3)* — every Melee (or Both, at melee range) attack gains Deadly. ~2,000 gold. Already loose in the world; this is its origin, not a standing offer to find a second.
-- **The Silent Ring** *(Artifact)* — once per combat, name an enemy: no ally "Target ally" effect may reach them until the end of their next turn. Won, not bought.
+- **The Silent Ring** *(Artifact)* — once per combat, name an enemy: the next card they reveal has no Effect and no Defense Effect. Won, not bought.
 
 ---
 

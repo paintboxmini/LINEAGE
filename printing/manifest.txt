@@ -21,19 +21,19 @@
 # means that sheet moved and its PDF is stale.
 
   card-print-briarwatch           20 cards  6207a36c44b0
-  card-print-core                169 cards  b34da34de999
+  card-print-core                169 cards  d66fdfbde261
   card-print-items-field           3 cards  ef40ebba8753
   card-print-items                15 cards  85d127471414
   card-print-mason                 6 cards  c34e16ee7f6b
   card-print-nest                 53 cards  376db6861a3a
   card-print-oracle-1             21 cards  7b5bf7f39632
   card-print-oracle-2             21 cards  9201a784bb84
-  card-print-oracle-3             21 cards  4c636f088c0b
+  card-print-oracle-3             21 cards  a22b69b98686
   card-print-oracle-expansion     21 cards  89517acf2443
-  card-print-oracle               63 cards  b183f5656d34
+  card-print-oracle               63 cards  2102dcc06e2e
   card-print-signatures           15 cards  df3b1b214c4f
   card-print-washed-ashore        12 cards  06031d656df4
   character-sheets                4 sheets  39b0a7b322a9
   packet                       14 sections  24a90fc97bfa
-  play-reference               46 sections  6db6432eec87
+  play-reference               46 sections  2aa152fa6c91
   turn-guide                    4 sections  03b6f2924781

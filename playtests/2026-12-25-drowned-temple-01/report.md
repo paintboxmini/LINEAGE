@@ -1,6 +1,6 @@
 # Report — the Drowned Temple, first run
 
-**Spoilers for the module. Nothing in here is canon, and nothing in it has been changed in the module, the rules or the cards.** *Evidence is in `gm-log.md` by event number, and every roll is in `rolls.txt`.*
+**Spoilers for the module. Nothing in here is canon.** *What has been changed since because of it is at the end of section 8.* *Evidence is in `gm-log.md` by event number, and every roll is in `rolls.txt`.*
 
 ## 1. Run and scope
 
@@ -95,6 +95,8 @@ Drew's answers, as he gave them:
 - **The Silent Ring.** Shutting off one card, or everything until the end of the enemy's next turn, were each worth a point or two of winning. *The ring was used at the first chance, never saved for a good moment, so a player will get more out of it.*
 
 **Retests Drew asked for:** sneaking past the snakes; beating the faithful; fighting Fermata.
+
+**Done since** *(Drew, 2026-12-26)*: giving everything back ends the fight (`places/the-drowned-temple.md`, 4. The drowned faithful) · RETALIATE is d10 and Thorns 2 (`cards/red-body.md`) · the Silent Ring shuts off one card (`items/the-silent-choir-items.md`). *Everything else above is still waiting.*
 
 ## 9. Limitations
 
