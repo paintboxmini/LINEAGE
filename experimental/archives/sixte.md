@@ -1,8 +1,10 @@
 # Sixte
 
+***Archived 2026-12-26: Sixte was Orin Vane** (Drew). Both pages came from one fencer who was first called Kino. This one was written from three cards with nothing behind them, and Orin's was written as Kino grown up, so the same man had two files. **He's `characters/orin-vane.md` now**, and the three Circles are in `cards/orin-vane.md`. The page is kept here as it stood.*
+
 *A fencer whose whole art is being ready for the thing you have not done yet.*
 
-**Cards:** `cards/sixte.md`
+**Cards:** at the bottom of this page, as they were
 
 *Stat block is a starting point. Scale to match where he enters the story — early campaign he is a duellist with a reputation and no stake in the party's business, late campaign he is someone who has had time to study them. The three Circles are the character; the numbers around them are negotiable.*
 
@@ -55,5 +57,37 @@ He does not trash talk and he does not explain. If asked how he does it he will 
 
 ## Related Documents
 
-- `cards/sixte.md` — the three Circles
+- `cards/orin-vane.md` — the three Circles as they are now
 - `rules/combat.md`, Attack Resolution — what "automatically loses the reveal" is doing
+
+---
+
+## The three Circles, as they were
+
+**EMBER CIRCLE**
+RED — BODY
+Attack: Body + d6
+Effect: Gain Resist. The first Red attack against you this combat automatically loses the reveal — no card needed to defend it. Discard this card once that triggers.
+Defense Effect: Gain Resist.
+Range: Both
+*"Red always answers force with force. He just answers first."*
+
+---
+
+**MIRROR CIRCLE**
+BLUE — MIND
+Attack: Mind + d6
+Effect: Gain Ward. The first Blue attack against you this combat automatically loses the reveal — no card needed to defend it. Discard this card once that triggers.
+Defense Effect: Gain Ward.
+Range: Both
+*"Show him the same trick twice and watch it stop working."*
+
+---
+
+**THORN CIRCLE**
+GREEN — SOUL
+Attack: Soul + d4
+Effect: Gain Evade. The first Green attack against you this combat automatically loses the reveal — no card needed to defend it. Discard this card once that triggers.
+Defense Effect: Gain Evade.
+Range: Both
+*"Soul is patient. So is he."*
