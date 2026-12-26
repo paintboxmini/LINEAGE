@@ -2,7 +2,7 @@
 
 Censer-bearer. Temple of Unity, capital city. One half of Trutinate.
 
-Mind 3 / Body 4 / Soul 3 — HP 18
+Mind 3 / Body 4 / Soul 3 — HP 22
 Creature Threat Rating: 10
 
 Deck

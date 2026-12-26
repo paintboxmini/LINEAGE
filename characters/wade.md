@@ -69,7 +69,7 @@ Inspiration for his beliefs: One afternoon, low tide, Wade hidden up in the clif
 
 ## Stat Block
 
-Mind 5 / Body 3 / Soul 6  — HP 20
+Mind 5 / Body 3 / Soul 6 — HP 23
 Creature Threat Rating: 14
 
 Trait — The Loop (3/combat):** On a successful attack lightning arcs to another creature in the same position for d6 damage. Wade chooses which creature the arc hits.

@@ -2,7 +2,7 @@
 
 Doesn't flinch, doesn't retreat, doesn't need two hands to hold the line.
 
-Mind 3 / Body 5 / Soul 4 — HP 22
+Mind 3 / Body 5 / Soul 4 — HP 27
 Creature Threat Rating: 12
 
 ---

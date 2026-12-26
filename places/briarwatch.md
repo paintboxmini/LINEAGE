@@ -60,7 +60,7 @@ Off the road on the way in, set back far enough that the party has to choose to 
 
 If a player asks what happened here, the honest GM answer is that nothing in the house says. That's not a dodge. Let it sit.
 
-**Something is living in the doorway** — the large Duskwick (`bestiary/duskwick.md`, The Large One: Mind 4 / Body 4 / Soul 6, HP 22, Creature Threat Rating 14). It's in the band where the light stops, which is where a Duskwick is always going to be if a building offers it one — it's been eating well and hasn't had to work for it. It doesn't ambush the yard; it ambushes the *doorway*, the first character who crosses the threshold from either direction. A party that searches the yard, reads every detail, and leaves has a completely uneventful visit and never knows.
+**Something is living in the doorway** — the large Duskwick (`bestiary/duskwick.md`, The Large One: Mind 4 / Body 4 / Soul 6, HP 26, Creature Threat Rating 14). It's in the band where the light stops, which is where a Duskwick is always going to be if a building offers it one — it's been eating well and hasn't had to work for it. It doesn't ambush the yard; it ambushes the *doorway*, the first character who crosses the threshold from either direction. A party that searches the yard, reads every detail, and leaves has a completely uneventful visit and never knows.
 
 A party that hasn't spotted it grants the Duskwick the first attack of the encounter, uncontested (same terms as the Briarbound's Learned the Shape, `bestiary/briarbundles.md`), made from inside its own threshold — THRESHOLD's condition is live, it hasn't been attacked, and it opens at +4 with Blind. Senses or Reason, Hard (16) from the yard, spots the interrupted weathering band; anyone who's already met Iron's own Duskwick gets this at DC 11 instead. It won't follow into open ground, same as every Duskwick — disengaging always works.
 
@@ -80,7 +80,7 @@ Not a farmer's fence — squared stone posts, evenly set, standing several times
 
 Impaled along it: small things that wander this far without anyone missing them, and — hung heavier than the rest — a whole Fenwool, fleece still damp. **This one is unrelated to the tracked Fenwool losses at the Roadhouse** — Briarwatch doesn't graze anything within reach of this border, so whatever's taking Fenwool from the north field, it isn't this. The one in the larder wandered off alone, from somewhere else, and paid for it. A stray, not a pattern — don't let a table connect it to the tracked losses without a reason to.
 
-**Enemies:** 2 Tollbirds (`bestiary/tollbird.md`, Mind 2/Body 3/Soul 4, HP 15, Creature Threat Rating 9 each — 18 total, a real fight for a 4-player party), cycles staggered, one perches while the other dives.
+**Enemies:** 2 Tollbirds (`bestiary/tollbird.md`, Mind 2/Body 3/Soul 4, HP 18, Creature Threat Rating 9 each — 18 total, a real fight for a 4-player party), cycles staggered, one perches while the other dives.
 
 **Positioning:** the fence is two zones wearing one name. The barbed cable and bramble is the Frontline — the ground the dive lands on. The stone corner posts are the Backline, genuinely perched up on the post. Rushdown can't reach a perched Tollbird — there's no ground to cover to something standing on top of a stone post — and the Tollbirds don't carry Rushdown either, since their whole kit is the dive, not a charge. Pull is unaffected: dragged down off its post onto the cable, a Tollbird is Barbed same as anything else.
 
