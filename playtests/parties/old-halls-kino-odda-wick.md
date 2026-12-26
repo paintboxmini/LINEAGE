@@ -26,6 +26,8 @@
 
 ## Kino
 
+![Kino](images/kino.jpg)
+
 *Human, he/him. The young man Kino becomes after Vulture's Nest* (`characters/orin-vane.md`). *A foil, a grey-brown traveling coat, and a red scarf tied properly.*
 
 **Price:** *"I must always serve the needs of others."*
@@ -90,6 +92,8 @@
 
 ## Odda Brannoc
 
+![Odda Brannoc](images/odda-brannoc.jpg)
+
 *Human, she/her, in her forties, a ship's cooper. Broad, blunt and dry.* In the first run: *"I'll be standing in front of you anyway, so I might as well mean it."*
 
 **Skills (+2 each):** Hauling, Rope Work
@@ -149,6 +153,8 @@
 ---
 
 ## Wick Sorrel
+
+![Wick Sorrel](images/wick-sorrel.jpg)
 
 *Human, they/them, in their twenties, a ship's medic and not long at it. They worry about everybody else first.* In the first run: *"If they can't see straight, they can't hit me straight. That's a plan. That's nearly a plan."*
 
