@@ -39,6 +39,7 @@
 | **PT-03** | Minor | Whether an Evade or a Resist counts as the one thing a character can set up before a fight | `rules/combat.md` |
 | **PT-07** | Minor | Whose Vulnerable is used up when Protect moves the hit | `rules/card-glossary.md` |
 | **PT-10** | Minor, **GM's mistake** | CRIMSON GLYPH was shuffled back in while its effect was still running. **Drew caught it** | Event 022 on |
+| **PT-11** | Minor, **GM's mistake** | A block was played for Kino without asking, because it was the only one that reached | Round 1 of the pool fight |
 | **PT-05** | Observation | The snakes leave below half HP, and the fight's measured number doesn't know that, so **they're easier than the page says** | `bestiary/flower-snake.md`; `combat-simulations/page_fights.py` |
 
 *Also found while preparing: Orin Vane's page says 25 HP where his stats make 30, and his deck names three cards that don't exist* (`characters/orin-vane.md`).
@@ -104,4 +105,4 @@ Drew's answers, as he gave them:
 - **One player, by text, with two GM-run companions.** The Choir's real test is a table of people keeping quiet together, and that was not tested.
 - **"Long enough to be uncomfortable" was counted in replies.** Kino never set out to wait. He stayed, kept quiet and touched nothing, and a stricter GM might have asked for more.
 - **The GM knew where the clues were.** Kino's second Skill was chosen as Persuasion instead of Reason so it wouldn't point at them.
-- **GM slips:** the glyph (PT-10); picking Reason for Kino's look round the Choir without asking what he was looking for (033).
+- **GM slips:** the glyph (PT-10); playing QUICK FEET as Kino's block in the first round because it was the only one that reached, without asking (PT-11); picking Reason for Kino's look round the Choir without asking what he was looking for (033).

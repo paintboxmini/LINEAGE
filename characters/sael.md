@@ -12,7 +12,7 @@
 
 *Just in case.* **Sael is the wrong person to threaten** (`places/pneum.md`, Pat's lead): a congregation's leader, on their island, among their people. **A fight with Sael is a fight with Pneum**, and it should feel like one.
 
-**Mind 4 / Body 2 / Soul 4 — HP 18**
+**Mind 4 / Body 2 / Soul 4 — HP 16**
 **Creature Threat Rating:** 10
 
 **Deck 10 — 2 Red / 4 Blue / 4 Green.** Hand size 4 (Mind). Initiative 1d6 + 4.

@@ -1,7 +1,7 @@
 # Tales Untold — AI GM Playtest Protocol
 
 **Purpose:** A repeatable operating procedure for an AI running a published or in-development Tales Untold module while Drew plays.  
-**Version:** 1.0 (initial protocol)  
+**Version:** 1.1 (2026-12-26: Only the player plays the player's cards, section 5)  
 **Recommended repository home:** `playtests/README.md`, separate from `campaign/`.  
 **Activation:** When Drew asks to playtest a module as a player, read and follow this document for the entire session. Read the current `CLAUDE.md` and `rules/gm-guide.md` as well.
 
@@ -109,6 +109,18 @@ Do not volunteer information the character cannot know. Use the rules for MEASUR
 - Never select, reroll, discard, alter or reinterpret a random result simply to achieve a preferred narrative outcome. Only use authorized card/item/rule effects.
 - If the available environment cannot faithfully track decks or private commitments, acknowledge it before running a card fight. Use a mutually agreed manual method, a supported engine, or pause. Do not describe an improvised outcome as a faithful mechanical test.
 
+### Only the player plays the player's cards
+
+*Added in version 1.1 (Drew, 2026-12-26).* **Never play a card for Drew, even when he has only one legal choice, and even when it looks obvious.** Say what's happening, then wait for him.
+
+- **Not blocking is always a choice.** When an enemy attacks one of his characters, name the attacker and the target, list the blocks that are legal right now (Passives included), and ask whether he blocks and with which one. If only one is legal, still ask.
+- **If he has no legal block, say so and resolve the hit.** There's nothing to choose.
+- **The same goes for everything else that's his:** a card discarded for Advantage, a Passive, an item, a free action, a target, a position, or either side of a "you may". Don't add one to a roll because it would help. Asking "do you want to spend a card on this?" is fine.
+- **A standing order counts as his choice** until he changes it: *"block with a Passive whenever I can."* It has to come from him.
+- **If he names a card that isn't legal, tell him and let him pick again** (`rules/combat.md`, Attack Resolution).
+- **Companions the GM runs are the GM's to play,** unless setup said otherwise.
+- **If it happens anyway, stop and say so.** Take it back if nothing has been revealed yet; otherwise ask him how he wants to settle it. Log it as a GM execution error.
+
 ### Simultaneous blind reveal is load-bearing
 
 Tales Untold's RPS combat depends on neither side choosing its card based on the other's already-selected, hidden card.
@@ -205,7 +217,7 @@ Store private checkpoints separately if necessary. Do not write hidden playtest 
 
 ```yaml
 run_id:
-protocol_version: "1.0"
+protocol_version: "1.1"
 source_branch: "claude/general-chat-vwvr1"
 source_commit:
 module:
@@ -297,11 +309,12 @@ Do not copy the full protocol into root agent instructions or the player-facing 
 
 ## Notes for running it here
 
-*Added 2026-12-25 when this was saved. Everything above is the protocol as Drew shared it, version 1.0, unchanged.*
+*Added 2026-12-25 when this was saved. Everything above is the protocol as Drew shared it (version 1.0), plus the section marked 1.1.*
 
 - **Drew can open the steps an agent takes while it works, and the hidden half of the game is in them.** Tell him before play starts not to open them, and keep the one-line description on each step free of spoilers.
 - **Keep the live state in the scratchpad while playing.** This machine is cleared after a quiet spell, so ask Drew at each stopping point whether to save the run to the repo. The GM log is full of spoilers, so tell him which folder to stay out of until the debrief.
 - **A card whose effect is still running stays on the table.** It isn't in the deck or the discard, so it can't be shuffled back in (`rules/combat.md`, Ongoing Effects). *Got wrong in the first run.*
+- **In the first run a block was played for Drew** because it was the only one that reached (section 5, Only the player plays the player's cards). *That's where the rule comes from.*
 - **Leave the model's name out of the header.** `gm_model_or_tool` is just "Claude" in anything saved here.
 
 **Runs so far**
