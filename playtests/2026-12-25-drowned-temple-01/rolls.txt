@@ -1,0 +1,125 @@
+draft dealt: {"packs": {"Kino": ["QUICKEN", "BRISTLE", "STILL POINT", "RETALIATE", "DISORIENT", "AID", "OPEN GUARD", "LAST RESORT", "CALLED SHOT"], "Odda": ["CERTAIN STRIKE", "SMOKESCREEN", "FORESEE", "MARKED", "MEND", "ENFEEBLE", "SHARED BURDEN", "VEIL", "PRESSURE"], "Wick": ["BIND", "CLOSE IN", "MIRROR STEP", "MOCKERY", "CALCULATE", "ATTRITION", "BLINDSIDE", "SHARPEN", "SHELTER"]}, "rest": ["SLIP THE BLADE", "PAIN IS FUEL", "INTERCEPT", "CHAIN", "OPENING", "INSTINCT", "WEATHERED", "FLOW", "PATIENCE", "UNBROKEN", "DISTRACT", "ALIGN", "SHADE AWAY", "PULL", "SHATTER", "DISSECT", "FOCUS", "SIDESTEP", "OFF BALANCE", "THINK TWICE", "STUDY", "RELEASE", "NAILED", "CLEAVE", "GUARD", "PUSH", "COMMUNION", "SECOND WIND", "INTERRUPT", "STIR", "DEFLECT", "REALIGNMENT", "STRIKE", "GROUNDING STANCE", "LEVEL THE FIELD", "FOOTWORK"], "decks": {"Kino": [], "Odda": [], "Wick": []}, "round": 1, "locked": {"Odda": "SHARED BURDEN", "Wick": "SHARPEN"}}
+round 1: Kino STILL POINT
+round 2: Kino MIRROR STEP
+round 3: Kino CERTAIN STRIKE
+round 4: Kino QUICKEN
+round 5: Kino MOCKERY
+round 6: Kino FORESEE
+draft finished: {"packs": {"Odda": ["VEIL"], "Wick": ["BIND"], "Kino": ["LAST RESORT"]}, "rest": ["UNBROKEN", "DISTRACT", "ALIGN", "SHADE AWAY", "PULL", "SHATTER", "DISSECT", "FOCUS", "SIDESTEP", "OFF BALANCE", "THINK TWICE", "STUDY", "RELEASE", "NAILED", "CLEAVE", "GUARD", "PUSH", "COMMUNION", "SECOND WIND", "INTERRUPT", "STIR", "DEFLECT", "REALIGNMENT", "STRIKE", "GROUNDING STANCE", "LEVEL THE FIELD", "FOOTWORK"], "decks": {"Kino": ["STILL POINT", "MIRROR STEP", "CERTAIN STRIKE", "QUICKEN", "MOCKERY", "FORESEE"], "Odda": ["SHARED BURDEN", "RETALIATE", "ATTRITION", "PRESSURE", "OPEN GUARD", "CLOSE IN", "SMOKESCREEN", "BRISTLE", "BLINDSIDE", "CHAIN"], "Wick": ["SHARPEN", "MEND", "AID", "SHELTER", "ENFEEBLE", "DISORIENT", "CALCULATE", "MARKED", "CALLED SHOT", "WEATHERED"]}, "round": 7, "locked": {"Odda": "SMOKESCREEN", "Wick": "CALCULATE"}, "remnant": ["VEIL", "BIND", "LAST RESORT"], "offer": {"Kino": ["SLIP THE BLADE", "PAIN IS FUEL", "INTERCEPT"], "Odda": ["CHAIN", "OPENING", "INSTINCT"], "Wick": ["WEATHERED", "FLOW", "PATIENCE"]}}
+opening hands: {"pcs": {"Kino": {"mind": 4, "body": 2, "soul": 4, "hp": 16, "max": 16, "hand": ["FORESEE", "STILL POINT", "SLIP THE BLADE", "QUICKEN"], "deck": ["MIRROR STEP", "CERTAIN STRIKE", "MOCKERY", "VERDANT GLYPH", "CRIMSON GLYPH", "AZURE GLYPH"], "discard": []}, "Odda": {"mind": 2, "body": 5, "soul": 3, "hp": 25, "max": 25, "hand": ["CLOSE IN", "SMOKESCREEN"], "deck": ["OPEN GUARD", "BLINDSIDE", "ATTRITION", "SHARED BURDEN", "RETALIATE", "BRISTLE", "PRESSURE", "CHAIN"], "discard": []}, "Wick": {"mind": 3, "body": 3, "soul": 4, "hp": 19, "max": 19, "hand": ["CALLED SHOT", "ENFEEBLE", "DISORIENT"], "deck": ["SHARPEN", "MEND", "MARKED", "CALCULATE", "AID", "WEATHERED", "SHELTER"], "discard": []}}}
+Kino / storm 1, the sail (Body, Advantage from QUICK FEET): rolled [2, 5, 10] keep [5, 10] +2 = 17 vs 13: success
+Odda / storm 1, the crates (Body, Rope Work): rolled [3, 5] keep [3, 5] +5 +2 = 15 vs 13: success
+Wick / storm 1, eyes on the boats (Mind): rolled [7, 10] keep [7, 10] +3 = 20 vs 13: success
+Kino / storm 2, the sail (Body, Advantage from QUICK FEET): rolled [3, 6, 8] keep [6, 8] +2 = 16 vs 13: success
+Odda / storm 2, the wheel with Corrie (Mind): rolled [2, 6] keep [2, 6] +2 = 10 vs 13: fail
+Wick / storm 2, eyes on the boats (Mind): rolled [10, 10] keep [10, 10] +3 = 23 vs 13: success
+Kino / storm 3, reach Jem and hold on to him (Body, Advantage from THREE MOVES AHEAD: the rope first): rolled [4, 6, 8] keep [6, 8] +2 = 16 vs 13: success
+Odda / storm 3, haul the rope (Body, Hauling): rolled [5, 7] keep [5, 7] +5 +2 = 19 vs 13: success
+Wick / storm 3, eyes on the boats (Mind): rolled [3, 3] keep [3, 3] +3 = 9 vs 13: fail
+Wick / keeping watch on the stair (Senses, Body): rolled [5, 10] keep [5, 10] +3 = 18 vs 16: success
+initiative {'Kino': 9, 'Odda': 8, 'Wick': 6, 'Snake B': 5, 'Snake A': 5, 'Snake D': 5, 'Snake C': 4}
+{"who": {"Kino": {"mind": 4, "body": 2, "soul": 4, "hp": 16, "max": 16, "hand": ["STILL POINT", "SLIP THE BLADE", "QUICKEN", "MIRROR STEP"], "deck": ["CERTAIN STRIKE", "MOCKERY", "VERDANT GLYPH", "CRIMSON GLYPH", "AZURE GLYPH"], "discard": ["FORESEE"], "st": {}, "glyph": {}, "pos": "B", "team": "party"}, "Odda": {"mind": 2, "body": 5, "soul": 3, "hp": 25, "max": 25, "hand": ["CLOSE IN", "SMOKESCREEN"], "deck": ["OPEN GUARD", "BLINDSIDE", "ATTRITION", "SHARED BURDEN", "RETALIATE", "BRISTLE", "PRESSURE", "CHAIN"], "discard": [], "st": {"Evade": 1}, "glyph": {}, "pos": "F", "team": "party"}, "Wick": {"mind": 3, "body": 3, "soul": 4, "hp": 19, "max": 19, "hand": ["CALLED SHOT", "ENFEEBLE", "DISORIENT"], "deck": ["SHARPEN", "MEND", "MARKED", "CALCULATE", "AID", "WEATHERED", "SHELTER"], "discard": [], "st": {}, "glyph": {}, "pos": "B", "team": "party"}, "Snake A": {"mind": 3, "body": 1, "soul": 2, "hp": 9, "max": 9, "hand": ["PETAL FEINT", "BLOOM STILLNESS", "SHED"], "deck": ["VENOM MIND", "COIL DROP", "NEEDLE BITE"], "discard": [], "st": {}, "glyph": {}, "pos": "F", "team": "snakes"}, "Snake B": {"mind": 3, "body": 1, "soul": 2, "hp": 9, "max": 9, "hand": ["PETAL FEINT", "SHED", "COIL DROP"], "deck": ["NEEDLE BITE", "BLOOM STILLNESS", "VENOM MIND"], "discard": [], "st": {}, "glyph": {}, "pos": "F", "team": "snakes"}, "Snake C": {"mind": 3, "body": 1, "soul": 2, "hp": 9, "max": 9, "hand": ["PETAL FEINT", "NEEDLE BITE", "SHED"], "deck": ["BLOOM STILLNESS", "COIL DROP", "VENOM MIND"], "discard": [], "st": {}, "glyph": {}, "pos": "B", "team": "snakes"}, "Snake D": {"mind": 3, "body": 1, "soul": 2, "hp": 9, "max": 9, "hand": ["PETAL FEINT", "NEEDLE BITE", "SHED"], "deck": ["COIL DROP", "BLOOM STILLNESS", "VENOM MIND"], "discard": [], "st": {}, "glyph": {}, "pos": "B", "team": "snakes"}}, "wheel": ["Kino", "Odda", "Wick", "Snake B", "Snake A", "Snake D", "Snake C"], "turn": 0, "extra": {"BLOOM STILLNESS": ["BLUE \u2014 MIND", "Attack: Mind + d6", "Effect: Gain Evade", "Defense Effect: Gain Evade", "Range: Both"], "PETAL FEINT": ["BLUE \u2014 MIND", "Attack: Mind + d4", "Effect: Defender gains Weak", "Defense Effect: Gain Evade", "Range: Melee"], "VENOM MIND": ["BLUE \u2014 MIND", "Attack: Mind + d6", "Effect: Defender gains Vulnerable", "Defense Effect: Gain Resist", "Range: Melee"], "NEEDLE BITE": ["RED \u2014 BODY", "Attack: Body + d8", "Effect: Gain Deadly", "Defense Effect: Gain Resist", "Range: Melee"], "COIL DROP": ["GREEN \u2014 SOUL", "Attack: Soul + d4", "Effect: Defender gains Rooted", "Defense Effect: Gain Ward", "Range: Melee"], "SHED": ["GREEN \u2014 SOUL", "Attack: Soul + d6", "Effect: Gain Evade; you may change position", "Defense Effect: Gain Evade", "Range: Both"]}}
+blocks locked against Kino: {'Snake A': 'BLOOM STILLNESS', 'Snake B': 'SHED', 'Snake C': 'SHED', 'Snake D': 'SHED'}
+Kino MIRROR STEP(GREEN) -> Snake B SHED(GREEN): TIE []
+  Snake B takes 6 (4+2) -> 3/9
+  swap: Kino F, Snake B Back; SHED gives it Evade
+Odda SHOULDER IN(RED) -> Snake A PETAL FEINT(BLUE): DEF []
+Wick ENFEEBLE(BLUE) -> Snake D SHED(GREEN): DEF []
+Snake B disengages
+Snake A BLOOM STILLNESS(BLUE) -> Odda SMOKESCREEN(GREEN): DEF ['Odda Evade no']
+Snake D moves to the Frontline
+Snake C SHED(GREEN) -> Odda CLOSE IN(RED): DEF []
+  Snake C takes 6 (5+1) -> 3/9
+blocks locked against Kino: {'Snake A': 'VENOM MIND', 'Snake B': None, 'Snake C': None, 'Snake D': 'NEEDLE BITE'}
+Kino QUICKEN(GREEN) -> Snake C None(None): ATT []
+  Snake C takes 9 (4+5) -> 0/9
+Snake C down and off the wheel; QUICKEN: Kino now acts after Wick, before Snakes A and D
+Odda OPEN GUARD(RED) -> Snake D NEEDLE BITE(RED): DEF ['Snake D Evade dodges']
+Wick DISORIENT(GREEN) -> Snake D None(None): ATT []
+  Snake D takes 3 (4+3 halved) -> 6/9
+blocks locked against Kino: {'Snake A': 'SHED', 'Snake B': None, 'Snake D': 'COIL DROP'}
+Kino SLIP THE BLADE(RED) -> Snake D COIL DROP(GREEN): ATT ['Snake D Blind block ok']
+  Snake D takes 3 (2+1) -> 3/9
+Snake A VENOM MIND(BLUE) -> Odda SHOULDER IN(RED): ATT []
+  Odda takes 9 (3+6) -> 16/25
+Snake D disengages
+Odda BLINDSIDE(RED) -> Snake A COIL DROP(GREEN): DEF ['Snake A Evade dodges']
+Wick SHARPEN(RED) -> Snake A SHED(GREEN): ATT []
+  Snake A takes 5 (3+2) -> 4/9
+blocks locked against Kino: {'Snake A': None, 'Snake B': None, 'Snake D': 'PETAL FEINT'}
+Kino STILL POINT(BLUE) -> Snake A None(None): ATT []
+  Snake A takes 12 (4+3+5(Deadly)) -> 0/9
+Odda short rest [5, 3]+5: 16 -> 25
+Kino / what is this place doing to me? (Read, Soul): rolled [2, 6] keep [2, 6] +4 = 12 vs 13: fail
+Kino / caught by the water, Body Save (Advantage, QUICK FEET): rolled [7, 8, 8] keep [8, 8] +2 = 18 vs 13: success
+Wick / caught by the water, Body Save: rolled [1, 10] keep [1, 10] +3 = 14 vs 13: success
+Odda / caught by the water, Body Save: rolled [5, 7] keep [5, 7] +5 = 17 vs 13: success
+Kino / ring and cup before anything else happens (Body, Sleight of Hand, Advantage from QUICK FEET): rolled [2, 5, 6] keep [5, 6] +2 +2 = 15 vs 13: success
+initiative 2 {'Wick': 9, 'Faithful 1': 9, 'Kino': 8, 'Odda': 7, 'Faithful 2': 7, 'Faithful 3': 4}
+{"who": {"Kino": {"mind": 4, "body": 2, "soul": 4, "hp": 16, "max": 16, "hand": ["CERTAIN STRIKE", "MOCKERY", "VERDANT GLYPH", "CRIMSON GLYPH"], "deck": ["AZURE GLYPH"], "discard": ["FORESEE", "MIRROR STEP", "QUICKEN", "SLIP THE BLADE", "STILL POINT"], "st": {}, "glyph": {}, "pos": "F", "team": "party"}, "Odda": {"mind": 2, "body": 5, "soul": 3, "hp": 25, "max": 25, "hand": ["ATTRITION", "SHARED BURDEN"], "deck": ["RETALIATE", "BRISTLE", "PRESSURE", "CHAIN"], "discard": ["SMOKESCREEN", "CLOSE IN", "OPEN GUARD", "BLINDSIDE"], "st": {}, "glyph": {}, "pos": "B", "team": "party"}, "Wick": {"mind": 3, "body": 3, "soul": 4, "hp": 19, "max": 19, "hand": ["CALLED SHOT", "MEND", "MARKED"], "deck": ["CALCULATE", "AID", "WEATHERED", "SHELTER"], "discard": ["ENFEEBLE", "DISORIENT", "SHARPEN"], "st": {}, "glyph": {}, "pos": "B", "team": "party"}, "Faithful 1": {"mind": 2, "body": 3, "soul": 3, "hp": 17, "max": 17, "hand": ["UNDERTOW", "OVERCOMMIT"], "deck": ["ADAPT", "CUTS BOTH WAYS", "MOCKERY", "PARADOX", "MAUL", "NOTHING TO READ"], "discard": [], "st": {}, "glyph": {}, "pos": "F", "team": "foes"}, "Faithful 2": {"mind": 2, "body": 3, "soul": 3, "hp": 17, "max": 17, "hand": ["NOTHING TO READ", "ADAPT"], "deck": ["MOCKERY", "PARADOX", "UNDERTOW", "MAUL", "CUTS BOTH WAYS", "OVERCOMMIT"], "discard": [], "st": {}, "glyph": {}, "pos": "F", "team": "foes"}, "Faithful 3": {"mind": 2, "body": 3, "soul": 3, "hp": 17, "max": 17, "hand": ["CUTS BOTH WAYS", "MOCKERY"], "deck": ["NOTHING TO READ", "UNDERTOW", "OVERCOMMIT", "MAUL", "PARADOX", "ADAPT"], "discard": [], "st": {}, "glyph": {}, "pos": "F", "team": "foes"}}, "wheel": ["Wick", "Faithful 1", "Kino", "Odda", "Faithful 2", "Faithful 3"], "round": 1, "dry": 1}
+blocks locked against Kino: {'Faithful 1': 'UNDERTOW', 'Faithful 2': 'ADAPT', 'Faithful 3': 'CUTS BOTH WAYS'}
+Wick MARKED(BLUE) -> Faithful 1 None(None): ATT []
+  Faithful 1 takes 4 (3+1) -> 13/17
+Faithful 1 state: Fluid, gains Evade
+Faithful 1 UNDERTOW(GREEN) -> Kino QUICK FEET(GREEN): TIE []
+  Kino takes 7 (3+4) -> 9/16
+blocks locked against Kino: {'Faithful 1': 'OVERCOMMIT', 'Faithful 2': 'ADAPT', 'Faithful 3': 'CUTS BOTH WAYS'}
+Kino moves to the Backline (the ledge)
+Odda SHARED BURDEN(GREEN) -> Faithful 2 NOTHING TO READ(BLUE): ATT []
+  Faithful 2 takes 7 (3+4) -> 10/17
+Faithful 2 state: Grounded
+Faithful 2 commits MOCKERY at Kino
+Faithful 2 MOCKERY(GREEN) -> Kino VERDANT GLYPH(GREEN): TIE []
+  Odda takes 8 (3+5) -> 17/25
+MOCKERY: Kino shifts back two, now after F2
+Faithful 3 state: Surging
+Faithful 3 commits MOCKERY at Kino
+Faithful 3 MOCKERY(GREEN) -> Kino CRIMSON GLYPH(RED): DEF []
+Faithful 3 takes 1 for Surging -> 16
+round 2: the water comes back in; nobody from the party is in the pool
+Wick MEND(GREEN) -> Faithful 3 None(None): ATT []
+  Faithful 3 takes 8 (4+4) -> 8/17
+  Kino heals to 16
+Faithful 1 state: Surging
+Faithful 1 commits ADAPT at Kino
+Faithful 1 ADAPT(GREEN) -> Kino CERTAIN STRIKE(RED): DEF []
+Faithful 1 takes 1 for Surging -> 12
+Odda TOO STUBBORN(GREEN) -> Faithful 3 None(None): ATT []
+  Faithful 3 takes 4 (3+1) -> 4/17
+Faithful 2 state: Fluid
+Faithful 2 commits PARADOX at Kino
+Faithful 2 PARADOX(BLUE) -> Kino QUICK FEET(GREEN): ATT ['PARADOX reverses it']
+  Kino takes 4 (2+2) -> 12/16
+blocks locked against Kino: {'Faithful 1': None, 'Faithful 2': 'ADAPT', 'Faithful 3': None}
+  Lifesteal: Faithful 2 heals 2 -> 12
+Decided before rolling: offering the ring back = Kino's Action. Persuasion (Soul 4, +2) vs Normal 13: mid-fight and hurt would be Hard, but he is handing over the very thing they want. Pass: all three stop while things are being given back; F3 takes the ring; the cup he still holds is still wanted. Fail: F3 takes the ring and the fight goes on.
+Kino / "Wait, just wait a moment dammit!" (Persuasion, Soul): rolled [2, 4] keep [2, 4] +4 +2 = 12 vs 13: fail
+Faithful 3 state: Grounded (Resist). Takes the ring out of Kino's hands: its Action (Interact). It has the ring.
+round 3: water still in, last wet round
+Wick holds: puts the stone down, turn passes
+Faithful 1 state: Grounded
+Faithful 1 Rushdown: Kino is in the Frontline
+Odda: no attack; gets a rope to Kino (Interact)
+Faithful 2 state: Surging
+Faithful 2 commits ADAPT at Kino
+Decided before rolling: the cup goes back into the pool as the hit lands. If Kino is still up, the faithful have everything that was taken and nobody is attacking them, so they stop. If he goes Down, the same, and the party has to get him out before round 4 ends. No extra roll either way. Provisional ruling: the module does not cover it.
+Faithful 2 ADAPT(GREEN) -> Kino None(None): ATT []
+  Kino takes 13 (3+4+6) -> 0/16
+Faithful 2 takes 1 for Surging -> 11
+Kino is Down at 0, in the pool. The cup is back in the pool: everything taken is returned. The faithful stop. Fight over in round 3.
+Kino short rest [5, 1]+2: 0 -> 8
+Odda short rest [4, 5]+5: 17 -> 25
+Decided before rolling: MIRROR STEP discarded for Advantage on a Soul check vs Extreme 19 (it has held one posture longer than anyone can say). Not an attack: no fight either way. Pass: it answers with one small matching movement, the note unbroken, nothing more. Fail: it does not move. Neither counts for or against the quiet wait.
+Kino / dancing with a statue (Soul, Advantage from MIRROR STEP): rolled [2, 3, 5] keep [3, 5] +4 = 12 vs 19: fail
+Decided before rolling: looking round the room = Perception (Reason), Mind 4, no Skill. 13: how the room was built, how old the groove is, that nobody has been here. 16: also a plain band on the figure's finger (the item page says the Ring is "held by Fermata"). Under 13: what is in plain sight only. This reply counts as the first of the two quiet stays.
+Kino / anything else that stands out? (Perception, Reason, Mind): rolled [1, 7] keep [1, 7] +4 = 12 vs 13: fail
+Decided before rolling: watching the figure for yes or no = Perception (Read), Soul 4, vs 13. Pass: it is plainly being given, and there is no warning in it. Fail: no sign either way. Nothing happens to him for reaching or for taking it, whatever the roll.
+Kino / yes or no? (Perception, Read, Soul): rolled [8, 10] keep [8, 10] +4 = 22 vs 13: success
+Water when they get back to the pool room (1-3 = that many dry rounds in, 4-5 wet): 1
+Kino's advancement deck, the unseen cards that suit him, sorted before shuffling: ['SHADE AWAY', 'SIDESTEP', 'ALIGN', 'DISTRACT', 'REALIGNMENT', 'COMMUNION', 'STIR', 'INTERRUPT', 'STUDY', 'DISSECT', 'RELEASE', 'LEVEL THE FIELD', 'FOOTWORK', 'DEFLECT']
+offer: ['INTERRUPT', 'DISTRACT', 'RELEASE']
+Odda advancement offer: ['STRIKE', 'OFF BALANCE', 'PULL']
+Wick advancement offer: ['FOCUS', 'SECOND WIND', 'SHATTER']
+Kino takes RELEASE, MOCKERY to the bank
+Odda takes PULL, BLINDSIDE to the bank
+Wick takes SECOND WIND, MARKED to the bank

@@ -302,3 +302,9 @@ Do not copy the full protocol into root agent instructions or the player-facing 
 - **Drew can open the steps an agent takes while it works, and the hidden half of the game is in them.** Tell him before play starts not to open them, and keep the one-line description on each step free of spoilers.
 - **Keep the live state in the scratchpad while playing.** This machine is cleared after a quiet spell, so ask Drew at each stopping point whether to save the run to the repo. The GM log is full of spoilers, so tell him which folder to stay out of until the debrief.
 - **Leave the model's name out of the header.** `gm_model_or_tool` is just "Claude" in anything saved here.
+
+**Runs so far**
+
+| Run | Module | |
+|---|---|---|
+| `2026-12-25-drowned-temple-01/` | `places/the-drowned-temple.md` | *Kino, with Odda and Wick. Finished; the report follows the debrief* |
