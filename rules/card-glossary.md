@@ -19,6 +19,8 @@ Canonical definitions for all keywords and status cards used in Tales Untold. Wh
 
 **At the table — status-effect tokens.** A card that grants a temporary status — a Debuff or a Positive Status Effect, landing on you, an ally, or a foe — doesn't need a separate physical token. The card *is* the token: set it face-up in front of whoever it's affecting instead of sending it straight to the discard pile, and discard it for real once the effect resolves, triggers, or expires. Same physical technique Ongoing Effects already use (`rules/combat.md`). Not just a bookkeeping convenience: the card is out of its owner's rotation the whole time it's serving as a token — it isn't in their discard pile, so it isn't coming back on a reshuffle either. That's a real cost on whoever cast it, whether the card debuffed a foe or buffed an ally.
 
+**Every status effect ends when the fight ends** *(Drew, 2026-12-26)*. Debuffs and Positive Status Effects both, on anybody, used or not. The cards holding them go to their owners' discard piles. **Status cards stay:** a Wound or an Exhaust is still in your deck until you deal with it (Status Cards, below).
+
 **(6) Counter Attack**
 Deal this card's Attack damage back to the attacker, works with effects like deadly.
 
@@ -277,4 +279,8 @@ Removal: story dependent. Resting does not clear it. Exiling it destroys it (see
 ## Design notes
 
 **Protect used to move the damage after the reveal.** The ally played the block, and whoever held Protect took the hit if it landed. *Nothing said whose Vulnerable that used up, which the first playtest ran into* (issue PT-07 in `playtests/2026-12-25-drowned-temple-01/report.md`). **Drew's table has the protector play the block card, and since 2026-12-26 that is the rule.** It answers the Vulnerable question too: there is only one defender.
+
+### Status effects — why they end with the fight
+
+*Until 2026-12-26 nothing said whether an unspent status lasted past the end of a fight. It came up in the first Old Halls playtest: FORESEE had put an Evade on an ally with the killing blow, and the GM had to ask. Drew ruled that they all end.*
 <!-- print:skip-end -->
