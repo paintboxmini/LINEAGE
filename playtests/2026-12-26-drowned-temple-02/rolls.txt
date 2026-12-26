@@ -147,3 +147,9 @@ Odda refills: [] -> ['SMOKESCREEN', 'PRESSURE']
 Wick refills: [] -> ['SHELTER', 'CALCULATE', 'MEND']
 Odda short rest 1 of 3: 2+1+5 = 8, 10 -> 18/25
 Out through the halls on a full dry stretch, no rolls
+Kino advancement: three at random from the same fourteen unseen cards as run 01 (that run never happened): ['SHADE AWAY', 'RELEASE', 'DEFLECT']
+Kino takes RELEASE, MOCKERY to the bank
+Odda advancement offer: ['CLEAVE', 'UNBROKEN', 'PUSH']
+Wick advancement offer: ['THINK TWICE', 'FOCUS', 'SHATTER']
+Odda takes PUSH, ATTRITION to the bank
+Wick takes FOCUS, MARKED to the bank

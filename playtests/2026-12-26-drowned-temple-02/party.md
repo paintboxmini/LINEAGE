@@ -12,4 +12,6 @@
 
 **Card text** was the current text on 2026-12-26, so RETALIATE was d10 and Thorns 2.
 
+**Advancement, at the end:** Kino took RELEASE and banked MOCKERY. Odda took PUSH and banked ATTRITION. Wick took FOCUS and banked MARKED.
+
 *The version of these three made ready for the Old Halls is a separate page* (`playtests/parties/old-halls-kino-odda-wick.md`) *and nothing here changes it.*

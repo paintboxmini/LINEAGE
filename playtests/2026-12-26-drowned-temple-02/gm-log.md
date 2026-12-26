@@ -61,6 +61,8 @@ status: completed
 | 021 | 5. The Silent Choir | "It isn't trinkets I need, the only thing I need are friends. The real kind." | Odda had asked what he's after. Her short rest, 8 | Odda 18/25 | PT-19 |
 | 022 | The way back | Splits the gold evenly, leads them out | They wait on the ledge for the water and walk it dry | About 166 gold each | I0 |
 | 023 | The beach | "Well, it all started when Odda chopped down a door..." | Evening: both other boats in, course found, as the page says | End of the module | — |
+| 024 | End of session | Picks his advancement card before the debrief | Three dealt at random from the same fourteen unseen cards as run 01, since that run never happened here: SHADE AWAY, RELEASE, DEFLECT | — | I0 |
+| 025 | End of session | Takes RELEASE again, MOCKERY to the bank: "Gotta make the same play as last time" | Odda (GM): PUSH over CLEAVE and UNBROKEN, ATTRITION out. Wick (GM): FOCUS over THINK TWICE and SHATTER, MARKED out | Everybody still at ten cards | I0. RELEASE picked twice out of two offers; SHADE AWAY and DEFLECT passed |
 
 ## Fight log, 4. The drowned faithful
 

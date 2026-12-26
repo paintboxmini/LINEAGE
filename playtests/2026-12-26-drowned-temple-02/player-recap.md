@@ -19,3 +19,5 @@
 | **Kino** | 16/16 | about 166 | a small bottle of yellow sap |
 | **Odda** | 18/25 | about 166 | the silver neck ring, a gift from Kino |
 | **Wick** | 19/19 | about 166 | THE SILENT RING, a gift from Kino |
+
+**New cards:** Kino took RELEASE, Odda took PUSH, Wick took FOCUS.
