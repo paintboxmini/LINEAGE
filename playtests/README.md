@@ -317,6 +317,14 @@ Do not copy the full protocol into root agent instructions or the player-facing 
 - **In the first run a block was played for Drew** because it was the only one that reached (section 5, Only the player plays the player's cards). *That's where the rule comes from.*
 - **Leave the model's name out of the header.** `gm_model_or_tool` is just "Claude" in anything saved here.
 
+**Parties ready to play**
+
+*Set up ahead of a run, and free of spoilers. The run's own log goes in its own folder, as usual.*
+
+| Party | For | |
+|---|---|---|
+| `parties/old-halls-kino-odda-wick.md` | The Old Halls, in the Sunken Run (`places/capital/the-sunken-run.md`) | *Kino, Odda and Wick from the first run, with new gear. GPT is the GM. Not started* |
+
 **Runs so far**
 
 | Run | Module | |
