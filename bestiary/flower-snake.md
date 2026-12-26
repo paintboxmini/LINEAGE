@@ -31,7 +31,9 @@ If reduced below half HP, or if three or more enemies reach its position, it dis
 
 **Trigger:** the first character alone at height — climbing, or newly arrived at a canopy position with no ally yet beside them.
 
-**Ambush check:** Flower Snake Soul (2) vs DC 10 + the target's Soul. On success, its first attack auto-hits — no RPS, no defense. Roll initiative for everyone once the ambush resolves, including characters still en route (they join as they arrive). On failure, the target notices the coil shifting weight in time — initiative as normal, no free hit.
+**If somebody in the party is keeping watch, they roll to notice it instead** — DC 12, and the snake makes no check of its own (`rules/combat.md`, Stealth & Ambush).
+
+**Ambush check, when nobody is:** Flower Snake Soul (2) vs DC 10 + the target's Soul. *The target's, not the party's highest, because it only strikes somebody who is alone.* On success, its first attack auto-hits — no RPS, no defense. Roll initiative for everyone once the ambush resolves, including characters still en route (they join as they arrive). On failure, the target notices the coil shifting weight in time — initiative as normal, no free hit.
 
 ---
 

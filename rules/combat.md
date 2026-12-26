@@ -24,11 +24,17 @@ Three things decide a fight, and a build's stance toward all three, together, is
 
 ## Stealth & Ambush
 
-To approach unseen before combat, make a check: DC = 10 + the highest Soul stat on the enemy side. Players perceive an ambush the same way — DC = 10 + the highest Soul stat on the enemy side.
+**If somebody is keeping watch, they roll to notice the ambush. If nobody is, the ambusher rolls to pull it off.** One roll or the other, never both. The DC is 10 + the highest Soul stat on the other side.
 
-**On success:** The ambusher's first attack auto-hits — no RPS, no defense. After it resolves, roll initiative for everyone involved, including the ambusher. They take their place in order normally. Combat begins.
+- **Somebody is keeping watch:** the lookout rolls, usually Senses (`rules/resolution.md`, Senses). **They notice:** no ambush, roll initiative. **They miss it:** the ambush succeeds.
+- **Nobody is:** the ambusher rolls 2d10 + Soul.
+- **Keeping watch means a player said so before it happened.** Saying it is enough. With several lookouts, one of them rolls.
 
-**On failure:** Roll initiative. No advantage.
+**When the party is the one sneaking up, they roll**, 2d10 + Soul against the same DC.
+
+**If the ambush succeeds:** The ambusher's first attack auto-hits — no RPS, no defense. After it resolves, roll initiative for everyone involved, including the ambusher. They take their place in order normally. Combat begins.
+
+**If it fails:** Roll initiative. No advantage.
 
 ---
 
@@ -426,6 +432,10 @@ The GM may declare instant death at any point if the fiction demands it — a be
 ---
 
 ## Design notes
+
+### Stealth & Ambush — who rolls
+
+*Until 2026-12-26 this section gave the party a roll to perceive an ambush, and the Flower Snake's page gave the snake a roll against its target. Nothing said which one happened. The first playtest ran into it* (issue PT-04 in `playtests/2026-12-25-drowned-temple-01/report.md`). ***Settled with Drew: a lookout gets the party its roll, and no lookout leaves it to the ambusher,*** *so thinking to look is worth something.*
 
 ### Turn Structure — consumables as a free action
 
