@@ -26,13 +26,13 @@ import re
 
 # ---- statuses ----------------------------------------------------------
 
-# Keyword -> Combatant attribute. Protect is handled separately: it needs a
-# nominated ally, so it is not a simple counter.
+# Keyword -> Combatant attribute.
 STATUS_ATTR = {
     'deadly': 'deadly', 'weak': 'weak', 'evade': 'evade', 'resist': 'resist',
     'vulnerable': 'vulnerable', 'thorns': 'thorns', 'armour': 'armour',
     'armor': 'armour', 'ward': 'ward', 'quick': 'quick', 'blind': 'blind',
     'rooted': 'rooted', 'staggered': 'staggered', 'immunity': 'immunity',
+    'protect': 'protect',
 }
 
 # `rules/card-glossary.md`: the six things Ward prevents.
@@ -51,9 +51,9 @@ PERMANENT_STATUSES = {'armour', 'thorns'}
 # The statuses a card stands in for while they last: "a Debuff or a Positive
 # Status Effect" (`rules/card-glossary.md`, status-effect tokens). Armour,
 # Thorns and Ward are in neither list.
-TOKEN_STATUSES = DEBUFFS | (set(POSITIVE) - {'anchored', 'protect'})
+TOKEN_STATUSES = DEBUFFS | (set(POSITIVE) - {'anchored'})
 
-STATUS_WORDS = sorted(set(list(STATUS_ATTR) + ['protect']), key=len, reverse=True)
+STATUS_WORDS = sorted(STATUS_ATTR, key=len, reverse=True)
 STATUS_RE = '|'.join(STATUS_WORDS)
 
 
@@ -248,10 +248,8 @@ class Grant(Op):
 
     def apply(self, ctx):
         for who in ctx.resolve(self.target, f'Give {self.status.title()} to'):
-            if self.status == 'protect':
-                _grant_protect(who, ctx)
-                if who.protect_for is not None:
-                    _note_lot(ctx, who, ('protect', who.protect_for), 1)
+            if self.status == 'protect' and not _has_an_ally(who, ctx):
+                ctx.log(f'  {who.name} has no ally to Protect.')
                 continue
             attr = STATUS_ATTR[self.status]
             before = getattr(who, attr)
@@ -267,19 +265,9 @@ def _note_lot(ctx, who, status, n):
         ctx.lots.append([who, status, n])
 
 
-def _grant_protect(who, ctx):
-    """`rules/card-glossary.md`: the next time an ally would take attack
-    damage, you take it instead. The holder nominates which ally."""
-    mates = [c for c in ([ctx.actor] + ctx.allies + ctx.enemies)
-             if c.team == who.team and c is not who and c.alive()]
-    if not mates:
-        ctx.log(f'  {who.name} has no ally to Protect.')
-        return
-    ward = mates[0] if len(mates) == 1 or ctx.agent is None else \
-        ctx.agent.choose_target(who, mates, 'Protect which ally')
-    who.protect_for = ward
-    ward._protected_by = who
-    ctx.log(f'  {who.name} will take the next hit for {ward.name} (Protect).')
+def _has_an_ally(who, ctx):
+    return any(c.team == who.team and c is not who and c.alive()
+               for c in [ctx.actor] + ctx.allies + ctx.enemies)
 
 
 class Strip(Op):
@@ -293,8 +281,6 @@ class Strip(Op):
         for who in ctx.resolve(self.target, 'Strip buffs from'):
             held = [s for s in POSITIVE
                     if s in STATUS_ATTR and getattr(who, STATUS_ATTR[s], 0) > 0]
-            if who.protect_for is not None:
-                held.append('protect')
             if not held:
                 ctx.log(f'  {who.name} has no Positive Status Effects.')
                 continue
@@ -302,17 +288,11 @@ class Strip(Op):
                 held[0] if ctx.agent is None else
                 ctx.agent.choose_option(ctx.actor, held, 'Take which')]
             for s in picks:
-                if s == 'protect':
-                    if who.protect_for is not None:
-                        who.protect_for._protected_by = None
-                        who.protect_for = None
-                else:
-                    setattr(who, STATUS_ATTR[s], getattr(who, STATUS_ATTR[s]) - 1)
+                setattr(who, STATUS_ATTR[s], getattr(who, STATUS_ATTR[s]) - 1)
                 verb = 'takes' if self.steal else 'strips'
                 ctx.log(f'  {ctx.actor.name} {verb} {s.title()} from {who.name}.')
                 if self.steal:
-                    grant(ctx.actor, s, log=ctx.log) if s != 'protect' \
-                        else _grant_protect(ctx.actor, ctx)
+                    grant(ctx.actor, s, log=ctx.log)
 
 
 class Damage(Op):

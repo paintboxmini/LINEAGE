@@ -57,6 +57,47 @@ class TheRules(Regression):
         turn(me, them)
         self.assertEqual((me.position, them.position), (BACK, BACK))
 
+    # ---- Protect: rules/card-glossary.md ---------------------------------
+
+    def _attack_on_an_ally(self, protector, ally, played='STRIKE'):
+        them = foe(hand=[played], agent=Does(('attack', ally)))
+        turn(them, ally, protector)
+        return them
+
+    def test_7_30_the_protector_plays_the_block(self):
+        """Blue beats Red, so the protector's card stops it. The ally keeps
+        theirs, which would have lost."""
+        ally = fighter('Ally', hand=[plain('GREEN')])
+        protector = fighter('Protector', hand=[plain('BLUE')], protect=1)
+        self._attack_on_an_ally(protector, ally)
+        self.assertEqual((len(ally.hand), len(protector.hand)), (1, 0))
+        self.assertEqual((ally.hp, protector.hp),
+                         (ally.max_hp, protector.max_hp))
+        self.assertEqual(protector.protect, 0)
+
+    def test_7_31_the_protectors_vulnerable_is_the_one_used(self):
+        ally = fighter('Ally', vulnerable=1)
+        protector = fighter('Protector', vulnerable=1, protect=1)
+        self._attack_on_an_ally(protector, ally)
+        self.assertEqual((ally.vulnerable, protector.vulnerable), (1, 0))
+        self.assertEqual(ally.hp, ally.max_hp)
+        self.assertLess(protector.hp, protector.max_hp)
+
+    def test_7_32_the_block_is_legal_from_where_the_protector_stands(self):
+        """A Melee card can't block from the Backline."""
+        ally = fighter('Ally')
+        protector = fighter('Protector', hand=['STRIKE'], protect=1,
+                            position=BACK)
+        self._attack_on_an_ally(protector, ally)
+        self.assertEqual(len(protector.hand), 1)
+        self.assertLess(protector.hp, protector.max_hp)
+
+    def test_7_33_protect_is_not_for_the_holder(self):
+        ally = fighter('Ally')
+        protector = fighter('Protector', protect=1)
+        self._attack_on_an_ally(ally, protector)
+        self.assertEqual((protector.protect, ally.hp), (1, ally.max_hp))
+
     # ---- Staggered: rules/card-glossary.md -------------------------------
 
     def test_7_3_staggered_skips_a_defence(self):

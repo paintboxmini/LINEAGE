@@ -28,7 +28,7 @@ Not itself a list of invariants — a practical index for `combat-simulations/`:
 | Intercept | who defends (ally substitutes) | next attack (team) |
 | Initiative Shift | turn order | immediate |
 | Resist | damage pipeline (reduction) | next hit |
-| Protect | damage pipeline (reassignment) | next hit (team) |
+| Protect | who defends (the holder steps in) | next attack (team) |
 | Evade | whether an attack connects | next attack (chance) |
 | Ledger Weight | card selection (post-reveal redo, attacker-on-defender only) | one reveal |
 

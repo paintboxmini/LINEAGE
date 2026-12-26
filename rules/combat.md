@@ -196,7 +196,7 @@ A Passive resolves exactly like a card from hand once concealment is settled —
 
 ## Attack Resolution
 
-1. **Attacker declares a target** and plays 1 card, face down — committed, not yet public.
+1. **Attacker declares a target** and plays 1 card, face down — committed, not yet public. **If one of the target's allies holds Protect, they step in now and are the defender from here on** (`rules/card-glossary.md`, Protect).
 2. Defender may choose 1 card to defend with, face down — **The chosen card must satisfy its own Range requirement for the current positions, exactly as if the defender were attacking the attacker** — a Melee card cannot defend unless both combatants are Frontline; Ranged and Both are unaffected.
 **A mistaken illegal pick** (wrong Range for the current positions) is fixed differently depending on when it's caught. Caught before the attacker's card is known: swap freely, no penalty — nothing about the attacker's choice has leaked, so the pick is still genuinely blind. Caught only after the attacker's card is already revealed: too late for a free redo, since that knowledge can't be un-known and picking again now would mean picking with information blind defense is supposed to deny you. Resolve it as no legal defense — but the illegal card itself returns to hand, not the discard pile, since it was never actually, legally played. The attacker still learns what it was (a real cost, already paid), but the mistake doesn't also cost a card on top of the auto-loss.
 
@@ -241,7 +241,7 @@ The base roll is **Stat + die, with Deadly/Weak folded in** — a Deadly stack a
 
 When *attack* damage is dealt, it passes through this pipeline in fixed order:
 
-**reassignment** (the damage lands on someone else instead, in full, before anything reduces it — Protect volunteers you for an ally's hit; TURN sends an attack you're defending against at a target of your choice) → **Immunity** (held by whoever is actually receiving the damage — reduces it to 0, leaving the rest of the pipeline nothing to act on) → **Armour** (flat reduction) → **Resist / Vulnerable** (one stack of each cancels the other first; otherwise Resist halves or Vulnerable multiplies by 1.5, rounded down) → **temporary HP**, which absorbs what's left until it runs out (`rules/card-glossary.md`, Temporary HP) → apply to HP.
+**reassignment** (the damage lands on someone else instead, in full, before anything reduces it — TURN sends an attack you're defending against at a target of your choice) → **Immunity** (held by whoever is actually receiving the damage — reduces it to 0, leaving the rest of the pipeline nothing to act on) → **Armour** (flat reduction) → **Resist / Vulnerable** (one stack of each cancels the other first; otherwise Resist halves or Vulnerable multiplies by 1.5, rounded down) → **temporary HP**, which absorbs what's left until it runs out (`rules/card-glossary.md`, Temporary HP) → apply to HP.
 
 Nothing pushes a *standing* combatant below 0 HP, attack or not (clamped to 0 = Collapse; see Collapse & Death below).
 
@@ -257,7 +257,7 @@ Nothing pushes a *standing* combatant below 0 HP, attack or not (clamped to 0 = 
 
 ### Damage that skips the pipeline
 
-**Unpreventable damage bypasses this pipeline entirely** — not as an exception carved out of it, but because the pipeline only ever governed *attack* damage in the first place. Thorns, status damage, and HP costs are not attacks, so none of the steps above apply: they cannot be reduced (Resist) or reassigned (Protect). They land on the original target, in full. **Temporary HP is not a reduction, so it still absorbs them** before regular HP does — **except an HP cost, which is always paid from regular HP** (`rules/card-glossary.md`, Temporary HP). Thorns specifically retaliates against a melee attacker after the hit lands, and is itself unpreventable.
+**Unpreventable damage bypasses this pipeline entirely** — not as an exception carved out of it, but because the pipeline only ever governed *attack* damage in the first place. Thorns, status damage, and HP costs are not attacks, so none of the steps above apply: they cannot be reduced (Resist), and nobody can step in for them (Protect). They land on the original target, in full. **Temporary HP is not a reduction, so it still absorbs them** before regular HP does — **except an HP cost, which is always paid from regular HP** (`rules/card-glossary.md`, Temporary HP). Thorns specifically retaliates against a melee attacker after the hit lands, and is itself unpreventable.
 
 ---
 
@@ -339,6 +339,8 @@ Multiple ongoing effects can be active simultaneously unless a card specifies ot
 ### Setting one up before the fight
 
 **A character who has time and a reason may set up one Ongoing Effect before initiative is rolled. One, not two.** They play the card, it goes face up in front of them, and the fight starts with it already running.
+
+**An Evade counts as that one** *(Drew, 2026-12-26)*, on yourself or on an ally if the card allows it. So does any other Positive Status Effect: its card sits face up until it's used, the same as an Ongoing Effect does (`rules/card-glossary.md`, status-effect tokens).
 
 **What "time and a reason" means** is the ordinary table judgement: they knew something was coming, they were not surprised, and they said so before the GM called for initiative. A party that has smelled a Foulhaul on the wind (`bestiary/foulhaul.md`), watched a light refuse to move, or spent the evening deciding to kick a door has all three. A party walking round a corner into something has none of them.
 

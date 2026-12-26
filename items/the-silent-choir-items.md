@@ -16,13 +16,13 @@ Passive — every attack this weapon makes gains Deadly, while the attack is Mel
 
 **THE SILENT RING**
 *Artifact — a plain band, unmarked, cold regardless of how long it's worn*
-*Source: the Silent Choir, held by Fermata. Not bought, not sold — won by defeating Fermata, or left behind if a party earns its trust the quieter way (`bestiary/fermata.md`, Encounter Setup).*
+*Source: the Silent Choir, held by Fermata. Not bought, not sold — won by defeating Fermata, or left behind if a party earns her trust the quieter way (`bestiary/fermata.md`, Encounter Setup).*
 *Price: none — an Artifact's worth is cosmological before it's economic (`rules/equipment.md`, Artifacts), and this one was never for sale to begin with.*
 Effect: Once per combat, name an enemy. The next card they reveal has no Effect and no Defense Effect.
 
 *The hit still lands and the colours still count; only what the card would have done on top goes quiet. A block uses it up the same as an attack. A Special Rule is not an Effect, so it still works. **Changed 2026-12-26** (Drew, after the first playtest: the old one was too situational). It used to stop an enemy's allies from helping them until the end of their next turn, which did nothing against anyone fighting alone.*
 
-*Seat alignment: **Song and Silence** (`world/seats.md`), confirmed — Drew's direct call, following from Fermata's own confirmed status as a Resonant Person of this Seat. Which stage of Alignment Fermata itself has reached stays open on purpose, same register as Aege's own unresolved stage, but the Seat this Ring answers to is no longer a candidate. A ring that takes the voice out of one card is a small, personal version of the same silence the room itself performs at scale — the Choir hushes everyone in it; the Ring hushes one person, once. Scoped to a single card, once per combat, and doesn't touch the damage — real, but bounded, matching how Cord of the Held and the Quiet Index (`items/capital-items.md`) both stay narrow rather than open-ended.*
+*Seat alignment: **Song and Silence** (`world/seats.md`), confirmed — Drew's direct call, following from Fermata's own confirmed status as a Resonant Person of this Seat. Which stage of Alignment Fermata herself has reached stays open on purpose, same register as Aege's own unresolved stage, but the Seat this Ring answers to is no longer a candidate. A ring that takes the voice out of one card is a small, personal version of the same silence the room itself performs at scale — the Choir hushes everyone in it; the Ring hushes one person, once. Scoped to a single card, once per combat, and doesn't touch the damage — real, but bounded, matching how Cord of the Held and the Quiet Index (`items/capital-items.md`) both stay narrow rather than open-ended.*
 
 ---
 

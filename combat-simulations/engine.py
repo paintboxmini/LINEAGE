@@ -97,8 +97,6 @@ class Token:
 def _lot_left(holder, status):
     if holder.dead:
         return 0
-    if isinstance(status, tuple):          # ('protect', the ally covered)
-        return 1 if status[1]._protected_by is holder else 0
     return getattr(holder, status, 0)
 
 
@@ -297,8 +295,7 @@ class Combatant:
         self.temp_hp = 0
         self.blind_ending = 0    # how much of it goes at the end of this turn
         self.immunity = 0
-        self.protect_for = None   # ally whose next hit this combatant takes
-        self._protected_by = None  # set on the ally being shielded
+        self.protect = 0
 
         self.in_cover = False     # Cover Evade: persistent, never spent
         self.down = False
@@ -721,7 +718,7 @@ class Combatant:
              ignore_resist=False):
         """Apply damage through the pipeline (`rules/combat.md`).
 
-        reassignment -> Immunity -> Armour -> Resist/Vulnerable
+        Immunity -> Armour -> Resist/Vulnerable
         -> temporary HP -> HP.
 
         Unpreventable damage bypasses the pipeline: it was never attack
@@ -736,16 +733,6 @@ class Combatant:
         amount = sum(hits)
 
         if not unpreventable:
-            # reassignment — the damage lands on someone else instead, in
-            # full, before anything reduces it.
-            guard = self._protected_by
-            if guard is not None and guard.alive():
-                if log:
-                    log(f'{guard.name} takes the hit for {self.name} (Protect).')
-                target = guard
-                guard._protected_by = None
-                self._protected_by = None
-
             # Immunity, held by whoever is actually receiving the damage.
             if target.immunity > 0 and amount > 0:
                 target.immunity -= 1
@@ -946,6 +933,19 @@ def roll_damage(attacker, card, rng=random, bonus=0, extra_dice=(), mult=1,
     elif weak:
         total -= d(6, rng)
     return max(0, int(total * mult))
+
+
+def who_defends(target, log=None):
+    """`rules/card-glossary.md`, Protect: the next time an ally is attacked,
+    the holder steps in as the defender, and that uses it up."""
+    guard = next((c for c in _TABLE if c.protect and c.alive()
+                  and c.team == target.team and c is not target), None)
+    if guard is None:
+        return target
+    guard.protect -= 1
+    if log:
+        log(f'{guard.name} steps in for {target.name} (Protect).')
+    return guard
 
 
 def resolve_attack(attacker, defender, atk_card, def_card, rng=random,

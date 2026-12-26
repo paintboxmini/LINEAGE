@@ -29,7 +29,7 @@ The fiction determines which stat applies — Body for physical exertion, Mind f
 
 ## Advantage & Disadvantage
 
-If a card in your hand has a name that meaningfully supports what you're attempting, you may discard it to gain **Advantage**.
+If a card in your hand has a name that meaningfully supports what you're attempting, you may discard it to gain **Advantage**. Your hand fills back up between scenes *(Drew, 2026-12-26)* (`rules/character-creation.md`, Hand Size).
 
 - **Advantage** — Roll 3d10, discard the lowest.
 - **Disadvantage** — Roll 3d10, discard the highest.

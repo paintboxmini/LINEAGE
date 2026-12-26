@@ -104,7 +104,7 @@ Range: Both
 ```
 
 - **The spirit's HP is the shield, and the d10 finally matters.** Every point it rolled is a point of somebody else's damage it can eat, and when it runs out the effect is gone because the spirit is. *A 9 holds a fight; a 2 takes the edge off one hit.*
-- **It is a reassignment, the first step of the damage pipeline** — the same step Protect uses (`rules/combat.md`, Damage Pipeline) — so Armour and Resist apply to whoever actually takes it. **Unpreventable damage goes past it**, because it was never attack damage.
+- **It is a reassignment, the first step of the damage pipeline** (`rules/combat.md`, Damage Pipeline), so Armour and Resist apply to whoever actually takes it. **Unpreventable damage goes past it**, because it was never attack damage.
 - **Blue, on purpose.** His three starters are colourless, Green and Red, so a Blue custom gives him one in every colour, and Blue is the colour that helps allies.
 - *On defence the spirit arrives after the hit that summoned it*, because a Defense Effect resolves after damage on a tie. It guards the next one.
 

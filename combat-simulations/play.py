@@ -323,6 +323,8 @@ def _one_action(who, agent, foes, allies, wheel, log, rng):
         else:
             who.hand.remove(card)
 
+        target = engine.who_defends(target, log)
+
         # ANTICIPATE: "draw 1 card before defending" — the reaction has to
         # land while there is still a defence to choose.
         target.fire('attacked', who,

@@ -51,7 +51,7 @@ Let the players actually sit in the quiet before anything happens. The silence i
 ## Related Documents
 
 - `bestiary/fermata.md` — the guardian
-- `cards/fermata.md` — its signature cards
+- `cards/fermata.md` — her signature cards
 - `items/the-silent-choir-items.md` — the Silent Blade and the Silent Ring
 - `world/eclipseria-overview.md` — the In-Between, and the pockets of it a route has to avoid
 - `places/capital/underground-bazaar.md` — the Cartographer, one plausible way in

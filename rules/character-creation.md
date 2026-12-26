@@ -223,6 +223,8 @@ I must settle every debt I carry, whether owed by me or to me.
 
 Your maximum hand size is **Mind**.
 
+**Between scenes, everybody draws back up to it** *(Drew, 2026-12-26)*. So a card discarded for Advantage (`rules/resolution.md`) is gone for the scene, not for the day. Everybody also draws up to it when initiative is rolled (`rules/combat.md`, Turn Structure).
+
 At the start of your turn, draw until you reach your hand size. If your deck is empty when you would draw, shuffle your discard pile into a new deck first, then draw.
 
 ---

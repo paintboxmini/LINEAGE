@@ -76,7 +76,7 @@
 **Behind the drained pool, a passage where footsteps stop making sound three steps before anyone notices.** *It ends in the Silent Choir* (`places/the-silent-choir.md`). **The room is never found on purpose the first time; a storm and a drained pool is exactly how it's found.**
 
 - **The rule is real at the table: no players talking to each other inside** — *gesture, point, pass a note.* **Telling the GM what your character does, rules and dice are still fine**, said quietly (`places/the-silent-choir.md`, The Ringing Silence).
-- **Fermata stands at the centre, holding its note** (`bestiary/fermata.md`). **It is not a fight this party should start** — *78 HP, built to be survivable, not fair.* **It doesn't follow anyone out.**
+- **Fermata stands at the centre, holding her note** (`bestiary/fermata.md`). **She is not a fight this party should start** — *78 HP, built to be survivable, not fair.* **She doesn't follow anyone out.**
 - **A party that enters, keeps quiet, doesn't attack and simply waits — long enough to be uncomfortable — may be left the Silent Ring** (`items/the-silent-choir-items.md`). *That is the whole puzzle, and most tables will fail it by talking.*
 - **Optional.** *A party in a hurry can leave it alone.*
 

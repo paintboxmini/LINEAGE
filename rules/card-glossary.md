@@ -63,7 +63,12 @@ Remove a card from play for the rest of combat. It does not go to the discard pi
 **A status card that is exiled is destroyed instead** — it never comes back. Exile is the one way to answer a Wound, an Exhaust, or a curse permanently in the middle of a fight.
 
 **(5) Protect**
-The next time an ally would take attack damage, you take it instead.
+The next time an ally is attacked, you step in as the defender. You play the block, and the attack resolves against you. *(Drew, 2026-12-26)*
+
+- **Everything on the defending side is yours:** your card, your Evade and Blind, your Armour, Resist and Vulnerable, and your Defense Effect. Whatever the attack does to the defender, it does to you. **The ally plays nothing and uses nothing up.**
+- **Your block has to be legal from where you're standing** (`rules/combat.md`, Attack Resolution).
+- **Stepping in uses Protect up**, whether or not your block wins.
+- **Splash doesn't set it off.** An ally caught by an attack aimed at somebody else, CLEAVE's for example, hasn't been attacked.
 
 **(13) Initiative Shift X**
 A positive shift moves the target's token X positions counterclockwise around the wheel (see `rules/combat.md`); a negative shift moves it X positions clockwise.
@@ -136,7 +141,7 @@ Deal X damage to any enemy that successfully hits you with a melee attack. Appli
 **Thorns stacks additively into a single value**, the same way Armour does — Thorns 2 and Thorns 1 held at once are Thorns 3, dealt to every melee attacker for the rest of the fight. Not consumed, so stacks add rather than queue.
 
 **(5) Unpreventable**
-Damage that cannot be defended against. It ignores every defense that applies to attack damage — Armour, Resist, and reassignment (Protect) — because those defend only against attacks. Thorns, status damage, and HP costs are unpreventable: they land on their target in full and cannot be reduced or reassigned. The one limit is that nothing takes a standing combatant below 0 HP (`rules/combat.md`, Collapse & Death). Temporary HP still absorbs it, except for HP costs (Temporary HP, below).
+Damage that cannot be defended against. It ignores every defense that applies to attack damage — Armour, Resist, and an ally stepping in (Protect) — because those defend only against attacks. Thorns, status damage, and HP costs are unpreventable: they land on their target in full and cannot be reduced or reassigned. The one limit is that nothing takes a standing combatant below 0 HP (`rules/combat.md`, Collapse & Death). Temporary HP still absorbs it, except for HP costs (Temporary HP, below).
 
 **(9) Ward**
 Prevent the next Debuff (above) applied to you. Triggers automatically the instant a qualifying Debuff would apply — no declaration required. Expires on use.
@@ -266,4 +271,10 @@ Removal: story dependent. Resting does not clear it. Exiling it destroys it (see
 *"Somebody had just walked out of it. You are almost certain of that."*
 
 *Source: a dose of FourthEye. See `items/fourtheye.md`.*
+
+---
+
+## Design notes
+
+**Protect used to move the damage after the reveal.** The ally played the block, and whoever held Protect took the hit if it landed. *Nothing said whose Vulnerable that used up, which the first playtest ran into* (issue PT-07 in `playtests/2026-12-25-drowned-temple-01/report.md`). **Drew's table has the protector play the block card, and since 2026-12-26 that is the rule.** It answers the Vulnerable question too: there is only one defender.
 <!-- print:skip-end -->
