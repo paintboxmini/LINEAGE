@@ -330,4 +330,4 @@ Do not copy the full protocol into root agent instructions or the player-facing 
 | Run | Module | |
 |---|---|---|
 | `2026-12-25-drowned-temple-01/` | `places/the-drowned-temple.md` | *Kino, with Odda and Wick. Finished, with a report* |
-| `2026-12-26-drowned-temple-02/` | `places/the-drowned-temple.md` | *The same three, starting fresh. Finished; the report waits on the debrief* |
+| `2026-12-26-drowned-temple-02/` | `places/the-drowned-temple.md` | *The same three, starting fresh. Finished, with a report* |

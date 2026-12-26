@@ -32,6 +32,8 @@
 
 **Price:** *"I must always serve the needs of others."*
 
+**How his cards look** *(Drew, 2026-12-26)*: FORESEE giving an ally Evade is Kino yelling out to them right before they get hit. Anything that seems magical, he casts by drawing glyphs.
+
 **Skills (+2 each):** Sleight of Hand, Persuasion
 
 **Passives**
