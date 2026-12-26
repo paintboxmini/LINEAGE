@@ -331,4 +331,4 @@ Do not copy the full protocol into root agent instructions or the player-facing 
 |---|---|---|
 | `2026-12-25-drowned-temple-01/` | `places/the-drowned-temple.md` | *Kino, with Odda and Wick. Finished, with a report* |
 | `2026-12-26-drowned-temple-02/` | `places/the-drowned-temple.md` | *The same three, starting fresh. Finished, with a report* |
-| `2026-12-25-old-halls-01/` | `places/capital/the-sunken-run.md`, the Old Halls | *Kino, Odda and Wick, **with GPT as GM. Still being played.** The folder holds GPT's log so far, exactly as it came. **Spoilers: Drew stays out of it until the run is finished*** |
+| `2026-12-25-old-halls-01/` | `places/capital/the-sunken-run.md`, the Old Halls | *Kino, Odda and Wick, **with GPT as GM. Still being played.** The folder holds GPT's checkpoints, exactly as they came. **Spoilers: Drew stays out of it until the run is finished*** |
